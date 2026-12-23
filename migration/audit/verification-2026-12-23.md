@@ -34,3 +34,16 @@ Baseline for all counts: initialization commit `b9de296`. `main` is unchanged at
 
 ## Conversations with no export
 Listed as candidates in the registry: Higgsfield clone for video generation, Video tutorial with Higgsfield connector (two), Open Skydive video creation, Making It Out of the Hood animation engine, Open-skydive repo clone, HANDOFF new chat continuation. A session named "GPU" also exists. Their relevance was not judged; only the user can decide.
+
+## Update, later on 2026-12-23
+The table above is the first pass. Newer results replace its rows for exports 02 and 04; details in [export-02.md](export-02.md) and [export-04.md](export-04.md).
+
+- **Export 02** is pushed at `115ccb1` (158 files added, 181 entries, 189 assets, 0 errors): READY. "Package exists only on the PC" no longer applies.
+- **Export 04** has been read by two sessions that did not write it: READY.
+- **Fix during consolidation:** EXP-02-K-051 "Natural speed only" is marked `rejected`, with a reason copied from the render test in K-062. Its text is a current rule and agrees with EXP-01-K-018 and EXP-01-D-011. Treat it as active; what was rejected is sped-up and pitch-shifted voices.
+- **EXP-02-P-012** leaves open which description made Leo 04. EXP-01-P-001 answers it: number 4.
+- **EXP-03-F-060** is marked missing. The clips are not there, but the old-look frames are, in the Windows temporary folder `scratchpad/swarm/final`: Episode 4 shots 1 to 4, Episode 5 shots 1 to 5, and 13 frames of Episode 2. Completeness was not checked for every shot.
+- **At risk:** the temporary folder `scratchpad/swarm` holds the Blender work folder (EXP-02-F-187) and those old frames. A Windows cleanup can delete them.
+- **Byte-identical files between exports:** 01/02 6, 01/03 1, 01/04 1, 02/03 7, 02/04 1, 03/04 20.
+- **Limits of the secrets scan:** text inside zip, xlsx, pdf and image files was not covered.
+- **Not inventoried by any export:** `Desktop/AI SLOP TIME`, the video files in Downloads, `D:/CornerBoothAI`, `mac_render_test`, the MacBook's `brick_render` folder. Export 02 holds the code of `studio/` and `render_farm/`; their large files are only referenced.
