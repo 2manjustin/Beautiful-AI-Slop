@@ -4,6 +4,8 @@ Merged from the user's V2 brief (22 Dec 2026), their open loop review, and the o
 Exact brief: `migration/inbox/export-02/originals/scripts_and_rules/user_messages/USER_V2_BRIEF_verbatim.md`.
 Rules for every project: `projects/USER_RULES.md`. The user writes the script: use this page to **suggest**, never to change lines.
 
+**Newer: `OPEN_LOOP_TEMPLATE.md` (user, 2026-12-23) replaces the shape, the 45 s limit and the "no answer before the final third" rule for new episodes.**
+
 ## Shape of an episode
 | Time | Beat |
 |---|---|
@@ -15,7 +17,7 @@ Rules for every project: `projects/USER_RULES.md`. The user writes the script: u
 | 37-45 s | **Mirrored twist.** The opening prop returns. Optional quick call to action. |
 
 ## Must pass before anything is built
-1. 35 to 45 s, never over 45. Tight fairness or suspense gags may be 25 to 35 s. No filler.
+1. 35 to 45 s, new episodes up to 50 s. Tight fairness or suspense gags may be 25 to 35 s. No filler.
 2. **Muted test:** in the first 3 seconds, sound off, at phone size, a stranger can name one person, one object and one change.
 3. By 0:04 a stranger knows who wants what, without having seen another episode. No recap opening.
 4. New camera angle every 1.5 to 2.5 s in the first 10 s. No static shot.

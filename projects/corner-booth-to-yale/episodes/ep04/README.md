@@ -1,6 +1,6 @@
 # Episode 4: Projectile Motion
 
-**In production.** Planned length 45.0 s (1080 frames). Comes after Episode 3.
+**Uploaded by the user, told on 2026-12-23 at 5:22 PM New York ("episode 4 is now uploaded").** Version, cover, apps and time are not known yet. Length 45.0 s (1080 frames). Comes after Episode 3.
 
 | File | What |
 |---|---|

@@ -6,7 +6,7 @@
 Short vertical animated comedy. Leo studies in Booth Four of his family's Chinese takeout restaurant and tries to get into Yale. The dinner rush, the dishes and his family keep getting in the way. Everyone is a blocky plastic toy figure.
 
 - For YouTube Shorts, TikTok and Instagram Reels. The user's brief plans 100 episodes.
-- 1080x1920, 24 fps, 35 to 45 seconds, 45 is a hard limit.
+- 1080x1920, 24 fps, 35 to 45 seconds; new episodes up to 50 (`rules/OPEN_LOOP_TEMPLATE.md`).
 - The user writes the scripts. Everything else is made with free, local tools.
 - The series is one project on top of general tools. The user may change the direction or the name.
 

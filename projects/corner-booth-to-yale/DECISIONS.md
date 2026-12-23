@@ -10,6 +10,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Vertical, 1080x1920 | confirmed | EXP-02-D-003 |
 | 24 fps | user called the old 12 fps motion choppy; the number is Claude's answer | EXP-02-K-033 |
 | 35 to 45 s, after Episode 1 lost viewers at 70 s | confirmed (user's V2 brief) | EXP-02-D-011, K-020 |
+| 50-second open-loop template for Episode 5 and later. Up to 50 s instead of 45 s is Claude's reading of it | template confirmed (user, 2026-12-23) | `rules/OPEN_LOOP_TEMPLATE.md` |
 | V2 brief wins over older story rules | confirmed | EXP-02-C-010 |
 | People and faces from design B, dumplings from design C | confirmed | EXP-04-D-014, EXP-03-D-007 |
 | Design E as base, with D's jacket blue and hair white | notes | EXP-04-D-015, EXP-02-D-002 |
