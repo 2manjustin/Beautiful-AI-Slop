@@ -1,0 +1,12 @@
+{
+ "_": "One look for every episode. y = lower edge, w = widest line, both as parts of the picture. Captions are always English.",
+ "size": 1.25,
+ "y": 0.776,
+ "w": 0.74,
+ "colors": {"leo": "#FFFFFF", "mom": "#FFD84A", "grandpa": "#FFD84A", "grandma": "#FFD84A", "mei": "#FFFFFF", "other": "#FFFFFF", "yell": "#FF4F62"},
+ "_two": "Two people at once: smaller text, two rows, nobody red. Same colour? Then the second one uses second_colors.",
+ "two_size": 0.85,
+ "two_gap": 0.022,
+ "second_colors": {"leo": "#7FE3FF", "mom": "#FFB35C", "grandpa": "#9BEB8C", "grandma": "#FF9FD0", "mei": "#7FE3FF", "other": "#7FE3FF"},
+ "hud": {"pos": "topright", "size": 0.62}
+}

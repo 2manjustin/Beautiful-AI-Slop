@@ -1,0 +1,126 @@
+"""pick.py voice out [--takes folder] [--force] [line ...]    judges every take, keeps the best one per line, fits it into its clip -> out/<line>.wav (48 kHz) + out/info.json + out/report.txt
+Rejected: any word error against the script, noise, a cut ending, extra sound after the last word, a line that needs more than 10 % speeding up. --force (tests only) still writes the least bad take.
+Order of fitting: trim the ends; shorten pauses over .45 s, down to .20 s if needed; then at most 10 % faster; else the line is listed as NOT FITTING and is not written. Lips lines: sentences are moved to the old mouth times.
+Clarity = how probable the script's words are given the sound (whisper base). Nobody listens here."""
+import glob, json, os, re, subprocess, sys, warnings; warnings.filterwarnings("ignore")
+import numpy as np, torch, whisper; from whisper.timing import find_alignment; from plan import P, LIPS, OLD_AT
+torch.set_num_threads(3); SR = 48000; V = "<HOME>/OneDrive/Desktop/AI slop for claude/story_research/voices/Booth Four"
+A = sys.argv[1:]; FORCE = "--force" in A; A = [a for a in A if a != "--force"]; TD = None
+if "--takes" in A: k = A.index("--takes"); TD = A[k + 1]; del A[k:k + 2]
+VO, OUT = A[:2]; IDS = A[2:] or list(P); os.makedirs(OUT, exist_ok=True); m = whisper.load_model("base", device="cpu"); tk = whisper.tokenizer.get_tokenizer(True, language="en", task="transcribe")
+def ff(*a, inp=None): return subprocess.run(["ffmpeg", "-v", "error", *map(str, a)], input=inp, capture_output=True, check=True).stdout
+def rd(f, sr=SR): return np.frombuffer(ff("-i", f, "-ac", 1, "-ar", sr, "-f", "f32le", "-"), np.float32).copy()
+def rs(x, sr): return np.frombuffer(ff("-f", "f32le", "-ar", SR, "-ac", 1, "-i", "-", "-ar", sr, "-f", "f32le", "-", inp=x.astype(np.float32).tobytes()), np.float32).copy()
+def faster(x, r): return np.frombuffer(ff("-f", "f32le", "-ar", SR, "-ac", 1, "-i", "-", "-af", f"atempo={r:.4f}", "-f", "f32le", "-", inp=x.astype(np.float32).tobytes()), np.float32).copy()
+def save(f, x): ff("-y", "-f", "f32le", "-ar", SR, "-ac", 1, "-i", "-", "-c:a", "pcm_f32le", f, inp=x.astype(np.float32).tobytes())
+NUM = {"3": "three", "4": "four", "5": "five", "6": "six", "8": "eight", "10": "ten", "13": "thirteen", "15": "fifteen", "30": "thirty", "90": "ninety", "2": "two"}
+def norm(s):
+    """same spelling for the same sound: numbers, PM, AP, GPA, Tso's, bao"""
+    s = s.lower().replace("’", "'").replace("‘", " ").replace("o'clock", "oclock"); s = re.sub(r"\b([ap])\.?\s?m\b\.?", r"\1m", s); s = re.sub(r"\bg\.?\s?p\.?\s?a\b\.?", "gpa", s); s = re.sub(r"\ba\.?\s?p\b\.?(?=\s?calc)", "ap ", s)
+    s = re.sub(r"\b4[:. ]?0?5\b|\bfour[- ]o+h?'?[- ]five\b", "fourohfive", s); s = re.sub(r"\b3[:. ]?30(?=pm|\b)|\bthree[- ]thirty\b", "three thirty ", s); s = re.sub(r"(\d)(pm)", r"\1 \2", s)
+    s = re.sub(r"\bcheck box\b", "checkbox", s); s = re.sub(r"\b(t?s[ou]+w?'?s|tsos|tao's|cho's|sow's)\b", "tsos", s); s = re.sub(r"\bf[\*\-_—]+(ing|in)?\b", "fucking", s); s = re.sub(r"\b(bow|bau|bao|baos|bows)\b", "bao", s); s = s.replace("rangoons", "rangoon").replace("out work", "outwork")
+    return " ".join(NUM.get(w, w) for w in re.sub(r"[^a-z0-9 ]", " ", s.replace("'", "")).split()).split()
+def wer(a, b):
+    d = np.arange(len(b) + 1)
+    for i, x in enumerate(a, 1):
+        p, d[0] = d[0], i
+        for j, y in enumerate(b, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
+    return int(d[-1])
+def env(x, ms=10): h = SR // 100; return 10 * np.log10(np.convolve(x ** 2, np.ones(int(SR * ms / 1000)) / int(SR * ms / 1000), "same")[::h] + 1e-10)
+def runs(x, down=26, gap=9):
+    """talking stretches [(from, to)] in seconds"""
+    e = env(x, 20); s = e > np.percentile(e, 92) - down; c = np.flatnonzero(np.diff(np.r_[0, s.astype(int), 0])); R = []
+    for a, b in zip(c[::2], c[1::2]):
+        if R and a - R[-1][1] < gap: R[-1][1] = b
+        else: R.append([a, b])
+    return [(float(a) / 100, float(b) / 100) for a, b in R if b - a >= 4]
+def pitch(x):
+    y = rs(x, 16000); o = []
+    for t in range(0, len(y) - 800, 320):
+        a = y[t:t + 800] - y[t:t + 800].mean()
+        if a.std() < .15 * y.std(): continue
+        r = np.fft.irfft(np.abs(np.fft.rfft(a * np.hanning(800), 1600)) ** 2)[:800]; k = 36 + int(r[36:230].argmax())
+        if r[k] > .45 * r[0]: o.append(16000 / k)
+    return (float(np.median(o)), float(12 * (np.percentile(np.log2(o), 90) - np.percentile(np.log2(o), 10)))) if len(o) > 5 else (0., 0.)
+def words(x, text):
+    """time of every script word, by laying the KNOWN text on the sound -> [(word, from, to)], one per written word"""
+    y = np.pad(rs(x, 16000), (3200, 4800)); y = y / np.abs(y).max() * .7; mel = whisper.log_mel_spectrogram(whisper.pad_or_trim(y)); W = [w for w in find_alignment(m, tk, tk.encode(" " + text), mel, min(3000, len(y) // 160)) if w.word.strip()]; o = []; L = text.split(); k = 0; buf = ""
+    for w in W:
+        if not buf: s = w.start
+        buf += w.word.strip()
+        if k < len(L) and len(buf) >= len(L[k]): o.append((L[k], round(float(s) - .2, 3), round(float(w.end) - .2, 3))); k += 1; buf = ""
+    assert len(o) == len(L), (len(o), len(L), text); R = runs(x); q = []                       # the model counts silence to the next word: starts and ends that fall into a pause go to the sound
+    for w, a, b in o:
+        r = next((r for r in R if a < r[1] - .04), R[-1]); a = max(a, r[0]); r = next((r for r in R[::-1] if b > r[0] + .04), R[0]); b = min(max(b, a + .06), max(r[1], a + .06)); q.append((w, round(a, 3), round(b, 3)))
+    return q
+def judge(f, i):
+    x = rd(f); e = env(x); R = runs(x); y = rs(x, 16000); y = np.pad(y / np.abs(y).max() * .7, (4000, 6400)); S = P[i]["script"]
+    t = m.transcribe(y, language="en", fp16=False, temperature=0, condition_on_previous_text=False)["text"].strip(); a, b = norm(S), norm(t); w = tk.encode(" " + S); s0 = list(tk.sot_sequence_including_notimestamps)
+    with torch.no_grad(): L = torch.log_softmax(m.logits(torch.tensor([s0 + w]), m.embed_audio(whisper.log_mel_spectrogram(whisper.pad_or_trim(y)).unsqueeze(0)))[0], -1); lp = float(np.mean([L[len(s0) - 1 + q, z] for q, z in enumerate(w)]))
+    ref = np.percentile(e, 92); W = words(x, S); talk = sum(b_ - a_ for a_, b_ in R); g = [q[0] - p[1] for p, q in zip(R, R[1:])]; f0, move = pitch(x); inside = [e[int(p[1] * 100) + 3:int(q[0] * 100) - 3] for p, q in zip(R, R[1:]) if q[0] - p[1] > .12]; floor = float(ref - np.median(np.concatenate(inside))) if inside else float(ref - np.percentile(e, 3))
+    end = float(ref - e[-4:].max()) if len(x) / SR - R[-1][1] < .05 else 60.; late = R[-1][1] - W[-1][2]; rate = len(a) / talk; d = dict(file=f.replace("\\", "/"), errors=wer(a, b), of=len(a), heard=t, clarity=round(lp, 2), rate=round(rate, 2), pauses=[round(v, 2) for v in g], length=round(R[-1][1] - R[0][0], 2), pitch=round(f0), move=round(move, 1), floor=round(floor), runs=R, words=W); why = []
+    if d["errors"]: why.append(f"{d['errors']} word errors")
+    if floor < 30: why.append(f"noise only {floor:.0f} dB under the voice")
+    if end < 18: why.append("ending cut off")
+    if late > .45: why.append(f"{late:.1f} s of extra sound after the last word")
+    if max(g or [0]) > 1.2: why.append("a hole of %.1f s" % max(g))
+    d["why"] = why; d["cost"] = round(-lp + .8 * abs(np.log(rate / P[i]["rate"])) + .05 * max(0, 5 - move) + 1.5 * len(why) + 3 * d["errors"] / len(a), 3); return x, d
+def layout(x, d, i):
+    """-> list of (from, to, new start) and the speed; None = does not fit"""
+    R = d["runs"]; a0, z0 = max(0, R[0][0] - .03), min(len(x) / SR, R[-1][1] + .08); room = P[i]["slot"][1] - P[i]["slot"][0]; g = [(p[1], q[0]) for p, q in zip(R, R[1:])]
+    if i in LIPS:
+        O = rd(f"{V}/{i}.wav"); o = runs(O); n = 3; W = d["words"]; marks = [k for k, w in enumerate(W[:-1]) if w[0][-1] in "!.," and w[0] != "Yes,"]; cut = []
+        for k in marks:
+            t = (W[k][2] + W[k + 1][1]) / 2; q = min(g, key=lambda v: abs((v[0] + v[1]) / 2 - t), default=None); cut.append((q[0] + q[1]) / 2 if q and abs((q[0] + q[1]) / 2 - t) < .25 else None)
+        assert len(o) == len(marks) + 1, ("old lips file has another number of phrases", o); on = [r[0] for r in o]
+        if None in cut: return None, "sentences run together, cannot be moved to the lips"
+        b = [a0] + cut + [z0]; seg = []
+        for k in range(len(b) - 1):
+            r = [q for q in R if q[1] > b[k] + .01 and q[0] < b[k + 1] - .01]; seg.append([max(b[k], r[0][0] - .03), min(b[k + 1], r[-1][1] + .06), on[k] - .03])
+        sp = max([1.] + [(s[1] - s[0]) / (seg[k + 1][2] - s[2] - .02) for k, s in enumerate(seg[:-1])] + [(seg[-1][1] - seg[-1][0]) / (P[i]["slot"][1] - OLD_AT[i] - seg[-1][2])])
+        if sp > 1.10: return None, f"needs {sp:.2f}x to stay on the lips"
+        return [(s[0], s[1], max(0, s[2])) for s in seg], sp
+    for lim in (.45, .38, .32, .26, .20):
+        need = z0 - a0 - sum(max(0, b - a - lim) for a, b in g)
+        if need <= room: break
+    sp = max(1., need / room)
+    if sp > 1.10: return None, f"needs {need:.2f} s, room {room:.2f} s = {sp:.2f}x"
+    seg = []; s = a0; o = 0.
+    for a, b in g:
+        if b - a > lim: seg.append((s, a + lim / 2, o)); o += a + lim / 2 - s; s = b - lim / 2
+    seg.append((s, z0, o)); return seg, sp
+def build(x, seg, sp):
+    """segments joined with 8 ms fades in the pauses, then the speed; speed applies inside each lips sentence so that starts stay put"""
+    keep = sp if seg[0][2] > .001 or len(seg) > 1 and abs(seg[1][2] - (seg[0][1] - seg[0][0])) > .002 else None; ps = []
+    for a, b, o in seg:
+        s = x[int(a * SR):int(b * SR)].copy(); f = 384; s[:f] *= np.linspace(0, 1, f); s[-f:] *= np.linspace(1, 0, f); s = faster(s, sp) if keep and sp > 1.001 else s; ps.append((int(o * SR), s))
+    y = np.zeros(max(p + len(s) for p, s in ps), np.float32)
+    for p, s in ps: y[p:p + len(s)] += s
+    to = lambda t: next(((o + (min(max(t, a), b) - a) / (sp if keep else 1.)) for a, b, o in seg if t <= b), seg[-1][2] + (seg[-1][1] - seg[-1][0]) / (sp if keep else 1.)) / (1. if keep else sp)
+    return (y if keep or sp <= 1.001 else faster(y, sp)), to
+def lips(y, i):
+    """new speech against the mouth in the picture (old file, same start): sentence starts/ends, and share of film frames where one talks and the other does not"""
+    O = rd(f"{V}/{i}.wav"); n = max(len(O), len(y)); a, b = [np.pad(v, (0, n - len(v))) for v in (O, y)]; ra, rb = runs(a), runs(b); on = lambda r: np.array([any(p <= t < q for p, q in r) for t in np.arange(0, n / SR, 1 / 24)]); u, v = on(ra), on(rb); wo, wn = words(O, P[i]["script"]), words(y, P[i]["script"])
+    return dict(old=ra, new=rb, words_shift_ms=[(w[0], round((q[1] - w[1]) * 1000)) for w, q in zip(wo, wn)], first_ms=round((rb[0][0] - ra[0][0]) * 1000), last_ms=round((rb[-1][1] - ra[-1][1]) * 1000), frames_disagree=int((u != v).sum()), frames_old_talks=int(u.sum()), moving_silent=int((u & ~v).sum()), shut_but_heard=int((v & ~u).sum()))
+info, rep, bad = {}, [], []
+for i in IDS:
+    r = P[i].get("ref", VO); F = sorted(glob.glob(f"{TD}/{i}.wav") if TD else glob.glob(f"takes/{r}/{i}_*.wav") + glob.glob(f"../cb/takes/{r}_{i[:-4]}_*.wav")); F = [f for f in F if ".part" not in f]
+    if not F: bad.append(f"{i}: no takes"); continue
+    C = []
+    for f in F:
+        try: x, d = judge(f, i)
+        except Exception as e: rep.append(f"{i} {f}: could not be judged, {type(e).__name__} {e}"); continue
+        seg, sp = layout(x, d, i)
+        if seg is None: d["why"].append(sp); d["cost"] += 2
+        else: d["speed"] = round(float(sp), 3); d["cost"] = round(d["cost"] + 4 * (sp - 1), 3)
+        C.append((d["cost"], f, x, d, seg)); rep.append(f"{i} {os.path.basename(f)} cost {d['cost']:.2f} errors {d['errors']}/{d['of']} clarity {d['clarity']} words/s {d['rate']} (yours {P[i]['rate']}) length {d['length']} pauses {d['pauses']} pitch {d['pitch']} moves {d['move']} floor {d['floor']} speed {d.get('speed','-')} {'REJECTED: ' + '; '.join(d['why']) if d['why'] else 'ok'} | {d['heard']}"); print(rep[-1], flush=True)
+    ok = [c for c in C if not c[3]["why"]] or ([c for c in C if c[4]] if FORCE else [])
+    if not ok: bad.append(f"{i}: no usable take of {len(C)}; " + (" / ".join(sorted({w for c in C for w in c[3]["why"]})))); continue
+    _, f, x, d, seg = min(ok, key=lambda c: c[0]); y, to = build(x, seg, d["speed"]); lead = OLD_AT[i] if i in LIPS else P[i]["slot"][0]; W = [(w, round(to(a), 3), round(to(b), 3)) for w, a, b in d["words"]]; save(f"{OUT}/{i}.wav", y)
+    info[i] = dict(lead=lead, end=round(lead + len(y) / SR, 3), take=d["file"], speed=d["speed"], words=W)
+    if i in LIPS: info[i]["lips"] = lips(y, i)
+    if i == "4_leo":      # the word is found on the finished file, with the known text; edges go outwards to the quietest spot nearby
+        z = rs(y, 16000); z = np.pad(z / np.abs(z).max() * .7, (4000, 6400)); T = [q for s in m.transcribe(z, language="en", word_timestamps=True, fp16=False, temperature=0, condition_on_previous_text=False)["segments"] for q in s["words"] if re.search(r"f+u+c*k|f[\*\-_]", q["word"], re.I)]
+        w = next(q for q in words(y, P[i]["script"]) if "fuck" in q[0]); c = [(w[1], w[2])] + [(q["start"] - .25, q["end"] - .25) for q in T if abs(q["start"] - .25 - w[1]) < .4]; e = env(y, 12); lo = lambda a, b: a + int(e[max(0, a):b].argmin()); s, t = int(min(q[0] for q in c) * 100), int(max(q[1] for q in c) * 100)
+        info["mute"] = [round(lo(s - 7, s + 1) / 100, 3), round(lo(t + 2, t + 10) / 100, 3)]; print("bleeped word: two measurements", c, "-> mute", info["mute"], "" if len(c) > 1 else "LOOK: only one of the two found it")
+json.dump(info, open(f"{OUT}/info.json", "w"), indent=1); open(f"{OUT}/report.txt", "w", encoding="utf8").write("\n".join(rep + ["", "NOT DONE:"] + (bad or ["nothing"]))); print("chosen", {i: (v["take"].split("/")[-1], v["speed"]) for i, v in info.items() if i != "mute"}, "mute", info.get("mute")); [print("lips", i, info[i]["lips"]) for i in LIPS if i in info]; print("NOT DONE:", bad or "nothing")

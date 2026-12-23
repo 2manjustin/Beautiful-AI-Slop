@@ -1,0 +1,26 @@
+{
+ "_help": "Computers for the finals of Episodes 3 and 4 (final3.py). A computer without an address or with enabled=false is not used. Never write a password here: the login uses this PC's SSH key (~/.ssh/id_ed25519), its .pub line must be in ~/.ssh/authorized_keys on the Mac. dir is relative to the Mac user's home folder.",
+ "blender_version": "5.3.1",
+ "split": [
+  [
+   "PC",
+   "Mac",
+   "Mac2"
+  ]
+ ],
+ "PC": {
+  "enabled": true
+ },
+ "Mac": {
+  "enabled": true,
+  "from": "S5/studio_farm/config.json",
+  "batch": 12
+ },
+ "Mac2": {
+  "enabled": false,
+  "address": null,
+  "dir": "brick_render/studio",
+  "blender": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "lock": "mac2.lock"
+ }
+}

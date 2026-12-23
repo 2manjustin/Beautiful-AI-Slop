@@ -1,0 +1,105 @@
+{
+ "_": "Episode 3 V3, frames = PLAN.md column B (984). slam and morning builds already made are longer; the pipeline uses the first frames.",
+ "fps": 24,
+ "clips": {
+  "hook": {
+   "frames": 48,
+   "beats": {},
+   "lines": []
+  },
+  "slam": {
+   "frames": 38,
+   "beats": {
+    "slam": 0.3,
+    "thud": 0.66
+   },
+   "lines": []
+  },
+  "planets": {
+   "frames": 105,
+   "beats": {
+    "look_down": 2.7
+   },
+   "lines": []
+  },
+  "morning": {
+   "frames": 108,
+   "beats": {
+    "rooster": 0.0,
+    "wake": 0.15,
+    "rub": 0.75,
+    "open": 2.1
+   },
+   "lines": []
+  },
+  "twowords": {
+   "frames": 53,
+   "beats": {},
+   "lines": []
+  },
+  "fire": {
+   "frames": 101,
+   "beats": {
+    "fire": 0.1,
+    "words": 0.35,
+    "bleep": 99,
+    "gp_look": 99
+   },
+   "lines": []
+  },
+  "grandpa": {
+   "frames": 82,
+   "beats": {
+    "fire": -2,
+    "words": -2,
+    "bleep": 2.4
+   },
+   "lines": []
+  },
+  "guns": {
+   "frames": 74,
+   "beats": {
+    "shut": 0.15,
+    "lean": 0.6,
+    "guns": 1.5
+   },
+   "lines": []
+  },
+  "reveal": {
+   "frames": 55,
+   "beats": {
+    "scratch": 0.0,
+    "zoom": 0.04,
+    "boom": 99
+   },
+   "lines": []
+  },
+  "flash": {
+   "frames": 36,
+   "beats": {
+    "boom": 0.0,
+    "point": 0.32,
+    "thunder": 0.75
+   },
+   "lines": []
+  },
+  "reveal2": {
+   "frames": 43,
+   "beats": {},
+   "lines": []
+  },
+  "mom": {
+   "frames": 120,
+   "beats": {
+    "freeze": 0.45,
+    "shutdown": 3.7
+   },
+   "lines": []
+  },
+  "dead": {
+   "frames": 31,
+   "beats": {},
+   "lines": []
+  }
+ }
+}

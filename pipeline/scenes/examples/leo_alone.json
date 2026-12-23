@@ -1,0 +1,27 @@
+{
+ "shot": "leo_alone",
+ "note": "Leo at Booth Four. He looks up, says one line, slams the table and stares at us.",
+ "seconds": 4.0,
+ "place": {"room": "restaurant", "mood": "evening"},
+ "people": [
+  {"who": "leo", "at": "booth4_leo", "turn": -2, "pose": "arms_on_table", "pose_values": {"wide": 0.55}, "mood": "deadpan"}
+ ],
+ "props": [
+  {"what": "physics_book", "name": "book", "at": [-0.55, -0.45], "turn": 168, "values": {"shut": 1.0, "s": 0.8}}
+ ],
+ "camera": {"kind": "slow_push", "who": "leo", "way": 0.45},
+ "light": {"recipe": "booth_four", "strength": 0.9},
+ "moves": [
+  {"who": "leo", "move": "look_at", "at": 0.1, "to": "book"},
+  {"who": "leo", "move": "look_at", "at": 0.9, "to": "camera"},
+  {"who": "leo", "move": "blink", "at": 0.95},
+  {"who": "leo", "move": "mood", "at": 2.4, "to": "angry"},
+  {"who": "leo", "move": "table_slam", "at": 2.6, "side": "R"},
+  {"who": "leo", "move": "blink", "at": 3.5}
+ ],
+ "lines": [
+  {"who": "leo", "at": 1.1,
+   "words": [["I", 0.0, 0.12], ["did", 0.12, 0.28], ["not", 0.3, 0.52], ["do", 0.54, 0.68], ["it.", 0.7, 0.95]],
+   "stress": [0.32, 0.72]}
+ ]
+}

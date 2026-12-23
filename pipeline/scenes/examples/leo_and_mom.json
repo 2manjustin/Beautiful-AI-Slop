@@ -1,0 +1,27 @@
+{
+ "shot": "leo_and_mom",
+ "note": "Mom stands at Booth Four and points at the book; Leo shrugs.",
+ "seconds": 4.5,
+ "place": {"room": "restaurant", "mood": "evening", "focus": "booth4_leo"},
+ "people": [
+  {"who": "leo", "at": "booth4_leo", "turn": 4, "shift": [-0.35, 0], "pose": "arms_on_table", "pose_values": {"wide": 0.55}, "mood": "deadpan"},
+  {"who": "mom", "at": "booth4_side", "turn": 26, "shift": [0.47, 0], "pose": "stand", "mood": "angry"}
+ ],
+ "props": [
+  {"what": "physics_book", "name": "book", "at": [0.75, -0.55], "turn": 168, "values": {"shut": 1.0, "s": 0.8}}
+ ],
+ "camera": {"kind": "two_shot", "who": ["leo", "mom"], "way": 0.2},
+ "light": {"recipe": "booth_four", "strength": 0.8},
+ "moves": [
+  {"who": "mom", "move": "look_at", "at": 0.0, "to": "leo"},
+  {"who": "leo", "move": "look_at", "at": 0.25, "to": "mom"},
+  {"who": "mom", "move": "point", "at": 0.5, "to": "book", "hold": 1.0},
+  {"who": "mom", "move": "nod", "at": 1.5, "amount": 0.5},
+  {"who": "leo", "move": "shrug", "at": 2.4, "seconds": 1.7},
+  {"who": "leo", "move": "look_at", "at": 3.6, "to": "camera"}
+ ],
+ "lines": [
+  {"who": "mom", "at": 0.6, "mouth": [[0.0, "OO"], [0.14, "EH"], [0.26, "ST"], [0.4, "MBP"], [0.48, "OO"], [0.62, "ST"], [0.72, null]], "stress": [0.05, 0.45]},
+  {"who": "leo", "at": 2.6, "text": "It was open."}
+ ]
+}

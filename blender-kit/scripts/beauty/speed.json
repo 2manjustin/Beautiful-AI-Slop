@@ -1,0 +1,458 @@
+[
+ {
+  "mode": "still",
+  "what": "1_base",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   9.1
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_richer",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   24.32
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_allout",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   12.95
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_base",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   8.92
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_richer",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   15.16
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_allout",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   14.82
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_base",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   15.33
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_richer",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   14.67
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_allout",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   14.2
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.49
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.83
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   11.01
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_base",
+  "frames": 1,
+  "speed": null
+ },
+ {
+  "mode": "still",
+  "what": "1_base",
+  "frames": 1,
+  "speed": null
+ },
+ {
+  "mode": "still",
+  "what": "6_base",
+  "frames": 1,
+  "speed": null
+ },
+ {
+  "mode": "still",
+  "what": "4_look",
+  "frames": 1,
+  "speed": null
+ },
+ {
+  "mode": "still",
+  "what": "1_look",
+  "frames": 1,
+  "speed": null
+ },
+ {
+  "mode": "still",
+  "what": "6_look",
+  "frames": 1,
+  "speed": null
+ },
+ {
+  "mode": "still",
+  "what": "4_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   12.85
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   13.47
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   11.7
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.79
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.74
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.2
+  ]
+ },
+ {
+  "mode": "full",
+  "what": "4_base",
+  "frames": 12,
+  "speed": [
+   "PC",
+   12,
+   4.91
+  ]
+ },
+ {
+  "mode": "full",
+  "what": "4_look",
+  "frames": 12,
+  "speed": [
+   "PC",
+   12,
+   7.43
+  ]
+ },
+ {
+  "mode": "move",
+  "what": "6_base",
+  "frames": 48,
+  "speed": [
+   "PC",
+   48,
+   0.9
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.18
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.61
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   11.06
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "2_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.47
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "3_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.42
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "5_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.89
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "7_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.58
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "8_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.05
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "9_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   10.73
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "2b_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   11.2
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "3a_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.16
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "1_look",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   49.59
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "4_look",
+  "frames": 1,
+  "speed": [
+   "Mac",
+   1,
+   21.19
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "6_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.74
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "2_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.13
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "3_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.43
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "5_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.13
+  ]
+ },
+ {
+  "mode": "full",
+  "what": "4_look",
+  "frames": 24,
+  "speed": [
+   "PC",
+   24,
+   6.36
+  ]
+ },
+ {
+  "mode": "full",
+  "what": "6_look",
+  "frames": 24,
+  "speed": [
+   "PC",
+   24,
+   7.02
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "8_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   8.81
+  ]
+ },
+ {
+  "mode": "still",
+  "what": "2b_look",
+  "frames": 1,
+  "speed": [
+   "PC",
+   1,
+   9.12
+  ]
+ }
+]
