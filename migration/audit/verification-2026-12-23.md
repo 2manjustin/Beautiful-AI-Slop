@@ -47,3 +47,10 @@ The table above is the first pass. Newer results replace its rows for exports 02
 - **Byte-identical files between exports:** 01/02 6, 01/03 1, 01/04 1, 02/03 7, 02/04 1, 03/04 20.
 - **Limits of the secrets scan:** text inside zip, xlsx, pdf and image files was not covered.
 - **Not inventoried by any export:** `Desktop/AI SLOP TIME`, the video files in Downloads, `D:/CornerBoothAI`, `mac_render_test`, the MacBook's `brick_render` folder. Export 02 holds the code of `studio/` and `render_farm/`; their large files are only referenced.
+
+### Second update
+- **Export 03** is now `2ef6795` (69 entries): a normal follow-up commit with corrections. READY.
+- **Export 02** is back to REQUIRES REVIEW: some of its code imports modules that no export contains. See [export-02.md](export-02.md).
+- **Export 01**, reported by the EXP-03 session: rerunning Mom's accent recipe needs `VoiceStudio/voices/unused/mom_no_accent`, because `voices/mom` now holds the accented voice. The folder exists.
+- **brick-sitcom-rebuild** must be kept: export 04 references files in it.
+- **Local export (LOC)** is being made by another session, with the scope the user chose.

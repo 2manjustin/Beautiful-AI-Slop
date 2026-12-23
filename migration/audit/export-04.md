@@ -17,3 +17,10 @@
 **Missing by its own account:** the prompts behind the Higgsfield clips (F-233), clean voice recordings and a Bao-Bot voice (F-234), some character views (F-235).
 
 **Not checked:** the exported code was not run, and pictures and clips were not judged again.
+
+## Corrections found by the EXP-03 session's reader
+The package stays at `b69a435`; apply these during consolidation.
+- K-040: the three "not kept" differences are 1.03 (OptiX, 8 samples), 1.04 (1440 wide) and 1.14 (1280 wide). The first two were confirmed in the transcript.
+- K-007: 24 fps is Claude's choice. The user only called the motion choppy.
+- D-013: the scores for design C came from its own builder, so they are not independent.
+- F-220 lies in the Windows temporary folder. An identical copy is in F-221.

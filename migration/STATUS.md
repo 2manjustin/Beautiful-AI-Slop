@@ -9,7 +9,7 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 | Export | Source | Status | Class |
 |---|---|---|---|
 | EXP-01 | AI voice creation app | verified | READY |
-| EXP-02 | Video rendering model selection | verified | READY |
+| EXP-02 | Video rendering model selection | exported | REQUIRES REVIEW |
 | EXP-03 | Continue brick sitcom renders | verified | READY |
 | EXP-04 | Character creation refinement for brick-sitcom-studio | verified | READY |
 | EXP-05 | Not assigned | pending | INCOMPLETE |
@@ -24,6 +24,7 @@ Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), 
 
 **Before consolidation**
 
+0. Export 02 needs its missing look modules, or a decision to reference them.
 1. The Blender work folder (60.6 GB) has to leave the Windows temporary folder.
 2. The local-environment export has to be made.
 3. The user decides which other conversations count, and what happens to pull requests 1 and 2.

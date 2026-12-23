@@ -29,13 +29,16 @@
       "source_environment": "claude_code_local",
       "branch": "migration/export-02",
       "directory": "migration/inbox/export-02",
-      "status": "verified",
+      "status": "exported",
       "commit": "115ccb1cc258bafdc6481f19a30642254bec0cc6",
       "asset_availability": "149 files committed; 38 referenced, all found on the user's PC and every file checksum matches; 2 missing (never made). The Blender work folder (about 54 GB) is in a Windows temporary folder: AT RISK",
       "verification": "validator passed, remote hash confirmed, secrets scan clean; independent review by the EXP-01 session, see audit/export-02.md for approvals that need care. Second reading by the session that wrote EXP-04: validator, isolation and scan repeated; all entries read in shortened form. K-051 (natural speed only) is mislabelled 'rejected' with a reason copied from K-062: it is a current voice rule",
-      "blockers": [],
+      "blockers": [
+        "Packaged look code imports modules that no export contains (acts_ep2, beauty, dress, farm3, kit_env, move_kit, post, props_day, props_desk, props_ep2, props_ep3, room2, studio_build and others): new shots cannot be rendered from the package",
+        "About 9 approvals are overstated, see audit/export-02.md"
+      ],
       "consolidation": "not_started",
-      "classification": "READY",
+      "classification": "REQUIRES REVIEW",
       "checked": "2026-12-23"
     },
     {
@@ -45,9 +48,9 @@
       "branch": "migration/export-03",
       "directory": "migration/inbox/export-03",
       "status": "verified",
-      "commit": "ffb45b2f8bb486bfd325662e9c825abf4cddff98",
+      "commit": "2ef6795db549659a222b90e91dc7fadc791660ff",
       "asset_availability": "545 assets listed; checksummed references on the user's PC matched at f079ef7",
-      "verification": "validator --git passed, remote hash confirmed, entries read, secrets scan clean",
+      "verification": "validator --git passed at 2ef6795 (69 entries, 545 assets, 0 errors), remote hash confirmed, all entries and the changes since ffb45b2 read, scan of the changes clean",
       "blockers": [],
       "consolidation": "not_started",
       "classification": "READY",
