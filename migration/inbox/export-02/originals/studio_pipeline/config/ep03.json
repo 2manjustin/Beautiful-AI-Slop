@@ -1,0 +1,663 @@
+{
+ "episode": 3,
+ "title": "The Crab Rangoon Manifesto",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "max_seconds": 45.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.0
+ },
+ "open_loop": {
+  "question": "What did he actually write?",
+  "opens": "s1",
+  "second_loop": "s7",
+  "answered": "s8a",
+  "hidden": [
+   "Crab Rangoon"
+  ],
+  "hidden_until": "s8a",
+  "note": "Nothing before s8a may show, name or hint at it: no plate, no TV sign, not in HUD, cover or post text."
+ },
+ "props": [
+  {
+   "name": "laptop with the essay",
+   "planted": "s1",
+   "returns": "s8a"
+  },
+  {
+   "name": "soy sauce packet on his cheek",
+   "planted": "s1",
+   "returns": "s10"
+  },
+  {
+   "name": "Crab Rangoon",
+   "planted": "s8b",
+   "returns": "s9"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "beat": "01 Hook",
+   "frames": 48,
+   "visual": "Morning. Tight on Leo, horrified, white saucer eyes, soy packet on his cheek, staring over the back of his laptop. The page cannot be read.",
+   "prompt": "Morning. Tight on Leo, horrified, white saucer eyes, soy packet on his cheek, staring over the back of his laptop. The page cannot be read. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "hit": 0.0,
+    "look_up": 0.42,
+    "jolt": 1.26
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s1/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s1/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s2a",
+   "beat": "02 Lock-in",
+   "frames": 53,
+   "visual": "Laptop screen: YALE_ESSAY_FINAL_V7, only two words on the page, the cursor blinks.",
+   "prompt": "Laptop screen: YALE_ESSAY_FINAL_V7, only two words on the page, the cursor blinks. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "hud": 0.1
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s2a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s2a/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s2b",
+   "beat": "02 Lock-in",
+   "frames": 38,
+   "visual": "Leo drops his forehead onto Booth Four next to the laptop.",
+   "prompt": "Leo drops his forehead onto Booth Four next to the laptop. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "slam": 0.3,
+    "thud": 0.66
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s2b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s2/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "beat": "03 Decision",
+   "frames": 99,
+   "visual": "Back alley behind the restaurant at night, dumpster, brick wall. One huge blocky puff of white smoke drifts past Leo as he squints and coughs. His hands are empty.",
+   "prompt": "Back alley behind the restaurant at night, dumpster, brick wall. One huge blocky puff of white smoke drifts past Leo as he squints and coughs. His hands are empty. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "puff": 0.2,
+    "cough": 3.04,
+    "geeked": 3.35,
+    "medium": 2.083
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s3/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s3/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "beat": "04 Block 1",
+   "frames": 105,
+   "visual": "Back in Booth Four: red paper lanterns glow like planets. Tight on Leo's glossy red dot eyes.",
+   "prompt": "Back in Booth Four: red paper lanterns glow like planets. Tight on Leo's glossy red dot eyes. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "planets": 0.0,
+    "epiphany": 3.69
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s4/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s4/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s5a",
+   "beat": "05 God mode",
+   "frames": 101,
+   "visual": "Leo types in god mode, blue fire around the keyboard, equations spinning.",
+   "prompt": "Leo types in god mode, blue fire around the keyboard, equations spinning. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "fire": 0.1,
+    "type": 0.1,
+    "epiphany": 0.05,
+    "epiphany_end": 1.6
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s5a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s5a/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s5b",
+   "beat": "05 God mode",
+   "frames": 82,
+   "visual": "Grandpa stares over from the next booth, confused, the blue fire in front of him.",
+   "prompt": "Grandpa stares over from the next booth, confused, the blue fire in front of him. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "count": 0.75,
+    "bleep": 2.4,
+    "bleep_end": 2.75
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s5b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s5b/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s6",
+   "beat": "06 False victory",
+   "frames": 74,
+   "visual": "Leo slams the laptop shut and shoots finger guns at the navy YALE pennant, grinning.",
+   "prompt": "Leo slams the laptop shut and shoots finger guns at the navy YALE pennant, grinning. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "shut": 0.15,
+    "lean": 0.6,
+    "guns": 1.5
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s6/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s6/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s7",
+   "beat": "07 Rehook",
+   "frames": 108,
+   "visual": "Hard cut, bright 8:00 AM daylight. Leo wakes up with a soy sauce packet stuck to his cheek and opens the laptop.",
+   "prompt": "Hard cut, bright 8:00 AM daylight. Leo wakes up with a soy sauce packet stuck to his cheek and opens the laptop. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "rooster": 0.0,
+    "wake": 0.15,
+    "rub": 0.75,
+    "open": 2.1,
+    "sober": 1.2
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s7/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s7/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s8a",
+   "beat": "08 Reveal",
+   "frames": 45,
+   "visual": "Laptop screen, fast push: MY TRUTH AS A FRIED WONTON.",
+   "prompt": "Laptop screen, fast push: MY TRUTH AS A FRIED WONTON. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "scratch": 0.0,
+    "zoom": 0.0,
+    "silence": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s8a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s8a/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s8b",
+   "beat": "08 Reveal",
+   "frames": 36,
+   "visual": "Flashback, 1.5 s: the golden Crab Rangoon, lightning behind Leo, both hands pointing at it.",
+   "prompt": "Flashback, 1.5 s: the golden Crab Rangoon, lightning behind Leo, both hands pointing at it. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "boom": 0.0,
+    "thunder": 0.75
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s8b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s8b/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s8c",
+   "beat": "08 Reveal",
+   "frames": 43,
+   "visual": "Back to the laptop screen, closer on the text of the essay.",
+   "prompt": "Back to the laptop screen, closer on the text of the essay. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "odds": 0.3
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s8c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s8c/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s9",
+   "beat": "09 Punchline",
+   "frames": 120,
+   "visual": "Mom (red apron) leans over the booth and reads the screen, deadpan. Leo freezes. A small cold Crab Rangoon lies on the table.",
+   "prompt": "Mom (red apron) leans over the booth and reads the screen, deadpan. Leo freezes. A small cold Crab Rangoon lies on the table. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "lean": 0.0,
+    "quest": 4.11
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s9/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s9/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "beat": "09 Punchline",
+   "frames": 31,
+   "visual": "Same framing as the first shot: Leo stares dead-eyed into the camera.",
+   "prompt": "Same framing as the first shot: Leo stares dead-eyed into the camera. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "shutdown": 0.15
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals/s10/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E3_v3/s10/**/motion"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "1_leo",
+   "character": "leo",
+   "text": "Getting geeked to write my Yale essay just RUINED MY ENTIRE LIFE.",
+   "delivery": "fast, already in panic",
+   "at": "s1+0.0",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "take": "1_leo_v4.wav_ac035c38",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_mix/v4/1_leo_v4.wav",
+   "scream": [
+    [
+     7,
+     11
+    ]
+   ],
+   "file_gain": 9.964
+  },
+  {
+   "id": "2_leo",
+   "character": "leo",
+   "text": "Three hours, two words, brain fried. So I stepped out back for a 'creative boost.' Strictly academic.",
+   "delivery": "deadpan, then casual",
+   "at": "s1+3.900",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "take": "2_leo_t4.wav_21f27627",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/sound/voices/2_leo_t4.wav"
+  },
+  {
+   "id": "3_leo",
+   "character": "leo",
+   "text": "I walked back into Booth Four… started hearing colors… and unlocked the greatest essay idea in human history.",
+   "delivery": "slow, mind-blown",
+   "at": "s1+10.400",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "take": "3_leo_t1.wav_39e9ed58",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/sound/voices/3_leo_t1.wav"
+  },
+  {
+   "id": "4_leo",
+   "character": "leo",
+   "text": "Twelve minutes. Six hundred fifty words. Zero backspace. PURE F—[BLEEP]—ING SHAKESPEARE. I literally told New Haven to build my statue.",
+   "delivery": "manic, then smug",
+   "at": "s1+16.808",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "say": "Twelve minutes. Six hundred fifty words. Zero backspace. Pure fucking Shakespeare. I literally told New Haven to build my statue.",
+   "take": "4_leo_v4.wav_8319eda6",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_mix/v4/4_leo_v4.wav",
+   "scream": [
+    [
+     8,
+     10
+    ]
+   ],
+   "file_gain": 9.413
+  },
+  {
+   "id": "5_leo",
+   "character": "leo",
+   "text": "Then I woke up sober at 8 AM—and actually read what I wrote.",
+   "delivery": "groggy, normal",
+   "at": "s7+0.2",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "take": "5_leo_t2.wav_b195d993",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/sound/voices/5_leo_t2.wav"
+  },
+  {
+   "id": "6_leo",
+   "character": "leo",
+   "text": "Why are there three paragraphs claiming I'm a CRAB RANGOON DEEP-FRIED AT 375 DEGREES?!",
+   "delivery": "horrified",
+   "at": "s8a+0.1",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "take": "6_leo_v4.wav_cb34eee3",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_mix/v4/6_leo_v4.wav",
+   "scream": [
+    [
+     6,
+     13
+    ]
+   ],
+   "file_gain": 9.735
+  },
+  {
+   "id": "7_mom",
+   "character": "mom",
+   "text": "You told Yale you're a fried wonton? And why does my kitchen smell like skunk? Dishes. Now.",
+   "delivery": "flat, zero emotion",
+   "at": "s9+0.1",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "Chinese",
+    "speed": "natural"
+   },
+   "take": "7_mom_t1.wav_77d3c935",
+   "import_from": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/sound/voices/7_mom_t1.wav"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "vine_boom",
+   "at": "s1.hit",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "timer_slam",
+   "at": "s2b.thud",
+   "gain": 3,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "s3.puff",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "cough",
+   "at": "s3.cough",
+   "gain": 0,
+   "bus": "sfx",
+   "opts": {
+    "length": 0.27
+   }
+  },
+  {
+   "sound": "dreamy_harp",
+   "at": "s3.geeked",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "keys",
+   "at": "s5a.type",
+   "gain": -8,
+   "bus": "sfx",
+   "until": "s6",
+   "fill": true,
+   "opts": {
+    "rate": 13.0
+   }
+  },
+  {
+   "sound": "bleep_1khz",
+   "at": "4_leo:fbleeping",
+   "gain": 0,
+   "bus": "front",
+   "opts": {
+    "length": 0.36
+   }
+  },
+  {
+   "sound": "laptop_click",
+   "at": "s6.shut",
+   "gain": 3,
+   "bus": "sfx"
+  },
+  {
+   "sound": "victory_chime",
+   "at": "s6.guns",
+   "gain": -3,
+   "bus": "sfx",
+   "until": "s6.end"
+  },
+  {
+   "sound": "rooster",
+   "at": "s7.rooster",
+   "gain": -2,
+   "bus": "sfx"
+  },
+  {
+   "sound": "laptop_click",
+   "at": "s7.open",
+   "gain": -4,
+   "bus": "sfx"
+  },
+  {
+   "sound": "laptop_creak",
+   "at": "s7.open",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "record_scratch",
+   "at": "s8a.scratch",
+   "gain": 2,
+   "bus": "sfx"
+  },
+  {
+   "sound": "whoosh",
+   "at": "s8b.boom-0.05",
+   "gain": -13,
+   "bus": "sfx"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "s8b.thunder",
+   "gain": 2,
+   "bus": "front"
+  },
+  {
+   "sound": "thunderclap",
+   "at": "s8b.thunder",
+   "gain": -4,
+   "bus": "sfx"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "s10.shutdown",
+   "gain": 3,
+   "bus": "sfx",
+   "opts": {
+    "length": 1.1
+   }
+  }
+ ],
+ "music": [
+  {
+   "style": "lofi",
+   "from": "s2a",
+   "until": "s2b.thud",
+   "gain": -4
+  },
+  {
+   "style": "organ",
+   "from": "s4.planets",
+   "until": "s5a",
+   "gain": -3,
+   "fade_in": 0.6
+  },
+  {
+   "style": "boss",
+   "from": "s5a.fire",
+   "until": "s6.shut",
+   "gain": 0
+  },
+  {
+   "style": "lofi",
+   "from": "s7.wake",
+   "until": "s8a.silence",
+   "gain": -6,
+   "fade_in": 0.5
+  }
+ ],
+ "music_mute_windows": [
+  {
+   "before": "s2b.thud",
+   "seconds": 0.2,
+   "why": "forehead slam"
+  },
+  {
+   "before": "s6.shut+0.2",
+   "seconds": 0.2,
+   "why": "laptop shuts"
+  },
+  {
+   "before": "s8a",
+   "seconds": 0.2,
+   "why": "the reveal"
+  },
+  {
+   "before": "s8b.boom",
+   "seconds": 0.2,
+   "why": "Crab Rangoon"
+  },
+  {
+   "before": "s9",
+   "seconds": 0.2,
+   "why": "Mom"
+  }
+ ],
+ "hud_states": [
+  {
+   "title": "WORDS: 2 / 650",
+   "color": "cyan",
+   "from": "s2a.hud",
+   "to": "s2b.end"
+  },
+  {
+   "title": "STATUS: GEEKED",
+   "color": "green",
+   "from": "s3.geeked",
+   "to": "s3.end"
+  },
+  {
+   "title": "EPIPHANY UNLOCKED",
+   "color": "orange",
+   "from": "s4.epiphany",
+   "to": "s5a.epiphany_end"
+  },
+  {
+   "title": "WORDS: 650 / 650",
+   "color": "green",
+   "from": "s5b.count",
+   "to": "s5b.end"
+  },
+  {
+   "title": "YALE ODDS: 99.9%",
+   "color": "green",
+   "from": "s6.guns",
+   "to": "s6.end"
+  },
+  {
+   "title": "STATUS: SOBER",
+   "color": "cyan",
+   "from": "s7.sober",
+   "to": "s7.end"
+  },
+  {
+   "title": "YALE ODDS: -12%",
+   "color": "red",
+   "from": "s8c.odds",
+   "to": "s8c.end"
+  },
+  {
+   "title": "NEW QUEST: DISHES",
+   "color": "cyan",
+   "from": "s9.quest",
+   "to": "s9.end"
+  }
+ ],
+ "captions": {
+  "style": "templates/captions.json",
+  "overrides": [
+   {
+    "line": "3_leo",
+    "size": 1.05,
+    "y": 0.785
+   }
+  ],
+  "strict": [
+   "2_leo",
+   "4_leo",
+   "7_mom"
+  ]
+ },
+ "open_points": [
+  "no voices yet: line starts are ESTIMATES (natural speed, back to back over the cuts). When measured, chain them (2_leo at 1_leo.end+0.2 ...) and hang bleep and HUD on words (3_leo:unlocked, 4_leo bleeped word, 7_mom:Dishes)",
+  "sounds not in templates/sfx.json: cough, dreamy harp, rooster, laptop creak, thunderclap; music: deep cosmic organ (piano stands in)",
+  "shot lengths = PLAN.md column B (984 frames, 41.0 s), decided by the coordinator 2026-12-22; order and words are the user's"
+ ]
+}
