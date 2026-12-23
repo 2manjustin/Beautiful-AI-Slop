@@ -694,6 +694,7 @@ LOC-S-004,Episode 5 waits,implemented_unverified,migration/inbox/local-environme
 LOC-S-005,Older projects are stopped,implemented_unverified,migration/inbox/local-environment/CURRENT_STATE.md,historical,migration/inbox/local-environment/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
 LOC-S-006,Parked laundry room,unresolved,migration/inbox/local-environment/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/script-ideas/README.md,parked
 LOC-S-007,What this export did not check,unresolved,migration/inbox/local-environment/CURRENT_STATE.md,historical,migration/inbox/local-environment/CURRENT_STATE.md,concerns an older project or this migration; archive only
+LOC-S-008,Render files on the MacBook,implemented_unverified,migration/inbox/local-environment/CURRENT_STATE.md,historical,migration/inbox/local-environment/CURRENT_STATE.md,where the MacBook render files are; archive only
 LOC-W-001,Assemble an episode with studio,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,merged,studio/pipeline/README.md,
 LOC-W-002,Share a render between PC and Mac,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,canonical,knowledge/production/rendering.md,
 LOC-W-003,Make the mad voice,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,superseded,projects/corner-booth-to-yale/voices/README.md,the locked AI voices are used now; the user does not record lines

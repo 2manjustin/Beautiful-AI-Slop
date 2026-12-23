@@ -16,9 +16,9 @@
   "push": "verified"
  },
  "coverage": {
-  "reviewed": "Main project on D:, project memory notes, installed plugins by name, and the older projects Leo's Quest, Main Quest kit, Corner Booth pipeline, Kinora and AI SLOP TIME. Files were compared with exports 01 to 04 and the brick-sitcom-rebuild repository by checksum.",
+  "reviewed": "Main project on D:, project memory notes, installed plugins by name, and the older projects Leo's Quest, Main Quest kit, Corner Booth pipeline, Kinora and AI SLOP TIME. Files were compared with exports 01 to 04 and the brick-sitcom-rebuild repository by checksum. Added later: ~/brick_render on the MacBook.",
   "gaps": [
-   "The MacBook was not visible. Its ~/brick_render folder needs its own check.",
+   "The MacBook was covered later (2026-12-23) for ~/brick_render only: files were listed and hashed, not opened in Blender or graded.",
    "look4 was compared by path, name and size, not by content; only code was hashed.",
    "Total sizes of D:/CornerBoothAI and C:/Users/justi/ComfyUI-Local were not measured; both hold mostly third-party software and models.",
    "The conversation that produced AI SLOP TIME was not found.",
@@ -12161,16 +12161,17 @@
   {
    "id": "LOC-F-865",
    "type": "other",
-   "description": "MacBook render folder; this computer cannot see it, so its backup state is unknown",
-   "storage": "missing",
+   "description": "MacBook render folder ~/brick_render: 2,118 files, without third-party voice software and private voice recordings",
+   "storage": "referenced",
    "path": null,
    "source_location": "User's MacBook: ~/brick_render",
-   "size_bytes": null,
-   "sha256": null,
+   "size_bytes": 588141270,
+   "sha256": "9260697b30eb657999e03b3b703296ff29d0038efa05a4336cd35d5d6deb8b95",
    "authority": [
-    "unresolved"
+    "implemented_unverified"
    ],
-   "at_risk": false
+   "at_risk": false,
+   "retrieval": "GitHub release macbook-brick-render-2026-12-23 in this repository: gh release download macbook-brick-render-2026-12-23. Size and SHA-256 are those of the zip; per-file checksums in originals/listings/macbook-brick-render.sha256.txt"
   },
   {
    "id": "LOC-F-866",
@@ -12184,6 +12185,35 @@
    "authority": [
     "unresolved"
    ],
+   "at_risk": false
+  },
+  {
+   "id": "LOC-F-867",
+   "type": "other",
+   "description": "SHA-256 listing of the MacBook brick_render files in the release zip",
+   "storage": "committed",
+   "path": "originals/listings/macbook-brick-render.sha256.txt",
+   "source_location": "User's MacBook: ~/brick_render",
+   "size_bytes": 296500,
+   "sha256": "f17340fd717ab7d1c8aacaee392d9f2874ea10f4302835093baa65909e28269c",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "LOC-F-868",
+   "type": "audio",
+   "description": "Private voice recording and one voice sample made from it; not uploaded",
+   "storage": "referenced",
+   "path": null,
+   "source_location": "User's MacBook: ~/brick_render/voxcpm",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ],
+   "retrieval": "Only on the user's MacBook; ask the user",
    "at_risk": false
   }
  ],

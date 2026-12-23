@@ -84,4 +84,26 @@ A first draft for "The Last Dryer" exists and was below the quality floor. The t
 - confidence: high
 - evidence: manifest.json coverage.gaps
 
-The MacBook (`~/brick_render`) was not visible and needs its own export. Exported code was not run, and films were not watched.
+The MacBook was not visible at the time; its `~/brick_render` folder was added later, see LOC-S-008. Exported code was not run, and films were not watched.
+
+### LOC-S-008: Render files on the MacBook
+- source: read-only inventory of the MacBook, 2026-12-23
+- topic: MacBook render folder
+- stage: generation
+- scope: project_specific:brick-sitcom
+- authority: implemented_unverified
+- behavior: observed
+- confidence: high
+- evidence: files, dates and checksums in originals/listings/macbook-brick-render.sha256.txt; studio/mac_jobs.json in the release zip
+- related_files: LOC-F-865, LOC-F-867, LOC-F-868
+- limitations: nothing was opened in Blender, watched or graded; whether the PC already collected these frames was not checked
+
+All of it is in the GitHub release `macbook-brick-render-2026-12-23`. No finished video was found in the folder.
+
+- `studio/shots/b2c490906c`: last job, labelled "ep04 h3b 34-46". All 12 requested frames are there, 1080x1920, 48 samples. Frame 42 was not in the job.
+- `studio/shots/0f20ac0439` and `studio/shots/6277d71f34`: motion previews, 168 and 132 frames at 432x768.
+- `studio/shots/f64c520e79`: packed scene, no rendered frames.
+- `farm/shots`: three one-frame checks and `testB` (frames 50 to 61), 1920x1080.
+- `stills`: six scenes and one rendered still. `test`: the speed test behind LOC-K-004.
+
+The render scripts and the eight designed Leo samples match copies already recorded in this repository.

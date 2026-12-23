@@ -7,7 +7,7 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 **Phase:** consolidated on 2026-12-23, on the user's order, from exports 01 to 08, the local package and the recovered chats. The table below shows the state of the exports before that.
 Where every entry went: [ledger/LEDGER.csv](ledger/LEDGER.csv). Result, gaps and rollback: [CONSOLIDATION_REPORT.md](CONSOLIDATION_REPORT.md).
 
-**Still to come:** the Blender kit, branch `kit/blender-video-kit`. Its own chat is still repairing and testing it. Exports 09 and 10 were never used.
+**Added after the consolidation, same day:** the Blender kit (`TOOLBOX.md`) and the records of the MacBook render folder. Exports 09 and 10 were never used.
 
 | Export | Source | Status | Class |
 |---|---|---|---|
@@ -31,5 +31,5 @@ Older conversations: [audit/exports-05-to-08.md](audit/exports-05-to-08.md)
 
 0. Export 02 needs its last four missing look modules (`beauty`, `dress`, `farm3`, `post`), or a decision to reference them.
 1. 27.3 GB of the Blender work folder has no backup found and sits in the Windows temporary folder. The user said "Not now" to copying it.
-2. The MacBook is not covered by any export.
+2. The MacBook: `~/brick_render` was added on 2026-12-23 (LOC-S-008, GitHub release `macbook-brick-render-2026-12-23`). Nobody has graded those frames.
 3. The user decides which other conversations count, and what happens to pull requests 1 and 2.

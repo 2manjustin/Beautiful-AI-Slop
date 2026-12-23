@@ -37,5 +37,5 @@ Trimming silence at -42 dB cut soft word endings; -60 dBFS with 0.05 s before an
 - **Style A is the one to use** for every mood (lofi, boss, piano, violin, organ). B was rejected as white noise. One reader of the archive notes that A was chosen mainly because B was noise, so a better idea may still be offered as a sample. (EXP-02-K-056)
 - Hip-hop, arcade and funk backgrounds: rejected.
 - All sounds are made by our own code, so no licence is needed. Of 39 effects the user approved 16 plus the organ by ear ("the sample sounds sound great!"); the others were only used in films.
-- **The finished effect files (39) are not in this repository.** They are on branch kit/blender-video-kit, folder sound_and_captions/assets/sfx, until that kit is finished. They can be made again with `python studio/pipeline/build_audio.py --sfx-bank`; whether the result equals the PC files was not compared.
+- The 39 finished effect files: `sound_and_captions/assets/sfx/`. `python studio/pipeline/build_audio.py --sfx-bank` makes new ones; whether they equal these was not compared.
 - Level reference the user approved: `samples/ep1_music_and_effects_lighter.mp3` in the PC's project folder.

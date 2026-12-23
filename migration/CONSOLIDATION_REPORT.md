@@ -1,7 +1,7 @@
 # Consolidation report, 2026-12-23
 
 ## 1. Result
-One repository that a new session can work from: ideas, script checks, voices, sound, captions, assembly, checking and upload packs. **It cannot yet make new pictures by itself.** That needs the Blender kit, which is on the user's PC and on branch `kit/blender-video-kit`, still being tested by its own chat.
+One repository that a new session can work from: ideas, script checks, voices, scenes, pictures, sound, captions, assembly, checking and upload packs. The Blender kit was added later the same day (see section "Later on 2026-12-23"). **No real picture has been rendered with the repaired programs yet.**
 
 ## 2. Included
 | Source | Commit | Entries |
@@ -23,7 +23,7 @@ Every entry has a place in `migration/ledger/LEDGER.csv` (701 rows). The package
 ## 3. Left out, and why
 | Branch | Reason |
 |---|---|
-| `kit/blender-video-kit` | Still being repaired. Add it after its fresh-copy test |
+| `kit/blender-video-kit` | Left out at first; joined into `main` later the same day |
 | rest of `claude/project-thread-2owar2` (pull request 2) | Videos by other creators, older story rules |
 | `migration/export-09`, `migration/export-10` | Never used |
 
@@ -79,14 +79,14 @@ Three passes: knowledge, structure, reliability. The reviewer did not build anyt
 | Progress and handover | 91 |
 | Safety | 88 |
 
-Average 88. **The goal of 99 is not reached.** The scores were not raised after the repairs, because nobody independent scored again. **Not production-ready as a whole:** new pictures cannot be made from here, and the new voice tools never made a real line.
+Average 88. **The goal of 99 is not reached.** The scores were not raised after the repairs, because nobody independent scored again. **Not production-ready as a whole:** when this was scored the Blender kit was missing. Now the repaired render programs have not made a real picture, and the new voice tools never made a real line.
 
 ## 11. Open
-1. Blender kit: finish the test, then add it.
+1. Blender kit: it is in. Its first real render is still to be done.
 2. First real voice line and first real assembly on the PC. Suggestion: an Episode 3 preview, compared with the existing film.
 3. 27.3 GB of Blender work has no known copy and sits in a Windows temporary folder. The user said "Not now".
 4. A secret key was pasted into an old chat (EXP-08-S-002). It is not in this repository. **The user must cancel it.**
-5. The MacBook was never looked at.
+5. The MacBook: `~/brick_render` was added after this report (LOC-S-008). Nobody has graded those frames.
 6. The user's 22 open questions: `projects/corner-booth-to-yale/STATE.json`.
 7. The archive contains the user's Windows user name in paths, and seven old voice clips of unclear origin. Keep the repository private.
 
@@ -98,3 +98,17 @@ git revert -m 1 MERGE_COMMIT
 ```
 
 `main` before: `c0974ad450cc68c970267a5d468b8f7d022cdafb`.
+
+## Later on 2026-12-23
+Other chats added the Blender kit, the MacBook records, the character sheets of the series "In this ___" and the user's answers for episodes 4 and 5 to `main`. Checked afterwards in a fresh copy on Linux, with Blender 5.3.1 as a Python package:
+
+| Check | Result |
+|---|---|
+| Two example scenes (Leo alone; Leo and Mom) | built, all their checks PASS |
+| Approved light put on a new scene | runs; the result was not looked at |
+| All 9 example scenes of the kit | open, no missing files |
+| Scene, render service, sound, caption and film tests | pass |
+| Film program on Linux | hung for ever; repaired (`pipeline/sound_and_checks/make_film.py`). Windows and Mac start helpers in another way |
+| Setup list | said Kokoro is only for sound; talking scenes need it too. Corrected |
+
+The Linux test used stand-in letters for the Windows fonts. **Not tested:** a real picture, a graphics card, Windows, a Mac, anything by eye or ear.

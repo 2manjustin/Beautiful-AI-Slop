@@ -42,7 +42,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | 3 | Cover A | confirmed | EXP-02-D-022 |
 | 3 | Film was sent, upload on hold until the fixed captions version | Claude asked for the hold; no answer seen | CHAT-VIDEO-08 |
 | 4 | Opening line about the felony | confirmed | EXP-02-D-023 |
-| 4 | 45.0 s instead of 43 s | Claude, **unanswered** | EXP-02-D-024 |
+| 4 | 45.0 s instead of 43 s | confirmed, "Yea those are all fine", 2026-12-23 | EXP-02-D-024 |
 | 4 | Which lines are shouted | proposal, **not heard** | EXP-02-S-005 |
 | 4 | Voice and sound helpers stopped by the user. Do not restart them without the user | confirmed as a stop | CHAT-VIDEO-13 |
 | 4 | Customer 2 is the big man with the phone | Claude | `projects/corner-booth-to-yale/episodes/ep04/plan.md` |

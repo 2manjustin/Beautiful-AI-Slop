@@ -17,10 +17,10 @@ Status words
 | 7 | Character management | skill `design-character`, `projects/<slug>/characters/` | character facts plus reference pictures | Tested for 8 characters, up to stills |
 | 8 | Creative direction | `projects/<slug>/look/`, `projects/<slug>/rules/` | the approved look | Tested. Look approved for Episode 1 and Episode 4 stills |
 | 9 | Storyboard | shots in `config.json`, skill `make-episode` | shot list with times | Tested on the PC, Episodes 2 to 4 |
-| 10 | Pictures | skill `render-shots`, `studio/render/` | numbered PNG frames | **Partly.** Tested on the PC. Not possible from this repository alone: 14 code files, textures and scenes are missing |
-| 11 | Motion | skill `render-shots`, `knowledge/production/motion.md` | numbered PNG frames | **Partly**, as stage 10 |
+| 10 | Pictures | skill `render-shots`, `blender-kit/`, `pipeline/scenes`, `pipeline/render` | numbered PNG frames | **Partly.** The older programs made Episodes 1 to 4 on the PC. From a fresh copy, two example scenes were built and passed their checks. The repaired render service ran only with stand-in pictures |
+| 11 | Motion | skill `render-shots`, `pipeline/scenes/README.md`, `knowledge/production/motion.md` | numbered PNG frames | **Partly**, as stage 10. The ready-made moves were measured, not looked at |
 | 12 | Voices | skill `voice-lines`, `studio/voice/` | WAV per line, approval by ear | Partly. Method made Episodes 1 and 2. The new portable tools were tested only with stand-in models |
-| 13 | Sound design | `studio/pipeline/build_audio.py`, `knowledge/audio/` | `mix.wav`, timing file | Partly. Sounds are made by code; the PC's own 39 sound files are not here |
+| 13 | Sound design | `studio/pipeline/build_audio.py`, `sound_and_captions/assets/sfx/`, `knowledge/audio/` | `mix.wav`, timing file | Partly. The 39 sound files are here; the user approved 16 and the organ by ear |
 | 14 | Editing | `studio/pipeline/render_episode.py`, skill `assemble-episode` | MP4 1080x1920 and phone copy | Tested, see `studio/pipeline/README.md` |
 | 15 | Captions and panels | same tool | burned-in captions, SRT | Tested, as stage 14 |
 | 16 | Quality control | skill `review-quality`, `studio/pipeline/qa_check.py` | scores, list of faults | Tested. Measures cannot judge humour or a natural voice |

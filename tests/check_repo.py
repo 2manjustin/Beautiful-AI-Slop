@@ -107,6 +107,7 @@ def big_and_same():
     for f in LIVE:
         p = os.path.join(ROOT, f); n = os.path.getsize(p)
         if n < 400 or f.startswith("projects/_template") or "/parts/" in f: continue
+        if f.startswith("blender-kit/") and f.endswith(".png"): continue      # talking faces repeat the same picture on purpose
         h = hashlib.sha256(open(p, "rb").read()).hexdigest()
         if h in seen: warn("same file twice", f"{f} = {seen[h]}")
         seen.setdefault(h, f)
