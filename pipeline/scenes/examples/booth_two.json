@@ -1,0 +1,19 @@
+{
+ "shot": "booth_two",
+ "note": "The two parents of Episode 4 sit in Booth Two and argue quietly.",
+ "seconds": 4,
+ "place": {"room": "booth_two", "mood": "evening"},
+ "people": [
+  {"who": "mum4", "at": "ep4_parent_a", "pose": "arms_on_table", "pose_values": {"reach": -0.4, "wide": 0.6}, "mood": "deadpan"},
+  {"who": "dad4", "at": "ep4_parent_b", "pose": "arms_on_table", "pose_values": {"reach": -0.4, "wide": 0.6}, "mood": "deadpan"}
+ ],
+ "camera": {"kind": "wide", "eye": [2.4, 0.55, 5.15], "look": [11.0, 0.82, 3.0], "lens": 37, "way": 0.2},
+ "moves": [
+  {"who": "mum4", "move": "look_at", "at": 0.2, "to": "dad4", "amount": 0.4},
+  {"who": "dad4", "move": "nod", "at": 1.2, "amount": 0.5},
+  {"who": "mum4", "move": "shake_head", "at": 2.2, "amount": 0.4}
+ ],
+ "lines": [
+  {"who": "dad4", "at": 1.0, "text": "He is tired."}
+ ]
+}

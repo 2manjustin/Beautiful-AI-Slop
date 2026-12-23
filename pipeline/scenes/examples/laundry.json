@@ -1,0 +1,18 @@
+{
+ "shot": "laundry",
+ "note": "Leo waits in the middle of the laundry room.",
+ "seconds": 4,
+ "place": {"room": "laundry", "mood": "evening"},
+ "people": [
+  {"who": "leo", "at": "centre", "pose": "stand", "mood": "deadpan"}
+ ],
+ "camera": {"kind": "slow_push", "who": "leo", "way": 0.3},
+ "moves": [
+  {"who": "leo", "move": "head_turn", "at": 0.4, "yaw": -22, "hold": 0.8},
+  {"who": "leo", "move": "look_at", "at": 2.0, "to": "camera"},
+  {"who": "leo", "move": "sigh", "at": 2.4, "seconds": 1.4}
+ ],
+ "lines": [
+  {"who": "leo", "at": 2.2, "text": "One sock."}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "shot": "kitchen",
+ "note": "Leo stands at the dish sink of the back kitchen and complains to us.",
+ "seconds": 4,
+ "place": {"room": "kitchen", "mood": "evening"},
+ "people": [
+  {"who": "leo", "at": "sink", "shift": [0, 0.3], "pose": "stand", "mood": "deadpan"}
+ ],
+ "camera": {"kind": "slow_push", "who": "leo", "way": 0.45},
+ "moves": [
+  {"who": "leo", "move": "look_at", "at": 0.0, "to": [-41.3, -0.2, 2.2]},
+  {"who": "leo", "move": "look_at", "at": 1.0, "to": "camera"},
+  {"who": "leo", "move": "shake_head", "at": 1.4, "amount": 0.7},
+  {"who": "leo", "move": "sigh", "at": 2.7, "seconds": 1.2}
+ ],
+ "lines": [
+  {"who": "leo", "at": 1.4, "text": "Twelve hours of plates."}
+ ]
+}

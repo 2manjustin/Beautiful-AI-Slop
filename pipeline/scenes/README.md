@@ -8,8 +8,8 @@ Before you use one for an episode, render a few sample pictures and look at them
 
 ## In five steps
 
-1. Copy `examples/leo_alone.json` or `examples/leo_and_mom.json` and change it.
-2. Build it: `python -X utf8 pipeline/scenes/build_scene.py my_shot.json my_folder` (10 to 30 seconds).
+1. Copy an example from `examples/` and change it. There is one for every place.
+2. Build it: `python -X utf8 pipeline/scenes/build_scene.py my_shot.json my_folder` (10 to 45 seconds).
 3. Read the answer. `PASS` or `FAIL` stands before every check. `MISTAKE IN THE SHOT FILE` says what is wrong and where.
 4. Put the approved light and surfaces on it: `python -X utf8 new_episode/look_template.py my_folder/my_shot.blend my_folder/look`
 5. Look at sample pictures before the whole shot is rendered.
@@ -22,18 +22,46 @@ You need the Python with `bpy` that the kit uses. Folders are set in `pipeline/p
 | Part | What it says |
 |---|---|
 | `shot`, `seconds` | name and length (.5 to 20 seconds). `fps` is 24 and `size` is 1080 x 1920 if you leave them out |
-| `place` | `room` (only `restaurant` so far) and `mood` (`evening`, `day`, `rush`, `closed`, `night`) |
+| `place` | `room` and `mood`, see "The places" |
 | `people` | `who` (`leo`, `mom`, `grandpa`, `nainai`, `mei` or a name of the Episode 4 cast), `at` (a place like `booth4_leo`, or `[x, y]`) |
 | | also `turn` (degrees), `shift` `[x, y]`, `pose`, `pose_values`, `mood`, `life` (0 to 1.5, how much he breathes), `side` (his main hand) |
 | `props` | `what`, `name`, `at` `[x, y]`, `turn`, `values`. It lies on the table; `"on_table": false` puts it on the floor |
 | `camera` | `kind` and its values, see the list below |
-| `light` | `recipe` (`booth_four`, `booth_two`, `door`, `walk`, `room`), `strength` (.9 is normal), `on` (whose face) |
+| `light` | `recipe` (`booth_four`, `booth_two`, `door`, `walk`, `room`, `room_rig`; leave it out for the normal light of the place), `strength` (.9 is normal), `on` (whose face) |
 | `moves` | `who`, `move`, `at` (seconds) and its values, see the list below |
 | `lines` | who speaks when, see the next part |
 | `code` | your own Python file for a special moment, see the end |
 
 A wrong place name gives you the list of all places. Poses: `arms_on_table`, `sit`, `stand`, `arms_crossed`, `hands_on_hips`,
 `think`, `lean`.
+
+## The places
+
+| `room` | What it is | `mood` | Useful names for `at` | Example |
+|---|---|---|---|---|
+| `restaurant` | the whole restaurant, Booth Four in front | all five | `booth4_leo`, `booth4_side`, `counter_staff`, `door_in` | `leo_alone`, `leo_and_mom` |
+| `booth_two` | Booth Two of Episode 4, under the east window | not `closed` | `ep4_parent_a`, `ep4_parent_b`, `ep4_leo_scoop` | `booth_two` |
+| `street` | front of the restaurant and pavement at night (Episode 4) | only `evening` | `ep4_out_door`, `ep4_punt`, `ep4_out_right` | `street` |
+| `kitchen` | back kitchen with the dish sink (Episodes 2 and 3) | `evening`, `day`, `night` | `sink`, or `[x, y]` near `[-40, 1.4]` | `kitchen` |
+| `laundry` | laundry room of the kit. We found no finished shot that uses it | `evening`, `day`, `night` | `centre`, `dryer_1`, `bench_2`, `table` | `laundry` |
+
+Moods: `evening`, `day`, `rush`, `closed`, `night`. Props lie on the table of the place; in the kitchen on the sink's edge, on the street on the ground.
+`arms_on_table` works in Booth Four and Booth Two only.
+
+Good to know:
+
+- Kitchen: the steel edge is right in front of his hands. Pointing, shrugging or lifting the arms goes through it. Use head movements there.
+- Chairs of the free table (`table3_w` ...): the body goes into the posts of the chair back, and the hands go into the laid table.
+  At the counter stools and the window tables the hands go into the counter or the dishes. The check says so. We did not repair the kit.
+- Two people side by side need room before they shrug or beat time: 3.4 units between them passed, 3.05 did not (Leo and Mom).
+
+Not connected:
+
+- `clock` and `doorway` of `room2.py`. The room behind the kitchen door was built again for Episode 4 (`back_kitchen`), but only in shot files
+  that nobody has reviewed.
+- The closed U booth (`layout="hero"`, the older look of the first films) and the older kitchen and rooms inside `skill/scripts`.
+- `sky` and `space` of Episode 4: separate pictures for the flying baby, without a floor or places for people.
+- The full room with clapping guests, the walk to the door, the police light: finished stage plays, not places. Use your own `code` for them.
 
 ## Talking
 
@@ -56,20 +84,34 @@ Mouth shapes: rest, MBP, FV, ST, EE, EH, AH, OH, OO, L.
 | `jump` | a head, hand, elbow, prop or camera that jumps for one frame |
 | `into_table` | hands, sleeves, head or chest inside a table |
 | `into_person` | somebody inside somebody else |
+| `into_wall` | body, hand or forearm inside a wall, column, partition or door |
+| `into_seat` | the same for chairs, benches and booths. Sitting down in a soft cushion is allowed up to .26 |
+| `into_thing` | the same for all other things. A hand may close round what it holds (up to .18) |
 | `into_self` | a hand inside the own body |
 | `face_in_frame` | a face that leaves the picture |
 | `face_visible` | a face that is covered or turned away for more than 6 frames |
 
 `LOOK cuff` is only a hint: Leo's hand comes through his white cuff. `build_scene.py my_shot.json my_folder --search-hands`
-finds a clean resting pose (about 40 seconds a hand) and remembers it. Leo with `arms_on_table` and `wide` .55 is already stored.
+finds a clean resting pose (about 40 seconds a hand) and remembers it. Leo with `arms_on_table` is already stored, with `wide` .55 and without values, and so is `lean` without values.
 The hands may still show a little while they move, so look at those frames.
 
-The checks do not see everything: an almost straight arm has no elbow side to test, chairs, walls and props are not tested for
-bodies going into them, and no check knows whether a movement looks good.
+The limits come from approved shots: hips .23 in a booth cushion, a hand .17 in a held book, a forearm .10 in a laptop.
+"Held" means that the thing moves together with the hand, or is not longer than 1 unit.
 
-A `FAIL` is not always a mistake. Of seven finished shots of Episodes 2 to 4 five passed and two failed:
-`episode3_s5a` (Grandpa's chest is .12 inside a table, on every frame) and `episode4_h1` (the shaking baby and the hopping cups
-are meant to jump). If you want such a moment, look at it and decide.
+The checks do not see everything. Not tested: legs (also in chairs), things under .3 units, a small thing that is completely inside a hand,
+things hidden from the camera, two things in each other, and an almost straight arm has no elbow side. No check knows whether a movement
+looks good.
+
+A `FAIL` is not always a mistake. Of seven finished shots of Episodes 2 to 4 four pass and three fail:
+
+- `episode4_h1`: the shaking baby and the hopping cups are meant to jump.
+- `episode3_s5a`: a real fault. Grandpa's chest and hips are .11 to .12 inside the small table beside Booth Four (`table4`) on all 101 frames.
+  His hands hide most of it. By geometry the camera can see about 50 of 1080 pixels of the line where chest and table edge meet.
+  His chest is also .17 inside the rail and .10 inside the partition behind him, on all frames; the camera cannot see that.
+- `episode3_s9`: a real fault. Mom's hair goes through a paper lantern on frames 4 to 6, up to .44 deep. A spot of about 25 pixels is open to
+  the camera on frames 4 and 5.
+
+These shots are finished and were not changed. If you want such a moment, look at it and decide.
 
 ## What is tested
 
@@ -77,13 +119,20 @@ Run from any folder: `pipeline/tests/scenes/`
 
 - `test_shot_file.py`: mistakes in the text file are found and explained. Needs no Blender.
 - `test_checks.py`: every check fails its own deliberately bad scene, and a good scene passes.
-- `test_build.py`: both examples are built, opened again and checked; nothing is written into `blender-kit`.
+- `test_build.py`: all examples are built, opened again and checked; nothing is written into `blender-kit`. About three minutes;
+  `test_build.py Build.test_kitchen` tests one place.
 
-Every movement and camera was also built at least once with the real figures and measured. The smallest and largest values were
-tried only for `table_slam`, `arms_up`, `lean_in`, `nod` and `flinch`; the other limits are careful guesses. `stand_up` never passed all checks: the only seat without a collision
-faces away from us.
+- `test_moves.py`: Leo's hands stay in his cuffs, walking and turning, standing up, and no standing up through a table.
 
-Still open: a first real render of every movement and camera, lips against a real voice, and rooms other than the restaurant.
+All 19 moves were tried at normal, smallest and largest values with Leo and Mom, and passed every check. Grandpa, Grandma and Mei were
+tried with `stand_up` only. Every camera was built at least once.
+
+Known weak points: a figure turned more than about 100 degrees away from the camera fails `face_visible`. Leo's hand comes through his cuff by
+.11 in `stand_up`, .06 to .08 on the way of `point`, and .03 to .04 in `arms_up` and `shrug`; look at those frames. Mom at `booth4_leo` hits
+the table and the column: use `booth4_left` with `shift` [-.6, 0].
+
+Still open: a first real render of every movement and camera, lips against a real voice, and the light in every place:
+the normal light of kitchen and laundry room was never measured on skin with this builder.
 
 ## Adding a movement
 
@@ -171,7 +220,7 @@ Lengths are room units: Leo's whole arm is 1.44 long. "Hit", "start" and "hold" 
 - `side`: which hand (free; safe R, L, both)
 - `height`: room units over the table (normal 0.55; safe 0.25 to 0.8)
 - `lift`: seconds for lifting (normal 0.4; safe 0.3 to 1.0)
-- `lean`: degrees the body goes with it (normal 5; safe 0 to 9)
+- `lean`: degrees the body goes with it (normal 5; safe 0 to 7)
 
 **point**: points at a person, a prop or a point, then the hand goes back. Source: act_kit.pose "point" (hand with one finger; proven as a still pose in Episodes 1 to 4) moved by move_kit.
 
@@ -202,7 +251,7 @@ Lengths are room units: Leo's whole arm is 1.44 long. "Hit", "start" and "hold" 
 - needs: standing
 - `to`: a mark of the room, or [x, y] (must be given)
 - `face`: degrees he is turned to at the end, 0 = towards us (free; safe -360 to 360)
-- `seconds`: free = an easy pace (free; safe 0.5 to 20)
+- `seconds`: free = an easy pace; what is possible depends on the way (free; safe 0.6 to 20)
 - `style`: kind of walk (normal walk; safe walk, stroll, hurry)
 
 **turn_body**: turns on the spot with two small steps. Only for people who stand. Source: move_kit.turn_to; in the engine since Episode 1, not found in a finished shot.
@@ -215,11 +264,12 @@ Lengths are room units: Leo's whole arm is 1.44 long. "Hit", "start" and "hold" 
 
 - needs: seat without table
 - `seconds`: seconds the movement takes (normal 0.8; safe 0.6 to 1.6)
-- `forward`: room units he steps off the seat (normal 0.75; safe 0.3 to 1.5)
+- `forward`: room units he comes off the seat; free = the feet stay where they are (free; safe 0.7 to 1.3)
+- `seat`: stool = puts a round stool under him, so low that his feet stand on the floor; as it is = he sits on a chair of the room, feet in the air (normal stool; safe stool, as it is)
 
 ### Cameras
 
-**close_up**: locked: does not move. Face fills most of the width. Source: Episode 4 v5a (ep4.py: lens 86, 2.62 in front of the face, f/5); normal values here are looser (new numbers), so that the whole head fits.
+**close_up**: locked: does not move, but goes along when the person walks. Face fills most of the width. Source: Episode 4 v5a (ep4.py: lens 86, 2.62 in front of the face, f/5); normal values here are looser (new numbers), so that the whole head fits.
 
 - `who`: whose face (must be given)
 - `distance`: room units from the face (normal 5.0; safe 2.4 to 8)
@@ -229,7 +279,7 @@ Lengths are room units: Leo's whole arm is 1.44 long. "Hit", "start" and "hold" 
 - `lens`: millimetres (normal 60; safe 45 to 100)
 - `fstop`: smaller = softer background (normal 5; safe 2 to 11)
 
-**slow_push**: chest-up view that glides slowly towards the face. Source: motion_template.py and Episode 4 (c3m.py .55, c8m.py .80): eye (1.05, -7.6, 3.95), lens 40, f/3.6.
+**slow_push**: chest-up view that glides slowly towards the face and goes along when the person walks (with `eye` it only turns). Source: motion_template.py and Episode 4 (c3m.py .55, c8m.py .80): eye (1.05, -7.6, 3.95), lens 40, f/3.6.
 
 - `who`: whose face (must be given)
 - `way`: room units it moves during the shot; 0 = locked (normal 0.45; safe 0 to 0.9)

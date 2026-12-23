@@ -51,6 +51,10 @@ class ShotFile(unittest.TestCase):
         self.wrong(["grandpa", "not in the shot"], lambda s: s["moves"].append(dict(who="grandpa", move="nod", at=1)))
         self.wrong(["teapot"], lambda s: s["moves"].append(dict(who="mom", move="look_at", at=1, to="teapot")))
 
+    def test_unknown_place_or_mood(self):
+        self.wrong(["moon", "kitchen", "street"], lambda s: s["place"].update(room="moon"))
+        self.wrong(["street", "'day'", "evening"], lambda s: s["place"].update(room="street", mood="day"))
+
     def test_outside_of_the_safe_limits(self):
         self.wrong(["yaw", "90", "-40 to 40"], lambda s: s["moves"].append(dict(who="mom", move="head_turn", at=1, yaw=90)))
         self.wrong(["lens"], lambda s: s["camera"].update(lens=5))

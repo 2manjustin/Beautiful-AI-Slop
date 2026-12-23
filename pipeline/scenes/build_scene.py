@@ -59,6 +59,12 @@ def read(path):
     if not .5 <= J["seconds"] <= 20:
         raise Mistake(f"seconds is {J['seconds']}, possible is .5 to 20")
     known("place", J["place"], "place")
+    room = J["place"].get("room", "restaurant")
+    if room not in kit.ROOMS:
+        raise Mistake(f"place: room {room!r} is not known. Known: {', '.join(kit.ROOMS)}")
+    mood = J["place"].get("mood", "evening")
+    if mood not in kit.ROOMS[room]["moods"]:
+        raise Mistake(f"place: {room} has no mood {mood!r}. Possible: {', '.join(kit.ROOMS[room]['moods'])}")
     known("light", J.get("light", {}), "light")
     names = []
     for p in J["people"]:
@@ -187,17 +193,15 @@ class Shot:
         self.cam, self.aim = K.env.start(self.size)
         sc = self.scene = K.bpy.context.scene
         place = J["place"]
-        if place.get("room", "restaurant") != "restaurant":
-            raise Mistake(f"room {place['room']!r}: only \"restaurant\" is connected so far (add more in Shot.stage)")
-        mood = place.get("mood", "evening")
-        if mood not in K.SK.MOOD:
-            raise Mistake(f"mood {mood!r} of the place is not known. Known: {', '.join(K.SK.MOOD)}")
-        if place.get("night_outside", mood == "evening"):
-            K.PL.night_windows()
+        self.room_name, mood = place.get("room", "restaurant"), place.get("mood", "evening")
+        self.rule = kit.ROOMS[self.room_name]
         focus = place.get("focus", J["people"][0]["at"])
-        self.room = K.SK.restaurant(mood=mood, focus=focus if isinstance(focus, str) else tuple(focus))
-        self.table = self.room["tables"]["hero"]["obj"]
-        self.table_z = K.A.table_z(self.table)
+        if self.room_name in ("booth_two", "street") and "focus" not in place:
+            focus = dict(booth_two=(10.5, .8), street=(-6.7, -9.5))[self.room_name]       # places/stage.py
+        focus = focus if isinstance(focus, str) else tuple(focus)
+        self.room = kit.room(K, self.room_name, mood, focus, place.get("night_outside", mood == "evening"))
+        self.table = self.room["tables"][self.rule["table"]]["obj"] if self.rule["table"] else None
+        self.table_z = K.A.table_z(self.table) if self.table else self.rule["surface"]
         for spec in J["people"]:
             self.people[spec["who"]] = self.seat(spec, search)
         for p in J.get("props", []):
@@ -230,12 +234,13 @@ class Shot:
         x, y = spec.get("shift", (0, 0))
         m.update(pos=(m["pos"][0] + x, m["pos"][1] + y, *m["pos"][2:]), rot=m["rot"] + spec.get("turn", 0))
         p.seated = bool(m.get("seated"))
-        near = str(spec["at"]).startswith(("booth4", "hero"))
+        near = str(spec["at"]).startswith(self.rule["near"])
         pose = spec.get("pose", "arms_on_table" if p.seated and near else "sit" if p.seated else "stand")
         p.in_booth = near and p.seated
         p.at_table = pose in ("arms_on_table", "lean") and near
         if pose == "arms_on_table" and not near:
-            raise Mistake(f"{who}: arms_on_table works at the table of Booth Four (places booth4_... and hero_...)")
+            raise Mistake(f"{who}: arms_on_table works only at places that start with "
+                          f"{' or '.join(self.rule['near']) or '(none in this room)'}")
         table = self.table if near and (p.seated or p.at_table) else None
         A.place(p.fig, m, table=table)
         A.pose(p.fig, pose, table=table, **spec.get("pose_values", {}))
@@ -506,17 +511,17 @@ class Shot:
     def light(self):
         """the approved light on the people. Last, because it needs camera and faces as they are in the middle of the shot"""
         K, L = self.K, self.J.get("light", {})
-        recipe = L.get("recipe", "booth_four")
-        if recipe not in K.PL.RIG:
-            raise Mistake(f"light recipe {recipe!r} is not known. Known: {', '.join(K.PL.RIG)}")
+        recipe = L.get("recipe", self.rule["recipe"])
+        good = ["street"] if self.room_name == "street" else ["room_rig", *K.PL.RIG]
+        if recipe not in good:
+            raise Mistake(f"light recipe {recipe!r} is not possible here. Possible: {', '.join(good)}")
         self.scene.frame_set(max(1, self.frames // 2))
         on = L.get("on") or self.J["camera_values"].get("who") or [p for p in self.people]
         faces = [self.face(n) for n in (on if isinstance(on, list) else [on])]
         middle = sum(faces, self.V(0, 0, 0)) / len(faces)
         eyes = [self.V(*self.path(t)[0]) for t in (0, self.seconds / 2, self.seconds)]
-        power = {k: v * L.get("strength", .9) for k, v in K.PL.rig(self.room, recipe).items()}
-        K.SK.light(self.room, eyes[1], middle, **power)
-        hidden = K.SK.clear_view(self.room, eyes, faces, near=1.4)
+        kit.light(K, self.room_name, self.room, eyes[1], middle, recipe, L.get("strength", .9))
+        hidden = kit.clear_view(K, self.room_name, self.room, eyes, faces)
         if hidden:
             self.notes.append(f"hidden from the camera because it stood in the way: {', '.join(map(str, hidden))}")
         self.scene.frame_set(1)

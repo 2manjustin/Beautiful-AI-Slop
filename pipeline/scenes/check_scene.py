@@ -8,11 +8,15 @@ the figure kit, also on hand-written ones, because it finds the people by the na
     jump            a hand, head, elbow, prop or the camera moves in one single frame, before and after it does not
     into_table      a hand, forearm, head or chest is inside a table top
     into_person     a hand, arm, head or chest is inside another person
+    into_wall       chest, hips, head, hand or forearm is inside a wall, column, partition or door
+    into_seat       the same for chairs, benches and booths. A soft back or cushion may give way as much as in approved shots
+    into_thing      the same for every other thing that is not tiny. A hand may close round something it holds
     into_self       a hand is inside the person's own head or chest
     face_in_frame   eyes, nose and mouth are inside the picture
     face_visible    nothing stands in front of a face for longer than a moment, and the face looks towards us
 
-Not tested: whether it looks good, feet on the floor, legs under the table, hands in props, cuffs, light."""
+Not tested: whether it looks good, feet on the floor, legs (also in chairs), things under .3 units, things the camera is told not to see,
+two things in each other, cuffs, light."""
 import json
 import math
 import re
@@ -23,7 +27,7 @@ import numpy as np
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
-CHECKS = ("elbow_flip", "jump", "into_table", "into_person", "into_self", "face_in_frame", "face_visible")
+CHECKS = ("elbow_flip", "jump", "into_table", "into_person", "into_wall", "into_seat", "into_thing", "into_self", "face_in_frame", "face_visible")
 LIMIT = dict(
     elbow=25.0,         # degrees round the line shoulder - hand, per frame, while the hand is still (motion_template.py) ...
     elbow_fast=150.0,   # ... and this much more per room unit the hand travels in that frame (approved shot episode2_s5a: 69 degrees at .48) ...
@@ -33,10 +37,20 @@ LIMIT = dict(
     alone=2.5,          # ... and this many times more than the frames beside it (ep3_motion.jumps)
     camera_jump=.30, camera_turn=6.0,    # room units, degrees: the same rule for the camera
     table=.03, sleeve=.06, person=.05, self=.06,     # how deep, room units. Resting sleeves press in up to .05 in approved shots
+    wall=.05,           # body or hand; sleeves as at the table (.06)
+    seat=.08, soft=.26, # hard and soft parts of seats. Approved shot episode4_h1: hips .23 in the soft back of a booth
+    thing=.06, thing_sleeve=.12,         # approved shots episode2_s1, episode3_s1: forearms .10 in the thin base of a laptop
+    grip=.18, hand_size=1.0,             # a held thing, or one not longer than this, may be so deep in the hand (book .17, timer .16)
+    tiny=.30,           # shorter things are not tested
     edge=.02,           # the face stays this far from the picture edge (1 = whole picture)
     seen=.60,           # this part of the face must be free (cam_kit.gate)
     moment=6)           # so many frames in a row a face may be covered, for example by a passing hand
 SEE_THROUGH = ("steam", "stm", "dust", "beam", "halo", "spark", "smoke", "focus", "confetti", "glow", "wave", "puff", "flash")
+NO_BODY = (*SEE_THROUGH, "flame", "fire", "sky", "water")      # nobody can bump into these
+WALLS = r"wall_|column|div|door_|post|k2_(wall|side)|kit_(wall|side|part|front)|front_(wall|low|pil|rev|cap|foot)|bd_(wall|side)"
+PARTS = {"_torso_m": "chest", "_pelvis": "hips", "_headm": "head", "hair": "hair"}
+SEATS = r"chair|bench|booth_|hero_|cstool|stool|HCH|highchair"
+SOFT = r"hero_(back|seat)|bench_(back|seat|cushion)|booth_.*_(back|seat)|.*_(pad|cush)$"
 
 
 # ------------------------------------------------------------------ measuring tools
@@ -104,6 +118,24 @@ class Solid:
                 best = d
         return best * m.median_scale
 
+    def through(self, points):
+        """how far these room points would have to be pushed to be on one side of a thin thing (wall, seat, shelf, sheet of paper).
+        Openings such as doors and windows count as free"""
+        k = int((self.hi - self.lo).argmin())
+        other = [i for i in range(3) if i != k]
+        q = move(points, self.o.matrix_world.inverted_safe())
+        q = q[((q[:, other] > self.lo[other]) & (q[:, other] < self.hi[other])).all(1)]
+        if not len(q) or q[:, k].max() <= self.lo[k] or q[:, k].min() >= self.hi[k]:
+            return 0.0
+        line = Vector([float(i == k) for i in range(3)])
+        hit = []
+        for p in q.tolist():
+            start = Vector(p)
+            start[k] = self.lo[k] - 1
+            if self.tree.ray_cast(start, line)[0] is not None:
+                hit.append(p[k])
+        return max(0.0, min(max(hit) - self.lo[k], self.hi[k] - min(hit))) * self.o.matrix_world.median_scale if hit else 0.0
+
 
 class Person:
     """one figure of the kit, found by the names of its parts"""
@@ -143,6 +175,98 @@ def people():
 
 def tables():
     return [o for o in bpy.data.objects if shown(o) and re.match(r"table.*_top", o.name)]
+
+
+def top_of(o):
+    while o.parent:
+        o = o.parent
+    return o
+
+
+class Surroundings:
+    """walls, seats and things of the room: which of them is a piece of a body inside, and how deep"""
+
+    def __init__(self, folk, stiff, lim):
+        own = {o for p in folk for o in (p.root, *p.root.children_recursive)} | set(tables())
+        self.stiff, self.lim = stiff, lim
+        every = [o for o in bpy.data.objects if shown(o) and o.visible_camera and o not in own and len(o.data.polygons)
+                 and not any(q in o.name.lower() for q in NO_BODY)]
+        whole = {}
+        for o in every:
+            lo, hi = self.box(o)
+            a, b = whole.get(top_of(o), (lo, hi))
+            whole[top_of(o)] = np.minimum(a, lo), np.maximum(b, hi)
+        self.size = {t: float((b - a).max()) for t, (a, b) in whole.items()}
+        self.all = [o for o in every if self.size[top_of(o)] >= lim["tiny"]]
+        self.kind = [self.kind_of(o) for o in self.all]
+        self.moving = [i for i, o in enumerate(self.all) if self.moves(o)]
+        boxes = [self.box(o) for o in self.all] or [(np.zeros(3), np.zeros(3))]
+        self.lo, self.hi = (np.array([b[k] for b in boxes]) for k in (0, 1))
+
+    @staticmethod
+    def box(o):
+        p = move(np.array([c[:] for c in o.bound_box]), o.matrix_world)
+        return p.min(0), p.max(0)
+
+    @staticmethod
+    def moves(o):
+        while o:
+            if o.animation_data or o.constraints:
+                return True
+            o = o.parent
+        return False
+
+    @staticmethod
+    def kind_of(o):
+        if re.match(WALLS, o.name):
+            return "into_wall"
+        return "into_seat" if re.match(SEATS, o.name) else "into_thing"
+
+    def next_frame(self):
+        for i in self.moving:
+            self.lo[i], self.hi[i] = self.box(self.all[i])
+
+    def touched(self, points, solids):
+        """-> [(check, object, how deep)] for one piece of a body: its room points and, if it is stiff, its solids"""
+        if not self.all or not len(points):
+            return []
+        lo, hi = points.min(0), points.max(0)
+        out = []
+        for i in np.where(((self.lo < hi) & (self.hi > lo)).all(1))[0]:
+            o = self.all[i]
+            t = self.stiff(o)
+            size = (t.hi - t.lo) * o.matrix_world.median_scale
+            d = t.depth(points)
+            if d > size.min() / 2 + .001:          # only possible if the thing is an open shell and has no inside
+                d = 0.0
+            if size.min() < .3:
+                d = max(d, t.through(points))
+            if (self.hi[i] - self.lo[i]).max() < 3:            # a thin post inside a chest: no point of the chest is in the post
+                d = max([d, *(q.depth(t.world()) for q in solids)])
+            if d > .005:
+                out.append((self.kind[i], o, d))
+        return out
+
+    def allowed(self, check, o, piece, held):
+        lim = self.lim
+        if check == "into_wall":
+            return lim["sleeve" if piece == "forearm" else "wall"]
+        if check == "into_seat" and piece == "body":
+            return lim["soft" if re.match(SOFT, o.name) else "seat"]
+        if piece == "forearm":
+            return lim["thing_sleeve"]
+        if piece == "hand" and check == "into_thing" and (held or self.size[top_of(o)] <= lim["hand_size"]):
+            return lim["grip"]
+        return lim["thing"]
+
+
+def held(touch):
+    """[(frame, hand matrix, thing matrix)] of the touching frames -> the thing is carried: it moves, and always together with the hand"""
+    thing = np.array([t.translation for _, _, t in touch])
+    seen = np.array([h.inverted_safe() @ t.translation for _, h, t in touch])
+    if len(touch) < 3 or np.ptp(thing, axis=0).max() < .03:
+        return False
+    return float(np.linalg.norm(np.diff(seen, axis=0), axis=1).max()) < .02
 
 
 def loose_things(folk):
@@ -211,6 +335,12 @@ def check(see=None, limit=None, say=print):
             worst[what] = (value, text)
 
     table = [stiff(o) for o in tables()]
+    room, touches = Surroundings(folk, stiff, lim), {}
+
+    def bump(p, piece, name, points, solids, hand=None):
+        for what, o, d in room.touched(points, solids):
+            touches.setdefault((what, p.name, piece, name, o.name), []).append((f, d, hand and hand.matrix_world.copy(), o.matrix_world.copy()))
+
     cuff = (0.0, "")
     loose = loose_things(folk)
     way, bend, inside, free, camera = {}, {}, {p.name: [] for p in folk}, {p.name: [] for p in folk}, []
@@ -220,6 +350,7 @@ def check(see=None, limit=None, say=print):
         cam = sc.camera.evaluated_get(dg).matrix_world
         camera.append((np.array(cam.translation), cam.to_3x3().normalized().col[2].copy()))
         arm_points, trunk_points = {}, {}
+        room.next_frame()
         for p in folk:
             back = p.torso.matrix_world.to_3x3().inverted_safe()
             way.setdefault((p.name, "head"), []).append(np.array(p.head.matrix_world @ p.face[4]))
@@ -245,8 +376,13 @@ def check(see=None, limit=None, say=print):
             seen = not o.hide_render and min(abs(v) for v in o.matrix_world.to_scale()) > .01
             way.setdefault(("thing", o.name), []).append(np.array(o.matrix_world.translation) if seen else np.full(3, np.nan))
         for p in folk:
+            for o in p.trunk:
+                part = next((v for k, v in PARTS.items() if k in o.name), "shirt")
+                bump(p, "body", part, stiff(o).world(), [stiff(o)])
             for s in "LR":
                 hand, sleeve = arm_points[p.name, s]
+                bump(p, "hand", f"hand {s}", hand, [stiff(o) for o in p.hand_now(s)], p.hand[s])
+                bump(p, "forearm", f"forearm {s}", sleeve, [])
                 for what, pts in ((f"hand {s}", hand), (f"forearm {s}", sleeve)):
                     if not len(pts):
                         continue
@@ -283,6 +419,14 @@ def check(see=None, limit=None, say=print):
             free[p.name].append(0.0 if towards < .1 else sum(open_way(sc, dg, cam.translation, v, p.head_parts) for v in face) / len(face))
     sc.frame_set(keep)
 
+    # walls, seats, things
+    for (what, n, piece, part, thing), v in touches.items():
+        carried = piece == "hand" and held([(f, h, t) for f, _, h, t in v])
+        most = room.allowed(what, bpy.data.objects[thing], piece, carried)
+        for f, d, _, _ in v:
+            note(what, d, f"{n} {part} in {thing}, frame {f}" + (", held" if carried else ""))
+            if d > most:
+                bad[what].append((f, f"{n} {part} in {thing}", d))
     # arms
     for (n, s), a in bend.items():
         for i in range(1, len(a)):
@@ -329,7 +473,8 @@ def check(see=None, limit=None, say=print):
             note("face_visible", 1 - v + 1e-6, f"{n}: at worst {v * 100:.0f} % free")
 
     unit = dict(elbow_flip="degrees in one frame", jump="units in one frame",
-                into_table="units deep", into_person="units deep", into_self="units deep")
+                into_table="units deep", into_person="units deep", into_self="units deep",
+                into_wall="units deep", into_seat="units deep", into_thing="units deep")
     results = {}
     say(f"CHECK {last - first + 1} frames, people: {', '.join(p.name for p in folk) or 'none'}, faces judged: "
         + (", ".join(f"{n} (frames {t})" for n, t in judged.items()) or "none"))

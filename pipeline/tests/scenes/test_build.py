@@ -1,8 +1,9 @@
-"""Builds both example shots for real (no render), opens the saved files again and checks them. About a minute.
-    python -X utf8 test_build.py"""
+"""Builds all example shots for real (no render), opens the saved files again and checks them. About three minutes; one place alone:
+    python -X utf8 test_build.py Build.test_kitchen"""
 import json
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -28,15 +29,22 @@ def listing(folder):
 
 class Build(unittest.TestCase):
     def example(self, name, people):
-        out = paths.temp("tests") / "build"
+        base = paths.temp("tests")
+        base.mkdir(parents=True, exist_ok=True)
+        own = tempfile.TemporaryDirectory(prefix="build_", dir=base, ignore_cleanup_errors=True)   # two runs at once must not share files
+        self.addCleanup(own.cleanup)
+        out = Path(own.name)
         before = listing(paths.kit("E4"))
         r = subprocess.run([sys.executable, "-X", "utf8", SCENES / "build_scene.py", SCENES / f"examples/{name}.json", out],
                            capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(r.returncode, 0, r.stdout[-1500:] + r.stderr[-1500:])
-        self.assertEqual(before, listing(paths.kit("E4")), "building must not write into blender-kit")
+        after = listing(paths.kit("E4"))
+        changed = [p for p in before.keys() | after.keys() if before.get(p) != after.get(p)]
+        self.assertEqual(changed, [], "building must not write into blender-kit")
         wanted = json.loads((SCENES / f"examples/{name}.json").read_text(encoding="utf-8"))
         frames = round(wanted["seconds"] * 24)
         r = subprocess.run([sys.executable, "-X", "utf8", "-c", LOOK_INSIDE, out / f"{name}.blend"], capture_output=True, text=True, encoding="utf-8")
+        self.assertIn("INSIDE", r.stdout, f"the saved file could not be read, code {r.returncode}: {r.stderr[-1500:]}")
         found = json.loads(r.stdout.split("INSIDE", 1)[1].splitlines()[0])
         self.assertEqual(len(found["films"]), people)
         for path, there in found["films"]:
@@ -51,6 +59,23 @@ class Build(unittest.TestCase):
 
     def test_leo_and_mom(self):
         self.example("leo_and_mom", 2)
+
+    def test_kitchen(self):
+        self.example("kitchen", 1)
+
+    def test_booth_two(self):
+        self.example("booth_two", 2)
+
+    def test_street(self):
+        self.example("street", 2)
+
+    def test_laundry(self):
+        self.example("laundry", 1)
+
+    def test_every_place_has_an_example(self):
+        import kit
+        shown = {json.loads(f.read_text(encoding="utf-8"))["place"]["room"] for f in (SCENES / "examples").glob("*.json")}
+        self.assertEqual(shown, set(kit.ROOMS))
 
 
 if __name__ == "__main__":
