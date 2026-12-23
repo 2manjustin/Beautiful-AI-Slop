@@ -1,0 +1,5 @@
+s = open("m7/ep3_motion.py", encoding="utf-8").read(); i = s.index("def clip9r("); j = s.index("\nACT = {", i); b = s[i:j]; assert b.count("range(1, N + 1, 6)") == 2 and b.count("range(1, N + 1, 4)") == 1
+b = b.replace("range(1, N + 1, 6)", "(1, 12, 60, N)").replace("range(1, N + 1, 4)", "(1, 60, N)"); open("m7/ep3_motion.py", "w", encoding="utf-8").write(s[:i] + b + s[j:])
+s = open("m7/e3.py", encoding="utf-8").read()
+for a, n in ((" M.CAST and M.bake(N, 24, out + \"/faces\");", " print('T acted', round(time.time() - t0)); M.CAST and M.bake(N, 24, out + \"/faces\"); print('T baked', round(time.time() - t0));"), (" Z.curves(X, N);", " print('T cuts', round(time.time() - t0)); Z.curves(X, N);"), ("FG = [a.f for a in M.CAST.values()]; FG and sleeves", "print('T look', round(time.time() - t0)); FG = [a.f for a in M.CAST.values()]; FG and sleeves"), ("> 190: print", "> (90 if N > 60 else 190): print")): assert s.count(a) == 1, a; s = s.replace(a, n)
+open("m7/e3.py", "w", encoding="utf-8").write(s)

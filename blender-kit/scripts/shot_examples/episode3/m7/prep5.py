@@ -1,0 +1,2 @@
+s = open("m7/ep3_motion.py", encoding="utf-8").read(); i = s.index("def clip9r("); j = s.index("\nACT = {", i); b = s[i:j]; a = 'M.expr(leo, "proud")'; assert b.count(a) == 1; open("m7/ep3_motion.py", "w", encoding="utf-8").write(s[:i] + b.replace(a, 'M.expr(leo, "shock")') + s[j:])
+s = open("m7/bundle.py", encoding="utf-8").read(); assert s.count("> 170") == 1; open("m7/bundle.py", "w", encoding="utf-8").write(s.replace("> 170", "> 300"))

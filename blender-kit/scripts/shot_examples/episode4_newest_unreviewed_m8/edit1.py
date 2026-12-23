@@ -1,0 +1,15 @@
+p="c8m.py"; s=open(p,encoding="utf-8").read()
+def r(a,b):
+    global s; assert s.count(a)==1,(s.count(a),a); s=s.replace(a,b)
+i=s.index("; best = None      # a free place"); j=s.index("for f in (f0, *G.values()): [bpy.data.objects.remove")
+s=s[:i]+"\na3.root.location = (en('C3X', -2.0), en('C3Y', -.30), 1.345); a3.root.rotation_euler.z = rad(en('C3R', 48)); A.upd(); print('PLACE big man', [o.name for o in FU if tree([o]).overlap(tree(ms([a3.root])))])\n"+s[j:]
+r('en("C1X", -1.55), -3.10, 24','en("C1X", -1.22), en("C1Y", -2.75), en("C1R", 20)')
+r('stand("clapper", 3.18, .05, -28, "smile")','stand("clapper", en("KX", 2.98), en("KY", .42), en("KR", -36), "smile")')
+s=s.replace("A.look_at(f, H, LK[n], body_=0)","look(n, f)")
+r("for n, f in G.items():\n    look(n, f); z","look = lambda n, f: A.look_at(f, eye if n == 'angry3' else H, .55 if n == 'angry3' else LK[n], body_=0)      # the big man shows his face to the camera\nfor n, f in G.items():\n    look(n, f); z")
+r("x = .70\n","x = .46\n")
+r('(m.px + .30 * m.L, -.22, m.sz + u * m.L), (.22, 0, 1)','(m.px + en("ARM", .52) * m.L, -.30, m.sz + u * m.L), (.35, 0, 1)')
+r('("a", .72), ("b", 1.0)','("a", .50), ("b", .80)')
+r('face(f0, ("satisfied", None,','face(f0, ("satisfied" if t < CL + .12 else "smile", None,')
+r('f"{H0}/work/{W}.blend"','sys.argv[1]')
+compile(s,p,"exec"); open(p,"w",encoding="utf-8").write(s)

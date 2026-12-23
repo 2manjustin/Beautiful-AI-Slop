@@ -1,0 +1,202 @@
+{
+ "_": "Episode 3 V3, frames = PLAN.md column B (984). slam and morning builds already made are longer; the pipeline uses the first frames.",
+ "fps": 24,
+ "clips": {
+  "hook": {
+   "frames": 48,
+   "beats": {},
+   "lines": []
+  },
+  "slam": {
+   "frames": 38,
+   "beats": {
+    "slam": 0.3,
+    "thud": 0.66
+   },
+   "lines": []
+  },
+  "planets": {
+   "frames": 105,
+   "beats": {
+    "look_down": 2.7
+   },
+   "lines": []
+  },
+  "morning": {
+   "frames": 108,
+   "beats": {
+    "rooster": 0.0,
+    "wake": 0.15,
+    "rub": 0.75,
+    "open": 2.1
+   },
+   "lines": []
+  },
+  "twowords": {
+   "frames": 53,
+   "beats": {},
+   "lines": []
+  },
+  "fire": {
+   "frames": 101,
+   "beats": {
+    "fire": 0.1,
+    "words": 0.35,
+    "bleep": 99,
+    "gp_look": 99
+   },
+   "lines": []
+  },
+  "grandpa": {
+   "frames": 82,
+   "beats": {
+    "fire": -2,
+    "words": -2,
+    "bleep": 2.4
+   },
+   "lines": []
+  },
+  "guns": {
+   "frames": 74,
+   "beats": {
+    "shut": 0.15,
+    "lean": 0.6,
+    "guns": 1.5
+   },
+   "lines": []
+  },
+  "reveal": {
+   "frames": 55,
+   "beats": {
+    "scratch": 0.0,
+    "zoom": 0.04,
+    "boom": 99
+   },
+   "lines": []
+  },
+  "flash": {
+   "frames": 36,
+   "beats": {
+    "boom": 0.0,
+    "point": 0.32,
+    "thunder": 0.75
+   },
+   "lines": []
+  },
+  "reveal2": {
+   "frames": 43,
+   "beats": {},
+   "lines": []
+  },
+  "mom": {
+   "frames": 120,
+   "beats": {
+    "freeze": 0.45,
+    "shutdown": 4.15
+   },
+   "lines": [
+    {
+     "who": "MOM",
+     "vo": false,
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/sound/voices/7_mom_t1.wav",
+     "text": "You told Yale you're a fried wonton? And why does my kitchen smell like skunk? Dishes. Now.",
+     "at": -0.31,
+     "t0": 0.1,
+     "t1": 4.9,
+     "words": [
+      [
+       "You",
+       0.1,
+       0.19
+      ],
+      [
+       "told",
+       0.19,
+       0.49
+      ],
+      [
+       "Yale",
+       0.49,
+       0.71
+      ],
+      [
+       "you're",
+       0.71,
+       0.99
+      ],
+      [
+       "a",
+       0.99,
+       1.05
+      ],
+      [
+       "fried",
+       1.15,
+       1.33
+      ],
+      [
+       "wonton?",
+       1.33,
+       2.07
+      ],
+      [
+       "And",
+       2.07,
+       2.15
+      ],
+      [
+       "why",
+       2.15,
+       2.39
+      ],
+      [
+       "does",
+       2.39,
+       2.53
+      ],
+      [
+       "my",
+       2.53,
+       2.69
+      ],
+      [
+       "kitchen",
+       2.69,
+       2.91
+      ],
+      [
+       "smell",
+       2.91,
+       3.23
+      ],
+      [
+       "like",
+       3.23,
+       3.43
+      ],
+      [
+       "skunk?",
+       3.43,
+       3.79
+      ],
+      [
+       "Dishes.",
+       4.11,
+       4.47
+      ],
+      [
+       "Now.",
+       4.59,
+       4.9
+      ]
+     ]
+    }
+   ]
+  },
+  "dead": {
+   "frames": 31,
+   "beats": {},
+   "lines": []
+  }
+ }
+}

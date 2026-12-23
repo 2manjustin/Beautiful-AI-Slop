@@ -1,0 +1,951 @@
+{
+ "episode": 4,
+ "title": "Projectile Motion",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "max_seconds": 45.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.0
+ },
+ "open_loop": {
+  "question": "How does a screaming baby in a restaurant turn into a felony?",
+  "opens": "h2",
+  "second_loop": "c5b",
+  "answered": "c9.police"
+ },
+ "props": [
+  {
+   "name": "AP Physics book",
+   "planted": "h2",
+   "returns": "c9.open"
+  },
+  {
+   "name": "teacup",
+   "planted": "h2.rattle",
+   "returns": "c9.cup"
+  }
+ ],
+ "shots": [
+  {
+   "id": "h1",
+   "beat": "01 Hook",
+   "frames": 43,
+   "visual": "Tight on a tiny blocky toy baby in a high chair, screaming, head shaking like a jackhammer. Frame 1 is already the scream.",
+   "prompt": "Tight on a tiny blocky toy baby in a high chair, screaming, head shaking like a jackhammer. Frame 1 is already the scream. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "scream": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/h1/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h1/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h1_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "h2",
+   "beat": "02 Stakes",
+   "frames": 53,
+   "visual": "Booth Four: red sound waves blast across Leo's textbook AP PHYSICS, Projectile Motion. His teacup rattles, he flinches.",
+   "prompt": "Booth Four: red sound waves blast across Leo's textbook AP PHYSICS, Projectile Motion. His teacup rattles, he flinches. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "hit": 0.0,
+    "rattle": 0.1
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/h2/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h2/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h2_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "h3a",
+   "beat": "03 Lock-in",
+   "frames": 58,
+   "visual": "Wide on Booth Two: the baby shakes and screams while both parents scroll on their phones.",
+   "prompt": "Wide on Booth Two: the baby shakes and screams while both parents scroll on their phones. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "rattle": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/h3a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h3a/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h3a_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "h3b",
+   "beat": "03 Lock-in",
+   "frames": 46,
+   "visual": "Close on the mother, blank face, thumb scrolling.",
+   "prompt": "Close on the mother, blank face, thumb scrolling. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "rattle": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/h3b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h3b/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h3b_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "h3c",
+   "beat": "03 Lock-in",
+   "frames": 40,
+   "visual": "The father scrolling, the screaming baby blurred in front of him.",
+   "prompt": "The father scrolling, the screaming baby blurred in front of him. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "rattle": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/h3c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h3c/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/h3c_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c3a",
+   "beat": "04 Block 1",
+   "frames": 53,
+   "visual": "Three angry customers crowd Booth Four and point towards the baby. The bald man in the checked shirt shouts.",
+   "prompt": "Three angry customers crowd Booth Four and point towards the baby. The bald man in the checked shirt shouts. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "crowd": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c3a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c3a/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c3a_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c3b",
+   "beat": "04 Block 1",
+   "frames": 91,
+   "visual": "Leo throws both C-hands up and snaps back.",
+   "prompt": "Leo throws both C-hands up and snaps back. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "hands_up": 0.1,
+    "bleep1": 0.5,
+    "bleep2": 1.45,
+    "boom": 3.65
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c3b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c3b/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c3b_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c4b",
+   "beat": "05 Escalation",
+   "frames": 36,
+   "visual": "The big man in the yellow polo holds up his phone with a one-star review and shouts.",
+   "prompt": "The big man in the yellow polo holds up his phone with a one-star review and shouts. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "phone": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c4b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c4b/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c4b_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c4c",
+   "beat": "05 Escalation",
+   "frames": 12,
+   "visual": "Extreme close-up: Leo's teacup cracks from the scream.",
+   "prompt": "Extreme close-up: Leo's teacup cracks from the scream. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "crack": 0.12
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c4c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c4c/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c4c_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c4d",
+   "beat": "05 Escalation",
+   "frames": 48,
+   "visual": "Mom pops out of the kitchen door and points furiously at Leo.",
+   "prompt": "Mom pops out of the kitchen door and points furiously at Leo. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "pop": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c4d/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c4d/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c4d_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c5a",
+   "beat": "06 Rehook, decision",
+   "frames": 46,
+   "visual": "Extreme close-up: Leo's left dot eye twitches, stops dead, his face goes blank and serene.",
+   "prompt": "Extreme close-up: Leo's left dot eye twitches, stops dead, his face goes blank and serene. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "twitch": 0.0,
+    "stop": 0.75
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c5a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c5a/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c5a_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c5b",
+   "beat": "06 Rehook, decision",
+   "frames": 62,
+   "visual": "Leo calmly shuts the AP Physics book and stands up.",
+   "prompt": "Leo calmly shuts the AP Physics book and stands up. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "shut": 0.6,
+    "stand": 1.5
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c5b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c5b/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c5b_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c6a",
+   "beat": "07 Build-up",
+   "frames": 42,
+   "visual": "Smooth tracking shot: Leo gently lifts the screaming toy baby out of the high chair.",
+   "prompt": "Smooth tracking shot: Leo gently lifts the screaming toy baby out of the high chair. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "lift": 0.8
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c6a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c6a/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c6a_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c6b",
+   "beat": "07 Build-up",
+   "frames": 30,
+   "visual": "He walks past the stunned customers, the baby held out at arm's length.",
+   "prompt": "He walks past the stunned customers, the baby held out at arm's length. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "walk": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c6b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c6b/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c6b_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c6c",
+   "beat": "07 Build-up",
+   "frames": 36,
+   "visual": "He kicks the front door open.",
+   "prompt": "He kicks the front door open. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "kick": 0.5,
+    "bell": 0.708
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c6c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c6c/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c6c_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c7a",
+   "beat": "08 Climax",
+   "frames": 36,
+   "visual": "Night sidewalk, slow motion: Leo lines up like a football punter, the toy baby in his hands.",
+   "prompt": "Night sidewalk, slow motion: Leo lines up like a football punter, the toy baby in his hands. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "ready": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c7a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7a/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7a_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c7b",
+   "beat": "08 Climax",
+   "frames": 48,
+   "visual": "Low camera: Leo yells and drop-kicks the hard plastic toy baby, cartoon style, no pain.",
+   "prompt": "Low camera: Leo yells and drop-kicks the hard plastic toy baby, cartoon style, no pain. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "yell": 0.0,
+    "kick": 1.2
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c7b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7b/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7b_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c7c",
+   "beat": "08 Climax",
+   "frames": 24,
+   "visual": "The toy baby shoots up through the clouds, still screaming, a glowing trail behind it.",
+   "prompt": "The toy baby shoots up through the clouds, still screaming, a glowing trail behind it. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "fly": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c7c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7c/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7c_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c7d",
+   "beat": "08 Climax",
+   "frames": 24,
+   "visual": "Space: the trail bends in a perfect arc towards a bright toy sun.",
+   "prompt": "Space: the trail bends in a perfect arc towards a bright toy sun. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "fly": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c7d/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7d/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7d_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c7e",
+   "beat": "08 Climax",
+   "frames": 24,
+   "visual": "A tiny star sparkles on the sun.",
+   "prompt": "A tiny star sparkles on the sun. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "ting": 0.25
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c7e/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7e/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c7e_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c8a",
+   "beat": "09 Fake victory",
+   "frames": 24,
+   "visual": "Booth Four: dead silence, everyone frozen, Leo sits down content.",
+   "prompt": "Booth Four: dead silence, everyone frozen, Leo sits down content. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "silence": 0.0
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c8a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c8a/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c8a_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c8c",
+   "beat": "09 Fake victory",
+   "frames": 72,
+   "visual": "The frozen customers break into a standing ovation.",
+   "prompt": "The frozen customers break into a standing ovation. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "clap": 2.35
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c8c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c8c/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c8c_*/**/motion"
+    ]
+   }
+  },
+  {
+   "id": "c9",
+   "beat": "10 Prop payoff",
+   "frames": 132,
+   "visual": "Leo reopens the AP Physics book under the Yale pennant. Grandpa slides him fresh tea, sips and nods proudly. Strong red and blue police light sweeps through the window over the pennant and both faces.",
+   "prompt": "Leo reopens the AP Physics book under the Yale pennant. Grandpa slides him fresh tea, sips and nods proudly. Strong red and blue police light sweeps through the window over the pennant and both faces. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "open": 0.12,
+    "police": 0.3,
+    "line": 1.0,
+    "cup": 1.0,
+    "slurp": 4.0,
+    "graphic1": 4.0,
+    "graphic2": 4.35
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals/c9/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c9/**/motion",
+     "D:/AI slop for claude/render_work/swarm/look4/E4_v3/c9_*/**/motion"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "1_leo",
+   "character": "leo",
+   "text": "This screaming baby is the reason I just caught a felony while studying for Yale.",
+   "delivery": "flinching, fast",
+   "at": "h2",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   }
+  },
+  {
+   "id": "2_leo",
+   "character": "leo",
+   "text": "And the parents? Just scrolling TikTok like nothing's happening.",
+   "delivery": "incredulous",
+   "at": "h3b+0.1",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   }
+  },
+  {
+   "id": "3_cust1",
+   "character": "customer1",
+   "text": "Excuse me, shut that kid up!",
+   "delivery": "loud, outraged",
+   "at": "c3a+0.2",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/customer1",
+    "language": "English",
+    "speed": "natural"
+   },
+   "yell": true
+  },
+  {
+   "id": "4_leo",
+   "character": "leo",
+   "text": "How the f—[BLEEP]—k is that my f—[BLEEP]—ing problem?! I didn't birth it!",
+   "delivery": "snapping",
+   "at": "c3b+0.1",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "say": "How the fuck is that my fucking problem?! I didn't birth it!",
+   "yell": true
+  },
+  {
+   "id": "5_cust2",
+   "character": "customer2",
+   "text": "One-star Yelp review!",
+   "delivery": "loud, threatening",
+   "at": "c4b+0.2",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/customer2",
+    "language": "English",
+    "speed": "natural"
+   },
+   "yell": true
+  },
+  {
+   "id": "6_mom",
+   "character": "mom",
+   "text": "Leo! Fix it now!",
+   "delivery": "sharp, loud",
+   "at": "c4d+0.1",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "Chinese",
+    "speed": "natural"
+   }
+  },
+  {
+   "id": "7_leo",
+   "character": "leo",
+   "text": "You know what? Fine. Let's test projectile motion.",
+   "delivery": "eerily calm whisper",
+   "at": "c5a+0.8",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   }
+  },
+  {
+   "id": "8_leo",
+   "character": "leo",
+   "text": "FOR YALE!",
+   "delivery": "yelling, echo",
+   "at": "c7b.yell",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "yell": true,
+   "echo": true
+  },
+  {
+   "id": "9_leo",
+   "character": "leo",
+   "text": "Peace. Quiet. Five-star Yelp review secured.",
+   "delivery": "casual, satisfied",
+   "at": "c8a+0.7",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   }
+  },
+  {
+   "id": "10_leo",
+   "character": "leo",
+   "text": "Also, I might've just ruined my Yale background check.",
+   "delivery": "flat deadpan",
+   "at": "c9.line",
+   "take": 1,
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "baby_wail",
+   "at": "h1.scream",
+   "gain": 4,
+   "bus": "front",
+   "until": "h2",
+   "fill": true
+  },
+  {
+   "sound": "whoosh",
+   "at": "h2.hit",
+   "gain": -5,
+   "bus": "sfx"
+  },
+  {
+   "sound": "baby_wail",
+   "at": "h2",
+   "gain": -9,
+   "bus": "sfx",
+   "until": "h3a",
+   "fill": true
+  },
+  {
+   "sound": "table_rattle",
+   "at": "h2.rattle",
+   "gain": -8,
+   "bus": "sfx",
+   "until": "h3a",
+   "fill": true
+  },
+  {
+   "sound": "baby_wail",
+   "at": "h3a",
+   "gain": -8,
+   "bus": "sfx",
+   "until": "c3a",
+   "fill": true
+  },
+  {
+   "sound": "table_rattle",
+   "at": "h3a.rattle",
+   "gain": -9,
+   "bus": "sfx",
+   "until": "c3a",
+   "fill": true
+  },
+  {
+   "sound": "baby_wail",
+   "at": "c3a",
+   "gain": -15,
+   "bus": "sfx",
+   "until": "c4c",
+   "fill": true
+  },
+  {
+   "sound": "bleep_1khz",
+   "at": "c3b.bleep1",
+   "gain": 0,
+   "bus": "front",
+   "opts": {
+    "length": 0.32
+   }
+  },
+  {
+   "sound": "bleep_1khz",
+   "at": "c3b.bleep2",
+   "gain": 0,
+   "bus": "front",
+   "opts": {
+    "length": 0.32
+   }
+  },
+  {
+   "sound": "vine_boom",
+   "at": "c3b.boom",
+   "gain": 4,
+   "bus": "front"
+  },
+  {
+   "sound": "baby_wail",
+   "at": "c4c",
+   "gain": -4,
+   "bus": "sfx",
+   "until": "c4d",
+   "fill": true
+  },
+  {
+   "sound": "glass_shatter",
+   "at": "c4c.crack",
+   "gain": 3,
+   "bus": "front"
+  },
+  {
+   "sound": "cartoon_pop",
+   "at": "c4d.pop",
+   "gain": 2,
+   "bus": "sfx"
+  },
+  {
+   "sound": "baby_wail",
+   "at": "c4d",
+   "gain": -15,
+   "bus": "sfx",
+   "until": "c5a.stop",
+   "fill": true
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "c5a.stop",
+   "gain": -4,
+   "bus": "sfx",
+   "opts": {
+    "length": 1.8
+   }
+  },
+  {
+   "sound": "laptop_click",
+   "at": "c5b.shut",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "baby_wail_muffled",
+   "at": "c6a",
+   "gain": -14,
+   "bus": "sfx",
+   "until": "c7a",
+   "fill": true
+  },
+  {
+   "sound": "footsteps",
+   "at": "c6b.walk",
+   "gain": -10,
+   "bus": "sfx",
+   "opts": {
+    "length": 1.2,
+    "away": 0.0,
+    "seed": 1
+   }
+  },
+  {
+   "sound": "thwap",
+   "at": "c6c.kick",
+   "gain": 0,
+   "bus": "sfx"
+  },
+  {
+   "sound": "door_chime",
+   "at": "c6c.bell",
+   "gain": 0,
+   "bus": "front"
+  },
+  {
+   "sound": "baby_wail",
+   "at": "c7a",
+   "gain": -12,
+   "bus": "sfx",
+   "until": "c7b.kick",
+   "fill": true
+  },
+  {
+   "sound": "punt",
+   "at": "c7b.kick",
+   "gain": 7,
+   "bus": "front"
+  },
+  {
+   "sound": "whistle_fade",
+   "at": "c7b.kick+0.15",
+   "gain": -5,
+   "bus": "sfx",
+   "until": "c7e.ting"
+  },
+  {
+   "sound": "ting",
+   "at": "c7e.ting",
+   "gain": 3,
+   "bus": "front"
+  },
+  {
+   "sound": "cheer",
+   "at": "c8c.clap",
+   "gain": -2,
+   "bus": "sfx",
+   "until": "c9",
+   "fill": true
+  },
+  {
+   "sound": "siren_far",
+   "at": "c9.police",
+   "gain": -13,
+   "bus": "sfx",
+   "until": "c9.end",
+   "fill": true
+  },
+  {
+   "sound": "tea_slurp_clean",
+   "at": "c9.slurp",
+   "gain": 3,
+   "bus": "free"
+  },
+  {
+   "sound": "count_tick",
+   "at": "c9.graphic1",
+   "gain": -8,
+   "bus": "sfx",
+   "opts": {
+    "kind": "confirm"
+   }
+  },
+  {
+   "sound": "thwap",
+   "at": "c9.graphic2",
+   "gain": -6,
+   "bus": "sfx"
+  }
+ ],
+ "music": [
+  {
+   "style": "lofi",
+   "from": "h2",
+   "until": "c3a",
+   "gain": -9,
+   "opts": {
+    "bpm": 90
+   }
+  },
+  {
+   "style": "boss",
+   "from": "c4c",
+   "until": "c5a.stop",
+   "gain": -3
+  },
+  {
+   "style": "piano",
+   "from": "c5a.stop+0.3",
+   "until": "c7a.end",
+   "gain": -1,
+   "opts": {
+    "peak": 0
+   },
+   "fade_in": 0.4
+  },
+  {
+   "style": "piano",
+   "from": "c9",
+   "until": "c9.end",
+   "gain": -9,
+   "opts": {
+    "peak": 0
+   }
+  }
+ ],
+ "music_mute_windows": [
+  {
+   "before": "c4d.pop",
+   "seconds": 0.2,
+   "why": "Mom pops out"
+  },
+  {
+   "before": "c5a.stop+0.2",
+   "seconds": 0.2,
+   "why": "chaos stops dead"
+  },
+  {
+   "before": "c7b.yell",
+   "seconds": 0.2,
+   "why": "FOR YALE"
+  },
+  {
+   "before": "c8a+0.7",
+   "seconds": 0.7,
+   "why": "dead silence"
+  },
+  {
+   "before": "c9.line",
+   "seconds": 0.2,
+   "why": "last line"
+  }
+ ],
+ "hud_states": [
+  {
+   "title": "NOISE: 120 dB",
+   "color": "red",
+   "from": "h1",
+   "to": "h1.end",
+   "pop": false
+  },
+  {
+   "title": "QUEST: AP PHYSICS",
+   "color": "cyan",
+   "from": "h2+0.15",
+   "to": "h2.end"
+  },
+  {
+   "title": "SANITY: 30%",
+   "color": "orange",
+   "from": "c3b.hands_up",
+   "to": "c3b.end",
+   "bar": 0.3
+  },
+  {
+   "title": "SANITY: 5%",
+   "color": "red",
+   "from": "c4d.pop",
+   "to": "c4d.end",
+   "bar": 0.05
+  },
+  {
+   "title": "MODE: UNHINGED",
+   "color": "red",
+   "from": "c5b",
+   "to": "c5b.end"
+  },
+  {
+   "title": "VELOCITY: 11.2 KM/S",
+   "color": "cyan",
+   "from": "c7b.kick",
+   "to": "c7d.end"
+  },
+  {
+   "title": "TIPS: +$200",
+   "color": "green",
+   "from": "c8c.clap-0.6",
+   "to": "c8c.end"
+  },
+  {
+   "title": "AP PHYSICS: A+",
+   "color": "red",
+   "from": "c9.line",
+   "to": "c9.graphic1-0.1",
+   "lines": [
+    "YALE ODDS: 0.0% (FELONY)"
+   ]
+  }
+ ],
+ "graphics": [
+  {
+   "file": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/graphic/lab_passed_crop.png",
+   "from": "c9.graphic1",
+   "to": "c9.end",
+   "xy": [
+    0.2875,
+    0.7466
+   ],
+   "w": 0.4769
+  },
+  {
+   "file": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/graphic/felony_crop.png",
+   "from": "c9.graphic2",
+   "to": "c9.end",
+   "xy": [
+    0.6755,
+    0.7508
+   ],
+   "w": 0.4046
+  }
+ ],
+ "captions": {
+  "style": "templates/captions.json",
+  "overrides": [],
+  "strict": true
+ }
+}
