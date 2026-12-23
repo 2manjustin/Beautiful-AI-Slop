@@ -3,7 +3,7 @@
   "note": "Written only by the master session, on migration/ai-video-staging. Status values are defined in MIGRATION_PROTOCOL.md.",
   "repository": "2manjustin/Beautiful-AI-Slop",
   "baseline_commit": "c0974ad450cc68c970267a5d468b8f7d022cdafb",
-  "initialization_commit": null,
+  "initialization_commit": "b9de296eee89987d82eb5062bc9992c994cdd1ac",
   "staging_branch": "migration/ai-video-staging",
   "consolidation_branch": "migration/consolidation",
   "consolidation_branch_created": false,

@@ -2,6 +2,8 @@
 
 Updated 2026-12-23 by the initializer. Short summary of `REGISTRY.json`, which wins if they differ. Master session only.
 
+**Initialization commit:** `b9de296eee89987d82eb5062bc9992c994cdd1ac` (start of every extraction branch)
+
 **Phase:** initialization done; waiting for extractions. Consolidation has not started.
 
 | Export | Source | Status |
