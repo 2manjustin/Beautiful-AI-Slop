@@ -6,7 +6,7 @@ Checked 2026-12-23 at `2d2ac3332947cf2f901840d51c944b8550e36f58` by a session th
 - Validator with `--git`: 59 entries, 866 assets, 0 errors, 33 warnings (28 references without a checksum, 5 at-risk folders).
 - 839 files added, all in its own folder. 53.6 MiB in total, largest file 6.5 MiB.
 - Pattern scan of the text files and the three Word files for keys, e-mail, phone numbers and local network addresses: nothing found.
-- 64 of the 109 pictures and one frame from each of the 3 videos were looked at: only animated characters and sets. The 45 texture and badge pictures of AI SLOP TIME were not.
+- All 129 pictures and one frame from each of the 3 videos were looked at: only animated characters, sets and textures.
 - No file is byte-identical to one in exports 01 to 04. No reference points to an entry that does not exist.
 - Decisions, conflicts and current state were read in full. Knowledge, workflows and prompts were checked by title only.
 
