@@ -18,13 +18,13 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 | EXP-08 | Not assigned | pending | INCOMPLETE |
 | EXP-09 | Not assigned | pending | INCOMPLETE |
 | EXP-10 | Not assigned | pending | INCOMPLETE |
-| LOC | Local computer | pending | INCOMPLETE |
+| LOC | Local computer | verified | READY |
 
-Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and the later reviews of [export 02](audit/export-02.md) and [export 04](audit/export-04.md). PC findings: [audit/pc-check-2026-12-23.md](audit/pc-check-2026-12-23.md)
+Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and the later reviews of [export 02](audit/export-02.md) and [export 04](audit/export-04.md). PC findings: [audit/pc-check-2026-12-23.md](audit/pc-check-2026-12-23.md). Local export: [audit/local-environment.md](audit/local-environment.md)
 
 **Before consolidation**
 
-0. Export 02 needs its missing look modules, or a decision to reference them.
-1. The Blender work folder (60.6 GB) has to leave the Windows temporary folder.
-2. The local-environment export has to be made.
+0. Export 02 needs its last four missing look modules (`beauty`, `dress`, `farm3`, `post`), or a decision to reference them.
+1. 27.3 GB of the Blender work folder has no backup found and sits in the Windows temporary folder. The user said "Not now" to copying it.
+2. The MacBook is not covered by any export.
 3. The user decides which other conversations count, and what happens to pull requests 1 and 2.
