@@ -94,7 +94,7 @@
         "captions": {"status": "done", "note": "\"we're doing derivatives\" is on screen for only about half a second."},
         "assembly": {"status": "done", "note": "Version 2, 45.0 s."},
         "review": {"status": "done", "note": "Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
-        "publish": {"status": "in_progress", "note": "Title and caption drafted. Three covers being made. The user uploads."}
+        "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A (mugshot), B (cellmate) and C (Mom) wait for the user's choice. The user uploads."}
       }
     }
   ],
