@@ -29,6 +29,7 @@ Leo's age is an open question: 17 in the brief, 18 in the user's later words.
 | 3 | The Crab Rangoon Manifesto | `projects/corner-booth-to-yale/episodes/ep03/` |
 | 4 | Projectile Motion | `projects/corner-booth-to-yale/episodes/ep04/` |
 | 5 | County Booth Four | `projects/corner-booth-to-yale/episodes/ep05/` |
+| 6 | Silent Night, Violent Wok | `projects/corner-booth-to-yale/episodes/ep06/` |
 
 Each folder has a README with what is approved and what remains.
 

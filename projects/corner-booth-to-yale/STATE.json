@@ -11,10 +11,10 @@
   },
   "working_on": null,
   "next_action": {
-    "episode": "ep04",
+    "episode": "ep06",
     "stage": "voices",
-    "do": "The user watches Episodes 4 and 5 (version 2 of each) with sound, decides on the voices and picks the covers.",
-    "then": "Episode 6 when the user sends the script. Finish Episode 3 (caption frames, phone copy)."
+    "do": "Episode 6: make and measure the voices, then set the cuts inside 45.0 s. It should be ready before Christmas Day.",
+    "then": "The user watches Episodes 4 and 5 (version 2 of each) with sound, decides on the voices and picks the covers. Then finish Episode 3."
   },
   "episodes": [
     {
@@ -96,6 +96,22 @@
         "review": {"status": "done", "note": "Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
         "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A (mugshot), B (cellmate) and C (Mom) wait for the user's choice. The user uploads."}
       }
+    },
+    {
+      "id": "ep06", "title": "Silent Night, Violent Wok", "status": "in_progress",
+      "files": {"folder": "episodes/ep06", "script": "episodes/ep06/script.md"},
+      "stages": {
+        "script": {"status": "approved", "approval": "A-ep06-script"},
+        "voices": {"status": "not_started"},
+        "stills": {"status": "not_started"},
+        "motion": {"status": "not_started"},
+        "finals": {"status": "not_started"},
+        "sound": {"status": "not_started"},
+        "captions": {"status": "not_started"},
+        "assembly": {"status": "not_started"},
+        "review": {"status": "not_started"},
+        "publish": {"status": "not_started"}
+      }
     }
   ],
   "approvals": [
@@ -120,6 +136,7 @@
     {"id": "A-ep04-look", "what": "Episode 4 first look: scream, Leo studying, Booth Two, Dad scrolling, police light", "strength": "second_hand", "evidence": "User: \"episode 4 shots look amazing\" as logged on 22 Dec, 22:13 (EXP-02-D-012, EXP-02-A-019)"},
     {"id": "A-ep04-ep05-scoring", "what": "Episodes 4 and 5: Claude may keep work that passes the usual scoring. Voices are Claude's reading of this; keep the other takes for the user to hear", "strength": "confirmed", "evidence": "User, 2026-12-23: \"use the same logic that i have in the bpast if it gets above a score of 8 then u can keep it\""},
     {"id": "A-ep04-board", "what": "Episode 4 reference pictures: story board as the story, first look as the final look, cast sheet, h3b frame 40. Told: it opens on the scream, the woman in purple has no line", "strength": "confirmed", "evidence": "User, 2026-12-23, on those four pictures: \"i approve all of thjis here u go GO AND DO THIS!\""},
+    {"id": "A-ep06-script", "what": "Episode 6 script", "strength": "confirmed", "evidence": "The user offered it and pasted it for production on 2026-12-23: \"I can give u episode 6 script if you need\""},
     {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"},
     {"id": "A-ep04-length", "what": "Episode 4 may run 45 seconds instead of 43", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
     {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
