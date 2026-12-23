@@ -30,8 +30,8 @@ Leo's age is an open question: 17 in the brief, 18 in the user's later words.
 | 4 | Projectile Motion | `projects/corner-booth-to-yale/episodes/ep04/` |
 | 5 | County Booth Four | `projects/corner-booth-to-yale/episodes/ep05/` |
 | 6 | Silent Night, Violent Wok | `projects/corner-booth-to-yale/episodes/ep06/` |
-| 7 | Parallel parking (working title) | Script saved 2026-12-23, planned after Episode 6 |
-| 8 | Spicy wing challenge (working title) | Script saved 2026-12-23, planned after Episode 6 |
+| 7 | Parallel parking (working title) | `projects/corner-booth-to-yale/episodes/ep07/` |
+| 8 | Spicy wing challenge (working title) | `projects/corner-booth-to-yale/episodes/ep08/` |
 
 Each folder has a README with what is approved and what remains.
 

@@ -28,3 +28,4 @@ The script runs 42.0 s.
 
 ## Points for the user
 - A title, and what Devon should look like.
+- Opening check: the bump and Mom's stare work without sound, and the panel is short. Only the long spoken line is a problem. Suggestion, not approved: end the first line after "parallel parking".

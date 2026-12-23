@@ -24,3 +24,4 @@ The script runs 43.0 s and should fit. Only the first line is tight: 9 words nee
 - Leo's "high-pitched squeak": the user rejected high-pitched shouting before (EXP-02-D-020). Make a short natural voice crack at his own pitch and let the user hear it.
 - Chugging soy sauce is dangerous in real life, and apps may limit videos of dangerous challenges. Not checked against current platform rules. The user decides.
 - "T-S" is spoken as two letters. The swear words are fully bleeped.
+- Opening check: smoke, bottle and label work without sound if DARK SOY SAUCE is large enough to read in one glance. The panel is short.

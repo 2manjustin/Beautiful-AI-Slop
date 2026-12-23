@@ -24,3 +24,10 @@ All spoken lines take about 38 s at fast natural speed and 45 s at normal speed 
 
 ## New things to build
 Santa hats for Leo (crooked), Mom and Grandpa. Antlers for Mei. The two-sided window sign. Kitchen prep line with steel table, wok flames, wall phone, soy sauce buckets, receipt printer, wrapper tray, folded rangoons. Many takeout boxes. The classmates' phone picture. String lights. Flour and grease on Leo.
+
+## Opening check (hook checklist, `knowledge/publishing/content-skills.md`, 2026-12-23)
+Read from the script. Check it again on the sample stills.
+- Clear without sound: the lit sign and Leo under takeout boxes show the conflict. The sign must be readable in the very first frame.
+- Panel "DEC 25 // OPEN" is short and adds to the spoken line.
+- The spoken line has 13 words for 1.8 s and runs over the cut to the essay. Keep the words; the picture has to work alone.
+- Post texts are a draft in `publishing/`. They do not mention the new side of the sign.
