@@ -1,6 +1,6 @@
 # Episode 5: County Booth Four
 
-**Draft script, nothing built. Comes after Episodes 3 and 4.** 42.0 s.
+**Script final (user, 2026-12-23), nothing built. Comes after Episodes 3 and 4.** 42.0 s.
 
 | File | What |
 |---|---|
@@ -12,8 +12,8 @@ The user's pasted original is `migration/inbox/export-02/originals/scripts_and_r
 **Decided by Claude:** the staging. Leo is an unhinged tutor with flashcards; the lip bite in the pasted draft is left out. Keep it that way.
 
 ## Before production
-1. Ask whether the draft is final.
-2. Ask whether "Good shit" gets a bleep.
+1. Done: the user says the script is final (2026-12-23).
+2. Done: "Good shit" gets a bleep (2026-12-23).
 3. Ask who stands behind Mom: the script says "Dad/Grandpa". There is no approved Dad figure for the family.
 4. Build new places: cell, interrogation room, police lobby, police car. New figures: cellmate, police officer. Both also need voices.
 5. It continues straight from the end of Episode 4, so finish that first.

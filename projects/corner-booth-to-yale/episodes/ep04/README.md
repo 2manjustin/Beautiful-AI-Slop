@@ -10,8 +10,8 @@
 
 **The replaced line (0:01.8):** "This screaming baby is the reason I just caught a felony while studying for Yale." The older "air-raid siren" line is dead.
 
-**Approved by the user:** script; first look at scream, Leo studying, Booth Two, Dad scrolling and police light ("episode 4 shots look amazing"), so keep that look; the sound effects.
-**Not approved:** 45.0 s instead of the script's 43 s (Claude's choice, because line 1 needs about 4.6 s); any voice; the second look, which got no answer.
+**Approved by the user:** script; 45.0 s instead of 43 s (2026-12-23); first look at scream, Leo studying, Booth Two, Dad scrolling and police light ("episode 4 shots look amazing"), so keep that look; the sound effects.
+**Not approved:** any voice; the second look, which got no answer.
 
 ## Shots
 Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12).

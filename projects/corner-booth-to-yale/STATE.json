@@ -7,7 +7,7 @@
   "pause": {
     "paused": true,
     "resume_word": "continue",
-    "evidence": "User, 2026-12-23: \"pause the task\", \"dont stop them jsut pause\" (EXP-02-D-028, EXP-02-S-014). No \"continue\" up to 2026-12-23 06:32 UTC (CHAT-VIDEO-01)"
+    "evidence": "User, 2026-12-23: \"pause the task\", \"dont stop them jsut pause\" (EXP-02-D-028, EXP-02-S-014). No \"continue\" up to 2026-12-23 06:32 UTC (CHAT-VIDEO-01). 2026-12-23: the user is fine with resuming, voice work included, but still has things to wait for on the PC. Stay paused until the user says the PC is ready"
   },
   "working_on": null,
   "next_action": {
@@ -85,7 +85,7 @@
       "id": "ep05", "title": "County Booth Four", "status": "planned",
       "files": {"folder": "episodes/ep05", "script": "episodes/ep05/script.md"},
       "stages": {
-        "script": {"status": "needs_user", "question": "Q-ep05-final", "note": "Draft saved. The jail lines are fixed by the user (A-ep05-jail)."},
+        "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
         "voices": {"status": "not_started"},
         "stills": {"status": "not_started"},
         "motion": {"status": "not_started"},
@@ -118,17 +118,17 @@
     {"id": "A-shout", "what": "Level of Leo's shouting: the \"Shakespeare\" take, every other time", "strength": "confirmed", "evidence": "User message on that take (EXP-02-D-020, EXP-02-K-053)"},
     {"id": "A-ep04-script", "what": "Episode 4 script with Fix 2", "strength": "confirmed", "evidence": "Script and fix pasted by the user (EXP-02-D-023, EXP-02-P-033)"},
     {"id": "A-ep04-look", "what": "Episode 4 first look: scream, Leo studying, Booth Two, Dad scrolling, police light", "strength": "second_hand", "evidence": "User: \"episode 4 shots look amazing\" as logged on 22 Dec, 22:13 (EXP-02-D-012, EXP-02-A-019)"},
-    {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"}
+    {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"},
+    {"id": "A-ep04-length", "what": "Episode 4 may run 45 seconds instead of 43", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"}
   ],
   "open_questions": [
     {"id": "Q-ep03-film", "episode": "ep03", "question": "What do you think of the Episode 3 film you got, and did you hold the upload?", "until_answered": "Treat it as not uploaded. Finish the fixed captions version, then send it (CHAT-VIDEO-08)."},
     {"id": "Q-ep03-reach", "episode": "ep03", "question": "The words geeked, sober and skunk may limit how far apps spread Episode 3. Post it as it is?", "until_answered": "The script words stay. Remind the user before the upload (CHAT-VIDEO-10)."},
-    {"id": "Q-ep04-length", "episode": "ep04", "question": "Episode 4: is 45 seconds fine instead of the script's 43? Line 1 does not fit otherwise.", "until_answered": "Plan with 45.0 s, no word changes. Tell the user when the takes exist (EXP-02-D-024)."},
     {"id": "Q-ep04-voices", "episode": "ep04", "question": "May the Episode 4 voice work start again, and do Leo's shouted lines and the two customer voices sound right?", "until_answered": "No full voice set until the user has heard samples (EXP-02-S-005)."},
     {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
     {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
-    {"id": "Q-ep05-final", "episode": "ep05", "question": "Is the Episode 5 draft final?", "until_answered": "Do not build it."},
-    {"id": "Q-ep05-bleep", "episode": "ep05", "question": "Should \"Good shit\" be bleeped?", "until_answered": "Leave open until voices are made."},
     {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "No Dad figure exists for the family. Do not design one unasked."},
     {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},

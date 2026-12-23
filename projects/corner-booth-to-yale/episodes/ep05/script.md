@@ -1,6 +1,6 @@
 # Episode 5 draft: "County Booth Four" (42.0 s)
 
-Pasted by the user on 2026-12-22, about 23:35. Status: DRAFT. Not started; Episodes 3 and 4 come first.
+Pasted by the user on 2026-12-22, about 23:35. Status: final (user, 2026-12-23). Not started; Episodes 3 and 4 come first.
 Core prop: Leo's mugshot. Open loop: how does he talk his way out of jail without wrecking his Yale application, and what will Mom do when she picks him up?
 
 Notes from the draft: no "last time on Episode 4" opening; the recap is one 2-second line. The mugshot returns at the end next to the YALE pennant.
