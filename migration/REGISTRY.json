@@ -62,13 +62,13 @@
       "source_environment": "claude_code_local",
       "branch": "migration/export-04",
       "directory": "migration/inbox/export-04",
-      "status": "exported",
+      "status": "verified",
       "commit": "b69a4351163b6aa0c56b4f892265e863b490ba9c",
       "asset_availability": "218 files committed; checksummed references on the user's PC match; 3 missing",
-      "verification": "validator --git passed on a fresh clone, remote hash confirmed, secrets scan clean; NOT independently read: the auditing session wrote this export",
+      "verification": "validator passed, remote hash confirmed, secrets scan clean; independent review by the EXP-01 session, see audit/export-04.md",
       "blockers": [],
       "consolidation": "not_started",
-      "classification": "REQUIRES REVIEW",
+      "classification": "READY",
       "checked": "2026-12-23"
     },
     {

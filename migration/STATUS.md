@@ -11,7 +11,7 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 | EXP-01 | AI voice creation app | verified | READY |
 | EXP-02 | Video rendering model selection | pending | INCOMPLETE |
 | EXP-03 | Continue brick sitcom renders | verified | READY |
-| EXP-04 | Character creation refinement for brick-sitcom-studio | exported | REQUIRES REVIEW |
+| EXP-04 | Character creation refinement for brick-sitcom-studio | verified | READY |
 | EXP-05 | Not assigned | pending | INCOMPLETE |
 | EXP-06 | Not assigned | pending | INCOMPLETE |
 | EXP-07 | Not assigned | pending | INCOMPLETE |
@@ -20,11 +20,10 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 | EXP-10 | Not assigned | pending | INCOMPLETE |
 | LOC | Local computer | pending | INCOMPLETE |
 
-Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md)
+Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and [audit/export-04.md](audit/export-04.md) for the later review of export 04
 
 **Before consolidation**
 
 1. Export 02 has to be pushed.
 2. The local-environment export has to be made.
-3. Someone other than its author reads export 04.
-4. The user decides which other conversations count, and what happens to pull requests 1 and 2.
+3. The user decides which other conversations count, and what happens to pull requests 1 and 2.
