@@ -1,0 +1,542 @@
+{
+  "id": "ep06",
+  "number": 6,
+  "title": "The Letter",
+  "kicker": "MAIN QUEST · EPISODE 6 · SEASON FINALE",
+  "school": "IVY HALL",
+  "end_card": "END OF SEASON 1",
+  "shots": [
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "wide",
+        "dir": -20,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "door_in",
+          "to": "door_inside",
+          "walk": [
+            0.0,
+            0.6
+          ],
+          "act": "hold",
+          "hold": "letter",
+          "expr": "shock"
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "It's here. The letter from Ivy Hall.",
+          "expr": "open",
+          "after": "shock"
+        }
+      ],
+      "caption": "THE LETTER",
+      "sfx": [
+        {
+          "s": "door",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": [
+          "TEEN",
+          "GRANDPA",
+          "GRANDMA"
+        ],
+        "size": "medium",
+        "angle": 15
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_aisle",
+          "act": "hold",
+          "hold": "letter",
+          "expr": "worried"
+        },
+        "GRANDPA": {
+          "at": "family_back_l",
+          "act": "talk",
+          "expr": "flat"
+        },
+        "GRANDMA": {
+          "at": "family_back_r",
+          "act": "idle",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "teacups",
+          "at": "family_table",
+          "dy": -0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "GRANDPA",
+          "text": "In my day, letters came by pigeon.",
+          "expr": "flat"
+        },
+        {
+          "who": "GRANDMA",
+          "text": "Open it before the pigeon does.",
+          "expr": "smirk",
+          "after": "grin"
+        }
+      ]
+    },
+    {
+      "dur": 2.6,
+      "light": "day",
+      "cam": {
+        "on": "MOM",
+        "size": "medium",
+        "height": 0.0,
+        "aim": 0.4,
+        "move": "push"
+      },
+      "cast": {
+        "MOM": {
+          "at": "window",
+          "act": "point",
+          "expr": "shock"
+        }
+      },
+      "lines": [
+        {
+          "who": "MOM",
+          "text": "LEO! Do NOT open that without me!",
+          "expr": "open",
+          "after": "grin"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "GIRL",
+        "size": "close",
+        "angle": -10,
+        "move": "push"
+      },
+      "cast": {
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "point",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "plates",
+          "at": "family_table",
+          "dx": -1.0,
+          "dy": -0.1
+        },
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dy": -0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "Final pop quiz, Tenacious. Open it.",
+          "expr": "smirk",
+          "after": "grin"
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": [
+          "TEEN",
+          "ROBOT",
+          "GIRL"
+        ],
+        "size": "full",
+        "angle": 25
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_aisle",
+          "act": "hold",
+          "hold": "letter",
+          "expr": "worried",
+          "fx": [
+            "sweat"
+          ]
+        },
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "idle",
+          "expr": "smirk",
+          "look_at": "TEEN"
+        },
+        "ROBOT": {
+          "at": "aisle_mid",
+          "to": "aisle_front",
+          "walk": [
+            0.0,
+            0.5
+          ],
+          "act": "roll",
+          "expr": "flat"
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dy": -0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "ROBOT",
+          "text": "Beep. Room heart rate: concerning. Please open envelope."
+        }
+      ],
+      "sfx": [
+        {
+          "s": "beep",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "music": "none",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "aisle_front",
+          "act": "hold",
+          "hold": "letter",
+          "expr": "worried",
+          "expr2": "shock",
+          "expr2_at": 0.45
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "…I got in.",
+          "expr": "open",
+          "after": "grin",
+          "gap": 1.0
+        }
+      ]
+    },
+    {
+      "dur": 3.8,
+      "light": "day",
+      "music": "triumph",
+      "cam": {
+        "on": [
+          "TEEN",
+          "GIRL",
+          "GRANDPA",
+          "GRANDMA"
+        ],
+        "size": "wide",
+        "dir": 0,
+        "move": "pull"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_aisle",
+          "act": "jump",
+          "hold": "letter",
+          "expr": "grin"
+        },
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "cheer",
+          "expr": "grin"
+        },
+        "GRANDPA": {
+          "at": "family_back_l",
+          "act": "cheer",
+          "expr": "grin"
+        },
+        "GRANDMA": {
+          "at": "family_back_r",
+          "act": "clap",
+          "expr": "grin"
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "I GOT INTO IVY HALL!",
+          "expr": "grin"
+        }
+      ],
+      "caption": "I GOT IN!",
+      "fx": "confetti",
+      "hud": {
+        "label": "MAIN QUEST:",
+        "text": "GET INTO IVY HALL",
+        "from": 80,
+        "pct": 100,
+        "at": 0.4,
+        "dur": 3.2
+      }
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "CHEF",
+        "size": "medium",
+        "height": 0.0,
+        "aim": 0.4,
+        "move": "push"
+      },
+      "cast": {
+        "CHEF": {
+          "at": "window",
+          "act": "cross_arms",
+          "expr": "flat",
+          "fx": [
+            "blush"
+          ]
+        }
+      },
+      "lines": [
+        {
+          "who": "CHEF",
+          "text": "Fine. Free dumplings… for one day.",
+          "expr": "flat",
+          "after": "smile"
+        },
+        {
+          "who": "MOM",
+          "text": "Chef… are you crying?",
+          "offscreen": true
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "doorway",
+      "lantern": 10,
+      "music": "night",
+      "cam": {
+        "on": "MR_WU",
+        "size": "full",
+        "move": "push"
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "door_in",
+          "to": "door_inside",
+          "walk": [
+            0.1,
+            0.8
+          ],
+          "act": "wave",
+          "expr": "smile"
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Mr. Wu! Your usual? One dumpling?",
+          "offscreen": true,
+          "gap": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "s": "door",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "night",
+      "lantern": 10,
+      "cam": {
+        "on": [
+          "MR_WU",
+          "TEEN"
+        ],
+        "size": "medium",
+        "dir": 62
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "lone_seat",
+          "act": "gesture",
+          "expr": "smile"
+        },
+        "TEEN": {
+          "at": "lone_side",
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "teacups",
+          "at": "lone_table",
+          "dx": 0.5,
+          "dy": 0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "MR_WU",
+          "text": "A full plate, please. We're celebrating.",
+          "expr": "grin",
+          "after": "smile"
+        }
+      ]
+    },
+    {
+      "dur": 2.6,
+      "light": "night",
+      "lantern": 10,
+      "cam": {
+        "on": "TEEN",
+        "size": "medium",
+        "dir": 75,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "lone_side",
+          "act": "bow",
+          "expr": "smile"
+        },
+        "MR_WU": {
+          "at": "lone_seat",
+          "act": "idle",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "lone_table",
+          "dy": -0.2
+        },
+        {
+          "p": "plates",
+          "at": "lone_table",
+          "dx": -0.7,
+          "dy": 0.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Thank you, Mr. Wu.",
+          "expr": "smile"
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 10,
+      "cam": {
+        "on": "MR_WU",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "lone_seat",
+          "act": "idle",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "lone_table",
+          "dy": -0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "MR_WU",
+          "text": "Thank YOU. You reminded me why I loved my job.",
+          "expr": "smile",
+          "after": "grin"
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 10,
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "aisle_front",
+          "act": "idle",
+          "expr": "smile",
+          "expr2": "grin",
+          "expr2_at": 0.5
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "New quest? Bring it on.",
+          "expr": "grin"
+        }
+      ],
+      "hud": {
+        "label": "NEW QUEST:",
+        "text": "???",
+        "from": 0,
+        "pct": 0,
+        "at": 0.5,
+        "dur": 2.6
+      },
+      "sfx": [
+        {
+          "s": "sting",
+          "at": 1.6,
+          "gain": 0.8
+        }
+      ]
+    }
+  ]
+}

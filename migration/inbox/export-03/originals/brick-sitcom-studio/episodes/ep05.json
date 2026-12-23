@@ -1,0 +1,130 @@
+{
+ "id": "ep05",
+ "number": 5,
+ "title": "Interview Day",
+ "kicker": "MAIN QUEST · EPISODE 5",
+ "school": "IVY HALL",
+ "end_card": "TO BE CONTINUED…",
+ "shots": [
+  {
+   "dur": 3.0, "light": "day",
+   "cam": {"on": "TEEN", "size": "medium", "ots": "MOM", "angle": 15, "move": "push"},
+   "cast": {
+    "TEEN": {"at": "aisle_mid", "act": "idle", "expr": "worried", "look_at": "MOM"},
+    "MOM": {"at": "aisle_front", "rot": 180, "act": "gesture", "expr": "frown"}
+   },
+   "lines": [{"who": "MOM", "text": "Stand still! This collar is a crime scene.", "expr": "angry", "after": "frown"}],
+   "caption": "INTERVIEW DAY"
+  },
+  {
+   "dur": 3.2, "light": "day",
+   "cam": {"on": ["TEEN", "GRANDMA"], "size": "medium", "angle": 15},
+   "cast": {
+    "TEEN": {"at": "family_back_c", "act": "idle", "expr": "flat"},
+    "GRANDMA": {"at": "family_aisle", "act": "hold_tray", "hold": "tray", "expr": "smile"}
+   },
+   "props": [{"p": "plate", "at": "family_table", "dy": -0.2}],
+   "lines": [
+    {"who": "GRANDMA", "text": "Eat. Brain dumplings. Extra ginger, extra genius.", "expr": "grin", "after": "smile"},
+    {"who": "TEEN", "text": "Grandma, my brain is full.", "expr": "worried", "after": "flat"}
+   ]
+  },
+  {
+   "dur": 2.8, "light": "day",
+   "cam": {"on": "GIRL", "size": "close", "move": "push"},
+   "cast": {
+    "GIRL": {"at": "family_back_r", "act": "point", "expr": "smirk", "look_at": "TEEN"},
+    "TEEN": {"at": "family_back_c", "act": "idle", "expr": "worried"}
+   },
+   "props": [{"p": "cards", "at": "family_table", "dx": 0.9, "dy": -0.2}, {"p": "plate", "at": "family_table", "dy": -0.2}],
+   "lines": [{"who": "GIRL", "text": "Pop quiz, Tenacious! Capital of Peru? Seven times eight? Go!", "expr": "grin", "after": "smirk"}],
+   "caption": "POP QUIZ"
+  },
+  {
+   "dur": 2.6, "light": "day",
+   "cam": {"on": "TEEN", "size": "close", "angle": -10},
+   "cast": {
+    "TEEN": {"at": "family_back_c", "act": "gesture", "expr": "worried", "fx": ["sweat"]}
+   },
+   "props": [{"p": "plate", "at": "family_table", "dy": -0.2}],
+   "lines": [{"who": "TEEN", "text": "Lima! Fifty-six! Mei, it's eight a.m.!", "expr": "open", "after": "worried"}]
+  },
+  {
+   "dur": 3.2, "light": "day",
+   "cam": {"on": "GRANDPA", "size": "medium", "angle": -15, "move": "push"},
+   "cast": {
+    "GRANDPA": {"at": "family_aisle", "act": "hold", "hold": "bowtie", "expr": "smile", "look_at": "TEEN"},
+    "TEEN": {"at": "family_back_c", "act": "idle", "expr": "open"}
+   },
+   "props": [{"p": "plate", "at": "family_table", "dy": -0.2}],
+   "lines": [{"who": "GRANDPA", "text": "In my day, a bow tie opened every door.", "expr": "flat", "after": "smile"}],
+   "sfx": [{"s": "ding", "at": 0.2, "gain": 0.6}]
+  },
+  {
+   "dur": 2.6, "light": "day",
+   "cam": {"on": "TEEN", "size": "close", "angle": 15},
+   "cast": {
+    "TEEN": {"at": "aisle_mid", "act": "hold", "hold": "bowtie", "expr": "smile"}
+   },
+   "lines": [{"who": "TEEN", "text": "Thanks, Grandpa. It smells like 1962.", "expr": "grin", "after": "smile"}]
+  },
+  {
+   "dur": 2.6, "light": "day",
+   "cam": {"on": "CHEF", "size": "medium", "move": "push", "height": 0.0, "aim": 0.4},
+   "cast": {
+    "CHEF": {"at": "window", "act": "cross_arms", "expr": "angry"}
+   },
+   "lines": [{"who": "CHEF", "text": "Kid. Don't embarrass the dumplings.", "expr": "angry", "after": "flat"}],
+   "sfx": [{"s": "ding", "at": 0.1}]
+  },
+  {
+   "dur": 3.6, "light": "day",
+   "cam": {"on": "TEEN", "size": "medium", "angle": -15, "move": "push"},
+   "cast": {
+    "TEEN": {"at": "aisle_front", "act": "cheer", "expr": "grin", "look": -15},
+    "ROBOT": {"at": "aisle_mid", "act": "idle", "expr": "flat"}
+   },
+   "lines": [
+    {"who": "TEEN", "text": "Ivy Hall interview. Right here. I've got this!", "expr": "grin", "after": "smile"},
+    {"who": "ROBOT", "text": "Beep. Confidence detected. Also, spinach in teeth.", "expr": "flat"}
+   ],
+   "hud": {"label": "MAIN QUEST:", "text": "INTERVIEW UNLOCKED", "from": 50, "pct": 80, "at": 0.4, "dur": 3.2},
+   "sfx": [{"s": "beep", "at": 2.4}]
+  },
+  {
+   "dur": 3.0, "light": "doorway", "lantern": 10, "music": "night",
+   "cam": {"on": "TEEN", "size": "full", "angle": 20, "move": "pull"},
+   "cast": {
+    "TEEN": {"at": "lone_side", "act": "idle", "expr": "worried", "fx": ["sweat"], "look": 30}
+   },
+   "lines": [{"who": "TEEN", "text": "They're late. Is late good? Late is bad.", "expr": "worried"}]
+  },
+  {
+   "dur": 3.0, "light": "doorway", "lantern": 10, "music": "night",
+   "cam": {"on": "MR_WU", "size": "full", "move": "push"},
+   "cast": {
+    "MR_WU": {"at": "door_in", "to": "door_inside", "walk": [0.1, 0.8], "act": "walk", "pose2": "stand", "expr": "smile"}
+   },
+   "sfx": [{"s": "door", "at": 0.0}]
+  },
+  {
+   "dur": 3.0, "light": "doorway", "lantern": 10, "music": "night",
+   "cam": {"on": "MR_WU", "size": "medium", "ots": "TEEN", "move": "push"},
+   "cast": {
+    "MR_WU": {"at": "door_inside", "act": "idle", "expr": "smile", "look_at": "TEEN"},
+    "TEEN": {"at": "lone_side", "act": "idle", "expr": "worried", "look_at": "MR_WU"}
+   },
+   "lines": [{"who": "MR_WU", "text": "Hello, Leo. I'm your interviewer.", "expr": "smile", "after": "smile"}]
+  },
+  {
+   "dur": 2.6, "light": "doorway", "lantern": 10, "music": "night",
+   "cam": {"on": "TEEN", "size": "close", "move": "push"},
+   "cast": {
+    "TEEN": {"at": "lone_side", "act": "idle", "expr": "shock", "fx": ["sweat"], "look_at": "MR_WU"},
+    "MR_WU": {"at": "door_inside", "act": "idle", "expr": "smile"}
+   },
+   "lines": [{"who": "TEEN", "text": "Mr. Wu?!", "expr": "shock", "after": "shock"}],
+   "sfx": [{"s": "sting", "at": 0.15}]
+  }
+ ]
+}

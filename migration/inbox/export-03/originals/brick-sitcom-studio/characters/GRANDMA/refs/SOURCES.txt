@@ -1,0 +1,9 @@
+GRANDMA reference sheets, assembled from existing approved assets only (no new generations, no credits):
+hero.png         crop from the approved lineup sheet (sheet_A or sheet_B)
+turnaround.png   lineup front + angles cut from the Season 1 Higgsfield videos (Seedance 2.5, 480p)
+expressions.png  face close-ups from the same videos
+actions.png      poses from the same videos
+details.png      zooms of the lineup sheet (face, outfit, shoes, props)
+Notes: turnaround: lineup front + serving 3/4, booth 3/4, side. expressions: 9 small close-ups from the dumpling scene (480p, soft).
+Real-world logos (laptop logo, school pennant) are not part of any character.
+voice.wav        speaker matched to who is on camera talking: 070359 18.6-22.4s (sparse: only a few words). Denoised and loudness-matched; background music is reduced, not removed. Not transcribed or checked by ear.

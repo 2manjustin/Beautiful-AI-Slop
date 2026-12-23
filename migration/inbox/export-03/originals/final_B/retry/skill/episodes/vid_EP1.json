@@ -1,0 +1,779 @@
+{
+ "id": "vid_EP1",
+ "number": 1,
+ "title": "Main Quest",
+ "kicker": "MAIN QUEST · EPISODE 1",
+ "school": "YALE",
+ "set_module": "set_ep1",
+ "samples": 24,
+ "shots": [
+  {
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "ep1_tape_c"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "height": 0.6,
+    "dist": 1.1,
+    "aim_dz": 0.3
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_tape",
+     "act": "think",
+     "expr": "smirk",
+     "look": -15
+    }
+   },
+   "ep1": {
+    "pennant_to": [
+     -1.65,
+     4.85
+    ],
+    "pennant_scale": 0.85,
+    "hide_lanterns": [
+     4
+    ],
+    "hide_prefix": [
+     "scroll1"
+    ],
+    "kitchen_tile": "#8C99A0"
+   },
+   "seg": "1a",
+   "dur": 6.5,
+   "lines": []
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "ep1_quest_c"
+    ],
+    "size": "medium",
+    "dir": -4,
+    "dist": 1.0,
+    "height": 0.2,
+    "aim_dz": -0.1
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_quest",
+     "act": "idle",
+     "expr": "smile",
+     "look": 2
+    }
+   },
+   "ep1": {
+    "pennant_to": [
+     -1.65,
+     4.85
+    ],
+    "pennant_scale": 0.85,
+    "hide_lanterns": [
+     4
+    ],
+    "hide_prefix": [
+     "scroll1"
+    ],
+    "kitchen_tile": "#8C99A0"
+   },
+   "seg": "1b",
+   "dur": 3.5,
+   "lines": []
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "MOM"
+    ],
+    "size": "medium",
+    "dir": -6,
+    "dist": 1.12,
+    "height": 0.5,
+    "aim_dz": -0.35,
+    "fstop": 0.45
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_leo_pass",
+     "act": "idle",
+     "expr": "smile",
+     "look": 18
+    },
+    "MOM": {
+     "at": "ep1_mom_win",
+     "act": "idle",
+     "expr": "smile",
+     "look": -10
+    }
+   },
+   "props": [
+    {
+     "p": "carafe",
+     "at": "ep1_counter",
+     "rot": 0
+    }
+   ],
+   "ep1": {
+    "kitchen_tile": "#8C99A0",
+    "pennant_to": [
+     -1.65,
+     4.85
+    ],
+    "pennant_scale": 0.85,
+    "hide_lanterns": [
+     4
+    ],
+    "hide_prefix": [
+     "scroll1"
+    ]
+   },
+   "seg": "2a",
+   "dur": 4.88,
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "",
+     "expr": "open",
+     "after": "grin"
+    },
+    {
+     "who": "TEEN",
+     "text": "",
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "ep1_wu_door",
+    "size": "full",
+    "dir": -9,
+    "dist": 0.8,
+    "height": 0.3,
+    "aim_dz": -0.6
+   },
+   "cast": {
+    "MR_WU": {
+     "at": "ep1_wu_door",
+     "act": "idle",
+     "hold": "note",
+     "expr": "sad",
+     "look": 0
+    },
+    "TEEN": {
+     "at": "ep1_leo_door",
+     "act": "idle",
+     "hold": "carafe",
+     "expr": "smile",
+     "look": 10
+    }
+   },
+   "seg": "2b",
+   "dur": 5.08,
+   "lines": [
+    {
+     "who": "MR_WU",
+     "text": "",
+     "expr": "sad",
+     "after": "sad"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "GRANDPA"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "dist": 1.12,
+    "height": 1.0,
+    "aim_dz": -0.8
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_leo_pour",
+     "act": "hold",
+     "hold": "carafe",
+     "expr": "grin",
+     "look": -42
+    },
+    "GRANDPA": {
+     "at": "ep1_gpa_lone",
+     "act": "idle",
+     "expr": "smile",
+     "look": -12
+    }
+   },
+   "ep1": {
+    "glass": [
+     [
+      8.2,
+      -0.75,
+      2.08,
+      0.75
+     ]
+    ],
+    "lone_booth": true,
+    "hide_prefix": [
+     "chair1"
+    ]
+   },
+   "seg": "2c",
+   "dur": 5.6,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "",
+     "expr": "grin",
+     "after": "smile"
+    },
+    {
+     "who": "GRANDPA",
+     "text": "",
+     "expr": "open",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "GRANDPA"
+    ],
+    "size": "medium",
+    "dir": 5,
+    "dist": 1.12,
+    "height": 1.0,
+    "aim_dz": -0.75
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_leo_hips",
+     "act": "cross_arms",
+     "expr": "grin",
+     "look": 0
+    },
+    "GRANDPA": {
+     "at": "ep1_gpa_lone",
+     "act": "idle",
+     "expr": "smile",
+     "look": -12
+    }
+   },
+   "ep1": {
+    "glass": [
+     [
+      8.2,
+      -0.75,
+      2.08,
+      0.75
+     ]
+    ],
+    "lone_booth": true,
+    "hide_prefix": [
+     "chair1"
+    ]
+   },
+   "seg": "2d",
+   "dur": 4.3,
+   "lines": [
+    {
+     "who": "GRANDPA",
+     "text": "",
+     "expr": "open",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "dir": 0,
+    "dist": 1.3,
+    "height": 0.5,
+    "aim_dz": -0.3,
+    "frame_end": true
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_walk0",
+     "to": "ep1_walk1",
+     "walk": [
+      0.0,
+      0.42
+     ],
+     "act": "hold_tray",
+     "hold": "tray",
+     "expr": "worried",
+     "expr2": "smile",
+     "expr2_at": 0.8
+    },
+    "ROBOT": {
+     "at": "ep1_bot0",
+     "to": "ep1_bot1",
+     "walk": [
+      0.3,
+      0.48
+     ],
+     "act": "idle",
+     "expr": "smile",
+     "look": 0
+    },
+    "GRANDMA": {
+     "at": "b2_back_r",
+     "act": "idle",
+     "expr": "smile",
+     "look": -20
+    },
+    "GIRL": {
+     "at": "b2_back_l",
+     "act": "idle",
+     "expr": "smile",
+     "look": 10
+    },
+    "MR_WU": {
+     "at": "family_back_r",
+     "act": "idle",
+     "expr": "flat",
+     "look": 15
+    }
+   },
+   "props": [
+    {
+     "p": "plate",
+     "at": "b2_table",
+     "dx": -0.6,
+     "dy": 0.4
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": 1.2,
+     "dy": 0.4
+    }
+   ],
+   "ep1": {
+    "hide_prefix": [
+     "b3_",
+     "b4_"
+    ],
+    "kitchen_tile": "#8C99A0"
+   },
+   "seg": "2e",
+   "dur": 9.39,
+   "lines": []
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "xclose",
+    "dir": 0,
+    "dist": 1.15,
+    "fstop": 0.9,
+    "locked": true
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_walk1",
+     "act": "hold_tray",
+     "hold": "tray",
+     "expr": "shock",
+     "look": 0
+    }
+   },
+   "seg": "3",
+   "dur": 0.79,
+   "lines": []
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": [
+     "MOM",
+     "GIRL",
+     "GRANDMA"
+    ],
+    "size": "medium",
+    "dir": -18,
+    "dist": 1.55,
+    "height": 1.9,
+    "move": "push",
+    "aim_dz": -0.2
+   },
+   "cast": {
+    "MOM": {
+     "at": "ep1_mom_seat",
+     "act": "idle",
+     "expr": "smile",
+     "look": 10
+    },
+    "GIRL": {
+     "at": "ep1_girl_seat",
+     "act": "hold",
+     "hold": "note",
+     "expr": "smile",
+     "look": 0
+    },
+    "GRANDMA": {
+     "at": "ep1_gma_seat",
+     "act": "idle",
+     "expr": "smile",
+     "look": -8
+    }
+   },
+   "props": [
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": -1.6,
+     "dy": 0.3
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": 0.0,
+     "dy": 0.3
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": 1.6,
+     "dy": 0.3
+    }
+   ],
+   "ep1": {
+    "keep": [
+     "family_back"
+    ],
+    "hide_prefix": [
+     "b3_"
+    ]
+   },
+   "seg": "4",
+   "dur": 2.92,
+   "lines": [
+    {
+     "who": "GIRL",
+     "text": "",
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "dir": 0,
+    "dist": 1.05,
+    "height": 0.9,
+    "aim_dz": -0.45
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_leo_tray",
+     "act": "hold_tray",
+     "hold": "tray",
+     "expr": "smile",
+     "look": 0
+    }
+   },
+   "ep1": {
+    "tray_scale": 1.35,
+    "hide_prefix": [
+     "family_front",
+     "b3_"
+    ],
+    "keep": [
+     "family_back"
+    ]
+   },
+   "seg": "5",
+   "dur": 2.58,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "",
+     "expr": "worried",
+     "after": "grin"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "GIRL",
+    "size": "close",
+    "dir": 0,
+    "dist": 1.4,
+    "height": 0.9,
+    "aim_dz": 0.55
+   },
+   "cast": {
+    "GIRL": {
+     "at": "ep1_mei_b2",
+     "act": "hold",
+     "hold": "note",
+     "expr": "open",
+     "look": 0
+    },
+    "CHEF": {
+     "at": "ep1_chef_win",
+     "act": "idle",
+     "expr": "flat",
+     "look": 0
+    }
+   },
+   "props": [
+    {
+     "p": "plate",
+     "at": "b2_table",
+     "dx": -0.65,
+     "dy": 0.55
+    }
+   ],
+   "ep1": {
+    "kitchen_tile": "#8C99A0",
+    "keep": [
+     "b2_back"
+    ],
+    "hide_prefix": [
+     "b2_front",
+     "b4_"
+    ]
+   },
+   "seg": "6",
+   "dur": 2.59,
+   "lines": [
+    {
+     "who": "GIRL",
+     "text": "",
+     "expr": "open",
+     "after": "smirk"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "CHEF",
+    "size": "medium",
+    "dir": -6,
+    "dist": 1.05,
+    "height": -0.9,
+    "aim_dz": -0.2
+   },
+   "cast": {
+    "CHEF": {
+     "at": "ep1_chef_win",
+     "act": "idle",
+     "expr": "angry",
+     "look": 0
+    },
+    "GIRL": {
+     "at": "ep1_mei_ots",
+     "act": "idle",
+     "expr": "smile"
+    }
+   },
+   "ep1": {
+    "kitchen_tile": "#8C99A0",
+    "keep": [
+     "b2_back"
+    ],
+    "hide_prefix": [
+     "b2_front",
+     "b4_"
+    ]
+   },
+   "seg": "7",
+   "dur": 4.79,
+   "lines": [
+    {
+     "who": "CHEF",
+     "text": "",
+     "expr": "angry",
+     "after": "angry"
+    }
+   ]
+  },
+  {
+   "light": "day",
+   "cam": {
+    "on": "GIRL",
+    "size": "close",
+    "dir": 0,
+    "dist": 1.4,
+    "height": 0.9,
+    "aim_dz": 0.55
+   },
+   "cast": {
+    "GIRL": {
+     "at": "ep1_mei_b2",
+     "act": "eat",
+     "expr": "grin",
+     "look": 0
+    },
+    "CHEF": {
+     "at": "ep1_chef_win",
+     "act": "idle",
+     "expr": "flat",
+     "look": 0
+    }
+   },
+   "props": [
+    {
+     "p": "plate",
+     "at": "b2_table",
+     "dx": -0.65,
+     "dy": 0.55
+    }
+   ],
+   "ep1": {
+    "kitchen_tile": "#8C99A0",
+    "keep": [
+     "b2_back"
+    ],
+    "hide_prefix": [
+     "b2_front",
+     "b4_"
+    ]
+   },
+   "seg": "8",
+   "dur": 3.33,
+   "lines": []
+  },
+  {
+   "light": "night",
+   "lantern": 14,
+   "cam": {
+    "on": [
+     "TEEN",
+     "MR_WU"
+    ],
+    "size": "full",
+    "dir": -8,
+    "dist": 0.95,
+    "height": 1.5,
+    "move": "push",
+    "frame_end": true
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep1_leo_night",
+     "rot": 20,
+     "act": "type",
+     "expr": "smile",
+     "look": -20
+    },
+    "MR_WU": {
+     "at": "ep1_wu_night",
+     "act": "hold",
+     "hold": "note",
+     "expr": "sad",
+     "look": -10
+    },
+    "ROBOT": {
+     "at": "ep1_bot_n1",
+     "rot": -8,
+     "act": "idle",
+     "expr": "smile"
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "lone_table",
+     "dx": 0.25,
+     "dy": 0.3,
+     "rot": 200
+    }
+   ],
+   "ep1": {
+    "hide_prefix": [
+     "chair1"
+    ],
+    "laptop_energy": 22
+   },
+   "seg": "9a",
+   "dur": 6.71,
+   "lines": []
+  },
+  {
+   "light": "night",
+   "lantern": 14,
+   "cam": {
+    "on": "MR_WU",
+    "size": "medium",
+    "dir": -10,
+    "dist": 1.1,
+    "height": 0.1,
+    "aim_dz": 0.55,
+    "move": "push"
+   },
+   "cast": {
+    "MR_WU": {
+     "at": "ep1_wu_night",
+     "act": "hold",
+     "hold": "note",
+     "expr": "worried",
+     "look": 0
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "lone_table",
+     "dx": 0.25,
+     "dy": 0.3,
+     "rot": 200
+    }
+   ],
+   "ep1": {
+    "hide_prefix": [
+     "chair1"
+    ],
+    "laptop_energy": 22,
+    "face_light": [
+     10.6,
+     0.6,
+     4.6,
+     40
+    ],
+    "face_light_col": [
+     0.75,
+     0.85,
+     1.0
+    ]
+   },
+   "seg": "9b",
+   "dur": 5.12,
+   "lines": [
+    {
+     "who": "MR_WU",
+     "text": "",
+     "expr": "worried",
+     "after": "worried"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+00:01.656  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.750  render           | Saved: 'C:\Users\justi\AppData\Local\Temp\claude\s\005653541762\scratchpad\swarm\final_B\retry\out\r4\EP2\stills\s01.png'
+Cycles GPU: OPTIX ['NVIDIA GeForce RTX 3070']
+color: Khronos PBR Neutral None
+  shot 1: cam=(-5.52, -5.88, 4.29) tgt=(-3.35, 4.32, 3.6) hidden=22
+SHOT 1/10 frames=188 took 4s
+00:12.640  render           | Saved: 'C:\Users\justi\AppData\Local\Temp\claude\s\005653541762\scratchpad\swarm\final_B\retry\out\r4\EP2\stills\s08.png'
+  shot 8: cam=(-1.82, -9.75, 4.09) tgt=(-1.8, 0.8, 3.39) hidden=44
+SHOT 8/10 frames=65 took 3s
+DONE

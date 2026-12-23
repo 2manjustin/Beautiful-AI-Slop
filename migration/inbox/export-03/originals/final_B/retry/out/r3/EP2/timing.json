@@ -1,0 +1,154 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "dur": 7.83,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "Carry the two... x equals six.",
+     "expr": "flat",
+     "after": "smile",
+     "start": 0.6,
+     "end": 3.2
+    },
+    {
+     "who": "CHEF",
+     "text": "Order up!",
+     "offscreen": true,
+     "start": 6.0,
+     "end": 7.4
+    }
+   ]
+  },
+  {
+   "dur": 8.0,
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Pop quiz! Ubiquitous.",
+     "expr": "open",
+     "after": "smirk",
+     "start": 0.6,
+     "end": 2.6
+    },
+    {
+     "who": "TEEN",
+     "text": "Found everywhere! Like your opinions.",
+     "expr": "grin",
+     "after": "grin",
+     "start": 2.8,
+     "end": 5.4
+    },
+    {
+     "who": "MOM",
+     "text": "Correct. Table nine!",
+     "expr": "grin",
+     "after": "smile",
+     "start": 5.7,
+     "end": 7.6
+    }
+   ]
+  },
+  {
+   "dur": 8.5,
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "Brain food. Eat.",
+     "expr": "smile",
+     "after": "smile",
+     "start": 2.6,
+     "end": 4.0
+    },
+    {
+     "who": "TEEN",
+     "text": "Thanks, Nai Nai.",
+     "expr": "grin",
+     "after": "smile",
+     "start": 4.1,
+     "end": 5.9
+    }
+   ]
+  },
+  {
+   "dur": 9.0,
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Twenty percent tip. Go!",
+     "expr": "open",
+     "after": "smirk",
+     "start": 0.6,
+     "end": 3.0
+    },
+    {
+     "who": "TEEN",
+     "text": "Nine seventy-two!",
+     "expr": "grin",
+     "after": "grin",
+     "start": 4.0,
+     "end": 5.4
+    },
+    {
+     "who": "MOM",
+     "text": "Correct. Now carry the plates.",
+     "expr": "smile",
+     "after": "smile",
+     "start": 5.6,
+     "end": 8.4
+    }
+   ]
+  },
+  {
+   "dur": 3.75,
+   "lines": []
+  },
+  {
+   "dur": 1.37,
+   "lines": []
+  },
+  {
+   "dur": 2.88,
+   "lines": []
+  },
+  {
+   "dur": 2.7,
+   "lines": []
+  },
+  {
+   "dur": 2.38,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "I did it!",
+     "expr": "grin",
+     "after": "grin",
+     "start": 0.1,
+     "end": 1.5
+    },
+    {
+     "who": "MOM",
+     "text": "Of course you did!",
+     "expr": "grin",
+     "after": "grin",
+     "start": 1.9,
+     "end": 2.38
+    }
+   ]
+  },
+  {
+   "dur": 3.42,
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Of course you did!",
+     "expr": "grin",
+     "after": "grin",
+     "start": 0.0,
+     "end": 1.42
+    }
+   ]
+  }
+ ]
+}

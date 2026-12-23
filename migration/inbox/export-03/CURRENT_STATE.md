@@ -48,4 +48,4 @@ Goal: a reusable studio for any video, driven by `studio/config/epXX.json`, vert
 - confidence: high
 - evidence: folder paths checked on 2026-12-23
 
-The live `look4` and `final_B` folders were still in the Windows temporary folder on drive C, which a cleanup can empty. This session's own grading files were copied to `D:/AI slop for claude/migration_export_03/at_risk_copies/`. Design C is in a backup zip on D. The other session's newer work was not checked for backups.
+The live `look4` and `final_B` folders were still in the Windows temporary folder on drive C, which a cleanup can empty. This session's own grading files were committed to this package (`originals/final_B/`) and copied to `D:/AI slop for claude/migration_export_03/at_risk_copies/`. Design C is in a backup zip on D. The other session's newer work was not checked for backups.

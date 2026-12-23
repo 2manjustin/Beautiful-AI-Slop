@@ -1,0 +1,11 @@
+     Make the test clip for my cartoon character MEI on Higgsfield.
+     1. In the web browser, go to higgsfield.ai (I am already signed in) and open the Seedance 2.5 video generator (omni reference mode).
+     2. Upload these reference images:
+        {HERE}/refs_in/turnaround.png
+{HERE}/refs_in/expressions.png
+{HERE}/refs_in/hero.png
+{HERE}/refs_in/details.png
+     3. Settings: mode omni_reference, duration 8, aspect_ratio 16:9, resolution 480p (draft; finalize only if it passes), generate_audio True, image_references ['turnaround.png', 'expressions.png', 'hero.png', 'details.png'], audio_references ['voice.wav'].
+     4. Open the text file {HERE}/07_test_clip.txt, copy all of its text, and paste it into the prompt box.
+     5. STOP and ask me before pressing Generate, because it spends credits.
+     6. After I say yes, press Generate, wait for it to finish, then download the result.

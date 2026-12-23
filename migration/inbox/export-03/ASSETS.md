@@ -13,7 +13,7 @@
 - related_files: EXP-03-F assets under originals/design_c/ and the backup zips
 - limitations: a rebuild from the zip was not tested
 
-1. Unzip `design_C_dumplings.zip` and keep its `swarm/` layout.
+1. Unzip `design_C_dumplings.zip` and keep its `swarm/` layout. The same files are in `originals/final_B/retry/`; files stored elsewhere in this package are listed in `originals/listings/duplicates.txt`. Test renders of rounds c1 to c5, r1, r2, light1 and speed are only in the zip, because of the 100 MiB package limit.
 2. In `swarm/final_B/retry`, run `bash go.sh TAG F1,F2,F3,chars` with BRICK_RES and BRICK_SAMPLES set.
 3. Change the absolute paths if the folder moves. `go.sh` also needs `look4/gpu.sh`; the comparison needs `look4/target` from `look_designs_2_hair_motion_target.zip`.
 
@@ -53,4 +53,4 @@ In `check1_board_D_E_interim.jpg` the bottom-right picture is an old design A fr
 - confidence: medium
 - evidence: used as the likeness reference for every grade
 
-Sheets exist for TEEN, MOM, GRANDMA, GRANDPA, GIRL, MR_WU, CHEF and ROBOT. Never regenerate or replace them. Identity traits: EXP-03-K-013.
+Files: `originals/brick-sitcom-studio/characters/<ID>/refs/`. Sheets exist for TEEN, MOM, GRANDMA, GRANDPA, GIRL, MR_WU, CHEF and ROBOT. Never regenerate or replace them. Identity traits: EXP-03-K-013.
