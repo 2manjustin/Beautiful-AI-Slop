@@ -15,14 +15,15 @@
 **Not approved:** any voice; the second look, which got no answer.
 
 ## Shots
-Reported from the PC on 2026-12-23, 11:28 UTC: 18 of 23 shots final, 670 of 1,080 frames.
+Reported from the PC on 2026-12-23, 12:20 UTC: 21 of 23 shots final, 936 of 1,080 frames.
 
 | State | Shots |
 |---|---|
 | Final, passed on 22 Dec, that log has no scores | h1, h2, h3a, h3b, h3c |
-| Final, independent review 8 or more in all parts | c4b, c4c, c4d, c5a, c6a, c6b, c6c, c7a to c7e, c8a |
-| Under 8 | c3a (acting 7, movement 6), c3b (acting 6, movement 7), c5b (movement 7, new version being checked) |
-| Being repaired | c8c, c9 |
+| Final, independent review 8 or more in all parts | c4b, c4c, c4d, c5a, c5b, c6a, c6b, c6c, c7a to c7e, c8a, c8c, c9 |
+| Scored under 8, third versions being tested | c3a, c3b |
+
+For the user to review, on the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: whole-episode preview, voice picks with the other takes, Episode 5 places and figures.
 
 **Voice picks: measured, heard by nobody.** All other takes are kept on the PC for the user.
 
