@@ -1,0 +1,73 @@
+{
+ "_": "Episode 3 takes exist only on the user's PC (paths from the project folder). The last 8 signs of 'take' are the builder's own check code of the file.",
+ "episode": "ep03",
+ "lines": {},
+ "only_on_pc": {
+  "1_leo": {
+   "file": "1_leo_v4.wav",
+   "where": "render_work/swarm/look4/E3_v3/mad_mix/v4/",
+   "take": "1_leo_v4.wav_ac035c38",
+   "spoken": "Getting geeked to write my Yale essay just RUINED MY ENTIRE LIFE.",
+   "language": "English",
+   "status": "user_approved",
+   "user_words": "Episode 3 sounds good enough but lets refine it more further in future episodes",
+   "note": "calm take with one shouted phrase joined in; words [[7, 11]], file_gain 9.964 dB"
+  },
+  "2_leo": {
+   "file": "2_leo_t4.wav",
+   "where": "render_work/swarm/look4/E3_v3/sound/voices/",
+   "take": "2_leo_t4.wav_21f27627",
+   "spoken": "Three hours, two words, brain fried. So I stepped out back for a 'creative boost.' Strictly academic.",
+   "language": "English",
+   "status": "user_approved",
+   "user_words": "Voices sound good"
+  },
+  "3_leo": {
+   "file": "3_leo_t1.wav",
+   "where": "render_work/swarm/look4/E3_v3/sound/voices/",
+   "take": "3_leo_t1.wav_39e9ed58",
+   "spoken": "I walked back into Booth Four… started hearing colors… and unlocked the greatest essay idea in human history.",
+   "language": "English",
+   "status": "user_approved",
+   "user_words": "Voices sound good"
+  },
+  "4_leo": {
+   "file": "4_leo_v4.wav",
+   "where": "render_work/swarm/look4/E3_v3/mad_mix/v4/",
+   "take": "4_leo_v4.wav_8319eda6",
+   "spoken": "Twelve minutes. Six hundred fifty words. Zero backspace. Pure fucking Shakespeare. I literally told New Haven to build my statue.",
+   "language": "English",
+   "status": "user_approved",
+   "user_words": "Episode 3 sounds good enough but lets refine it more further in future episodes",
+   "note": "calm take with one shouted phrase joined in; words [[8, 10]], file_gain 9.413 dB"
+  },
+  "5_leo": {
+   "file": "5_leo_t2.wav",
+   "where": "render_work/swarm/look4/E3_v3/sound/voices/",
+   "take": "5_leo_t2.wav_b195d993",
+   "spoken": "Then I woke up sober at 8 AM—and actually read what I wrote.",
+   "language": "English",
+   "status": "user_approved",
+   "user_words": "Voices sound good"
+  },
+  "6_leo": {
+   "file": "6_leo_v4.wav",
+   "where": "render_work/swarm/look4/E3_v3/mad_mix/v4/",
+   "take": "6_leo_v4.wav_cb34eee3",
+   "spoken": "Why are there three paragraphs claiming I'm a CRAB RANGOON DEEP-FRIED AT 375 DEGREES?!",
+   "language": "English",
+   "status": "user_approved",
+   "user_words": "Episode 3 sounds good enough but lets refine it more further in future episodes",
+   "note": "calm take with one shouted phrase joined in; words [[6, 13]], file_gain 9.735 dB"
+  },
+  "7_mom": {
+   "file": "7_mom_t1.wav",
+   "where": "render_work/swarm/look4/E3_v3/sound/voices/",
+   "take": "7_mom_t1.wav_77d3c935",
+   "spoken": "You told Yale you're a fried wonton? And why does my kitchen smell like skunk? Dishes. Now.",
+   "language": "Chinese",
+   "status": "user_approved",
+   "user_words": "Voices sound good"
+  }
+ }
+}

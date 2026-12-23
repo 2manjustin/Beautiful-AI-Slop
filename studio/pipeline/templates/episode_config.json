@@ -1,0 +1,56 @@
+{
+ "_": "One episode. Replace every TODO, copy blocks for more shots, lines and sounds, delete what is not needed. Names that start with _ are explanations and are ignored. Check with: check_config.py SERIES/EP. All optional fields: studio/pipeline/HANDOFF.md",
+ "_times": "A time is written as: 12.5 (film second) | s3 (start of shot) | s3.end | s3.slam (a beat of the shot) | 2_anna.start | 2_anna.end | 2_anna:word | 2_anna:word.end. Each may be followed by +0.1 or -0.2. Hang things on beats and words, then they move along when something is moved.",
+
+ "episode": "TODO number",
+ "title": "TODO title",
+ "_format": "fps, size, max_seconds and loudness are the approved format: leave them.",
+ "fps": 24,
+ "size": [1080, 1920],
+ "max_seconds": 45.0,
+ "loudness": {"lufs": -14.0, "true_peak": -1.0},
+
+ "_open_loop": "The question that keeps people watching. opens: within the first 3 s. second_loop: around 20 s. answered: in the last third.",
+ "open_loop": {"question": "TODO question", "opens": "s1", "second_loop": "s2", "answered": "s3"},
+
+ "_props": "Things shown early that matter again at the end. [] when there are none.",
+ "props": [{"name": "TODO thing", "planted": "s1", "returns": "s3"}],
+
+ "_shots": "Required: id (used in all times) and frames (24 = 1 second). beats = moments inside the shot, in seconds from its start. pictures.final = folder with 0001.png, 0002.png ... of the finished, graded pictures; pictures.tests = folders with test renders, * and ** allowed. A relative folder is looked for in the episode folder, the series folder, media_root/SERIES/EP and media_root/SERIES. Without pictures the shot is a grey card.",
+ "_shots_optional": "speaker, expressions, lines, camera, props, approval, hold: read by the shot builder and kept in handoff.json. approval.user_words = exactly what the user said.",
+ "shots": [
+  {"id": "s1", "beat": "01 Hook", "frames": 36, "visual": "TODO what is seen", "beats": {"hit": 0.4}, "speaker": null, "expressions": {}, "camera": "", "props": [],
+   "pictures": {"final": "pictures/s1/graded", "tests": ["tests/s1/**/motion"]}, "approval": {"status": "pending", "by": "", "user_words": "", "date": ""}},
+  {"id": "s2", "beat": "02 Turn", "frames": 48, "visual": "TODO what is seen", "beats": {}, "speaker": "TODO character", "expressions": {}, "camera": "", "props": [],
+   "pictures": {"final": "pictures/s2/graded", "tests": ["tests/s2/**/motion"]}, "approval": {"status": "pending", "by": "", "user_words": "", "date": ""}},
+  {"id": "s3", "beat": "03 Answer", "frames": 48, "visual": "TODO what is seen", "beats": {}, "speaker": null, "expressions": {}, "camera": "", "props": [],
+   "pictures": {"final": "pictures/s3/graded", "tests": ["tests/s3/**/motion"]}, "approval": {"status": "pending", "by": "", "user_words": "", "date": ""}}
+ ],
+
+ "_vo_lines": "The spoken lines, word for word from the user's script. Required: id, character (folder name in projects/SERIES/voices), text (= the caption, always English) and at (when the first sound starts). say = what is spoken when it differs from the caption, with the same number of words. voice_settings.language is needed to make the voice. take + import_from are written by build_audio.py --use.",
+ "vo_lines": [
+  {"id": "1_TODO", "character": "TODO character", "text": "TODO the line", "delivery": "TODO how it is said", "at": "s2+0.2", "on_camera": true,
+   "voice_settings": {"language": "English", "speed": "natural"}, "approval": {"status": "pending", "by": "", "user_words": "", "date": ""}}
+ ],
+
+ "_sfx": "sound = a name in studio/pipeline/templates/sfx.json or a file projects/SERIES/sounds/NAME.wav. gain in dB. bus: sfx (steps back under voices), front (stays closer), free (never steps back). until = hard stop; fill = make it exactly that long.",
+ "sfx": [
+  {"sound": "vine_boom", "at": "s1.hit", "gain": 2, "bus": "front"}
+ ],
+
+ "_music": "style: lofi, boss, piano, violin or organ. gain in dB. music_mute_windows = complete silence of the music before a punchline.",
+ "music": [
+  {"style": "lofi", "from": "s1.hit+0.3", "until": "s3", "gain": -4, "fade_in": 0.3}
+ ],
+ "music_mute_windows": [
+  {"before": "s3", "seconds": 0.2, "why": "TODO the surprise"}
+ ],
+
+ "_hud_states": "Small game-style boxes. color: cyan, gold, red, orange, green, pink, white. Optional: lines, bar (0 to 1), flash, xy (centre). [] when there are none.",
+ "hud_states": [
+  {"title": "TODO: 1/3", "color": "cyan", "from": "s1.hit", "to": "s1.end"}
+ ],
+
+ "_captions": "Made from the spoken words. strict: true = the newest rules (never before it is spoken, no quotation split). overrides move one line, for example {\"line\": \"1_anna\", \"x\": 0.38, \"w\": 0.6}.",
+ "captions": {"strict": true, "overrides": []}
+}

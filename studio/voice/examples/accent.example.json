@@ -1,0 +1,8 @@
+{
+ "_": "Example only. Leave out base_clip and base_text to use the locked voice of this character.",
+ "character": "baker",
+ "accent_language": "Chinese",
+ "native_sentence": "今天的面包又晚了，我们慢慢来。",
+ "text": "Good morning. The bread is late, the oven is on fire, and somehow this is my fault.",
+ "accent_description": "Female, 50s, speaking English as a second language with a strong, thick Mandarin Chinese accent: Mandarin vowels and rhythm, clipped syllables, softened final consonants, tonal pitch. Warm and dry. Every word understandable. Real person, not a caricature."
+}

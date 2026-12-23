@@ -4,7 +4,10 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 
 **Initialization commit:** `b9de296eee89987d82eb5062bc9992c994cdd1ac` (start of every extraction branch)
 
-**Phase:** extraction. Consolidation has not started and is not ready to start.
+**Phase:** consolidated on 2026-12-23, on the user's order, from exports 01 to 04 and the recovered chats. The table below shows the state of the exports before that.
+Where every entry went: [ledger/LEDGER.csv](ledger/LEDGER.csv). Result, gaps and rollback: [CONSOLIDATION_REPORT.md](CONSOLIDATION_REPORT.md).
+
+**Still to come:** the Blender kit (branch `kit/blender-video-kit`) and the local package (branch `migration/local-environment`). Neither was on GitHub at the time of consolidation.
 
 | Export | Source | Status | Class |
 |---|---|---|---|
@@ -22,7 +25,7 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 
 Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and the later reviews of [export 02](audit/export-02.md) and [export 04](audit/export-04.md). PC findings: [audit/pc-check-2026-12-23.md](audit/pc-check-2026-12-23.md)
 
-**Before consolidation**
+**Open points noted before consolidation**
 
 0. Export 02 needs its missing look modules, or a decision to reference them.
 1. The Blender work folder (60.6 GB) has to leave the Windows temporary folder.

@@ -1,0 +1,102 @@
+{
+ "_": "Episode 2 is finished and uploaded, no changes asked. Only lines 3_mom and 4_mom were chosen by the user one by one (EXP-01-D-017).",
+ "episode": "ep02",
+ "lines": {
+  "1_mom": {
+   "file": "mom_1_t3.wav",
+   "sha256": "ef27106c6e5280a5241e02f076c9fd0502d78ae22a182fc717e8325ceda08682",
+   "character": "mom",
+   "text": "Dishes. Now.",
+   "spoken": "Dishes. Now.",
+   "language": "Chinese",
+   "speech_seconds": 1.02,
+   "status": "used_not_separately_approved",
+   "user_words": null,
+   "made": {
+    "seed": 300,
+    "batch": 4,
+    "index": 2
+   }
+  },
+  "2_leo": {
+   "file": "leo_1_t4.wav",
+   "sha256": "f40b6ac8c7374425d39c2b9fcea8369cc0603f2ddfaf004bb342f6bd9476b223",
+   "character": "leo",
+   "text": "Ten minutes. Eight words left.",
+   "spoken": "Ten minutes. Eight words left.",
+   "language": "English",
+   "speech_seconds": 2.03,
+   "status": "used_not_separately_approved",
+   "user_words": null,
+   "made": {
+    "seed": 300,
+    "batch": 4,
+    "index": 3
+   }
+  },
+  "3_mom": {
+   "file": "mom_2_t4.wav",
+   "sha256": "e729fb01ea4cc23354c09111715a72e078e806c187f60ce4d6a7b1d6090f352d",
+   "character": "mom",
+   "text": "So… you're not doing the dishes?",
+   "spoken": "So… you're not doing the dishes?",
+   "language": "Chinese",
+   "speech_seconds": 1.35,
+   "status": "user_approved",
+   "user_words": "B (relayed)",
+   "made": {
+    "seed": 300,
+    "batch": 4,
+    "index": 3
+   }
+  },
+  "4_mom": {
+   "file": "mom_3_MANDARIN_t7.wav",
+   "sha256": "9072d420eead82cd0c0b6ff67ea5cf8ae53bc82fed0349fdf780140c1f8e1311",
+   "character": "mom",
+   "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?",
+   "spoken": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?",
+   "language": "Chinese",
+   "speech_seconds": 6.68,
+   "status": "user_approved",
+   "user_words": "B (relayed)",
+   "made": {
+    "seed": 301,
+    "batch": 4,
+    "index": 2
+   }
+  },
+  "5_leo": {
+   "file": "leo_2_t1.wav",
+   "sha256": "4884bfefdd3c8ee859aaa204dd1228e558f8961da444557955513effa11d205b",
+   "character": "leo",
+   "text": "Eight minutes fifty-five. Then I'm all yours.",
+   "spoken": "Eight minutes fifty-five. Then I'm all yours.",
+   "language": "English",
+   "speech_seconds": 2.93,
+   "status": "used_not_separately_approved",
+   "user_words": null,
+   "made": {
+    "seed": 300,
+    "batch": 4,
+    "index": 0
+   }
+  },
+  "6_mom": {
+   "file": "mom_4_t8.wav",
+   "sha256": "2f8e9f4a225154972077a7790bf84683c77e73323aaf1491e0a493edffc566ef",
+   "character": "mom",
+   "text": "Trash. Ten minutes.",
+   "spoken": "Trash. Ten minutes.",
+   "language": "Chinese",
+   "speech_seconds": 1.42,
+   "status": "used_not_separately_approved",
+   "user_words": null,
+   "made": {
+    "seed": 301,
+    "batch": 4,
+    "index": 3
+   }
+  }
+ }
+}

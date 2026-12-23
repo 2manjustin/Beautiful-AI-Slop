@@ -1,0 +1,118 @@
+entry_id,disposition,destination,note
+EXP-01-D-020,canonical,knowledge/audio,for voice: pitch check on every batch of takes
+EXP-01-K-002,merged,projects/USER_RULES.md,"for project: the user's ear decides, already there; also in review-quality"
+EXP-01-K-021,canonical,knowledge/audio,for voice: what each voice check can and cannot catch
+EXP-01-K-022,canonical,knowledge/audio,for voice: compare pitch with the locked voice
+EXP-01-K-023,open-question,knowledge/audio,for voice: nobody has confirmed the Mandarin word; ask a speaker
+EXP-01-K-024,merged,knowledge/production/grading.md,table Finished film
+EXP-01-W-004,canonical,knowledge/audio,for voice: steps for checking takes
+EXP-01-W-005,merged,knowledge/production/grading.md,table Finished film
+EXP-02-A-050,open-question,projects/corner-booth-to-yale/characters/README.md,"hair ties, cardigan and Mom's hair disagree with the approved pictures; both sources listed"
+EXP-02-K-030,merged,projects/corner-booth-to-yale/look/README.md,
+EXP-02-K-031,merged,projects/corner-booth-to-yale/characters/README.md,wording 'caps at 7' is Claude's; second reader calls the approval unclear (CHAT-RENDERS-05)
+EXP-02-K-032,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-02-K-033,canonical,knowledge/production/motion.md,24 fps is Claude's answer to 'choppy'
+EXP-02-K-034,canonical,knowledge/production/grading.md,
+EXP-02-K-035,canonical,knowledge/production/motion.md,
+EXP-02-K-036,canonical,knowledge/production/motion.md,
+EXP-02-K-037,canonical,knowledge/production/look-and-light.md,
+EXP-02-K-039,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-02-K-057,merged,knowledge/production/grading.md,short form; for voice: details of the listening tool in knowledge/audio
+EXP-02-K-069,merged,knowledge/production/grading.md,"reviewer misses, own sample, fresh files"
+EXP-02-W-006,canonical,.claude/skills/review-quality/SKILL.md,
+EXP-02-W-009,canonical,knowledge/production/look-and-light.md,
+EXP-03-A-002,historical,migration/inbox/export-03/originals/design_c/tex,"textures of design C, not used by the current look"
+EXP-03-A-003,historical,migration/inbox/export-03/originals/qa/images,old grading boards; the chosen boards are copied to look/design_boards
+EXP-03-A-004,canonical,projects/corner-booth-to-yale/look/ASSETS.json,
+EXP-03-C-004,open-question,projects/USER_RULES.md,"for project: how far Claude may approve alone, already there"
+EXP-03-C-005,historical,migration/inbox/export-03/KNOWLEDGE.md,grades of replaced designs; lesson kept in knowledge/production/grading.md
+EXP-03-C-008,superseded,projects/corner-booth-to-yale/look/README.md,praised first look was replaced
+EXP-03-D-003,historical,migration/inbox/export-03/DECISIONS.md,steps on the way to the current look; lessons in knowledge/production/rejected.md
+EXP-03-D-004,historical,migration/inbox/export-03/DECISIONS.md,steps on the way to the current look; lessons in knowledge/production/rejected.md
+EXP-03-D-005,historical,migration/inbox/export-03/DECISIONS.md,steps on the way to the current look; lessons in knowledge/production/rejected.md
+EXP-03-D-009,superseded,projects/corner-booth-to-yale/look/design_boards/design_C_F2_dumplings.png,only the dumplings of design C live on
+EXP-03-D-010,historical,projects/corner-booth-to-yale/look/design_boards/designs_D_E_board.jpg,D and E did not reach 8; E became the base
+EXP-03-K-001,canonical,knowledge/production/look-and-light.md,
+EXP-03-K-002,merged,projects/USER_RULES.md,"for project: samples first, already there"
+EXP-03-K-003,canonical,knowledge/production/grading.md,8-point rule is the user's; the cap at 7 is Claude's
+EXP-03-K-012,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-013,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-03-K-014,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-015,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-022,merged,knowledge/production/look-and-light.md,
+EXP-03-K-023,merged,knowledge/production/look-and-light.md,
+EXP-03-K-024,historical,migration/inbox/export-03/originals/design_c/frames.py,replaced by act_kit.hold(); still useful to read
+EXP-03-K-025,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-030,merged,knowledge/production/grading.md,
+EXP-03-K-031,merged,knowledge/production/grading.md,
+EXP-03-K-035,historical,migration/inbox/export-03/KNOWLEDGE.md,grades of replaced designs; lesson kept in knowledge/production/grading.md
+EXP-03-K-036,rejected-recorded,knowledge/production/rejected.md,
+EXP-03-P-005,canonical,knowledge/production/grading.md,"original holds private paths, so it is not copied"
+EXP-03-P-007,merged,.claude/skills/review-quality/SKILL.md,
+EXP-03-W-002,canonical,.claude/skills/review-quality/SKILL.md,
+EXP-04-A-001,canonical,projects/corner-booth-to-yale/look/ASSETS.json,
+EXP-04-A-002,canonical,projects/corner-booth-to-yale/look/ASSETS.json,
+EXP-04-A-008,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-009,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-010,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-011,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-012,canonical,projects/corner-booth-to-yale/look/design_boards/three_designs_board.jpg,
+EXP-04-A-013,canonical,projects/corner-booth-to-yale/look/design_boards/designs_D_E_board.jpg,
+EXP-04-A-014,historical,migration/inbox/export-04/originals/previews/motion_test_side_by_side.mp4,"experimental, never judged by the user; facts in knowledge/production/motion.md"
+EXP-04-A-015,historical,migration/inbox/export-04/originals/compilation,boards of the replaced look
+EXP-04-A-016,superseded,projects/corner-booth-to-yale/look/ASSETS.md,"draft in the rejected look, PC only"
+EXP-04-A-025,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-C-002,superseded,projects/corner-booth-to-yale/look/README.md,answered: the approved Episode 1 stills are the reference
+EXP-04-C-003,superseded,projects/corner-booth-to-yale/look/README.md,praised first look was replaced
+EXP-04-C-004,merged,projects/corner-booth-to-yale/look/README.md,
+EXP-04-C-006,open-question,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-C-007,open-question,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-C-008,merged,knowledge/production/grading.md,
+EXP-04-D-001,canonical,.claude/skills/design-character/SKILL.md,
+EXP-04-D-005,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-D-006,merged,projects/corner-booth-to-yale/look/README.md,history of the look; grades for C came from its own builder
+EXP-04-D-008,canonical,knowledge/production/grading.md,8-point rule is the user's; the cap at 7 is Claude's
+EXP-04-D-010,superseded,projects/corner-booth-to-yale/look/README.md,dark room replaced by the tan-walled room
+EXP-04-D-013,merged,projects/corner-booth-to-yale/look/README.md,history of the look; grades for C came from its own builder
+EXP-04-D-014,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-D-015,merged,projects/corner-booth-to-yale/look/README.md,history of the look; grades for C came from its own builder
+EXP-04-D-016,rejected-recorded,knowledge/production/rejected.md,
+EXP-04-K-001,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-K-003,canonical,knowledge/production/grading.md,8-point rule is the user's; the cap at 7 is Claude's
+EXP-04-K-004,merged,knowledge/production/grading.md,
+EXP-04-K-007,merged,knowledge/production/motion.md,12 and 24 fps were Claude's ideas; the user said choppy
+EXP-04-K-009,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-K-020,canonical,knowledge/production/look-and-light.md,
+EXP-04-K-021,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-K-022,canonical,knowledge/production/look-and-light.md,
+EXP-04-K-023,merged,projects/corner-booth-to-yale/characters/README.md,measurements stay in the hair notes of export 04
+EXP-04-K-024,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-K-025,canonical,knowledge/production/look-and-light.md,
+EXP-04-K-026,canonical,knowledge/production/motion.md,
+EXP-04-K-027,canonical,knowledge/production/motion.md,
+EXP-04-K-028,canonical,knowledge/production/motion.md,
+EXP-04-K-029,canonical,knowledge/production/motion.md,
+EXP-04-K-030,canonical,knowledge/production/motion.md,
+EXP-04-K-031,canonical,knowledge/production/motion.md,
+EXP-04-K-045,merged,knowledge/production/grading.md,
+EXP-04-K-060,merged,providers/higgsfield.md,
+EXP-04-K-061,merged,projects/corner-booth-to-yale/characters/MOM/dna.json,the corrected facts are in the eight dna.json files
+EXP-04-K-062,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-P-004,superseded,projects/corner-booth-to-yale/look/README.md,old look guide describes the dark room
+EXP-04-P-005,canonical,knowledge/production/grading.md,"original holds private paths, so it is not copied"
+EXP-04-P-008,historical,migration/inbox/export-04/originals/agent-briefs,briefs of finished rounds; fix list kept in knowledge/production/look-and-light.md
+EXP-04-P-009,historical,migration/inbox/export-04/originals/agent-briefs,briefs of finished rounds; fix list kept in knowledge/production/look-and-light.md
+EXP-04-P-010,historical,migration/inbox/export-04/originals/agent-briefs,briefs of finished rounds; fix list kept in knowledge/production/look-and-light.md
+EXP-04-P-012,canonical,projects/corner-booth-to-yale/characters/TEEN/dna.json,"eight files, one per character folder"
+EXP-04-P-015,merged,studio/render/README.md,crops.py copied; newer gpu.sh from export 02 used
+EXP-04-P-017,historical,migration/inbox/export-04/originals/skill/brick-sitcom-studio,"first engine, 12 fps, replaced"
+EXP-04-P-018,merged,studio/render/README.md,design E modules and hair modules copied to studio/render/base_older as older versions; the rest stays in the inbox
+EXP-04-P-019,merged,studio/render/README.md,design E modules and hair modules copied to studio/render/base_older as older versions; the rest stays in the inbox
+EXP-04-P-020,historical,migration/inbox/export-04/originals/look-designs/M,experimental motion modules
+EXP-04-P-021,historical,migration/inbox/export-04/originals/compilation,old episodes; staging lessons in knowledge/production/motion.md
+EXP-04-P-024,canonical,studio/render/review/sheets.py,
+EXP-04-P-025,merged,.claude/skills/review-quality/SKILL.md,
+EXP-04-W-001,canonical,.claude/skills/design-character/SKILL.md,
+EXP-04-W-004,canonical,.claude/skills/review-quality/SKILL.md,
+EXP-04-W-006,merged,.claude/skills/design-character/SKILL.md,
+EXP-04-W-007,historical,migration/inbox/export-04/originals/look-designs/M/NOTES.md,experimental; replaced by the kit

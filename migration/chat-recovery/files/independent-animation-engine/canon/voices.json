@@ -1,0 +1,9 @@
+{
+  "_doc": "PLACEHOLDER voices using espeak-ng (free, offline, robotic). They exist so timing, lip-sync and mixing can be built and tested end to end. For broadcast quality, replace per character with recorded voice actors or a local neural TTS (e.g. Piper, MIT) - see skills/dialogue-lipsync. Swap here; nothing else changes.",
+  "characters": {
+    "CHAR_01": {"espeak_voice": "en-us+m3", "speed": 168, "pitch": 58, "amplitude": 120},
+    "CHAR_02": {"espeak_voice": "en-us+f3", "speed": 172, "pitch": 60, "amplitude": 120},
+    "CHAR_03": {"espeak_voice": "en-us+f2", "speed": 140, "pitch": 42, "amplitude": 120},
+    "CHAR_04": {"espeak_voice": "en-us+m1", "speed": 138, "pitch": 30, "amplitude": 120}
+  }
+}

@@ -1,0 +1,8 @@
+# made on one computer, or can be made again
+__pycache__/
+*.pyc
+build/
+machine.local.json
+projects/*/voices/work/
+.claude/settings.local.json
+CLAUDE.local.md

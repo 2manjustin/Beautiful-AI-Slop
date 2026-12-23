@@ -1,0 +1,1156 @@
+{
+ "about": "Every picture and character file of this series: what it is, whether the user approved it, and where the original is. Plain overview: ASSETS.md. Check: python studio/render/check_assets.py",
+ "folders": [
+  "projects/corner-booth-to-yale/look",
+  "projects/corner-booth-to-yale/characters"
+ ],
+ "own_files": [
+  "projects/corner-booth-to-yale/look/ASSETS.json",
+  "projects/corner-booth-to-yale/look/ASSETS.md",
+  "projects/corner-booth-to-yale/look/README.md",
+  "projects/corner-booth-to-yale/characters/README.md"
+ ],
+ "files": [
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN.json",
+   "size_bytes": 3482,
+   "sha256": "965366230bf0e31804130566e5e22ecbbe6e31869613c2d482910cd51d781607",
+   "what": "Leo: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN/refs/hero.png",
+   "size_bytes": 207358,
+   "sha256": "9e4eb288ccf8f6a017fb914c4e542bbe944d81a4372b47c948ac46f3938f36b8",
+   "what": "Leo: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN/refs/turnaround.png",
+   "size_bytes": 1083445,
+   "sha256": "baf8608dc951b947bf291f0204565b0cdd5e685f959bb89ee716a805f443a281",
+   "what": "Leo: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN/refs/expressions.png",
+   "size_bytes": 1303433,
+   "sha256": "900d0a083e22e69a00db0dab7c8c6a8d878abd510bef388a0bc12d9693ff5050",
+   "what": "Leo: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN/refs/actions.png",
+   "size_bytes": 869383,
+   "sha256": "1248a13f2581ba5f3f63442f0fd396ea358f314f76eb18138151c18b3f572e47",
+   "what": "Leo: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN/refs/details.png",
+   "size_bytes": 804889,
+   "sha256": "95f60cd72d9fe8ff546cf89a9683f2dbb0bf753ae1e756d91fa1319ae72cfa53",
+   "what": "Leo: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/TEEN/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/TEEN/refs/SOURCES.txt",
+   "size_bytes": 1163,
+   "sha256": "e1de0be4e43ce17354bde388620f1a479f1ffcf72bdd9b265f5088985237e444",
+   "what": "Leo: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM.json",
+   "size_bytes": 2981,
+   "sha256": "3b41dc1c0c7264f49d6c6c602199368b97a836c4edd984e9390ac8f163be1489",
+   "what": "Mom: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM/refs/hero.png",
+   "size_bytes": 201605,
+   "sha256": "8d29bbb1d6e86fd123ceb8664de51905b96bb70d175a72a640014c95ac7c0dae",
+   "what": "Mom: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM/refs/turnaround.png",
+   "size_bytes": 1022902,
+   "sha256": "8a0b917ca33b5967cb83a1178de7f6ec7ef0d7942680bbc1517429dbd497cce8",
+   "what": "Mom: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM/refs/expressions.png",
+   "size_bytes": 1330175,
+   "sha256": "b4972ad93d302bce07588571bf5e0518673758e1eba7b2d5507196e98cd35d7d",
+   "what": "Mom: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM/refs/actions.png",
+   "size_bytes": 697185,
+   "sha256": "24d6d5c96f914438d64a52762f374c29602808353b8ba24c56bf8ba4ca35c2cd",
+   "what": "Mom: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM/refs/details.png",
+   "size_bytes": 416483,
+   "sha256": "f8ea33a5ff99d7204946065e52171f8c9a6fa18c3aa0d085e40c7774f5c4b9ed",
+   "what": "Mom: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MOM/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MOM/refs/SOURCES.txt",
+   "size_bytes": 987,
+   "sha256": "46d6ea854328d26264ccde897e64ce1919708eef8184d91f7bc053b7f571ba39",
+   "what": "Mom: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA.json",
+   "size_bytes": 2914,
+   "sha256": "a87ff3cf947d47224cb10f1d325513ac2577db21348b1b6bfc62183a96bd8a47",
+   "what": "Grandma (Nai Nai): written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA/refs/hero.png",
+   "size_bytes": 191687,
+   "sha256": "bc94fc22ad82d94c2e38497fbdd66aceb2c5e6bb2aeb9e2a4b514e3a57d4b7ca",
+   "what": "Grandma (Nai Nai): front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA/refs/turnaround.png",
+   "size_bytes": 1033731,
+   "sha256": "37abe3cfdac63e18e159f90e70b3c9ce5e602d10965ea48dd4eab8403ae8f776",
+   "what": "Grandma (Nai Nai): front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA/refs/expressions.png",
+   "size_bytes": 1424542,
+   "sha256": "a7ce7b08e9e84509bc88e72199b2c07589bd7824195e440f41b6993fa54e105a",
+   "what": "Grandma (Nai Nai): grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA/refs/actions.png",
+   "size_bytes": 708751,
+   "sha256": "198a3080bb4b84f6bd3122b76c96c2812948cfd5ef4b0cb8ac0343d546ba9ec3",
+   "what": "Grandma (Nai Nai): poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA/refs/details.png",
+   "size_bytes": 577432,
+   "sha256": "642a5a7d9a3b97c00c5bd86289c2a0780f78abe91db65d5308e6ac5574050203",
+   "what": "Grandma (Nai Nai): close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDMA/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDMA/refs/SOURCES.txt",
+   "size_bytes": 884,
+   "sha256": "cd9d0d3aff0bf48dc80b3a55c7d480fec89f5147991245a08b4d7e77f327aab0",
+   "what": "Grandma (Nai Nai): where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA.json",
+   "size_bytes": 3105,
+   "sha256": "86b6755f1f641b85191a4e9b9c0f3b7f7ee1ec5d8f63d185c6d205b8113aa743",
+   "what": "Grandpa: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA/refs/hero.png",
+   "size_bytes": 239738,
+   "sha256": "412dfd9292306e59736bcd102596e9f958b8606a0cf425705c4f1df667a26338",
+   "what": "Grandpa: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA/refs/turnaround.png",
+   "size_bytes": 995555,
+   "sha256": "ea2733811bfc6990caf998453b5c8fc9a1262305e4429252c044ac0b789ac1e7",
+   "what": "Grandpa: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA/refs/expressions.png",
+   "size_bytes": 1496162,
+   "sha256": "9252103391829e7f9eeb40f5826cc85699abe890af2a207a04e7304e1e87444e",
+   "what": "Grandpa: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA/refs/actions.png",
+   "size_bytes": 789973,
+   "sha256": "7436329ff0382dda780f3da992fa16560be2e916923c13ed6bb8c92e61e622bf",
+   "what": "Grandpa: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA/refs/details.png",
+   "size_bytes": 721425,
+   "sha256": "f042702a44b3802b90f9c2f05371caefc20f976a69f6b32504cb54d97635cdb1",
+   "what": "Grandpa: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GRANDPA/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GRANDPA/refs/SOURCES.txt",
+   "size_bytes": 848,
+   "sha256": "6fa41dd030899e5fc72a1548caedf6a9f4faa4630a1c051c917c088d43cc6a6a",
+   "what": "Grandpa: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL.json",
+   "size_bytes": 3161,
+   "sha256": "664f99c33cf8958bf3d753c5c7e31e83465ad523466e29f74e00ad6b3b6451b0",
+   "what": "Mei: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL/refs/hero.png",
+   "size_bytes": 184794,
+   "sha256": "d2c079fb96f3bb076d465aa9457491699164088d5b45d11341b767091329aed0",
+   "what": "Mei: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL/refs/turnaround.png",
+   "size_bytes": 1087013,
+   "sha256": "a951dbd8323c45bdb66042531012e27ba2f1081bc817d23c019345344c7d2443",
+   "what": "Mei: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL/refs/expressions.png",
+   "size_bytes": 1491903,
+   "sha256": "d901de9d5ecd1aeae198b3612f059790f3587a50d665dc74f61abb28b883ba90",
+   "what": "Mei: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL/refs/actions.png",
+   "size_bytes": 849410,
+   "sha256": "924c86d3664956ed9f746528b119f4bc3e92f94b5b961228145dd5212e678280",
+   "what": "Mei: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL/refs/details.png",
+   "size_bytes": 648710,
+   "sha256": "a92bb4a19fdad0cfd526198b3b3010aaf59edc3c9df270ebec19b5900ff3d387",
+   "what": "Mei: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/GIRL/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/GIRL/refs/SOURCES.txt",
+   "size_bytes": 878,
+   "sha256": "04dec3ebf5c24f0fea70ebe669654b39dfd71315ca598873ad6f58641dbb427f",
+   "what": "Mei: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF.json",
+   "size_bytes": 2854,
+   "sha256": "31bd4fdb14a5f2a4cbe1616ccb4d2c4af1e2b6e158d7e63268481af6bf6d2341",
+   "what": "Chef: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF/refs/hero.png",
+   "size_bytes": 290903,
+   "sha256": "0e61ab683087f3b567eccbdab7df7457d62cadbbce07e4b1cf72e819c7d2bfea",
+   "what": "Chef: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF/refs/turnaround.png",
+   "size_bytes": 782054,
+   "sha256": "d2ea9d44dc7d5b2ee3882addc83b2b18d5b8558af81d56312cba531e31722faa",
+   "what": "Chef: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF/refs/expressions.png",
+   "size_bytes": 1124513,
+   "sha256": "f210177b142e9b139ad4fad4810a59d5e9fb9ff5d3942b3ebc251c7f9b9e4782",
+   "what": "Chef: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF/refs/actions.png",
+   "size_bytes": 345156,
+   "sha256": "ab0b843d669c52ceb8ff9866bdfa3d6f91c1825cbdee48853a8b464883b81e78",
+   "what": "Chef: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF/refs/details.png",
+   "size_bytes": 583504,
+   "sha256": "e62c74bb361868e4d4bbab9f73f0afe2854d94e46f47e7e3529d4e5cba5ce2a8",
+   "what": "Chef: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/CHEF/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/CHEF/refs/SOURCES.txt",
+   "size_bytes": 999,
+   "sha256": "791c39f3097a884e3eafbb723c8efc4259dd2ee47a69282c27c0f2bcc05955d7",
+   "what": "Chef: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT.json",
+   "size_bytes": 2850,
+   "sha256": "39496ad8f9c624a44611b328db46133f94e3006901130734352365b2e62d8b59",
+   "what": "Bao-Bot: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT/refs/hero.png",
+   "size_bytes": 126498,
+   "sha256": "e2e21fb00f7b360c91f7042808501eed3766c72dc96ea54d62d3891755b43437",
+   "what": "Bao-Bot: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT/refs/turnaround.png",
+   "size_bytes": 877495,
+   "sha256": "c329a17e4185376efefbbf84648e5a7bd27478f74554be4526fdb40d0bb5fe62",
+   "what": "Bao-Bot: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT/refs/expressions.png",
+   "size_bytes": 740830,
+   "sha256": "15a78df7849d4be14b09431ebda9810db3ee030d4b476699594e8420e29a976b",
+   "what": "Bao-Bot: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT/refs/actions.png",
+   "size_bytes": 380430,
+   "sha256": "e3c2ef45a797ccaeb787b13e655aa94f83a0b9ce4e2ab7c4066b694c2f047ff4",
+   "what": "Bao-Bot: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT/refs/details.png",
+   "size_bytes": 569588,
+   "sha256": "25caef122271c8687191c9f4f019a2b550975df91cb5abfc74cd85a25e241feb",
+   "what": "Bao-Bot: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/ROBOT/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/ROBOT/refs/SOURCES.txt",
+   "size_bytes": 711,
+   "sha256": "8b21dc963c141f0d42a5a2bd0d7aa6eaac3bd38fd42a3677a552d4ecf319cdce",
+   "what": "Bao-Bot: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/dna.json",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU.json",
+   "size_bytes": 2901,
+   "sha256": "db74a968601ee9391fbd6a6e6313d6028a78ed0f8b6bfc3321ff8317a14eb26d",
+   "what": "Mr. Wu: written description, colours, forbidden changes",
+   "status": "implemented",
+   "evidence": "EXP-04-P-012; some lines differ from the approved stills, see characters/README.md",
+   "source": "EXP-04-P-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/refs/hero.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU/refs/hero.png",
+   "size_bytes": 211904,
+   "sha256": "03b7a5139b895c4968529ed9f6e9a1c84a63eb95fbb62050e8775910dc0f495d",
+   "what": "Mr. Wu: front view, full body",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/refs/turnaround.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU/refs/turnaround.png",
+   "size_bytes": 895944,
+   "sha256": "641f4de5c9f22f94eb5038fb0321f6232a1e5541d76de67da2b7b59ec2c8739f",
+   "what": "Mr. Wu: front, three-quarter, side and back views",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/refs/expressions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU/refs/expressions.png",
+   "size_bytes": 1158899,
+   "sha256": "072438a5df4b1538b616f567e72d63ee66e7fc349692965d33e3a8b605b67553",
+   "what": "Mr. Wu: grid of faces",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/refs/actions.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU/refs/actions.png",
+   "size_bytes": 404225,
+   "sha256": "a60fe7a3a361350684bcfbdad28e37372b735c43580aa10c8170d8f2da8a43e2",
+   "what": "Mr. Wu: poses from the clips",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/refs/details.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU/refs/details.png",
+   "size_bytes": 597528,
+   "sha256": "96c307a1363d3f202f5a9729bdc2b1bbdd922d93923970f449055579f74331bc",
+   "what": "Mr. Wu: close-ups of hair, face, clothes, shoes, hands",
+   "status": "user's own originals (cut from their lineup sheets and clips)",
+   "evidence": "EXP-03-A-004, EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/MR_WU/refs/SOURCES.txt",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/characters/MR_WU/refs/SOURCES.txt",
+   "size_bytes": 947,
+   "sha256": "6220e4417c54fdaf1a9525d7d7bf42b7a2b8540099e13b5e739d03e9c5245e6b",
+   "what": "Mr. Wu: where each reference picture was cut from",
+   "status": "record",
+   "evidence": "EXP-04-A-002",
+   "source": "EXP-04-A-002"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/lineup/sheet_A.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/assets/sheet_A.png",
+   "size_bytes": 1384598,
+   "sha256": "26684ee84996940cf2dc1dda752402a10b14c8910c50a7919096e458b772d445",
+   "what": "Lineup of Leo, Mom, Grandma, Grandpa side by side; true heights and colours",
+   "status": "user's own original",
+   "evidence": "EXP-04-A-001",
+   "source": "EXP-04-A-001"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/characters/lineup/sheet_B.png",
+   "original": "migration/inbox/export-03/originals/brick-sitcom-studio/assets/sheet_B.png",
+   "size_bytes": 1307499,
+   "sha256": "1ce5d1bcf1f310796b0906f5527d25804c276e6ad504fe06405fa6216787952b",
+   "what": "Lineup of Mr. Wu, Chef, Bao-Bot, Mei side by side; true heights and colours",
+   "status": "user's own original",
+   "evidence": "EXP-04-A-001",
+   "source": "EXP-04-A-001"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_1.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_1.png",
+   "size_bytes": 1757936,
+   "sha256": "ad01f4f6679ceb84def8ac5a2221633cd237575fe2fdfff01e5e85a92409231e",
+   "what": "Episode 1 still. Leo writes in Booth Four, smiling, pennant above him",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_2.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_2.png",
+   "size_bytes": 1811562,
+   "sha256": "bfc8d24fe2148ea6d2eaf74bae8c82286186a59714d010e02ae120e656b46fde",
+   "what": "Episode 1 still. Leo deadpan, pencil up, open calculus book",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_3a.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_3a.png",
+   "size_bytes": 1900567,
+   "sha256": "775a3cce194aa10d3547e7b9b306fcb240aae7dfdf2560f572e3d5a7f097e23b",
+   "what": "Episode 1 still. Five guests come in: 42 jersey, sunglasses and purple, hard hat, red beret, flat cap",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_3b.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_3b.png",
+   "size_bytes": 1666732,
+   "sha256": "43e03e6f3da68f36c73b77386b1425edd8b856997ef54e741a8dc2393c73a94c",
+   "what": "Episode 1 still. Mom at the counter, cross, points at the viewer",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_4a.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_4a.png",
+   "size_bytes": 1857244,
+   "sha256": "f737c10a896370675a24a2bbaa6ae428d4d7aaf4ae365629c8ace6cee79c98b5",
+   "what": "Episode 1 still. Leo pours tea for Grandpa and looks worried",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_4b.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_4b.png",
+   "size_bytes": 1835463,
+   "sha256": "23cd56d7a3fc89810b2d38bba021f3349e2ca955c3d4fd76988c61050eb27007",
+   "what": "Episode 1 still. Leo hands a paper bag to the 42 jersey guest; sign Golden Lantern",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_4c.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_4c.png",
+   "size_bytes": 1647123,
+   "sha256": "301a363e4b1292c570dcffa7404e4493bd54e35a76628522811af6580b9cb822",
+   "what": "Episode 1 still. Notebook sharp in front, Leo with the bag out of focus behind",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_5.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_5.png",
+   "size_bytes": 1731362,
+   "sha256": "afd00cec4d8e71c5b3443d8a0c7149cf6adc3ba6c4b2ac0461426d9edcd1e2c1",
+   "what": "Episode 1 still. Leo at the red wall phone, wide eyes and teeth, long order slip",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_6.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_6.png",
+   "size_bytes": 1842041,
+   "sha256": "f32603fb1fb39a939ea7271b0f9a2b4373d363f37804d6495b1567b2d94afcab",
+   "what": "Episode 1 still. Mei shows her 100% spelling test, Leo tired, Grandma leans in with dumplings",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_7.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_7.png",
+   "size_bytes": 1705094,
+   "sha256": "363446fdb50fea52710a134b0d095089d791e2111991a5413752e4ee6505b75c",
+   "what": "Episode 1 still. Leo smirks to the side at the table",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_8.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_8.png",
+   "size_bytes": 1774612,
+   "sha256": "91c1a98a05197bf2837d54db14492ff9c70d99e2f8691bc1dd80dec66c8813db",
+   "what": "Episode 1 still. Grandpa drinks tea, eyes closed; note OR HARVARD (BACKUP)",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep1_approved_stills/clip_9.png",
+   "original": "migration/inbox/export-02/originals/images/ep1_approved_stills/clip_9.png",
+   "size_bytes": 1787269,
+   "sha256": "87c6d08f00b3570adb0122b4834bed9718eb64f3f7a0bfc5d921aa2760e67787",
+   "what": "Episode 1 still. Leo deadpan under pennant and note",
+   "status": "user_approved",
+   "evidence": "User: \"I approve all of these, these are amazing!\" (message 53195799, EXP-02)",
+   "source": "EXP-02-A-017"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/reference_bank/grandpa.png",
+   "original": "migration/inbox/export-02/originals/images/reference_bank/grandpa.png",
+   "size_bytes": 1808393,
+   "sha256": "b8a3eb2e8f5480e512828bbc4831ebde1ea844d022169008b078309293284c0f",
+   "what": "Grandpa stands beside a table in tweed and red bow tie, Leo in the booth behind",
+   "status": "implemented_verified",
+   "evidence": "EXP-02-A-023: own renders used as reference; no separate user approval recorded",
+   "source": "EXP-02-A-023"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/reference_bank/mom.png",
+   "original": "migration/inbox/export-02/originals/images/reference_bank/mom.png",
+   "size_bytes": 1652782,
+   "sha256": "4a000009510bed307ae0f3accd5681ae87b5ceaaaa9d848fc3ae11b05a61c2f2",
+   "what": "Mom from the front, close, smiling; best view of her face and apron",
+   "status": "implemented_verified",
+   "evidence": "EXP-02-A-023: own renders used as reference; no separate user approval recorded",
+   "source": "EXP-02-A-023"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/reference_bank/sink.png",
+   "original": "migration/inbox/export-02/originals/images/reference_bank/sink.png",
+   "size_bytes": 1937289,
+   "sha256": "ec8b586417f0d35e79719a311bbfef53b8cdb458ba067f49bbe813ab59780092",
+   "what": "Leo washes dishes in the kitchen, foam bubbles, tower of plates",
+   "status": "implemented_verified",
+   "evidence": "EXP-02-A-023: own renders used as reference; no separate user approval recorded",
+   "source": "EXP-02-A-023"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/original_F1.png",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/original_F1.png",
+   "size_bytes": 1331278,
+   "sha256": "1aee8b8b90b83c335f126e496cbc440282144f1d24a567c1a348ec650ba57a8d",
+   "what": "Target: frame of the user's own clip. Leo pours tea for Grandpa",
+   "status": "user's own original; the target",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/floor_F1.png",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/floor_F1.png",
+   "size_bytes": 599797,
+   "sha256": "ecfd0576c54a6e22fb0d416f0e86a1009f10086bfdf53819f1879a240bc35bcb",
+   "what": "Minimum quality: our render of the same scene. Leo pours tea for Grandpa",
+   "status": "user_approved as the minimum",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/original_F2.png",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/original_F2.png",
+   "size_bytes": 1298127,
+   "sha256": "18303bda8f028e25ba3e85fb325aba2688b37e88e7bad62d98353bb0805ab4cf",
+   "what": "Target: frame of the user's own clip. Grandma, Grandpa, Leo and a plate of dumplings",
+   "status": "user's own original; the target",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/floor_F2.png",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/floor_F2.png",
+   "size_bytes": 605575,
+   "sha256": "d7fbfa3673247033c8fcdfedcacaab5795a7b4555f520db0074764a9bbd6df4a",
+   "what": "Minimum quality: our render of the same scene. Grandma, Grandpa, Leo and a plate of dumplings",
+   "status": "user_approved as the minimum",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/original_F3.png",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/original_F3.png",
+   "size_bytes": 1297531,
+   "sha256": "8e1907e917cac67206a98150f0c2b931d7fcfc686837fae4808051e32776fb3d",
+   "what": "Target: frame of the user's own clip. Mom, Mei with a test, Grandma",
+   "status": "user's own original; the target",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/floor_F3.png",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/floor_F3.png",
+   "size_bytes": 598793,
+   "sha256": "86378a565d339e8926e4f7ad6a30bbe82f75569f3625d3f88b3dd548327730cd",
+   "what": "Minimum quality: our render of the same scene. Mom, Mei with a test, Grandma",
+   "status": "user_approved as the minimum",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/quality_benchmark/user_benchmark.jpg",
+   "original": "migration/inbox/export-02/originals/images/quality_benchmark/user_benchmark.jpg",
+   "size_bytes": 581400,
+   "sha256": "32fe88c2b0cec01e1ef0eb3c9398a5d51fda667c63653bdb7fd97be6efd455ef",
+   "what": "Board: originals above, our renders below. The lower row is the minimum",
+   "status": "user_approved as the minimum",
+   "evidence": "EXP-02-K-032",
+   "source": "EXP-02-A-016"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/covers/episode2_cover.png",
+   "original": "migration/inbox/export-02/originals/images/covers/episode2_cover.png",
+   "size_bytes": 2021177,
+   "sha256": "904a5e1d555a6477e17257986c785066f6127da3b1878ce51139e8227f7af978",
+   "what": "Episode 2 cover: Leo, Mom, red timer 10:00, MOM vs. TIMER",
+   "status": "used: delivered with the film the user posted; no separate approval found",
+   "evidence": "EXP-02-A-005",
+   "source": "EXP-02-A-005"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/covers/episode3_cover.png",
+   "original": "migration/inbox/export-02/originals/images/covers/episode3_cover.png",
+   "size_bytes": 1705736,
+   "sha256": "c7bd68d4f92002621d263c70388b1f02eb1ad8595d922ef3acf2374990e1d303",
+   "what": "Episode 3 cover A: Leo shocked, sauce packet on his cheek, WHAT DID I WRITE?!",
+   "status": "user_approved",
+   "evidence": "EXP-02-A-009",
+   "source": "EXP-02-A-009"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep3_alley/alley_first_look.png",
+   "original": "migration/inbox/export-02/originals/images/ep3_alley/alley_first_look.png",
+   "size_bytes": 1115403,
+   "sha256": "fcae7155b048c74f32839562f2ccf1fa601e1302c2392f04105bb010bb843253",
+   "what": "Episode 3 back alley at night, two views: moon, brick, lantern, blocky white smoke",
+   "status": "user_approved",
+   "evidence": "User: \"yes animate the alley scene like this\" (EXP-02-A-018); covers the still, not the later film (CHAT-RENDERS-05)",
+   "source": "EXP-02-A-018"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep4_look/ep4_first_look.jpg",
+   "original": "migration/inbox/export-02/originals/images/ep4_look/ep4_first_look.jpg",
+   "size_bytes": 312863,
+   "sha256": "d22d20cecc87909f15bfeae541fa08dd593a1bf56189d8cf37d3f11a25dbb994",
+   "what": "Episode 4, five pictures: baby, Leo with book, Booth Two, Dad, police light",
+   "status": "user_approved",
+   "evidence": "User: \"episode 4 shots look amazing\" (22 Dec 22:13, EXP-02-A-019)",
+   "source": "EXP-02-A-019"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/ep4_look/ep4_second_look.jpg",
+   "original": "migration/inbox/export-02/originals/images/ep4_look/ep4_second_look.jpg",
+   "size_bytes": 308178,
+   "sha256": "a177ee0dc0d952023d9e1b54f1694bb2bce96b9889da5c38bd79fa1ab965c5d8",
+   "what": "Episode 4, six pictures: customer with phone, cracked cup, Mom at the kitchen door, Leo, Leo lifts the baby (2)",
+   "status": "no answer from the user",
+   "evidence": "EXP-02-A-019",
+   "source": "EXP-02-A-019"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/design_boards/three_designs_board.jpg",
+   "original": "migration/inbox/export-04/originals/previews/three_designs_board.jpg",
+   "size_bytes": 915147,
+   "sha256": "f68423d4d39d6cd6579e0474006df4e5de5c1334e74d1dbfdbed80fa62069285",
+   "what": "Second look round: original, designs A, B, C",
+   "status": "historical; shows what the user chose from (B's people, C's dumplings)",
+   "evidence": "EXP-04-D-014",
+   "source": "EXP-04-A-012"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/design_boards/designs_D_E_board.jpg",
+   "original": "migration/inbox/export-04/originals/previews/designs_D_E_board.jpg",
+   "size_bytes": 654165,
+   "sha256": "783d3df9e7c2cf2599967bfb5f22b6ed10bb0ddb48b24b103d5a4d88d1b04f08",
+   "what": "Original, designs D and E; E became the base of the current look",
+   "status": "historical; neither reached 8 with the outside reviewer",
+   "evidence": "EXP-04-D-015, EXP-03-D-010",
+   "source": "EXP-04-A-013"
+  },
+  {
+   "path": "projects/corner-booth-to-yale/look/design_boards/design_C_F2_dumplings.png",
+   "original": "migration/inbox/export-03/originals/design_c/images/F2.png",
+   "size_bytes": 621907,
+   "sha256": "2945f69973351f3b91d09a871d1aecd2d6982e7fc7b3b069ce062ad7b36e7abc",
+   "what": "Design C, table scene. Use it ONLY for the dumplings; figures and hair are rejected",
+   "status": "dumplings user_approved (\"C's dumplings do look better\"); the button on top was later replaced by a small twisted peak",
+   "evidence": "EXP-03-K-025",
+   "source": "EXP-03-K-025"
+  }
+ ],
+ "only_on_the_users_pc": [
+  {
+   "what": "CURRENT Blender kit with Episode 4 cast and places, 8,540 files",
+   "location": "user's Windows PC: D:/AI slop for claude/project_backup/current_kit_2026-12-23/E4",
+   "size_bytes": null,
+   "size_bytes_about": 2100000000,
+   "sha256": null,
+   "status": "the kit to use for new shots; its own chat reports the copy is identical to the originals",
+   "risk": "Only one computer holds it until branch kit/blender-video-kit is on GitHub",
+   "source": "CHAT-VIDEO-04, CHAT-VIDEO-16"
+  },
+  {
+   "what": "Blender work folder of the look and Episodes 1 to 4 (scenes, figures, tools), several GB",
+   "location": "user's Windows PC: Windows temporary folder, .../scratchpad/swarm/look4 (partly links to D:/AI slop for claude/render_work/swarm/look4)",
+   "size_bytes": null,
+   "sha256": null,
+   "status": "needed for new shots",
+   "risk": "HIGH: Windows can clear this folder. The check of 2026-12-23 measured 60.6 GB and found no copy for 398 of 440 scene files and 591 of 2,523 code files (matched by name and size). The current kit was copied to drive D afterwards; 369 old scenes still exist only here (CHAT-RENDERS-03)",
+   "source": "EXP-02-F-187",
+   "size_bytes_about": 60600000000
+  },
+  {
+   "what": "Episode 1 scenes, figures, code (356 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look",
+   "size_bytes": 284644481,
+   "sha256": null,
+   "status": "current base: Episode 1 scenes, figures, code",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-178"
+  },
+  {
+   "what": "Episode 4 cast and places (2467 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/project_backup/episode4_look",
+   "size_bytes": 559737077,
+   "sha256": null,
+   "status": "Episode 4 cast and places",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-181"
+  },
+  {
+   "what": "Episode 4 frames so far (3028 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals",
+   "size_bytes": 1007255941,
+   "sha256": null,
+   "status": "Episode 4 frames, in progress",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-186"
+  },
+  {
+   "what": "Episode 3 finished frames (4589 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals",
+   "size_bytes": 4875353738,
+   "sha256": null,
+   "status": "Episode 3 finished frames",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-185"
+  },
+  {
+   "what": "Reference pictures and 3 reaction clips (138 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank",
+   "size_bytes": 248036861,
+   "sha256": null,
+   "status": "reference pictures and 3 reaction clips",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-172"
+  },
+  {
+   "what": "Episode 1 film",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/ep1_clips_v3/episode1_full_v3.mp4",
+   "size_bytes": 55515609,
+   "sha256": "fc919ec0a7bad80307c058ab7133a0cc22283f9a8414b56de4d31f453dc386ae",
+   "status": "user_approved, published",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-153"
+  },
+  {
+   "what": "Episode 2 film, phone copy, cover, texts (5 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/ep2_final",
+   "size_bytes": 70423701,
+   "sha256": null,
+   "status": "user_approved, published",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-154"
+  },
+  {
+   "what": "Episode 3 film, first complete version",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/ep3_final/episode3_final.mp4",
+   "size_bytes": 39546720,
+   "sha256": "3abae4c98bc81dabecc5642f6c45cb318e3fee2280634c6b8d0a7a8ad994a17a",
+   "status": "sound approved; older captions",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-155"
+  },
+  {
+   "what": "Episode 3 film, better captions",
+   "location": "user's Windows PC: D:/AI slop for claude/studio/build/ep03/final/ep03.mp4",
+   "size_bytes": 39546501,
+   "sha256": "81e437357ce52edccb51eeefe1f790f6fd6eeb314d5075f0a1b562ef5a19667a",
+   "status": "better captions; not looked at by anyone",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-156"
+  },
+  {
+   "what": "Episode 3 phone copy",
+   "location": "user's Windows PC: D:/AI slop for claude/studio/build/ep03/final/ep03_phone.mp4",
+   "size_bytes": 2097200,
+   "sha256": "4d195988662636e9e48e52fc087e94cf975d4a56ac9c57d7cc7ee5a461cd0b81",
+   "status": "damaged: half written, make it again",
+   "risk": "none, it is broken",
+   "source": "EXP-02-F-157"
+  },
+  {
+   "what": "Old Episode 2 scenes (38 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/project_backup/episode2_look",
+   "size_bytes": 441691865,
+   "sha256": null,
+   "status": "superseded",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-179"
+  },
+  {
+   "what": "Old Episode 3 scenes (35 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/project_backup/episode3_look",
+   "size_bytes": 128290362,
+   "sha256": null,
+   "status": "superseded in part",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-180"
+  },
+  {
+   "what": "Older covers Ep 1 to 4 (4 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/thumbnails",
+   "size_bytes": 7180582,
+   "sha256": null,
+   "status": "no answer from the user",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-169"
+  },
+  {
+   "what": "Three profile pictures, bio text (4 files)",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/profile_pictures",
+   "size_bytes": 2851081,
+   "sha256": null,
+   "status": "no answer from the user",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-170"
+  },
+  {
+   "what": "User's Higgsfield videos",
+   "location": "user's Windows PC: D:/AI slop for claude/project_backup/original_video.zip",
+   "size_bytes": 142144271,
+   "sha256": "7d58d0de059bd45b719797543d3e21dc2c7abe7562a593fcee632d15a60c003a",
+   "status": "user's own videos; style reference",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-02-F-182"
+  },
+  {
+   "what": "The user's 306 s compilation, the quality reference",
+   "location": "user's Windows PC: C:/Users/<user>/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/sample.mp4",
+   "size_bytes": 137054609,
+   "sha256": "a3081056e6c72faf2986408722d139f9a8fd6765fb6d4fc94a4a51acc8d949fd",
+   "status": "user's own 306 s compilation; the quality reference",
+   "risk": "The working copy is in the Windows temporary folder; the zip above is its backup",
+   "source": "EXP-04-F-220"
+  },
+  {
+   "what": "Full design C working folder",
+   "location": "user's Windows PC, D:/AI slop for claude/project_backup/design_C_dumplings.zip",
+   "size_bytes": 97261535,
+   "sha256": "492be15090990fc5619fb0ee805ee79ce7fb755ee27fb159b78e5434c8364515",
+   "status": "design C and the chosen dumplings",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-03-F-538"
+  },
+  {
+   "what": "Designs B, D and E",
+   "location": "user's Windows PC, D:/AI slop for claude/project_backup/look_designs_1_people_B_D_E.zip",
+   "size_bytes": 493178127,
+   "sha256": "d27827176bd0248a9324e017361af849e1ec0123fd311963402baeaa20bc86c2",
+   "status": "designs B, D, E with textures and meshes",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-03-F-539"
+  },
+  {
+   "what": "Hair, motion test and full-HD target frames",
+   "location": "user's Windows PC, D:/AI slop for claude/project_backup/look_designs_2_hair_motion_target.zip",
+   "size_bytes": 674129667,
+   "sha256": "3d1b848b3aa4485fecd39e76f4b507c5ad60e96db5f9dbeb7799871d655c0d19",
+   "status": "hair, motion test, full-size target frames",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-03-F-540"
+  },
+  {
+   "what": "Old episode engine and shot staging",
+   "location": "user's Windows PC, D:/AI slop for claude/project_backup/episode_engine.zip",
+   "size_bytes": 498666458,
+   "sha256": "975f430b63dcb520d8bea4247198ddb482d6435c916de596c6bfa4ab9ed9f3e5",
+   "status": "historical first engine",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-03-F-541"
+  },
+  {
+   "what": "brick-sitcom-studio skill, version 2 (the unpacked skill is in originals/brick-sitcom-studio)",
+   "location": "user's Windows PC, D:/AI slop for claude/brick-sitcom-studio-v2.zip",
+   "size_bytes": 33902651,
+   "sha256": "1736eda2188ef1d4236043695ec712f64263815eb7cf97417769fce88ef2c560",
+   "status": "historical",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-03-F-542"
+  },
+  {
+   "what": "Original skill zip supplied by the user",
+   "location": "user's Windows PC: C:/Users/<user>/Downloads/brick-sitcom-studio.zip",
+   "size_bytes": 2686510,
+   "sha256": "83d8edb5c7851563d8b894b07c61e0f045b515ffa3609620ef693b6aacc00f57",
+   "status": "historical",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-04-F-222"
+  },
+  {
+   "what": "Design A texture folder (safe copy; the original is in R/swarm/look4/A/tex, a temporary folder)",
+   "location": "user's Windows PC: D:/AI slop for claude/migration_export_04/safe-copies/design_A/tex",
+   "size_bytes": 9872253,
+   "sha256": null,
+   "status": "design A textures",
+   "risk": "Backup or finished file on drive D. Only one computer holds it.",
+   "source": "EXP-04-F-232"
+  },
+  {
+   "what": "Grind Mode draft in the rejected look",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/ep07_draft_old_look.mp4",
+   "size_bytes": 7862875,
+   "sha256": "5927e69cf5f94a5e1023114d0bf4a16ca7c845d2d5caaee5821a1badb6f3d6c0",
+   "status": "rejected look",
+   "risk": "none needed",
+   "source": "EXP-04-F-228"
+  },
+  {
+   "what": "Episode 4 preview cut, old look",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/preview_EP4.mp4",
+   "size_bytes": 17883014,
+   "sha256": "e6695c9a9a1327d40487b0bd15d75b56889c43cdb610e442db8ef46b47af2781",
+   "status": "rejected look",
+   "risk": "none needed",
+   "source": "EXP-04-F-229"
+  },
+  {
+   "what": "Episode 5 preview cut, old look",
+   "location": "user's Windows PC: D:/AI slop for claude/samples/preview_EP5.mp4",
+   "size_bytes": 25699906,
+   "sha256": "c27a66305ab41c6aa0b4af4accf8df14c74fffab3a26f593fda9339f285533e0",
+   "status": "rejected look",
+   "risk": "none needed",
+   "source": "EXP-04-F-230"
+  }
+ ],
+ "does_not_exist": [
+  "Happy or full-body Chef, Bao-Bot with other eye shapes, a sharp back view of Leo (EXP-04-K-062)",
+  "Prompts behind the user's own video clips (EXP-04-F-233)",
+  "Modern figures of Chef, Bao-Bot and Mr. Wu: only old-look figures were made"
+ ]
+}

@@ -1,0 +1,480 @@
+entry_id,title,authority_in_export,source_file,disposition,destination,note
+EXP-01-A-001,Locked voices need clip and transcript together,"user_approved, implemented_verified",migration/inbox/export-01/ASSETS.md,canonical,projects/corner-booth-to-yale/voices/README.md,clips and transcripts copied byte for byte
+EXP-01-A-002,Voice takes heard in released episodes,"user_approved, implemented_verified",migration/inbox/export-01/ASSETS.md,canonical,projects/corner-booth-to-yale/voices/takes/ep02/approved.json,seven takes copied byte for byte; four of six Ep 2 takes marked as not separately approved
+EXP-01-A-003,Which scripts are templates and which are history,implemented_verified,migration/inbox/export-01/ASSETS.md,merged,studio/voice/README.md,voice tools rewritten from the pattern scripts; the old scripts stay in the inbox
+EXP-01-A-004,The user's real voice was left out on purpose,unresolved,migration/inbox/export-01/ASSETS.md,open-question,projects/corner-booth-to-yale/voices/README.md,recordings left out; rule in knowledge/audio/README.md
+EXP-01-A-005,Assets this package cannot supply,unresolved,migration/inbox/export-01/ASSETS.md,merged,projects/corner-booth-to-yale/voices/README.md,missing takes and customer voices listed
+EXP-01-C-001,Two versions of the card lock script,unresolved,migration/inbox/export-01/CONFLICTS.md,merged,studio/pipeline/TROUBLESHOOTING.md,live lock script is studio/render/tools/gpu.sh
+EXP-01-C-002,Which Leo,user_approved,migration/inbox/export-01/CONFLICTS.md,superseded,projects/corner-booth-to-yale/voices/README.md,Leo 04 is current
+EXP-01-C-003,How strong Mom's accent is,user_approved,migration/inbox/export-01/CONFLICTS.md,superseded,projects/corner-booth-to-yale/voices/README.md,strong accent is current
+EXP-01-C-004,Caption language for Mandarin,user_approved,migration/inbox/export-01/CONFLICTS.md,merged,studio/pipeline/HANDOFF.md,captions English only; the checker refuses Chinese letters in text
+EXP-01-C-005,"""Do it all at once"" against one job at a time on the card",unresolved,migration/inbox/export-01/CONFLICTS.md,merged,studio/pipeline/TROUBLESHOOTING.md,"marked as practice, not a user rule"
+EXP-01-C-006,Grandpa has an approved voice but must be silent,unresolved,migration/inbox/export-01/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,"Grandpa silent, voice in reserve; for project: done"
+EXP-01-C-007,"""Do not change Leo"" against ""closer to screaming""",unresolved,migration/inbox/export-01/CONFLICTS.md,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,"resolved: voice stays, acting changes"
+EXP-01-C-008,Old and new scripts side by side,unresolved,migration/inbox/export-01/CONFLICTS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,current scripts are in the episode folders
+EXP-01-C-009,"Voices recorded by the user, or made by AI",unresolved,migration/inbox/export-01/CONFLICTS.md,superseded,projects/corner-booth-to-yale/voices/cast.json,AI voices are approved; old rule must not be copied
+EXP-01-C-010,ElevenLabs settings in a pasted brief,user_approved,migration/inbox/export-01/CONFLICTS.md,rejected-recorded,providers/elevenlabs.md,paid service
+EXP-01-C-011,Is the C: folder a link or a copy,unresolved,migration/inbox/export-01/CONFLICTS.md,open-question,studio/pipeline/TROUBLESHOOTING.md,C: folder must be checked before anything is deleted
+EXP-01-D-001,Build locally instead of buying ElevenLabs,"user_approved, implemented_unverified",migration/inbox/export-01/DECISIONS.md,canonical,knowledge/audio/voices.md,"engine built; app never built, proposed only, also open question in the project voices README"
+EXP-01-D-002,Qwen3-TTS as the main engine,implemented_verified,migration/inbox/export-01/DECISIONS.md,canonical,providers/qwen-tts.md,
+EXP-01-D-003,Project lives on D:,"user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-D-004,Design ten new Leos instead of cloning the old clip,implemented_verified,migration/inbox/export-01/DECISIONS.md,merged,knowledge/audio/voices.md,design then clone
+EXP-01-D-005,Leo = voice 01,"user_approved, superseded",migration/inbox/export-01/DECISIONS.md,superseded,projects/corner-booth-to-yale/voices/recipes/leo.json,replaced by D-006
+EXP-01-D-006,Leo = voice 04,"user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,canonical,projects/corner-booth-to-yale/voices/cast.json,
+EXP-01-D-007,"Mom = cloned_3, then with an accent","user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,canonical,projects/corner-booth-to-yale/voices/recipes/mom.json,
+EXP-01-D-008,Grandpa = strong_2,user_approved,migration/inbox/export-01/DECISIONS.md,canonical,projects/corner-booth-to-yale/voices/recipes/grandpa.json,
+EXP-01-D-009,"Real Mandarin allowed, captions English","user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,merged,studio/pipeline/HANDOFF.md,"say = spoken, text = English caption; also DECISIONS.md"
+EXP-01-D-010,Episode 1 Mom line,"user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,canonical,projects/corner-booth-to-yale/voices/takes/ep01/approved.json,
+EXP-01-D-011,Do not speed Leo up to fit,implemented_verified,migration/inbox/export-01/DECISIONS.md,merged,knowledge/audio/README.md,part of the natural speed rule
+EXP-01-D-012,Pause voices for the urgent render,implemented_verified,migration/inbox/export-01/DECISIONS.md,merged,studio/pipeline/TROUBLESHOOTING.md,practice
+EXP-01-D-013,"Episode 2 made with AI voices, not the user's recordings","user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,merged,projects/corner-booth-to-yale/voices/takes/ep02/approved.json,Ep 2 lines are AI voices
+EXP-01-D-014,Old Episode 2: Mandarin in two of five Mom lines,"user_approved, superseded",migration/inbox/export-01/DECISIONS.md,historical,migration/inbox/export-01/DECISIONS.md,old Ep 2 script was replaced; Mandarin rule kept in DELIVERY.md
+EXP-01-D-015,"""Forty-five seconds later"" as text only","user_approved, superseded",migration/inbox/export-01/DECISIONS.md,superseded,migration/inbox/export-01/DECISIONS.md,line of a replaced script; principle kept by EXP-01-K-005
+EXP-01-D-016,"Old Episode 2 script replaced by ""The Ten-Minute Timer""","user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,for project: done
+EXP-01-D-017,New Episode 2 voices,"user_approved, implemented_verified",migration/inbox/export-01/DECISIONS.md,canonical,projects/corner-booth-to-yale/voices/takes/ep02/approved.json,
+EXP-01-D-018,Old Episode 3 voices,superseded,migration/inbox/export-01/DECISIONS.md,historical,migration/inbox/export-01/DECISIONS.md,old Ep 3 script was replaced
+EXP-01-D-019,Hold Episode 4 voices from this chat,superseded,migration/inbox/export-01/DECISIONS.md,historical,migration/inbox/export-01/DECISIONS.md,old Ep 4 script was replaced; no takes were made
+EXP-01-D-020,Add a pitch check to every batch,implemented_verified,migration/inbox/export-01/DECISIONS.md,canonical,knowledge/audio,for voice: pitch check on every batch of takes
+EXP-01-K-001,"Free, local, no subscription",user_approved,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/README.md,
+EXP-01-K-002,The user's ear decides; measurements do not,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,merged,projects/USER_RULES.md,"for project: the user's ear decides, already there; also in review-quality"
+EXP-01-K-003,Captions are always English,"user_approved, implemented_verified",migration/inbox/export-01/KNOWLEDGE.md,merged,studio/pipeline/HANDOFF.md,also projects/USER_RULES.md
+EXP-01-K-004,A little real Mandarin is welcome for Mom and Grandpa,user_approved,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/story/story-rules.md,section 7
+EXP-01-K-005,Prefer showing a joke in text when that is stronger,user_approved,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/story/story-rules.md,section 7; one gag only
+EXP-01-K-006,"Work on D:, not C:","user_approved, implemented_verified",migration/inbox/export-01/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,also projects/USER_RULES.md
+EXP-01-K-007,"Prefers parallel work, but wants the priority item fastest",user_approved,migration/inbox/export-01/KNOWLEDGE.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-008,The user uploads; Claude never posts,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/publishing/README.md,also projects/USER_RULES.md
+EXP-01-K-009,"Plain language, options with a recommendation",proposed,migration/inbox/export-01/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-01-K-010,Chosen engine: Qwen3-TTS 1.7B,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,providers/qwen-tts.md,
+EXP-01-K-011,Measured speed and memory (RTX 3070 8 GB),implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,providers/qwen-tts.md,line citation corrected by CHAT-VOICE-06
+EXP-01-K-012,"""Design, then clone"" gives a consistent character",implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/voices.md,
+EXP-01-K-013,Cloning copies the clip's mood and takes no acting directions,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/voices.md,
+EXP-01-K-014,`language` controls accent strength when cloning,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/voices.md,
+EXP-01-K-015,"Chatterbox voice conversion (""act it out"")",experimental,migration/inbox/export-01/KNOWLEDGE.md,canonical,providers/chatterbox.md,
+EXP-01-K-016,VoxCPM2 is the fallback for directed acting,proposed,migration/inbox/export-01/KNOWLEDGE.md,canonical,providers/voxcpm2.md,"experimental, proposed fallback"
+EXP-01-K-017,Engines ruled out,rejected,migration/inbox/export-01/KNOWLEDGE.md,rejected-recorded,knowledge/audio/rejected.md,
+EXP-01-K-018,Keep takes raw,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/README.md,natural speed rule
+EXP-01-K-019,Speech usually runs longer than the script's estimate,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/voices.md,
+EXP-01-K-020,Mom's raw files are quiet,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,merged,knowledge/audio/mix.md,Mom part also in DELIVERY.md
+EXP-01-K-021,What each check can and cannot catch,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio,for voice: what each voice check can and cannot catch
+EXP-01-K-022,Always check pitch against the locked voice,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio,for voice: compare pitch with the locked voice
+EXP-01-K-023,Whisper never wrote 快点 correctly,unresolved,migration/inbox/export-01/KNOWLEDGE.md,open-question,knowledge/audio,for voice: nobody has confirmed the Mandarin word; ask a speaker
+EXP-01-K-024,Final-video check used for Episode 1,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,merged,knowledge/production/grading.md,table Finished film
+EXP-01-K-025,Git Bash mangles comma-joined Windows paths,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-026,Speech-checker crashes,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,providers/whisper.md,
+EXP-01-K-027,`librosa.pyin` crashes in this environment,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-028,Do not treat pip retry warnings as failure,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-029,Sharing one graphics card between chats,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,merged,knowledge/production/rendering.md,one graphics job; also studio/pipeline/TROUBLESHOOTING.md
+EXP-01-K-030,A saturated D: disk looks like a hang,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-031,Two copies of the project existed,unresolved,migration/inbox/export-01/KNOWLEDGE.md,open-question,studio/pipeline/TROUBLESHOOTING.md,older copy on C: not checked since
+EXP-01-K-032,Locked character voices,"user_approved, implemented_verified",migration/inbox/export-01/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/voices/README.md,
+EXP-01-K-033,Takes used in finished episodes,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/voices/takes/ep01/approved.json,with takes/ep02 and takes/ep03
+EXP-01-K-034,Reading rule for lines that get bleeped,implemented_verified,migration/inbox/export-01/KNOWLEDGE.md,canonical,knowledge/audio/mix.md,
+EXP-01-K-035,Retention facts seen here,implemented_unverified,migration/inbox/export-01/KNOWLEDGE.md,merged,knowledge/publishing/analytics.md,same Episode 1 figures as EXP-02-K-024
+EXP-01-K-036,Voice rights,proposed,migration/inbox/export-01/KNOWLEDGE.md,open-question,projects/corner-booth-to-yale/voices/README.md,origin of the first Mom and Grandpa clips unknown
+EXP-01-P-001,"Ten Leo voice descriptions (VoiceDesign `instruct`, `language='English'`)","user_approved, implemented_verified",migration/inbox/export-01/PROMPTS.md,canonical,projects/corner-booth-to-yale/voices/recipes/leo.json,all ten descriptions
+EXP-01-P-002,Designed Mom and Grandpa (not chosen),rejected,migration/inbox/export-01/PROMPTS.md,rejected-recorded,projects/corner-booth-to-yale/voices/recipes/mom.json,Grandpa version in recipes/grandpa.json
+EXP-01-P-003,Light accent acting (too weak for the user),rejected,migration/inbox/export-01/PROMPTS.md,rejected-recorded,projects/corner-booth-to-yale/voices/recipes/mom.json,too weak; full wording stays in the inbox script accent.py
+EXP-01-P-004,Strong accent,"user_approved, implemented_verified",migration/inbox/export-01/PROMPTS.md,canonical,projects/corner-booth-to-yale/voices/recipes/mom.json,and recipes/grandpa.json; base clips only on the PC (CHAT-VOICE-05)
+EXP-01-P-005,Mandarin phrases and English captions,"user_approved, implemented_unverified",migration/inbox/export-01/PROMPTS.md,historical,migration/inbox/export-01/PROMPTS.md,the two phrases in current films are in voices/takes/ep01 and ep02 approved.json; the rest belong to replaced scripts; pattern in story-rules.md section 7; unchecked by a native speaker
+EXP-01-P-006,Audition text,implemented_verified,migration/inbox/export-01/PROMPTS.md,canonical,projects/corner-booth-to-yale/voices/recipes/leo.json,texts also in every voice.json
+EXP-01-P-007,Text formatting that affected delivery,implemented_unverified,migration/inbox/export-01/PROMPTS.md,canonical,knowledge/audio/voices.md,marked as seen in single runs
+EXP-01-P-008,Working episode lines,implemented_verified,migration/inbox/export-01/PROMPTS.md,merged,projects/corner-booth-to-yale/voices/takes/ep01/approved.json,released lines kept; replaced lines only in the inbox
+EXP-01-S-001,Working: free voice engine and three locked voices,implemented_verified,migration/inbox/export-01/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/STATE.json,approval A-voices
+EXP-01-S-002,Not built: the voice app the user first asked for,proposed,migration/inbox/export-01/CURRENT_STATE.md,open-question,projects/corner-booth-to-yale/STATE.json,Q-voice-app
+EXP-01-S-003,Episode voices,implemented_verified,migration/inbox/export-01/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/STATE.json,later Ep 3 and 4 state from EXP-02 wins
+EXP-01-S-004,Unchecked,unresolved,migration/inbox/export-01/CURRENT_STATE.md,open-question,projects/corner-booth-to-yale/STATE.json,Q-mandarin; for voice: Act it out was never tried with the clean Leo 04 clip
+EXP-01-S-005,Suggested next steps,proposed,migration/inbox/export-01/CURRENT_STATE.md,historical,migration/inbox/export-01/CURRENT_STATE.md,proposals only; app question kept in STATE.json
+EXP-01-S-006,Environment,implemented_verified,migration/inbox/export-01/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-01-W-001,Create a new character voice,implemented_verified,migration/inbox/export-01/WORKFLOWS.md,canonical,knowledge/audio/voices.md,tool: studio/voice/design_voice.py
+EXP-01-W-002,Add or strengthen an accent without losing the voice,implemented_verified,migration/inbox/export-01/WORKFLOWS.md,canonical,knowledge/audio/voices.md,tool: studio/voice/accent_voice.py
+EXP-01-W-003,Make an episode's voice lines,implemented_verified,migration/inbox/export-01/WORKFLOWS.md,canonical,studio/voice/README.md,tool: studio/voice/make_lines.py
+EXP-01-W-004,Check takes,implemented_verified,migration/inbox/export-01/WORKFLOWS.md,canonical,knowledge/audio,for voice: steps for checking takes
+EXP-01-W-005,Check a finished episode before the user uploads,implemented_verified,migration/inbox/export-01/WORKFLOWS.md,merged,knowledge/production/grading.md,table Finished film
+EXP-01-W-006,Handoff from voice to picture and mix,implemented_verified,migration/inbox/export-01/WORKFLOWS.md,merged,studio/pipeline/handoff.py,"for engine: hand over line id, file, text, English caption, seconds, on camera, approval words"
+EXP-02-A-001,Leo's locked voice clip,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-002,Mom's locked voice clip,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-003,Grandpa's locked voice clip,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-004,Episode 1 film,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-005,"Episode 2 film, phone copy, cover, texts",user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-006,"Episode 3 film, first complete version",implemented_verified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-007,"Episode 3 film, better captions",implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-008,Episode 3 phone copy,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-009,Episode 3 cover A,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-010,Episode 3 full sound v4,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-011,Episode 3 calm voices,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-012,16 effects and organ,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-013,"Music A mix, level reference",user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-014,User's Viral Content Intelligence data,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-015,"Same, spreadsheet",implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-016,Quality floor pictures,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-017,12 approved Episode 1 stills,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-018,Alley stills and film,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-019,Episode 4 first and second look,user_approved,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-020,Older covers Ep 1 to 4,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-021,"Three profile pictures, bio text",implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-022,39 own sound effects,"user_approved, implemented_unverified",migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-023,Reference pictures and 3 reaction clips,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-024,Finished voice lines,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-025,Voice references from the user's old videos,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-026,User's own recordings,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-027,User's angry recordings and takes made from them,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-028,Episode 4 Leo takes,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-029,"Episode 1 scenes, figures, code",implemented_verified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-030,Old Episode 2 scenes,superseded,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-031,Old Episode 3 scenes,superseded,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-032,Episode 4 cast and places,implemented_verified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-033,User's Higgsfield videos,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-034,First Blender engine,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-035,Packaged skill v2,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-036,Episode 3 finished frames,implemented_verified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-037,Episode 4 frames so far,implemented_unverified,migration/inbox/export-02/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-050,Identity rules for the cast,user_approved,migration/inbox/export-02/ASSETS.md,open-question,projects/corner-booth-to-yale/characters/README.md,"hair ties, cardigan and Mom's hair disagree with the approved pictures; both sources listed"
+EXP-02-A-051,What the files depend on,implemented_verified,migration/inbox/export-02/ASSETS.md,merged,studio/pipeline/README.md,what is needed without voice model or Blender
+EXP-02-C-001,Pasted V2 brief and speed directive name ElevenLabs settings,unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,also Q-elevenlabs
+EXP-02-C-002,V2 brief,unresolved,migration/inbox/export-02/CONFLICTS.md,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-C-003,Three versions of the Ep 3 and Ep 4 scripts,unresolved,migration/inbox/export-02/CONFLICTS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-004,"Grandpa ""100% silent"" in the brief",unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-005,"""Make him actual smoek"" against the smoke-puff version",unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-006,Older character files (skill v2) against the current cast,unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-007,Skill v2,unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-008,Handoff and older logs say voices are open or name other voices,unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-009,Ep 4,unresolved,migration/inbox/export-02/CONFLICTS.md,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-C-010,`STORY_RULES,unresolved,migration/inbox/export-02/CONFLICTS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-011,Hashes,unresolved,migration/inbox/export-02/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-012,Questions this conversation could not answer,unresolved,migration/inbox/export-02/CONFLICTS.md,open-question,projects/corner-booth-to-yale/STATE.json,Q-numbers; Leo 04 prompt answered by EXP-01-P-001; speed goal unmeasured in DECISIONS.md
+EXP-02-D-001,Remake or reusable studio,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-002,Figure design,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,weak evidence flagged
+EXP-02-D-003,Format,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-004,Second computer,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-005,Light tree off for speed,rejected,migration/inbox/export-02/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-006,Ep 1 look,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-007,"Ep 1 voices, Windows and Kokoro",rejected,migration/inbox/export-02/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-008,User's own pitched voice,superseded,migration/inbox/export-02/DECISIONS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-009,Free cloning voices,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,confirmed through EXP-01
+EXP-02-D-010,Ep 2 script,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-011,Length,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-012,Beauty look,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-013,Pipeline,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-014,ElevenLabs in pasted briefs,implemented_verified,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-015,Ep 3 script,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-016,Ep 3 cut timing,implemented_verified,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-017,Ep 3 alley,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-018,Ep 3 last word of line 1,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-019,More engaging sound,rejected,migration/inbox/export-02/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-020,Shouting voice,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-021,Ep 3 sound v4,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-022,Ep 3 cover,user_approved,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-023,Ep 4 opening line,"user_approved, implemented_unverified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-024,Ep 4 length,proposed,migration/inbox/export-02/DECISIONS.md,open-question,projects/corner-booth-to-yale/DECISIONS.md,also Q-ep04-length in STATE.json
+EXP-02-D-025,Ep 5 jail lines,user_approved,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-026,Listening tool,implemented_verified,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-027,Episode 1 and 2,user_approved,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-028,Pause,user_approved,migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-029,Project location,"user_approved, implemented_verified",migration/inbox/export-02/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-030,Collected list of rejected things,rejected,migration/inbox/export-02/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-K-001,Samples before full renders,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-002,Quality never drops to save time,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-003,Self-approval at 8 of 10,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-004,The user's ear decides voices,"user_approved, implemented_unverified",migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-005,Free tools only,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-006,Things never done without asking,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-007,Drive rule,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-008,Computer load,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-009,Reusable studio is the goal,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-010,Script words are fixed,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/story/README.md,enforced by knowledge/story/check_words.py
+EXP-02-K-011,Private things stay local,implemented_unverified,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-02-K-012,"""Audio"" can mean voice, not music",user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/audio/README.md,
+EXP-02-K-020,Length and opening,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/story/story-rules.md,sections 1 and 5
+EXP-02-K-021,Open loop,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/story/story-rules.md,section 2
+EXP-02-K-022,Returning prop,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/story/story-rules.md,"sections 3, 4 and 8"
+EXP-02-K-023,Three story engines,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/story/story-rules.md,section 6
+EXP-02-K-024,Measured results of Episode 1,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/publishing/performance-log.csv,explained in analytics.md
+EXP-02-K-025,What the research can and cannot show,implemented_unverified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/research/README.md,limits
+EXP-02-K-026,Hook test method,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/publishing/open-tests.md,never carried out
+EXP-02-K-030,One continuous look,user_approved,migration/inbox/export-02/KNOWLEDGE.md,merged,projects/corner-booth-to-yale/look/README.md,
+EXP-02-K-031,Likeness first,user_approved,migration/inbox/export-02/KNOWLEDGE.md,merged,projects/corner-booth-to-yale/characters/README.md,wording 'caps at 7' is Claude's; second reader calls the approval unclear (CHAT-RENDERS-05)
+EXP-02-K-032,Quality floor,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-02-K-033,Smooth motion at 24 fps,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/production/motion.md,24 fps is Claude's answer to 'choppy'
+EXP-02-K-034,Fault yardstick,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/production/grading.md,
+EXP-02-K-035,Riskiest frames first,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-02-K-036,Elbow flips,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-02-K-037,Light and faces,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/production/look-and-light.md,
+EXP-02-K-038,Blank space for app buttons,implemented_unverified,migration/inbox/export-02/KNOWLEDGE.md,canonical,studio/pipeline/templates/safe_zones.json,"estimates, not verified on each app"
+EXP-02-K-039,Substance scene limits,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-02-K-040,Baby scene,"user_approved, implemented_unverified",migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/rules/STORY_RULES.md,only the scream is approved
+EXP-02-K-050,Locked voices,user_approved,migration/inbox/export-02/KNOWLEDGE.md,merged,projects/corner-booth-to-yale/voices/README.md,
+EXP-02-K-051,Natural speed only,rejected,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/audio/README.md,CURRENT rule; the label rejected in the export is wrong
+EXP-02-K-052,"Mandarin in the voice, English in the captions",user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,
+EXP-02-K-053,Shouting style,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,
+EXP-02-K-054,Loudness trap,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/audio/mix.md,
+EXP-02-K-055,Mix targets,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/audio/mix.md,
+EXP-02-K-056,Music,user_approved,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/audio/mix.md,approval limits from CHAT-RENDERS-05 noted; rejections in rejected.md
+EXP-02-K-057,Listening tool limits,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,knowledge/production/grading.md,short form; for voice: details of the listening tool in knowledge/audio
+EXP-02-K-058,Captions,"user_approved, implemented_unverified",migration/inbox/export-02/KNOWLEDGE.md,canonical,studio/pipeline/templates/captions.json,"rules are in lib/manifest.py; for project: colours of the cast must go to projects/corner-booth-to-yale/captions.json (leo and mei white; mom, grandpa, grandma #FFD84A)"
+EXP-02-K-060,Render engine,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,providers/blender.md,
+EXP-02-K-061,Fast without loss,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,knowledge/production/rendering.md,
+EXP-02-K-062,Speed-ups that failed,rejected,migration/inbox/export-02/KNOWLEDGE.md,rejected-recorded,knowledge/production/rendering.md,
+EXP-02-K-063,Mac rendering traps,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,knowledge/production/rendering.md,
+EXP-02-K-064,Queues,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,knowledge/production/rendering.md,
+EXP-02-K-065,Frozen builds,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,knowledge/production/rendering.md,also make-episode skill
+EXP-02-K-066,Voice model setup,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,providers/qwen-tts.md,also voxcpm2.md and chatterbox.md
+EXP-02-K-067,One settings file per episode,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,studio/pipeline/README.md,
+EXP-02-K-068,Delivery sizes,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,canonical,knowledge/publishing/post-package.md,
+EXP-02-K-069,Helper lessons,implemented_verified,migration/inbox/export-02/KNOWLEDGE.md,merged,knowledge/production/grading.md,"reviewer misses, own sample, fresh files"
+EXP-02-P-001,Master style suffix,user_approved,migration/inbox/export-02/PROMPTS.md,historical,migration/inbox/export-02/PROMPTS.md,"picture prompt of one series, not needed for Blender; still inside the prompt fields of ep02 to ep04"
+EXP-02-P-002,Character specifications,implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/characters/README.md,current cast sheets
+EXP-02-P-010,"Voice design, Mom, strong accent","user_approved, implemented_verified",migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/voices/recipes/mom.json,"this wording is route T, not the locked take"
+EXP-02-P-011,"Voice design, Grandpa, strong accent","user_approved, implemented_verified",migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/voices/recipes/grandpa.json,
+EXP-02-P-012,"Voice design, ten Leos",unresolved,migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/voices/recipes/leo.json,"resolved: sample 04 = description 4, same checksum"
+EXP-02-P-013,Shouting lines in capitals,"user_approved, implemented_verified",migration/inbox/export-02/PROMPTS.md,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,
+EXP-02-P-014,Rejected voice wording,rejected,migration/inbox/export-02/PROMPTS.md,rejected-recorded,knowledge/audio/rejected.md,
+EXP-02-P-020,Review rubric,"user_approved, implemented_verified",migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/rules/ACCEPTANCE_CHECKLIST.md,
+EXP-02-P-030,Script: scripts/EP1_Booth_Four.md,user_approved,migration/inbox/export-02/PROMPTS.md,canonical,projects/corner-booth-to-yale/episodes/ep01/script.md,for project: done
+EXP-02-P-031,Script: scripts/EP2_Dishes.md,superseded,migration/inbox/export-02/PROMPTS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,old Dishes script stays in the inbox
+EXP-02-P-032,"Script: V2_BRIEF.md section 5, ""The Ten-Minute Timer""",user_approved,migration/inbox/export-02/PROMPTS.md,canonical,projects/corner-booth-to-yale/episodes/ep02/script.md,for project: done
+EXP-02-P-033,"Script: EP3_EP4_USER_SCRIPTS_2026-12-22.md (use ""Fix 1"" for Ep 3, ""Fix 2"" for",user_approved,migration/inbox/export-02/PROMPTS.md,canonical,projects/corner-booth-to-yale/episodes/ep03/script.md,for project: done; also ep04
+EXP-02-P-034,"Script: EP3_EP4_USER_SCRIPTS_first_version.md, scripts/EP3_, EP3_V2_DRAFT.md,",superseded,migration/inbox/export-02/PROMPTS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,older versions stay in the inbox
+EXP-02-P-035,Script: EP5_USER_SCRIPT_DRAFT_2026-12-22.md,user_approved,migration/inbox/export-02/PROMPTS.md,canonical,projects/corner-booth-to-yale/episodes/ep05/script.md,for project: done
+EXP-02-P-036,"Script: scripts/The_Last_Dryer.txt, The_Punch_Card.txt, Last_Stop_Lost_Time.tx",user_approved,migration/inbox/export-02/PROMPTS.md,canonical,projects/corner-booth-to-yale/script-ideas/README.md,for project: done; single copy
+EXP-02-P-037,Script: user_messages/.md,user_approved,migration/inbox/export-02/PROMPTS.md,historical,migration/inbox/export-02/PROMPTS.md,verbatim pastes stay in the inbox; rules merged in knowledge/story and the project rules
+EXP-02-P-040,Settings file to finished film,implemented_verified,migration/inbox/export-02/PROMPTS.md,canonical,studio/pipeline/README.md,ported and compared with the original
+EXP-02-P-041,Working examples; ep02 = best template for a new episode,implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/episodes/ep02/config.json,unchanged copies; new episodes start from templates/episode_config.json
+EXP-02-P-042,"Rendering on two computers, queues",implemented_verified,migration/inbox/export-02/PROMPTS.md,merged,studio/render/tools,
+EXP-02-P-043,Local voices,implemented_verified,migration/inbox/export-02/PROMPTS.md,merged,studio/voice/README.md,
+EXP-02-P-044,"Listening check with Earshot (MIT, commit 613c867)",implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,studio/voice/check_anger.py,
+EXP-02-P-045,Shouting method and Ep 3 mix,implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,studio/voice/act_line.py,mix fields scream and file_gain in studio/pipeline/HANDOFF.md
+EXP-02-P-046,"Beauty look, Blender kits for figures, set, cameras, props, acting, finishing",implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,studio/render/README.md,
+EXP-02-P-047,Cover pictures,implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,studio/render/covers,
+EXP-02-P-048,"Shot plans, review logs, helper briefs and notes",implemented_unverified,migration/inbox/export-02/PROMPTS.md,historical,migration/inbox/export-02/PROMPTS.md,plans are in the episode folders; review logs stay in the inbox
+EXP-02-P-049,Packaged skill from before this conversation,superseded,migration/inbox/export-02/PROMPTS.md,superseded,migration/inbox/export-02/PROMPTS.md,"12 fps skill, must not become active"
+EXP-02-P-050,"Titles, captions, hashtags, subtitles, profile text",implemented_unverified,migration/inbox/export-02/PROMPTS.md,merged,projects/corner-booth-to-yale/episodes,in each episode's publishing folder
+EXP-02-S-001,"Episode 1 ""Booth Four"" (70.08 s)","user_approved, implemented_verified",migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/episodes/ep01/README.md,
+EXP-02-S-002,"Episode 2 ""The Ten-Minute Timer"" (42.96 s)","user_approved, implemented_verified",migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/episodes/ep02/README.md,
+EXP-02-S-003,"Episode 3 ""The Crab Rangoon Manifesto"" (40.96 s)",implemented_verified,migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/episodes/ep03/README.md,"updated by CHAT-VIDEO-08, 09"
+EXP-02-S-004,"Episode 4 ""Projectile Motion""",implemented_unverified,migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/episodes/ep04/README.md,updated by CHAT-VIDEO-11 to 13
+EXP-02-S-005,Episode 4 shout plan (Proposed),proposed,migration/inbox/export-02/CURRENT_STATE.md,open-question,projects/corner-booth-to-yale/episodes/ep04/README.md,
+EXP-02-S-006,"Episode 5 ""County Booth Four""",user_approved,migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/episodes/ep05/README.md,
+EXP-02-S-007,Pipeline,implemented_verified,migration/inbox/export-02/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/PC_FILES.md,reuse of the bank not proven; pipeline itself is in studio/pipeline (engine)
+EXP-02-S-008,Voice app,unresolved,migration/inbox/export-02/CURRENT_STATE.md,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-S-009,Skill package,proposed,migration/inbox/export-02/CURRENT_STATE.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,old skill not to be installed; skills in this repo replace it
+EXP-02-S-010,Manual steps for the user,implemented_unverified,migration/inbox/export-02/CURRENT_STATE.md,merged,.claude/skills/resume-production/SKILL.md,"user uploads, listens and brings numbers"
+EXP-02-S-011,Unanswered questions (no answer = no approval),unresolved,migration/inbox/export-02/CURRENT_STATE.md,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-S-012,Dependencies on other conversations,implemented_unverified,migration/inbox/export-02/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-S-013,"Exact next step for production, after the user's word",implemented_unverified,migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/STATE.json,
+EXP-02-S-014,All production is paused by the user,user_approved,migration/inbox/export-02/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/STATE.json,
+EXP-02-W-001,"Episode production, start to finish",implemented_verified,migration/inbox/export-02/WORKFLOWS.md,merged,.claude/skills/make-episode/SKILL.md,"for engine: the nine steps, user approvals and recovery"
+EXP-02-W-002,Settings-file pipeline (`studio/`),implemented_verified,migration/inbox/export-02/WORKFLOWS.md,canonical,studio/pipeline/README.md,
+EXP-02-W-003,Making a character voice,"user_approved, implemented_verified",migration/inbox/export-02/WORKFLOWS.md,merged,knowledge/audio/voices.md,
+EXP-02-W-004,Shouting that sounds real,"user_approved, implemented_verified",migration/inbox/export-02/WORKFLOWS.md,canonical,knowledge/audio/voices.md,tool for step 3: studio/voice/act_line.py; scripts for steps 4 and 5 incomplete in the exports
+EXP-02-W-005,Rendering on two computers,implemented_verified,migration/inbox/export-02/WORKFLOWS.md,merged,knowledge/production/rendering.md,
+EXP-02-W-006,Independent review,implemented_verified,migration/inbox/export-02/WORKFLOWS.md,canonical,.claude/skills/review-quality/SKILL.md,
+EXP-02-W-007,Handover and publishing,implemented_unverified,migration/inbox/export-02/WORKFLOWS.md,canonical,knowledge/publishing/post-package.md,with knowledge/publishing/README.md
+EXP-02-W-008,Cover pictures,"user_approved, implemented_verified",migration/inbox/export-02/WORKFLOWS.md,canonical,knowledge/publishing/post-package.md,"method in use, only Episode 3 cover A approved"
+EXP-02-W-009,Beauty pass,implemented_verified,migration/inbox/export-02/WORKFLOWS.md,canonical,knowledge/production/look-and-light.md,
+EXP-02-W-010,Ideas not built yet,proposed,migration/inbox/export-02/WORKFLOWS.md,canonical,studio/pipeline/TROUBLESHOOTING.md,"proposed, not built"
+EXP-03-A-001,"Design C: code, pictures, rebuild steps","rejected, implemented_verified",migration/inbox/export-03/ASSETS.md,historical,migration/inbox/export-03/ASSETS.md,design C not chosen; rejection in DECISIONS.md; code stays in the inbox
+EXP-03-A-002,Set textures,implemented_verified,migration/inbox/export-03/ASSETS.md,historical,migration/inbox/export-03/originals/design_c/tex,"textures of design C, not used by the current look"
+EXP-03-A-003,How to read the grading pictures,implemented_verified,migration/inbox/export-03/ASSETS.md,historical,migration/inbox/export-03/originals/qa/images,old grading boards; the chosen boards are copied to look/design_boards
+EXP-03-A-004,Character reference sheets are originals,implemented_unverified,migration/inbox/export-03/ASSETS.md,canonical,projects/corner-booth-to-yale/look/ASSETS.json,
+EXP-03-C-001,Two repositories in use,unresolved,migration/inbox/export-03/CONFLICTS.md,historical,migration/inbox/export-03/CONFLICTS.md,this repository is the one in use; nothing to do in the builder
+EXP-03-C-002,Goal,unresolved,migration/inbox/export-03/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-C-003,Best design,unresolved,migration/inbox/export-03/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-C-004,Approval rule,unresolved,migration/inbox/export-03/CONFLICTS.md,open-question,projects/USER_RULES.md,"for project: how far Claude may approve alone, already there"
+EXP-03-C-005,Grades,implemented_verified,migration/inbox/export-03/CONFLICTS.md,historical,migration/inbox/export-03/KNOWLEDGE.md,grades of replaced designs; lesson kept in knowledge/production/grading.md
+EXP-03-C-006,Project folder,unresolved,migration/inbox/export-03/CONFLICTS.md,merged,studio/pipeline/TROUBLESHOOTING.md,D is current
+EXP-03-C-007,"""No C drive""",unresolved,migration/inbox/export-03/CONFLICTS.md,open-question,studio/pipeline/TROUBLESHOOTING.md,temporary folder still holds work
+EXP-03-C-008,Old look praise,implemented_verified,migration/inbox/export-03/CONFLICTS.md,superseded,projects/corner-booth-to-yale/look/README.md,praised first look was replaced
+EXP-03-C-009,GPU speed,implemented_unverified,migration/inbox/export-03/CONFLICTS.md,merged,knowledge/production/rendering.md,measured per scene
+EXP-03-D-001,Automatic redo pass,"user_approved, superseded",migration/inbox/export-03/DECISIONS.md,superseded,migration/inbox/export-03/DECISIONS.md,queue of the old look
+EXP-03-D-002,Split rendering between two sessions,superseded,migration/inbox/export-03/DECISIONS.md,superseded,studio/pipeline/TROUBLESHOOTING.md,one owner per queue
+EXP-03-D-003,Pause Episode 2 to fix likeness,superseded,migration/inbox/export-03/DECISIONS.md,historical,migration/inbox/export-03/DECISIONS.md,steps on the way to the current look; lessons in knowledge/production/rejected.md
+EXP-03-D-004,"Likeness fixes, board of 16:13",rejected,migration/inbox/export-03/DECISIONS.md,historical,migration/inbox/export-03/DECISIONS.md,steps on the way to the current look; lessons in knowledge/production/rejected.md
+EXP-03-D-005,Hair and cast-light retry (r1-r4),superseded,migration/inbox/export-03/DECISIONS.md,historical,migration/inbox/export-03/DECISIONS.md,steps on the way to the current look; lessons in knowledge/production/rejected.md
+EXP-03-D-006,Three designs of the same three frames,"user_approved, implemented_verified",migration/inbox/export-03/DECISIONS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-D-007,Which design wins,user_approved,migration/inbox/export-03/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-D-008,Design C as a whole,rejected,migration/inbox/export-03/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-D-009,More fixes to design C,superseded,migration/inbox/export-03/DECISIONS.md,superseded,projects/corner-booth-to-yale/look/design_boards/design_C_F2_dumplings.png,only the dumplings of design C live on
+EXP-03-D-010,Final independent check of D and E,superseded,migration/inbox/export-03/DECISIONS.md,historical,projects/corner-booth-to-yale/look/design_boards/designs_D_E_board.jpg,D and E did not reach 8; E became the base
+EXP-03-D-011,"""That's my boy!"" stays with Mom",unresolved,migration/inbox/export-03/DECISIONS.md,open-question,projects/corner-booth-to-yale/DECISIONS.md,only matters for the old compilation
+EXP-03-D-012,Haiku for a quick status check,implemented_verified,migration/inbox/export-03/DECISIONS.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-001,"Obvious improvement, not small tweaks",user_approved,migration/inbox/export-03/KNOWLEDGE.md,canonical,knowledge/production/look-and-light.md,
+EXP-03-K-002,Stills before any full render,user_approved,migration/inbox/export-03/KNOWLEDGE.md,merged,projects/USER_RULES.md,"for project: samples first, already there"
+EXP-03-K-003,"Grade 1-10, redo under 8, off-model caps at 7",user_approved,migration/inbox/export-03/KNOWLEDGE.md,canonical,knowledge/production/grading.md,8-point rule is the user's; the cap at 7 is Claude's
+EXP-03-K-004,Say what was found before anything long,unresolved,migration/inbox/export-03/KNOWLEDGE.md,merged,projects/USER_RULES.md,
+EXP-03-K-005,"No paid credits, passwords, unasked downloads or outside deletes",user_approved,migration/inbox/export-03/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-03-K-006,Sessions should cooperate,user_approved,migration/inbox/export-03/KNOWLEDGE.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-007,"Claude pushes branches, the user merges",user_approved,migration/inbox/export-03/KNOWLEDGE.md,merged,projects/USER_RULES.md,
+EXP-03-K-010,"One continuous style, HUD boxes kept, original audio kept",user_approved,migration/inbox/export-03/KNOWLEDGE.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,remake dropped; one look still in USER_RULES.md
+EXP-03-K-011,Replicate the Higgsfield original in everything,user_approved,migration/inbox/export-03/KNOWLEDGE.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,remake dropped; original stays a style reference
+EXP-03-K-012,"Design B's people, design C's dumplings",user_approved,migration/inbox/export-03/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-013,Cast traits measured or read from the original frames,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-03-K-014,"Restaurant, as rebuilt",implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-015,Colour samples (sRGB averages),implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-020,Light the cast separately from the room,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/,for look: cast-only light method and values
+EXP-03-K-021,A close area key burns out nearby faces,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/,"for look: close key burns faces, one light off at a time"
+EXP-03-K-022,Swept-lock hair,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/look-and-light.md,
+EXP-03-K-023,Printed faces need cleaning before modelled hair is added,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/look-and-light.md,
+EXP-03-K-024,Arm posing by search,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,historical,migration/inbox/export-03/originals/design_c/frames.py,replaced by act_kit.hold(); still useful to read
+EXP-03-K-025,Pleated dumpling,"user_approved, implemented_verified",migration/inbox/export-03/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-03-K-026,"Speed figures (RTX 3070, Blender bpy 5.3.1, OptiX)",implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/rendering.md,detailed older timings stay in the inbox
+EXP-03-K-027,One GPU: a second render only slows both,implemented_unverified,migration/inbox/export-03/KNOWLEDGE.md,merged,studio/pipeline/TROUBLESHOOTING.md,"slowdown expected, not measured alone"
+EXP-03-K-030,Builders grade too high; outsiders are stricter,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/grading.md,
+EXP-03-K-031,Check that you are grading the right file,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,knowledge/production/grading.md,
+EXP-03-K-032,Test a cause before naming it,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-033,Usage limits kill agents silently,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-034,Where information gets lost,implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,merged,studio/pipeline/HANDOFF.md,expressions now in timing.json and handoff.json
+EXP-03-K-035,"Independent grades for designs A to E, by character",implemented_verified,migration/inbox/export-03/KNOWLEDGE.md,historical,migration/inbox/export-03/KNOWLEDGE.md,grades of replaced designs; lesson kept in knowledge/production/grading.md
+EXP-03-K-036,Hair styles that failed in the 17:33 round,rejected,migration/inbox/export-03/KNOWLEDGE.md,rejected-recorded,knowledge/production/rejected.md,
+EXP-03-P-001,Opening brief of this session,implemented_unverified,migration/inbox/export-03/PROMPTS.md,historical,migration/inbox/export-03/PROMPTS.md,finished one-time brief for the old look rounds
+EXP-03-P-002,Read-only status check for a small model,implemented_verified,migration/inbox/export-03/PROMPTS.md,merged,studio/pipeline/TROUBLESHOOTING.md,full prompt stays in the inbox
+EXP-03-P-003,"Brief: three designs, one target",implemented_verified,migration/inbox/export-03/PROMPTS.md,historical,migration/inbox/export-03/PROMPTS.md,finished one-time brief for the old look rounds
+EXP-03-P-004,Brief: designs D and E,implemented_verified,migration/inbox/export-03/PROMPTS.md,historical,migration/inbox/export-03/PROMPTS.md,finished one-time brief for the old look rounds
+EXP-03-P-005,Grading rubric,implemented_verified,migration/inbox/export-03/PROMPTS.md,canonical,knowledge/production/grading.md,"original holds private paths, so it is not copied"
+EXP-03-P-006,Render handoff between sessions,superseded,migration/inbox/export-03/PROMPTS.md,superseded,migration/inbox/export-03/PROMPTS.md,
+EXP-03-P-007,Request template for outside grades,implemented_unverified,migration/inbox/export-03/PROMPTS.md,merged,.claude/skills/review-quality/SKILL.md,
+EXP-03-S-001,Finished in this conversation,implemented_verified,migration/inbox/export-03/CURRENT_STATE.md,historical,migration/inbox/export-03/CURRENT_STATE.md,"old look work, replaced by later production"
+EXP-03-S-002,"Unfinished here, do not resume",superseded,migration/inbox/export-03/CURRENT_STATE.md,historical,migration/inbox/export-03/CURRENT_STATE.md,"old look work, replaced by later production"
+EXP-03-S-003,Where production stood later,implemented_unverified,migration/inbox/export-03/CURRENT_STATE.md,superseded,projects/corner-booth-to-yale/STATE.json,newer state from EXP-02 and CHAT ids
+EXP-03-S-004,Live working files are still in a temporary folder,implemented_verified,migration/inbox/export-03/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/PC_FILES.md,at-risk folder; Q-temp-folder in STATE.json
+EXP-03-W-001,Rebuild a look against original frames,implemented_verified,migration/inbox/export-03/WORKFLOWS.md,merged,knowledge/production/,for look: rebuild a look against reference frames
+EXP-03-W-002,Independent grading,implemented_verified,migration/inbox/export-03/WORKFLOWS.md,canonical,.claude/skills/review-quality/SKILL.md,
+EXP-03-W-003,"Two sessions, one project",implemented_verified,migration/inbox/export-03/WORKFLOWS.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-W-004,Resumable render queue,"implemented_verified, superseded",migration/inbox/export-03/WORKFLOWS.md,superseded,studio/pipeline/README.md,resume is built in; checked by a test
+EXP-03-W-005,Find the light that causes a blow-out,implemented_verified,migration/inbox/export-03/WORKFLOWS.md,merged,knowledge/production/,for look: light diagnosis steps
+EXP-04-A-001,"Lineup sheets sheet_A.png, sheet_B.png (user's Nano Banana images)",implemented_verified,migration/inbox/export-04/ASSETS.md,canonical,projects/corner-booth-to-yale/look/ASSETS.json,
+EXP-04-A-002,Reference sheets,implemented_verified,migration/inbox/export-04/ASSETS.md,canonical,projects/corner-booth-to-yale/look/ASSETS.json,
+EXP-04-A-003,"Voice clips, 7 characters",implemented_unverified,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,"music underneath, not production voices"
+EXP-04-A-004,Seven Higgsfield videos,implemented_verified,migration/inbox/export-04/ASSETS.md,merged,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-04-A-005,"Compilation video, 306 s",implemented_verified,migration/inbox/export-04/ASSETS.md,merged,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-04-A-006,Original skill zip,implemented_verified,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,old skill
+EXP-04-A-007,"Skill v2 zip, 34 MB",implemented_verified,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,"old skill, outdated"
+EXP-04-A-008,"Designs B, D, E with textures and meshes, 493 MB",experimental,migration/inbox/export-04/ASSETS.md,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-009,"Hair, motion and full-HD target frames, 674 MB",experimental,migration/inbox/export-04/ASSETS.md,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-010,"Episode engine, 499 MB",implemented_verified,migration/inbox/export-04/ASSETS.md,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-011,"Design C and the chosen dumplings, 97 MB",experimental,migration/inbox/export-04/ASSETS.md,historical,projects/corner-booth-to-yale/look/ASSETS.md,"zip on the PC only; size and place listed, sha256 in ASSETS.json"
+EXP-04-A-012,Three-design board,implemented_verified,migration/inbox/export-04/ASSETS.md,canonical,projects/corner-booth-to-yale/look/design_boards/three_designs_board.jpg,
+EXP-04-A-013,D/E board,experimental,migration/inbox/export-04/ASSETS.md,canonical,projects/corner-booth-to-yale/look/design_boards/designs_D_E_board.jpg,
+EXP-04-A-014,Motion test clips,experimental,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/originals/previews/motion_test_side_by_side.mp4,"experimental, never judged by the user; facts in knowledge/production/motion.md"
+EXP-04-A-015,"Graded boards, Episodes 2 to 5",implemented_verified,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/originals/compilation,boards of the replaced look
+EXP-04-A-016,"""Grind Mode"" draft, 51 s",rejected,migration/inbox/export-04/ASSETS.md,superseded,projects/corner-booth-to-yale/look/ASSETS.md,"draft in the rejected look, PC only"
+EXP-04-A-017,Preview cuts of Episodes 4 and 5,implemented_verified,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,previews in the old look
+EXP-04-A-018,Original compilation upload has gone from Downloads,unresolved,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,content survives elsewhere
+EXP-04-A-019,Prompts of the user's Higgsfield generations,unresolved,migration/inbox/export-04/ASSETS.md,open-question,migration/inbox/export-04/ASSETS.md,prompts not recovered; Higgsfield is not used
+EXP-04-A-020,Clean voice recordings,unresolved,migration/inbox/export-04/ASSETS.md,superseded,projects/corner-booth-to-yale/voices/README.md,AI voices are used now
+EXP-04-A-021,Character views no footage shows,unresolved,migration/inbox/export-04/ASSETS.md,open-question,migration/inbox/export-04/ASSETS.md,missing character views
+EXP-04-A-022,Old-look render frames,unresolved,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,"old look, only on the PC"
+EXP-04-A-024,Design A textures,unresolved,migration/inbox/export-04/ASSETS.md,historical,migration/inbox/export-04/ASSETS.md,design A was not chosen as such; textures only on the PC
+EXP-04-A-025,Visual identity constraints per character,implemented_verified,migration/inbox/export-04/ASSETS.md,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-C-001,Two project folders with different contents,unresolved,migration/inbox/export-04/CONFLICTS.md,open-question,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-C-002,Which look is current,unresolved,migration/inbox/export-04/CONFLICTS.md,superseded,projects/corner-booth-to-yale/look/README.md,answered: the approved Episode 1 stills are the reference
+EXP-04-C-003,The user praised a look that was later replaced,unresolved,migration/inbox/export-04/CONFLICTS.md,superseded,projects/corner-booth-to-yale/look/README.md,praised first look was replaced
+EXP-04-C-004,"The letters A, B and C mean two different things",unresolved,migration/inbox/export-04/CONFLICTS.md,merged,projects/corner-booth-to-yale/look/README.md,
+EXP-04-C-005,The skill text lags behind its rules,unresolved,migration/inbox/export-04/CONFLICTS.md,superseded,migration/inbox/export-04/CONFLICTS.md,old skill is not active
+EXP-04-C-006,Leo's hair: glossy or matte,unresolved,migration/inbox/export-04/CONFLICTS.md,open-question,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-C-007,Mr. Wu or Mr. Whitfield,unresolved,migration/inbox/export-04/CONFLICTS.md,open-question,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-C-008,Self-scores against outside scores,unresolved,migration/inbox/export-04/CONFLICTS.md,merged,knowledge/production/grading.md,
+EXP-04-C-009,Compilation remake or reusable studio,unresolved,migration/inbox/export-04/CONFLICTS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-C-010,Real university name and crest,unresolved,migration/inbox/export-04/CONFLICTS.md,open-question,knowledge/publishing/platform-rules.md,also Q-real-names in STATE.json
+EXP-04-C-011,"Horizontal tools, vertical format",unresolved,migration/inbox/export-04/CONFLICTS.md,merged,studio/pipeline/TROUBLESHOOTING.md,the builder is upright; the old splice tools are not
+EXP-04-C-012,Project story in shared tools,unresolved,migration/inbox/export-04/CONFLICTS.md,canonical,studio/pipeline/README.md,engine separated from the series
+EXP-04-C-013,brick-sitcom-rebuild describes an older state,unresolved,migration/inbox/export-04/CONFLICTS.md,historical,migration/inbox/export-04/CONFLICTS.md,older repository
+EXP-04-D-001,Character creation by DNA and staged reference sheets,implemented_verified,migration/inbox/export-04/DECISIONS.md,canonical,.claude/skills/design-character/SKILL.md,
+EXP-04-D-002,"Use existing assets, spend no credits",user_approved,migration/inbox/export-04/DECISIONS.md,canonical,projects/USER_RULES.md,
+EXP-04-D-003,Leo's voice sample,"user_approved, superseded",migration/inbox/export-04/DECISIONS.md,historical,migration/inbox/export-04/DECISIONS.md,replaced by Leo 04
+EXP-04-D-004,"Original episode ""Grind Mode"" (ep07)","implemented_verified, rejected",migration/inbox/export-04/DECISIONS.md,historical,migration/inbox/export-04/DECISIONS.md,pictures rejected; script never judged and not in use
+EXP-04-D-005,YALE instead of IVY HALL,user_approved,migration/inbox/export-04/DECISIONS.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-D-006,"First look comparison: samples A, B and C",superseded,migration/inbox/export-04/DECISIONS.md,merged,projects/corner-booth-to-yale/look/README.md,history of the look; grades for C came from its own builder
+EXP-04-D-007,"Keep Higgsfield clips, replace only weak parts",superseded,migration/inbox/export-04/DECISIONS.md,superseded,migration/inbox/export-04/DECISIONS.md,replaced by EXP-04-D-009
+EXP-04-D-008,The 8 out of 10 rule with a double-check,user_approved,migration/inbox/export-04/DECISIONS.md,canonical,knowledge/production/grading.md,8-point rule is the user's; the cap at 7 is Claude's
+EXP-04-D-009,One look for the whole video,user_approved,migration/inbox/export-04/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-D-010,The dark-wood lantern room,superseded,migration/inbox/export-04/DECISIONS.md,superseded,projects/corner-booth-to-yale/look/README.md,dark room replaced by the tan-walled room
+EXP-04-D-011,Splitting the render with a second chat,superseded,migration/inbox/export-04/DECISIONS.md,superseded,studio/pipeline/TROUBLESHOOTING.md,one owner per queue
+EXP-04-D-012,"Restart, then pause, Episode 2",user_approved,migration/inbox/export-04/DECISIONS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-D-013,Rebuild from scratch in three designs,"user_approved, implemented_verified",migration/inbox/export-04/DECISIONS.md,merged,projects/corner-booth-to-yale/look/README.md,history of the look; grades for C came from its own builder
+EXP-04-D-014,"B's people, C's dumplings, two more designs",user_approved,migration/inbox/export-04/DECISIONS.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-D-015,D or E,"unresolved, implemented_verified",migration/inbox/export-04/DECISIONS.md,merged,projects/corner-booth-to-yale/look/README.md,history of the look; grades for C came from its own builder
+EXP-04-D-016,"New hair: use some, not all",implemented_verified,migration/inbox/export-04/DECISIONS.md,rejected-recorded,knowledge/production/rejected.md,
+EXP-04-D-017,Faster rendering,implemented_verified,migration/inbox/export-04/DECISIONS.md,merged,knowledge/production/rendering.md,
+EXP-04-D-018,Speaker corrections,"implemented_verified, unresolved",migration/inbox/export-04/DECISIONS.md,historical,migration/inbox/export-04/DECISIONS.md,only about who speaks in the old compilation video
+EXP-04-K-001,Character likeness comes first,user_approved,migration/inbox/export-04/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-K-002,Samples and approval before full renders,user_approved,migration/inbox/export-04/KNOWLEDGE.md,merged,projects/USER_RULES.md,
+EXP-04-K-003,"Grade every frame, redo anything under 8",user_approved,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/grading.md,8-point rule is the user's; the cap at 7 is Claude's
+EXP-04-K-004,The builder's own scores run high,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/production/grading.md,
+EXP-04-K-005,"No Higgsfield credits, no paid services",user_approved,migration/inbox/export-04/KNOWLEDGE.md,merged,projects/USER_RULES.md,
+EXP-04-K-006,One continuous quality across a video,user_approved,migration/inbox/export-04/KNOWLEDGE.md,canonical,projects/USER_RULES.md,
+EXP-04-K-007,Smooth motion,user_approved,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/production/motion.md,12 and 24 fps were Claude's ideas; the user said choppy
+EXP-04-K-008,Keep the game-style indicator boxes,user_approved,migration/inbox/export-04/KNOWLEDGE.md,merged,studio/pipeline/HANDOFF.md,panels = hud_states
+EXP-04-K-009,Signs read YALE,user_approved,migration/inbox/export-04/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-K-010,"Match everything, not only the figures",user_approved,migration/inbox/export-04/KNOWLEDGE.md,merged,projects/USER_RULES.md,visible change rule; for look: background and light matter as much as figures
+EXP-04-K-011,Work economically with agents,user_approved,migration/inbox/export-04/KNOWLEDGE.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-012,The script will be revisited,user_approved,migration/inbox/export-04/KNOWLEDGE.md,superseded,projects/USER_RULES.md,the user writes the scripts
+EXP-04-K-020,What makes a figure look like the original,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/look-and-light.md,
+EXP-04-K-021,Room and light that match the originals,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-04-K-022,Lighting faults and causes,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/look-and-light.md,
+EXP-04-K-023,Hair notes per character,implemented_unverified,migration/inbox/export-04/KNOWLEDGE.md,merged,projects/corner-booth-to-yale/characters/README.md,measurements stay in the hair notes of export 04
+EXP-04-K-024,Grandpa must not be shown from behind,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-K-025,Two hair modules take their size arguments in different orders,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/look-and-light.md,
+EXP-04-K-026,Staging rules learned per episode,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-04-K-027,A good still can hide a bad clip,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-04-K-028,Arm poses that hold up,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-04-K-029,Motion facts measured from the original,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-04-K-030,The motion test,experimental,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-04-K-031,Expressions come from timing.json,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-04-K-040,Render speed settings,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/production/rendering.md,
+EXP-04-K-041,"One GPU, one render at a time",implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/production/rendering.md,
+EXP-04-K-042,Freeze shared character files during a render,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-043,Resumable rendering,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/production/rendering.md,
+EXP-04-K-044,Windows setup that works,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,providers/blender.md,ffmpeg part in providers/ffmpeg.md; old BRICK_ switches belong to the old engine
+EXP-04-K-045,Check that files are fresh before grading,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/production/grading.md,
+EXP-04-K-046,Working files sit in a temporary folder,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-047,Coordinating several chats,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-048,Higgsfield access limits,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,providers/higgsfield.md,for look: connected tool is read-only
+EXP-04-K-049,Seedance and Kling limits used by the planner,implemented_unverified,migration/inbox/export-04/KNOWLEDGE.md,merged,providers/higgsfield.md,for look: unverified Seedance and Kling limits
+EXP-04-K-060,"Why video models drift, and the remedy",implemented_unverified,migration/inbox/export-04/KNOWLEDGE.md,merged,providers/higgsfield.md,
+EXP-04-K-061,DNA corrections made from footage,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,merged,projects/corner-booth-to-yale/characters/MOM/dna.json,the corrected facts are in the eight dna.json files
+EXP-04-K-062,Gaps in the reference sheets,unresolved,migration/inbox/export-04/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-04-K-063,Voice samples cut from the videos,"implemented_unverified, superseded",migration/inbox/export-04/KNOWLEDGE.md,superseded,knowledge/audio/rejected.md,locked voices replace the samples
+EXP-04-K-070,Viral research database specification,proposed,migration/inbox/export-04/KNOWLEDGE.md,merged,knowledge/research/README.md,prompt section; workbook probably made from it
+EXP-04-K-071,Target production chain,proposed,migration/inbox/export-04/KNOWLEDGE.md,merged,.claude/skills/resume-production/SKILL.md,research to publishing chain is covered by the skills table
+EXP-04-K-072,Compilation structure used as the test piece,implemented_verified,migration/inbox/export-04/KNOWLEDGE.md,historical,migration/inbox/export-04/KNOWLEDGE.md,old test piece
+EXP-04-P-001,"User's viral research master prompt, verbatim",proposed,migration/inbox/export-04/PROMPTS.md,canonical,knowledge/research/viral_research_master_prompt.md,byte-exact; proposal and template
+EXP-04-P-002,"All 34 user messages, verbatim (this export request and the repository link left out)",implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,"source record, used as evidence in DECISIONS.md"
+EXP-04-P-003,Skill `brick-sitcom-studio` v2,implemented_verified,migration/inbox/export-04/PROMPTS.md,superseded,projects/corner-booth-to-yale/DECISIONS.md,"old skill, do not install"
+EXP-04-P-004,Look guide,implemented_verified,migration/inbox/export-04/PROMPTS.md,superseded,projects/corner-booth-to-yale/look/README.md,old look guide describes the dark room
+EXP-04-P-005,Grading rubric,"user_approved, implemented_verified",migration/inbox/export-04/PROMPTS.md,canonical,knowledge/production/grading.md,"original holds private paths, so it is not copied"
+EXP-04-P-006,Brief: rebuild weak segments,"implemented_verified, superseded",migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,compilation remake dropped
+EXP-04-P-007,Brief: rebuild Higgsfield segments in one look,implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,compilation remake dropped
+EXP-04-P-008,"Brief: three designs, one target",implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/originals/agent-briefs,briefs of finished rounds; fix list kept in knowledge/production/look-and-light.md
+EXP-04-P-009,Brief: D and E with the ranked fix list,implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/originals/agent-briefs,briefs of finished rounds; fix list kept in knowledge/production/look-and-light.md
+EXP-04-P-010,Brief: hair and motion specialists,implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/originals/agent-briefs,briefs of finished rounds; fix list kept in knowledge/production/look-and-light.md
+EXP-04-P-011,"Character prompt packs, 8 stages for 8 characters",implemented_unverified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,"files are in the older repo brick-sitcom-rebuild, never run"
+EXP-04-P-012,"Character DNA, 8 files",implemented_verified,migration/inbox/export-04/PROMPTS.md,canonical,projects/corner-booth-to-yale/characters/TEEN/dna.json,"eight files, one per character folder"
+EXP-04-P-013,Splice and overlay tools,implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,1920x1080 only; pointed to from studio/pipeline/TROUBLESHOOTING.md
+EXP-04-P-014,"Render queue, grading sheet and splice plan",implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,compilation remake dropped
+EXP-04-P-015,"GPU lock, crop comparison, board and backup tools",implemented_verified,migration/inbox/export-04/PROMPTS.md,merged,studio/render/README.md,crops.py copied; newer gpu.sh from export 02 used
+EXP-04-P-016,Render benchmark,implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,benchmark of the old engine; results in knowledge/production/rendering.md
+EXP-04-P-017,"Episode engine v3: scripts, sets, staged episodes","implemented_verified, superseded",migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/originals/skill/brick-sitcom-studio,"first engine, 12 fps, replaced"
+EXP-04-P-018,"Designs A, B, D, E: code, notes, reviews",experimental,migration/inbox/export-04/PROMPTS.md,merged,studio/render/README.md,design E modules and hair modules copied to studio/render/base_older as older versions; the rest stays in the inbox
+EXP-04-P-019,Hair modules and notes,experimental,migration/inbox/export-04/PROMPTS.md,merged,studio/render/README.md,design E modules and hair modules copied to studio/render/base_older as older versions; the rest stays in the inbox
+EXP-04-P-020,Motion modules and director plan,experimental,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/originals/look-designs/M,experimental motion modules
+EXP-04-P-021,"Per-episode manifests, scores, lessons",implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/originals/compilation,old episodes; staging lessons in knowledge/production/motion.md
+EXP-04-P-022,"Handoffs: later D copy, stale C copy, obsolete split",implemented_verified,migration/inbox/export-04/PROMPTS.md,historical,migration/inbox/export-04/PROMPTS.md,replaced by STATE.json
+EXP-04-P-023,Memory notes written in this chat,implemented_verified,migration/inbox/export-04/PROMPTS.md,merged,projects/USER_RULES.md,memory notes; the rules are in USER_RULES.md and DECISIONS.md
+EXP-04-P-024,Reference sheet builder,implemented_verified,migration/inbox/export-04/PROMPTS.md,canonical,studio/render/review/sheets.py,
+EXP-04-P-025,Reusable wording for reviewers and builders,implemented_verified,migration/inbox/export-04/PROMPTS.md,merged,.claude/skills/review-quality/SKILL.md,
+EXP-04-S-001,Built and working in this conversation,implemented_verified,migration/inbox/export-04/CURRENT_STATE.md,historical,migration/inbox/export-04/CURRENT_STATE.md,old engine and look
+EXP-04-S-002,What the user approved here,user_approved,migration/inbox/export-04/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-S-003,Unfinished when this conversation stopped,unresolved,migration/inbox/export-04/CURRENT_STATE.md,historical,migration/inbox/export-04/CURRENT_STATE.md,replaced by the Episode 1 look; speaker question in DECISIONS.md
+EXP-04-S-004,Blocked generation steps,unresolved,migration/inbox/export-04/CURRENT_STATE.md,merged,providers/higgsfield.md,for look: blocked by the no-credits rule
+EXP-04-S-005,Later state recorded by other chats,implemented_unverified,migration/inbox/export-04/CURRENT_STATE.md,superseded,projects/corner-booth-to-yale/STATE.json,
+EXP-04-S-006,Order of use during consolidation,proposed,migration/inbox/export-04/CURRENT_STATE.md,historical,migration/inbox/export-04/CURRENT_STATE.md,"advice for this consolidation, followed"
+EXP-04-W-001,Create or upgrade a character,implemented_verified,migration/inbox/export-04/WORKFLOWS.md,canonical,.claude/skills/design-character/SKILL.md,
+EXP-04-W-002,Local episode from JSON to video,implemented_verified,migration/inbox/export-04/WORKFLOWS.md,superseded,studio/pipeline/render_episode.py,for engine: old director.py chain replaced
+EXP-04-W-003,Rebuild segments of an existing video,implemented_verified,migration/inbox/export-04/WORKFLOWS.md,merged,studio/pipeline/TROUBLESHOOTING.md,paused method
+EXP-04-W-004,"Grade, redo, double-check",user_approved,migration/inbox/export-04/WORKFLOWS.md,canonical,.claude/skills/review-quality/SKILL.md,
+EXP-04-W-005,"Subtitles, boxes and splice",implemented_verified,migration/inbox/export-04/WORKFLOWS.md,merged,studio/pipeline/TROUBLESHOOTING.md,1920x1080 only
+EXP-04-W-006,Compare several looks,implemented_verified,migration/inbox/export-04/WORKFLOWS.md,merged,.claude/skills/design-character/SKILL.md,
+EXP-04-W-007,Motion clip with real audio,experimental,migration/inbox/export-04/WORKFLOWS.md,historical,migration/inbox/export-04/originals/look-designs/M/NOTES.md,experimental; replaced by the kit
+EXP-04-W-008,Higgsfield prompt pack (lane B),implemented_unverified,migration/inbox/export-04/WORKFLOWS.md,merged,providers/higgsfield.md,"for look: prompt pack stops before Generate, never run"
+EXP-04-W-009,Backup and handoff between chats,implemented_verified,migration/inbox/export-04/WORKFLOWS.md,superseded,START_HERE.md,repository replaces the handoff file; pack.py stays in the inbox
+EXP-04-W-010,Where information was lost or typed twice,proposed,migration/inbox/export-04/WORKFLOWS.md,canonical,studio/pipeline/HANDOFF.md,"proposal now built, not yet used on a real episode"

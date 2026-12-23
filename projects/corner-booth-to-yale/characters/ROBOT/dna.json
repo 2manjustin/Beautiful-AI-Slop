@@ -1,0 +1,97 @@
+{
+  "id": "ROBOT",
+  "display": "BAO-BOT",
+  "role": "Deadpan robot waiter.",
+  "age": "robot",
+  "personality": "Literal-minded, deadpan, helpful. Says 'Beep.' before lines.",
+  "silhouette": "Small rounded white robot: wide TV-shaped head with a black screen and two glowing blue eyes, red bow tie, serving tray, wheeled base",
+  "build": {
+    "height": "0.80 (reaches about an adult's shoulder)",
+    "body": "Boxy rounded white torso, grey jointed arms, white skirt base on four dark wheels",
+    "head": "Wide rounded-rectangle head, wider than the torso"
+  },
+  "head": {
+    "skin": "glossy white plastic",
+    "skin_hex": "#F4F4F2",
+    "eyes": "two glowing cyan oval eyes on a black glossy screen; eye shapes change for expressions (arcs for happy, tilted for sad)",
+    "brows": "none",
+    "mouth": "none (expression lives in the eye shapes)",
+    "nose": "none",
+    "extras": "grey disc 'ears' on both sides of the head with a glowing cyan ring"
+  },
+  "hair": {
+    "style": "none",
+    "color": "none",
+    "hex": "",
+    "detail": ""
+  },
+  "outfit": [
+    {
+      "item": "bow tie",
+      "color": "bright red",
+      "hex": "#C8202A",
+      "material": "glossy plastic",
+      "detail": "on the chest just below the neck"
+    },
+    {
+      "item": "chest hatch",
+      "color": "white",
+      "hex": "#EDEDED",
+      "material": "glossy plastic",
+      "detail": "small rectangular panel below the bow tie with one round grey button; no lights on the chest"
+    },
+    {
+      "item": "serving tray",
+      "color": "silver",
+      "hex": "#B4B9BE",
+      "material": "brushed metal",
+      "detail": "held level at waist height in both claws"
+    }
+  ],
+  "hands": "grey round pincer claws on grey jointed arms",
+  "accessories": [
+    "red bow tie",
+    "silver serving tray"
+  ],
+  "signature_props": [
+    "serving tray",
+    "teapot"
+  ],
+  "expressions": {
+    "default": "smile",
+    "range": [
+      "smile (round eyes)",
+      "grin (happy arcs)",
+      "sad (tilted ovals)",
+      "shock (big ovals)",
+      "flat (thin lines)"
+    ]
+  },
+  "signature_poses": [
+    "rolling in with the tray held level",
+    "head tilt",
+    "tiny bow"
+  ],
+  "never": [
+    "never has a human face, mouth or legs",
+    "eyes always glowing cyan (never red)",
+    "always on wheels",
+    "never taller than the adults",
+    "no coloured lights or screens on the chest (the only glow is the eyes and ear rings)"
+  ],
+  "voice": {
+    "kokoro": "af_nova",
+    "speed": 1.1,
+    "cents": 250,
+    "robot": true,
+    "higgsfield": "small, flat, pleasant synthetic robot voice with a light digital buzz"
+  },
+  "sheet": {
+    "file": "sheet_B.png",
+    "position": "3rd from left"
+  },
+  "blender": {
+    "type": "robot",
+    "scale": 1.15
+  }
+}

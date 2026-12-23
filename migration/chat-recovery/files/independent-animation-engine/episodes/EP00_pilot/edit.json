@@ -1,0 +1,7 @@
+{
+  "episode_id": "EP00_pilot",
+  "clips": [
+    {"file": "outputs/EP00_pilot/SC01_acceptance/draft/SC01_acceptance_draft.mp4"},
+    {"file": "outputs/EP00_pilot/SC02_late_night/draft/SC02_late_night_draft.mp4", "transition": "fadeblack", "duration": 0.6}
+  ]
+}

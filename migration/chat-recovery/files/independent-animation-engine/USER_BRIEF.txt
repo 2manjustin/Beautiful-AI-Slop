@@ -1,0 +1,1061 @@
+I want you to develop a comprehensive character consistency, animation, cinematography, and video generation skill for my Making It Out of the Hood project.
+
+I am currently using Higgsfield to generate videos. Your objective is to understand our entire existing production pipeline and develop a repeatable system that preserves character identity, movement, visual style, storytelling, and cinematic continuity across every episode.
+
+Do not approach this as a one-time image or video generation task. We are building a long-term animated series with a permanent cast of characters.
+
+Phase 1: Understand the existing project
+
+Before making changes, thoroughly investigate the existing GitHub repository, relevant branches, skills, documentation, production assets, and previous generations.
+
+Understand the complete workflow, including:
+
+* Story development and scriptwriting
+* Storyboarding
+* Character design
+* Image generation
+* Scene composition
+* Higgsfield video generation
+* Character animation and movement
+* Cinematography
+* Audio and sound design
+* Video editing
+* Publishing
+
+Review previous successful and unsuccessful generations to identify what worked, what caused visual inconsistencies, and how the workflow can be improved.
+
+Preserve existing successful workflows. Do not replace an effective production system unnecessarily.
+
+Phase 2: Understand and reverse-engineer the canonical characters
+
+Use the attached original four-character lineup as the absolute source of truth.
+
+Our permanent cast consists of:
+
+* CHAR_01 — Young male protagonist
+* CHAR_02 — Mother
+* CHAR_03 — Grandmother
+* CHAR_04 — Grandfather
+
+Analyze each character at an extremely granular level, including:
+
+* Head geometry
+* Facial proportions
+* Eye shape and placement
+* Eyebrows
+* Mouth geometry
+* Skin tone
+* Hair geometry, texture, and silhouette
+* Body proportions
+* Relative heights
+* Shoulder width
+* Arm and leg dimensions
+* Hand geometry
+* Clothing geometry and materials
+* Accessories
+* Footwear
+* Surface reflectivity
+* Rendering style
+
+These characters are finalized designs, not conceptual inspiration for new characters.
+
+Think of them as existing animated actors who are being placed into different scenes.
+
+Phase 3: Create a complete visual character bible
+
+Create reference sheets for all four characters, matching the supplied example sheets and preserving the exact original designs.
+
+A. Character turnaround sheets
+
+For each character, generate:
+
+1. Front view
+2. Front three-quarter view
+3. Left side profile
+4. Right side profile
+5. Back three-quarter view
+6. Back view
+
+All views must maintain consistent proportions, clothing, scale, and facial identity.
+
+Use neutral studio lighting, an uncluttered background, and consistent orthographic viewing angles.
+
+B. Facial expression sheets
+
+Create an expression library for every character, including:
+
+* Neutral
+* Happy
+* Sad
+* Worried
+* Surprised
+* Angry
+* Frustrated
+* Exhausted
+* Confused
+* Determined
+* Proud
+* Disappointed
+* Crying
+* Laughing
+
+Expressions must adjust the existing facial features without redesigning the face.
+
+C. Pose reference sheets
+
+Create full-body pose sheets showing:
+
+* Standing
+* Walking
+* Running
+* Sitting
+* Kneeling
+* Reaching
+* Pointing
+* Carrying objects
+* Hugging
+* Talking
+* Listening
+* Eating
+* Sleeping
+* Thinking
+
+Include story-specific poses, such as studying at a desk, working at the family restaurant, interacting with customers, and spending time with family.
+
+D. Material and texture sheets
+
+Document each character’s exact visual materials:
+
+* Hair
+* Skin
+* Clothing
+* Fabric stitching
+* Accessories
+* Shoes
+* Color palette
+* Surface finishes
+
+Record representative color values from the original reference image while accounting for its lighting.
+
+E. Family scale reference sheet
+
+Create a lineup showing all four characters standing on the same ground plane.
+
+Preserve their relative heights, head sizes, body proportions, and silhouettes.
+
+Use the original lineup to establish relative measurements rather than inventing absolute physical dimensions.
+
+F. Character interaction sheets
+
+Create reference sheets demonstrating:
+
+* Mother and protagonist talking
+* Grandmother comforting the protagonist
+* Grandfather sitting beside the protagonist
+* Family eating together
+* Family working in the restaurant
+* Family hugging
+* Characters passing objects to one another
+
+Ensure their relative scale remains consistent during physical interactions.
+
+Phase 4: Understand Higgsfield
+
+Investigate Higgsfield’s current video generation capabilities, official documentation, available models, and the tools accessible within my account.
+
+Understand which capabilities are best for:
+
+* Image-to-video generation
+* Reference-image conditioning
+* Character consistency
+* Start and end frame control
+* Body movement
+* Facial expressions
+* Camera motion
+* Scene transitions
+* Multi-character interactions
+* Cinematic shots
+* Extending existing clips
+
+Do not assume every Higgsfield model supports the same features. Identify the exact model and controls available for each workflow.
+
+Create a model-selection guide explaining which generation approach should be used for different types of scenes.
+
+Phase 5: Build a character movement bible
+
+The characters should not simply look identical. They should also behave and move consistently.
+
+Establish a permanent physical performance profile for each character, including:
+
+* Walking style
+* Walking speed
+* Posture
+* Arm movement
+* Hand gestures
+* Head movement
+* Eye movement
+* Facial expressions
+* Body language
+* Emotional reactions
+* Sitting and standing movements
+* Physical interaction with other characters
+
+Their movements must remain compatible with their stylized block-based anatomy.
+
+Avoid realistic human anatomical movement that would deform their geometry.
+
+Protagonist
+
+Develop a youthful movement profile with energetic but natural gestures, believable hesitation, curiosity, moments of exhaustion, and growing confidence throughout the story.
+
+Mother
+
+Develop a purposeful, hardworking movement profile with efficient hand movements, warm gestures, and subtle expressions of care, stress, or exhaustion.
+
+Grandmother
+
+Develop a gentle, slightly slower movement profile with deliberate gestures and expressive, comforting body language without relying on exaggerated age-related stereotypes.
+
+Grandfather
+
+Develop a composed and deliberate movement profile with natural gestures, stable posture, and appropriate emotional expressiveness.
+
+Treat these initial performance profiles as creative proposals. Refine them based on the existing scripts and character personalities.
+
+Phase 6: Create motion reference sheets
+
+In addition to static character sheets, create sequential movement reference boards.
+
+Examples include:
+
+* Eight-frame walking cycle
+* Running cycle
+* Sitting-down sequence
+* Standing-up sequence
+* Head-turn sequence
+* Reaching for an object
+* Picking up and carrying an object
+* Hugging sequence
+* Conversational gesture sequence
+* Restaurant work sequence
+
+Each sequence must show the same character moving through successive poses without changing their face, body shape, clothing, or proportions.
+
+Where practical, create short motion validation clips in Higgsfield after establishing the static reference frames.
+
+Phase 7: Establish a cinematic language
+
+Develop a consistent cinematography system for the series.
+
+Document the appropriate use of:
+
+* Static camera
+* Slow dolThe five character reference sheets are now complete. For Making It Out of the Hood, I would go beyond prompt engineering and have Claude build an independent animation production engine.
+
+Instead of relying on Higgsfield to regenerate your characters in every video, the system should use permanent character assets, reusable movements, camera presets, environments, and automated rendering workflows.
+
+The production system
+
+<box border radius="xl" padding={3} gap={2}>
+  <box background="surface-secondary" radius="md" padding={3}>
+    **Permanent character assets**
+<caption>3D models, textures, expressions, animation rigs</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary" size="lg"/></row>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box border radius="md" padding={3}>
+        **Motion library**
+    <caption>Walking, talking, working, emotional reactions</caption>
+  </box>
+</grid-item>
+<grid-item>
+  <box border radius="md" padding={3}>
+    **Environment library**
+    <caption>Restaurant, home, school, neighborhood</caption>
+  </box>
+</grid-item>
+<grid-item>
+  <box border radius="md" padding={3}>
+    **Camera library**
+    <caption>Tracking, dolly, close-up, cinematic reveals</caption>
+  </box>
+</grid-item>
+<grid-item>
+  <box border radius="md" padding={3}>
+    **Lighting library**
+    <caption>Daylight, nighttime, dramatic, nostalgic</caption>
+  </box>
+</grid-item>
+  </grid>
+  <row justify="center"><icon name="arrow-down" color="secondary" size="lg"/></row>
+  <box background="surface" border radius="md" padding={3}>
+    **Automated production engine**
+<caption>Script → Storyboard → Scene composition → Animation → Rendering → Editing</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary" size="lg"/></row>
+  <box background="#166534" theme="dark" radius="md" padding={3} align="center">
+    **Finished episodes**
+Consistent characters • Repeatable production • No required paid subscriptions
+  </box>
+</box>
+
+Complete master prompt for Claude
+
+Upload the original character lineup, the five reference sheets I generated, and any existing Higgsfield videos when you send this prompt.
+
+# PRIMARY OBJECTIVE
+
+I want you to develop a permanent, repeatable, automated animation production system for my project, Making It Out of the Hood.
+
+Currently, I use Higgsfield to generate cinematic videos. Although the results are visually appealing, I do not want our production process to depend on Higgsfield, paid generation credits, subscriptions, or any single proprietary video generation platform.
+
+Your objective is to understand how our existing content was created, reverse-engineer its visual and motion characteristics, and develop an independent production pipeline capable of producing comparable original animations using free, open-source, or genuinely free-to-use tools.
+
+Do not simply recommend alternative video generators. Build a functioning, reusable production system.
+
+PHASE 1 — UNDERSTAND THE ENTIRE PROJECT
+
+Explore the existing GitHub repository and all relevant branches before making any architectural decisions.
+
+Review:
+
+* Existing Markdown documentation
+* Project skills and instructions
+* Character assets
+* Previous scripts and storyboards
+* Original image generation prompts
+* Higgsfield video prompts and settings, where available
+* Existing animations and published content
+* Camera movements and cinematography
+* Editing and sound design workflows
+* Previous experiments and failed approaches
+* Existing integrations, connectors, APIs, and dependencies
+
+Understand the entire production workflow, from initial story development through final video publishing.
+
+Preserve existing work. Create a dedicated development branch for the independent animation engine.
+
+Do not overwrite or remove the current production system.
+
+PHASE 2 — REVERSE-ENGINEER THE EXISTING HIGGSFIELD VIDEOS
+
+Analyze the actual video files I provide.
+
+I do not want a superficial visual summary. I want you to study how the animations function across time.
+
+Analyze each video at both a shot level and a frame level.
+
+For every shot, document:
+
+Character movement
+
+* Starting and ending poses
+* Walking and running cycles
+* Arm swings
+* Head rotations
+* Eye direction
+* Blinking
+* Facial expression transitions
+* Hand gestures
+* Torso movements
+* Weight shifting
+* Character interactions
+* Anticipation before an action
+* Acceleration and deceleration
+* Movement timing
+* Contact with objects and surfaces
+* Subtle idle movements
+
+Camera movement
+
+* Camera position and orientation
+* Push-ins and pull-outs
+* Dolly movements
+* Tracking shots
+* Pans and tilts
+* Orbit movements
+* Camera shake
+* Framing and composition
+* Apparent focal length
+* Perspective
+* Depth of field
+* Parallax
+* Focus transitions
+* Movement speed and easing
+
+Environmental movement
+
+* Moving backgrounds
+* Changes in lighting
+* Shadow behavior
+* Atmospheric effects
+* Moving objects
+* Reflections
+* Environmental interactions
+
+Editing characteristics
+
+* Shot duration
+* Pacing
+* Transitions
+* Emotional beats
+* Cut timing
+* Visual continuity
+* Storytelling composition
+
+Where technically possible, extract representative keyframes, pose sequences, and motion data from the source videos.
+
+Distinguish measured observations from estimated or inferred parameters. Do not pretend that exact camera settings, original model parameters, or hidden Higgsfield settings can be recovered from rendered videos alone.
+
+Use these findings to reproduce the cinematic qualities of our original content without requiring Higgsfield.
+
+PHASE 3 — ESTABLISH PERMANENT CHARACTER IDENTITIES
+
+The attached original four-character lineup is the definitive visual source of truth.
+
+The additional reference sheets are supporting production assets.
+
+These characters are already designed. Do not create new interpretations of them.
+
+Establish the following permanent IDs:
+
+* CHAR_01 — Protagonist
+* CHAR_02 — Mother
+* CHAR_03 — Grandmother
+* CHAR_04 — Grandfather
+
+For every character, permanently establish:
+
+* Head geometry
+* Facial proportions
+* Eye shape and placement
+* Hair geometry
+* Hair texture and color
+* Skin tone
+* Body proportions
+* Relative height
+* Hand and foot geometry
+* Clothing geometry
+* Fabric textures
+* Accessories
+* Material properties
+* Signature facial characteristics
+* Character silhouette
+
+Treat each character as an existing animated actor, not as a new image generation prompt.
+
+Characters must not gradually change between scenes, episodes, or generations.
+
+If a supporting reference sheet conflicts with the original lineup, prioritize the original lineup.
+
+PHASE 4 — BUILD CHARACTER REFERENCE SHEETS
+
+Use the provided reference sheets as examples and supporting assets.
+
+Create a standardized, comprehensive reference package for every character.
+
+A. Character turnaround sheet
+
+Include:
+
+* Front view
+* Front three-quarter view
+* Left side view
+* Right side view
+* Rear three-quarter view
+* Back view
+* Top view, where useful
+
+Use consistent camera scale, lighting, proportions, and geometry.
+
+B. Expression sheet
+
+Include:
+
+* Neutral
+* Happy
+* Excited
+* Sad
+* Worried
+* Angry
+* Surprised
+* Disappointed
+* Confused
+* Embarrassed
+* Determined
+* Exhausted
+* Crying
+* Laughing
+* Talking
+
+Expressions must not alter the underlying facial identity.
+
+C. Body pose sheet
+
+Include:
+
+* Standing
+* Walking
+* Running
+* Sitting
+* Reaching
+* Kneeling
+* Carrying objects
+* Crossing arms
+* Waving
+* Pointing
+* Looking down
+* Looking up
+* Hugging another character
+
+D. Mouth animation sheet
+
+Develop reusable mouth shapes for dialogue and lip synchronization.
+
+Preserve the original facial style. Do not introduce realistic human anatomy.
+
+E. Material sheet
+
+Document exact or approved:
+
+* Skin colors
+* Hair colors
+* Clothing colors
+* Fabric patterns
+* Surface roughness
+* Material finishes
+* Stitching
+* Accessories
+
+F. Family scale sheet
+
+Place all four characters on the same ground plane.
+
+Document their relative heights, widths, head sizes, limb lengths, and overall body proportions.
+
+Do not independently resize characters for visual convenience.
+
+G. Movement sequence sheets
+
+Create sequential illustrations showing the important stages of common movements.
+
+Examples:
+
+* Walking cycle
+* Running cycle
+* Turning around
+* Sitting down
+* Standing up
+* Picking up an object
+* Handing an object to another character
+* Hugging
+* Talking while walking
+* Working in a restaurant
+
+These sheets should show how the characters move, not just how they look.
+
+Where possible, generate all reference sheets directly from the permanent 3D character models after their approval.
+
+PHASE 5 — BUILD REUSABLE 3D CHARACTER MODELS
+
+Investigate free and open-source methods for converting our reference designs into reusable 3D character assets.
+
+Prioritize Blender and programmable 3D workflows if they provide the best combination of consistency, control, automation, and cost.
+
+Do not rely exclusively on text-to-video generation.
+
+For each character, create:
+
+* A permanent 3D mesh
+* Fixed body proportions
+* Sculpted hair assets
+* Clothing geometry and textures
+* Facial features
+* Materials
+* Skeletal animation rig
+* Facial expression controls
+* Eye movement controls
+* Mouth animation controls
+* Pose controls
+* Reusable animation compatibility
+
+Maintain the original rounded, block-based aesthetic rather than turning the characters into realistic humans or generic voxel characters.
+
+Use the original lineup to validate the front-facing render of each model.
+
+Any unseen geometry must be treated as a proposed reconstruction until approved.
+
+Once approved, freeze the character models as canonical production assets.
+
+Do not regenerate the underlying character geometry for each scene.
+
+PHASE 6 — DEVELOP A PERMANENT MOVEMENT LIBRARY
+
+Create a reusable animation library based on the movement analysis of our existing Higgsfield videos.
+
+Organize movements into categories.
+
+Locomotion
+
+* Idle standing
+* Slow walking
+* Normal walking
+* Fast walking
+* Running
+* Turning
+* Starting and stopping
+* Walking upstairs
+* Walking while carrying objects
+
+Emotional movements
+
+* Looking disappointed
+* Lowering the head
+* Celebrating
+* Crying
+* Nervous fidgeting
+* Expressing excitement
+* Looking shocked
+* Thinking
+* Showing exhaustion
+* Expressing determination
+
+Social movements
+
+* Talking
+* Listening
+* Hugging
+* Handshakes
+* Waving
+* Pointing
+* Nodding
+* Sitting together
+* Handing objects to another character
+
+Restaurant movements
+
+* Preparing food
+* Cooking
+* Cleaning tables
+* Washing dishes
+* Serving customers
+* Working at the register
+* Carrying plates
+* Opening doors
+* Counting money
+* Working behind a counter
+
+Every movement should be reusable and parameterized where possible.
+
+For example, a walking animation should support changes in:
+
+* Speed
+* Direction
+* Duration
+* Starting position
+* Ending position
+* Emotional intensity
+* Character identity
+* Arm movement
+* Eye direction
+
+Store animations in reusable formats compatible with the selected production engine.
+
+Do not develop a new animation from scratch every time we need a character to walk.
+
+PHASE 7 — BUILD ANIMATION PRINCIPLES INTO THE SYSTEM
+
+Our animations must feel cinematic and alive rather than stiff or robotic.
+
+Document and implement:
+
+* Anticipation
+* Follow-through
+* Overlapping action
+* Ease-in and ease-out
+* Natural timing and spacing
+* Secondary movement
+* Weight transfer
+* Emotional body language
+* Subtle facial motion
+* Eye tracking
+* Environmental interaction
+
+Apply these principles while respecting our characters’ rigid, stylized geometry.
+
+Develop a system that can blend between movements without noticeable discontinuities.
+
+Ensure that feet remain grounded when appropriate, hands connect correctly with objects, and characters do not slide through the floor or intersect each other.
+
+PHASE 8 — BUILD A CINEMATIC CAMERA LIBRARY
+
+Reverse-engineer the camera language used in our existing videos.
+
+Create reusable camera presets for:
+
+* Establishing shot
+* Medium shot
+* Wide shot
+* Close-up
+* Extreme close-up
+* Over-the-shoulder shot
+* Point-of-view shot
+* Low-angle shot
+* High-angle shot
+* Slow cinematic push-in
+* Dramatic pull-back
+* Character tracking shot
+* Orbiting camera
+* Side-scrolling shot
+* Reveal shot
+* Emotional reaction shot
+* First-person perspective
+
+Each preset should support configurable:
+
+* Camera position
+* Target character
+* Camera trajectory
+* Lens settings
+* Duration
+* Speed
+* Easing
+* Focus distance
+* Depth of field
+* Framing
+* Camera sensitivity
+
+Make camera motion independent of character animation so that the same performance can be rendered from multiple perspectives.
+
+PHASE 9 — BUILD REUSABLE ENVIRONMENTS
+
+Develop a modular environment system that supports recurring locations within our series.
+
+Prioritize environments already present in our content.
+
+Examples:
+
+* Family restaurant
+* Restaurant kitchen
+* Cash register and counter
+* Family home
+* Bedroom
+* School
+* Neighborhood streets
+* City sidewalks
+* College campus
+* Study spaces
+* Public transportation
+
+Build reusable objects and props, including:
+
+* Tables and chairs
+* Kitchen equipment
+* Food containers
+* School supplies
+* Backpacks
+* Computers
+* Books
+* Restaurant signage
+* Furniture
+* Vehicles
+
+Save environment layouts so that recurring locations remain consistent between episodes.
+
+The restaurant in Episode 10 should still look like the restaurant in Episode 1.
+
+PHASE 10 — ESTABLISH LIGHTING AND RENDERING PRESETS
+
+Analyze the visual qualities of our original content.
+
+Develop reusable lighting presets for:
+
+* Warm restaurant interiors
+* Morning daylight
+* Afternoon sunlight
+* Golden hour
+* Nighttime streets
+* Rainy environments
+* Emotional indoor scenes
+* Nostalgic flashbacks
+* Dramatic revelations
+* Quiet study environments
+
+Preserve our original material textures, soft beveled geometry, cinematic lighting, and consistent rendering style.
+
+Create rendering configurations for:
+
+* Low-resolution development previews
+* Fast animation testing
+* Standard production rendering
+* High-quality final rendering
+* Vertical social media content
+* Horizontal content
+
+Use low-cost preview renders during development to minimize unnecessary processing time.
+
+PHASE 11 — DEVELOP A FREE, VENDOR-INDEPENDENT TOOLCHAIN
+
+You may use any available connector, MCP server, local application, command-line tool, open-source model, or automation framework that helps accomplish this project.
+
+However, the production pipeline must not require paid subscriptions, paid API credits, or paid generation platforms.
+
+Investigate tools such as:
+
+* Blender for 3D modeling, rigging, animation, and rendering
+* Blender Python for automation
+* FFmpeg for video assembly and processing
+* OpenCV for frame and motion analysis
+* Open-source motion estimation tools
+* Free local image generation tools
+* Free local image-to-video models, where hardware permits
+* Free lip synchronization tools
+* Open-source text-to-speech tools
+* Free audio editing and processing tools
+* Existing available connectors and integrations
+
+These are potential tools, not mandatory selections.
+
+Evaluate each candidate based on:
+
+* Actual cost
+* Commercial-use licensing
+* Hardware requirements
+* Installation complexity
+* Automation capabilities
+* Character consistency
+* Output quality
+* Reproducibility
+* Reliability
+* Long-term maintainability
+
+Verify current availability and pricing before relying on any service.
+
+Do not classify a temporary free trial or promotional credits as a permanently free production solution.
+
+If a free cloud service is optional, provide a local fallback.
+
+Never make purchases or activate paid services without my explicit approval.
+
+Be transparent about hardware limitations, processing time, storage requirements, and potential electricity costs.
+
+PHASE 12 — BUILD A SCRIPT-TO-VIDEO PRODUCTION ENGINE
+
+The ultimate goal is for me to provide a story or script and have the system generate a structured production sequence.
+
+Develop a workflow that performs the following:
+
+1. Understand the story.
+2. Break the story into scenes.
+3. Identify the characters in each scene.
+4. Determine the appropriate emotions.
+5. Select the environment.
+6. Generate a shot list.
+7. Select or compose character animations.
+8. Select cinematic camera movements.
+9. Configure lighting.
+10. Generate storyboard previews.
+11. Validate character consistency.
+12. Render individual shots.
+13. Assemble the shots.
+14. Add dialogue and narration.
+15. Add sound effects.
+16. Add appropriately licensed music, where required.
+17. Add captions.
+18. Export the finished episode.
+
+The system should support manual intervention at any stage.
+
+Do not force me to regenerate an entire video if I only want to change a camera angle, facial expression, or individual movement.
+
+Use modular scene definitions so every production decision can be edited independently.
+
+PHASE 13 — CREATE MACHINE-READABLE SCENE DEFINITIONS
+
+Develop standardized scene configuration files that allow an AI agent to generate animation scenes programmatically.
+
+Each scene definition should include:
+
+* Scene ID
+* Episode ID
+* Environment ID
+* Character IDs
+* Character positions
+* Starting poses
+* Ending poses
+* Animation IDs
+* Facial expressions
+* Dialogue
+* Camera preset
+* Camera trajectory
+* Lighting preset
+* Duration
+* Frame rate
+* Resolution
+* Audio assets
+* Transition
+* Output location
+
+A scene must be reproducible using its configuration file and the corresponding versioned assets.
+
+Record tool versions, render settings, seeds where applicable, and asset dependencies.
+
+PHASE 14 — CREATE PERMANENT PROJECT SKILLS
+
+Create modular skills that teach future AI agents how to operate this system without requiring me to explain the workflow again.
+
+Suggested skills:
+
+* Character Consistency
+* Character Modeling
+* Reference Sheet Generation
+* Motion Analysis
+* Character Animation
+* Cinematic Camera Movement
+* Environment Construction
+* Lighting and Rendering
+* Storyboarding
+* Dialogue and Lip Synchronization
+* Video Editing
+* Production Quality Control
+* Episode Generation
+
+Each skill should contain:
+
+* Purpose
+* When to use it
+* Required inputs
+* Expected outputs
+* Dependencies
+* Exact workflow
+* Commands and automation scripts
+* Examples
+* Verification procedures
+* Common mistakes
+* Troubleshooting instructions
+
+Integrate the skills into the existing repository architecture.
+
+Do not create documentation that describes a workflow that has never been tested.
+
+PHASE 15 — ORGANIZE THE PRODUCTION REPOSITORY
+
+Develop a maintainable repository structure similar to the following, adapting it to our existing architecture.
+
+production-engine/
+├── README.md
+├── assets/
+│   ├── characters/
+│   │   ├── CHAR_01/
+│   │   ├── CHAR_02/
+│   │   ├── CHAR_03/
+│   │   └── CHAR_04/
+│   ├── environments/
+│   ├── props/
+│   ├── materials/
+│   └── audio/
+├── references/
+│   ├── original-character-lineup/
+│   ├── character-sheets/
+│   ├── motion-sheets/
+│   ├── higgsfield-videos/
+│   └── motion-analysis/
+├── animations/
+│   ├── locomotion/
+│   ├── expressions/
+│   ├── dialogue/
+│   ├── interactions/
+│   └── restaurant/
+├── cameras/
+├── lighting/
+├── skills/
+├── scripts/
+│   ├── build_character.py
+│   ├── generate_reference_sheets.py
+│   ├── analyze_motion.py
+│   ├── create_scene.py
+│   ├── animate_scene.py
+│   ├── render_scene.py
+│   └── assemble_episode.py
+├── episodes/
+├── tests/
+├── configs/
+└── outputs/
+
+Use appropriate version control for large binary assets and generated files.
+
+Keep reusable production assets separate from temporary rendering outputs.
+
+PHASE 16 — IMPLEMENT AUTOMATED QUALITY CONTROL
+
+Every generated scene should be checked against our approved character references and production standards.
+
+Detect or flag:
+
+* Character identity drift
+* Incorrect hairstyles
+* Incorrect clothing
+* Color changes
+* Inconsistent proportions
+* Missing accessories
+* Model deformation
+* Unnatural movement
+* Foot sliding
+* Object intersection
+* Incorrect character scale
+* Lighting inconsistencies
+* Camera discontinuities
+* Lip synchronization errors
+* Unintended changes in the environment
+
+Reject materially inconsistent outputs.
+
+Never use previously drifted AI-generated images as the new canonical reference.
+
+PHASE 17 — DEVELOP AND TEST A PROOF OF CONCEPT
+
+Before attempting an entire episode, reproduce the important visual and movement characteristics of one of my existing Higgsfield clips.
+
+Use our canonical characters and an appropriate scene.
+
+Produce:
+
+* A motion analysis report
+* A storyboard
+* A scene configuration file
+* A character animation
+* A camera animation
+* A preview render
+* A final rendered video
+* A comparison with the original clip
+
+Then create a second, entirely new scene using the same character models, motion library, cameras, and rendering system.
+
+The second scene is essential. It demonstrates that the system is genuinely reusable rather than a one-off recreation.
+
+Test whether another AI agent can reproduce both scenes by following the repository instructions.
+
+Document what works, what does not, and what must improve.
+
+FINAL SUCCESS CRITERIA
+
+The project is successful when:
+
+* Our four characters remain visually consistent across episodes.
+* Character assets can be reused indefinitely.
+* Movements can be reused and combined.
+* Camera movements can be applied independently.
+* Environments remain consistent.
+* Scenes can be reproduced from configuration files.
+* Individual shots can be edited without regenerating everything.
+* Future AI agents can understand and operate the system.
+* Production does not require Higgsfield.
+* Production does not require paid generation credits.
+* The pipeline produces actual rendered animations, not merely scripts, prompts, or theoretical documentation.
+
+Begin by auditing the repository, inspecting the reference sheets, analyzing the supplied videos, and determining the available local and connected tools.
+
+Then present a technical implementation plan and proceed with building and validating the system incrementally.
+
+I want a functioning animation production engine that can support the entire Making It Out of the Hood series for years to come.

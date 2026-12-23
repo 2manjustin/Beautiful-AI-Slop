@@ -1,0 +1,9 @@
+MR_WU reference sheets, assembled from existing approved assets only (no new generations, no credits):
+hero.png         crop from the approved lineup sheet (sheet_A or sheet_B)
+turnaround.png   lineup front + angles cut from the Season 1 Higgsfield videos (Seedance 2.5, 480p)
+expressions.png  face close-ups from the same videos
+actions.png      poses from the same videos
+details.png      zooms of the lineup sheet (face, outfit, shoes, props)
+Notes: In video 142827 his jacket shoulders drift into a cape/poncho shape; those frames are used for face close-ups only, cropped tight. All body views come from 142457 and 142946, where the jacket is correct.
+Real-world logos (laptop logo, school pennant) are not part of any character.
+voice.wav        speaker matched to who is on camera talking: 142827 25.4-28.0s (short, 2.9s). Denoised and loudness-matched; background music is reduced, not removed. Not transcribed or checked by ear.
