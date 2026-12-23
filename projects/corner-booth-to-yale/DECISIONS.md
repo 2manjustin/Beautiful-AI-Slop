@@ -27,7 +27,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
 | Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
 | Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
-| All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
+| Production resumed for Episodes 4 and 5: "lets just run it sart rendering episode 4 and 5 for me now" | confirmed, 2026-12-23 | replaces the pause of EXP-02-D-028 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 
 ### Per episode

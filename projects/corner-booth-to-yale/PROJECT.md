@@ -1,6 +1,6 @@
 # Corner Booth to Yale
 
-**Status, results and next step: `python3 projects/check_state.py --summary corner-booth-to-yale`** (reads `projects/corner-booth-to-yale/STATE.json`). Production is paused until the user says "continue".
+**Status, results and next step: `python3 projects/check_state.py --summary corner-booth-to-yale`** (reads `projects/corner-booth-to-yale/STATE.json`). Production resumed on 2026-12-23.
 
 ## The series
 Short vertical animated comedy. Leo studies in Booth Four of his family's Chinese takeout restaurant and tries to get into Yale. The dinner rush, the dishes and his family keep getting in the way. Everyone is a blocky plastic toy figure.

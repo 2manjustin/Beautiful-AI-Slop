@@ -1,6 +1,6 @@
 # Episode 4: Projectile Motion
 
-**In production, paused.** Planned length 45.0 s (1080 frames). Comes after Episode 3.
+**In production.** Planned length 45.0 s (1080 frames). Comes after Episode 3.
 
 | File | What |
 |---|---|
