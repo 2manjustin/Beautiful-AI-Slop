@@ -72,8 +72,8 @@
         "script": {"status": "approved", "approval": "A-ep04-script"},
         "voices": {"status": "in_progress", "note": "All 10 lines picked by measuring, heard by nobody. Picks and alternates: episodes/ep04/README.md."},
         "stills": {"status": "in_progress", "note": "Look and reference pictures approved (A-ep04-look, A-ep04-board). Speaking shots still being built."},
-        "motion": {"status": "in_progress", "note": "Under 8, being fixed: c4c, c5b, c6a, c6b, c7a, c7b, c7c, c7e, c8c, c9. Being built: c3a, c3b, c4b, c4d. Reported from the PC, 2026-12-23 09:01 UTC."},
-        "finals": {"status": "in_progress", "note": "Final: h1, h2, h3a, h3b, h3c, c5a, c6c, c7d, c8a. 370 of 1,080 frames. Reported from the PC, 2026-12-23 09:01 UTC."},
+        "motion": {"status": "in_progress", "note": "Under 8, being fixed: c4d, c5b, c7e, c8c, c9. Being scored: c3a, c3b. Reported from the PC, 2026-12-23 10:00 UTC."},
+        "finals": {"status": "in_progress", "note": "Final: h1, h2, h3a, h3b, h3c, c4b, c5a, c6c, c7a, c7b, c7c, c7d, c8a. 514 of 1,080 frames. In the queue: c4c, c6a, c6b. Reported from the PC, 2026-12-23 10:00 UTC."},
         "sound": {"status": "in_progress", "note": "Effects approved (A-effects). First full mix being made. It must be better than Episode 3's."},
         "captions": {"status": "not_started"},
         "assembly": {"status": "not_started"},
@@ -82,12 +82,12 @@
       }
     },
     {
-      "id": "ep05", "title": "County Booth Four", "status": "planned",
+      "id": "ep05", "title": "County Booth Four", "status": "in_progress",
       "files": {"folder": "episodes/ep05", "script": "episodes/ep05/script.md"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
-        "voices": {"status": "not_started"},
-        "stills": {"status": "not_started"},
+        "voices": {"status": "in_progress", "note": "Takes picked by measuring, heard by nobody. Reported from the PC, 2026-12-23 10:00 UTC."},
+        "stills": {"status": "in_progress", "note": "Cellmate, officer and handcuffs scored 8 or more. Several poses scored 5 to 7 and are redone. Cell, interrogation room, lobby and car being built. The user has seen none of it."},
         "motion": {"status": "not_started"},
         "finals": {"status": "not_started"},
         "sound": {"status": "not_started"},

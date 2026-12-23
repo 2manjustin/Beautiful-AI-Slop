@@ -1,6 +1,6 @@
 # Episode 5: County Booth Four
 
-**Script final (user, 2026-12-23), nothing built. Comes after Episodes 3 and 4.** 42.0 s.
+**Script final (user, 2026-12-23), places and figures being built since 2026-12-23. Progress: `STATE.json`.** 42.0 s.
 
 | File | What |
 |---|---|

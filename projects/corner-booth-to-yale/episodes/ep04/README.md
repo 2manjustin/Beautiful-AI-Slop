@@ -15,14 +15,15 @@
 **Not approved:** any voice; the second look, which got no answer.
 
 ## Shots
-Reported from the PC on 2026-12-23, 09:01 UTC: 9 of 23 shots final, 370 of 1,080 frames.
+Reported from the PC on 2026-12-23, 10:00 UTC: 13 of 23 shots final, 514 of 1,080 frames.
 
 | State | Shots |
 |---|---|
 | Final, passed on 22 Dec, that log has no scores | h1, h2, h3a, h3b, h3c |
-| Final, independent review 8 in all parts (c7d: story 9) | c5a, c6c, c7d, c8a |
-| Under 8, being fixed | c4c, c5b, c6a, c6b, c7a, c7b, c7c, c7e, c8c, c9 |
-| Speech on camera, being built with the chosen takes | c3a, c3b, c4b, c4d. c7b also has speech |
+| Final, independent review 8 or more in all parts | c4b, c5a, c6c, c7a, c7b, c7c, c7d, c8a |
+| Passed with 8, in the final render queue | c4c, c6a, c6b |
+| Under 8, being fixed | c4d, c5b, c7e, c8c, c9 |
+| Being scored | c3a, c3b |
 
 **Voice picks: measured, heard by nobody.** All other takes are kept on the PC for the user.
 
@@ -35,7 +36,7 @@ Reported from the PC on 2026-12-23, 09:01 UTC: 9 of 23 shots final, 370 of 1,080
 | 5 Customer 2 | e0 | e3, f4, g1 |
 | 6 Mom | m1 | m7, m6 |
 | 7 Leo | c8, calm and quiet: the tool cannot really whisper | c4, c2 |
-| 8 Leo | y4, 0.6 s. Longer takes sounded like "for y'all" to the checker | y1, s4, s8 |
+| 8 Leo | changed at 10:00 UTC to a take that stands out more in the mix, see `E4_v3/VOICE_PICKS.md` on the PC | y1, y4, s4, s8 were the earlier choices |
 | 9 Leo | c5 | c8 |
 | 10 Leo | c5 | c2, c3 |
 
