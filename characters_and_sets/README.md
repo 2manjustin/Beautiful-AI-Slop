@@ -76,6 +76,7 @@ Tested on the CPU on 2026-12-23: the five family members, all presets, all 54 pr
 | `act_kit` pose `hand_over` with the prop `bag` | Stops with "cannot unpack NoneType": the bag is wide, so two hands are wanted, but its places to hold are all in one spot | Use `takeout_bag`, `cup` or `paper` |
 | Pose `hand_over` with `paper`, `letter`, `takeout_bag` | Runs, but the giver's hand stayed .34 to .56 short in the test | Check with `A.check`, bring people closer |
 | `props_kit.lay(prop)` | Two functions have the same name; the second one wins, so `at` is required | `K.lay(prop, at, turn)`; for a sheet set `rotation_euler.x = -90 degrees` |
+| `props_day`, `props_desk` | Cannot be loaded first: they and `props_kit` load each other | Always `import props_kit` first |
 | `kit_env.save(name)` | Needs a folder `blend` next to it, and none is there (read, not run) | Save with Blender's own command, as in the example |
 | `from kit_env import *` | Replaces your own variable `H` by the kit's folder | Use `load_kit` |
 | `import sync_kit` | Starts copying files at once, from work folders that are not in the repository. Old tool | Do not import it |

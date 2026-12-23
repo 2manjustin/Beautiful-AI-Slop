@@ -18,7 +18,7 @@ warn = lambda what, msg: warns.append((what, msg))
 
 def files():
     for d, sub, names in os.walk(ROOT):
-        sub[:] = [s for s in sub if s not in SKIP_DIRS]
+        sub[:] = [s for s in sub if s not in SKIP_DIRS and os.path.relpath(os.path.join(d, s), ROOT).replace("\\", "/") != "pipeline/work"]   # pipeline/work: files of running renders
         for n in names: yield os.path.relpath(os.path.join(d, n), ROOT).replace("\\", "/")
 
 
