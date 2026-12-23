@@ -112,6 +112,38 @@
         "review": {"status": "not_started"},
         "publish": {"status": "not_started"}
       }
+    },
+    {
+      "id": "ep07", "title": "Parallel parking (working title)", "status": "planned",
+      "files": {"folder": "episodes/ep07", "script": "episodes/ep07/script.md"},
+      "stages": {
+        "script": {"status": "needs_user", "question": "Q-ep07-08", "note": "Pasted by the user on 2026-12-23 without a title."},
+        "voices": {"status": "not_started"},
+        "stills": {"status": "not_started"},
+        "motion": {"status": "not_started"},
+        "finals": {"status": "not_started"},
+        "sound": {"status": "not_started"},
+        "captions": {"status": "not_started"},
+        "assembly": {"status": "not_started"},
+        "review": {"status": "not_started"},
+        "publish": {"status": "not_started"}
+      }
+    },
+    {
+      "id": "ep08", "title": "Spicy wing challenge (working title)", "status": "planned",
+      "files": {"folder": "episodes/ep08", "script": "episodes/ep08/script.md"},
+      "stages": {
+        "script": {"status": "needs_user", "question": "Q-ep07-08", "note": "Pasted by the user on 2026-12-23 without a title."},
+        "voices": {"status": "not_started"},
+        "stills": {"status": "not_started"},
+        "motion": {"status": "not_started"},
+        "finals": {"status": "not_started"},
+        "sound": {"status": "not_started"},
+        "captions": {"status": "not_started"},
+        "assembly": {"status": "not_started"},
+        "review": {"status": "not_started"},
+        "publish": {"status": "not_started"}
+      }
     }
   ],
   "approvals": [
@@ -149,6 +181,7 @@
     {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
     {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
     {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "Grandpa for now, Claude's pick, easy to swap. Do not design a Dad unasked."},
+    {"id": "Q-ep07-08", "episode": "ep07", "question": "Titles for Episode 7 (parallel parking) and Episode 8 (spicy wings), and what should Devon look like?", "until_answered": "Both are planned after Episode 6. Do not build them."},
     {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
     {"id": "Q-self-approval", "question": "May Claude approve single shots itself at 8 or more, as in Episodes 1 and 2, for all later episodes?", "until_answered": "See projects/USER_RULES.md: look, voice sample and cover go to the user (EXP-03-C-004)."},
