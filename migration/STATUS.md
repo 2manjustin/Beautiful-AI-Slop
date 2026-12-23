@@ -12,15 +12,17 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 | EXP-02 | Video rendering model selection | exported | REQUIRES REVIEW |
 | EXP-03 | Continue brick sitcom renders | verified | READY |
 | EXP-04 | Character creation refinement for brick-sitcom-studio | verified | READY |
-| EXP-05 | Not assigned | pending | INCOMPLETE |
-| EXP-06 | Not assigned | pending | INCOMPLETE |
-| EXP-07 | Not assigned | pending | INCOMPLETE |
-| EXP-08 | Not assigned | pending | INCOMPLETE |
+| EXP-05 | First Corner Booth to Yale pipeline chat (local session 61cb4925) | verified | READY |
+| EXP-06 | Video tutorial with Higgsfield connector (local session 751a10c1) | verified | READY |
+| EXP-07 | Open Skydive video creation, Leo's Quest (local session 3ade8639) | verified | READY |
+| EXP-08 | Higgsfield clone for video generation, Kinora (local session c12d2b26) | verified | READY |
 | EXP-09 | Not assigned | pending | INCOMPLETE |
 | EXP-10 | Not assigned | pending | INCOMPLETE |
 | LOC | Local computer | verified | READY |
 
 Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and the later reviews of [export 02](audit/export-02.md) and [export 04](audit/export-04.md). PC findings: [audit/pc-check-2026-12-23.md](audit/pc-check-2026-12-23.md). Local export: [audit/local-environment.md](audit/local-environment.md)
+
+Older conversations: [audit/exports-05-to-08.md](audit/exports-05-to-08.md)
 
 **Before consolidation**
 
