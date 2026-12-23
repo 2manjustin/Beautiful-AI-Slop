@@ -15,15 +15,14 @@
 **Not approved:** any voice; the second look, which got no answer.
 
 ## Shots
-Reported from the PC on 2026-12-23, 10:00 UTC: 13 of 23 shots final, 514 of 1,080 frames.
+Reported from the PC on 2026-12-23, 11:28 UTC: 18 of 23 shots final, 670 of 1,080 frames.
 
 | State | Shots |
 |---|---|
 | Final, passed on 22 Dec, that log has no scores | h1, h2, h3a, h3b, h3c |
-| Final, independent review 8 or more in all parts | c4b, c5a, c6c, c7a, c7b, c7c, c7d, c8a |
-| Passed with 8, in the final render queue | c4c, c6a, c6b |
-| Under 8, being fixed | c4d, c5b, c7e, c8c, c9 |
-| Being scored | c3a, c3b |
+| Final, independent review 8 or more in all parts | c4b, c4c, c4d, c5a, c6a, c6b, c6c, c7a to c7e, c8a |
+| Under 8 | c3a (acting 7, movement 6), c3b (acting 6, movement 7), c5b (movement 7, new version being checked) |
+| Being repaired | c8c, c9 |
 
 **Voice picks: measured, heard by nobody.** All other takes are kept on the PC for the user.
 
