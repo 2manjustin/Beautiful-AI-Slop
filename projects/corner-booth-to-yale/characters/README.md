@@ -38,7 +38,7 @@ Heights side by side: `lineup/sheet_A.png` and `lineup/sheet_B.png`.
 | Mom's hair at the back | low ponytail: EXP-02-A-050 | low round bun, "never a ponytail": `MOM/dna.json` | A bun in the benchmark. The approved stills show her from the front, where neither is visible. Ask before a side or back view |
 | Leo's hair finish | "glossy jet black": `TEEN/dna.json` | matte charcoal: measurements and briefs (EXP-04-C-006) | Near-black with soft, broad highlights. Copy the approved still |
 | Leo's age | 17: V2 brief, `TEEN/dna.json` | 18: the user, "leo is 18" | Not visible. Matters for text on screen |
-| Interviewer | Mr. Wu: first brief | "Mr. Whitfield" with Grandpa's figure: old clip | Ask before reuse (EXP-04-C-007) |
+| Interviewer | Mr. Wu: first brief | "Mr. Whitfield" with Grandpa's figure: old clip | Origin found: Mr. Whitfield was written as an elderly regular customer and Yale alumnus, class of '78, **not family** (EXP-06-K-007). Later the same figure became Grandpa. Ask before writing him as either (EXP-04-C-007, EXP-06-C-002) |
 
 Until the user answers, build what the approved stills show.
 

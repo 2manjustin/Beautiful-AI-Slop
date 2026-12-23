@@ -61,3 +61,12 @@ The user said "Not now" to copying the whole work folder (CHAT-VOICE-01). 369 ol
 | F-184 | `<project>/brick-sitcom-studio-v2.zip` | Old skill. Do not install it |
 
 Ids are short for EXP-02-F-nnn. Details of the risk: `migration/audit/pc-check-2026-12-23.md`.
+
+## Measured risk (LOC-K-002, LOC-K-003)
+Work folder `look4`: 60.6 GB in a Windows temporary folder. For **44,334 files (27.3 GB)** no copy was found by name and size, among them 316 Blender files, and 409 code files have no identical loose copy. Lists: `migration/inbox/local-environment/originals/listings/`.
+
+## Old videos that exist only inside app session folders
+They disappear when that chat is deleted (EXP-06-A-005, EXP-05-S-004): "Video tutorial with Higgsfield connector" (first season films) and the first Corner Booth pipeline chat (two rejected films). All replaced; keep the chats if the user wants the films.
+
+## Leftovers on drive C, the user decides (EXP-06-S-003, EXP-05-S-003)
+`C:/Users/<user>/ComfyUI-Local` (unfinished model downloads), `C:/Users/<user>/HyperFrames-Local`, and the switched-off Windows task CornerBoothToYale-Daily. Do not switch it on.

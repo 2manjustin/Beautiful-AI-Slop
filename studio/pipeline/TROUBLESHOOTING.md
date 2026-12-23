@@ -32,3 +32,16 @@ Tested only as previews in 1920x1080. New shots add up exactly to the length of 
 
 ## Ideas, not built
 Automatic import of platform numbers. Tests of two openings. Reaction clips reused across episodes: `bank.py` can cut them, reuse is not proven (EXP-02-W-010).
+
+## Known traps on the user's Windows PC (EXP-05-K-012, EXP-06-K-019, EXP-06-K-020)
+| What you see | Reason and remedy |
+|---|---|
+| ffmpeg not found though installed | Open a new window, or give its full path in `machine.local.json` |
+| `python` opens the Store or does nothing | It is a stub. Use `py` or the full path of the real Python |
+| Error about cp1252 or a character | Start Python with `-X utf8` |
+| ffmpeg refuses `.6` | Write `0.6` |
+| ffmpeg `drawtext` crashes | No font setup there. Draw text with Pillow, as the builder does |
+| torch runs on the processor | The plain package has no graphics support. Use the CUDA package source |
+| Film does not reach the phone | Over 30 MB. Send the phone copy |
+| Downloads or renders gone after an app restart | They stop with the app. Check the output, then start again; finished work is kept |
+| PC close to its limit | One graphics job at a time |

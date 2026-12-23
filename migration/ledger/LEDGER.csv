@@ -478,3 +478,225 @@ EXP-04-W-007,Motion clip with real audio,experimental,migration/inbox/export-04/
 EXP-04-W-008,Higgsfield prompt pack (lane B),implemented_unverified,migration/inbox/export-04/WORKFLOWS.md,merged,providers/higgsfield.md,"for look: prompt pack stops before Generate, never run"
 EXP-04-W-009,Backup and handoff between chats,implemented_verified,migration/inbox/export-04/WORKFLOWS.md,superseded,START_HERE.md,repository replaces the handoff file; pack.py stays in the inbox
 EXP-04-W-010,Where information was lost or typed twice,proposed,migration/inbox/export-04/WORKFLOWS.md,canonical,studio/pipeline/HANDOFF.md,"proposal now built, not yet used on a real episode"
+EXP-05-A-001,Reference clip and stills,implemented_verified,migration/inbox/export-05/ASSETS.md,historical,migration/inbox/export-05/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-05-A-002,Two generated clips,experimental,migration/inbox/export-05/ASSETS.md,historical,migration/inbox/export-05/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-05-A-003,Code worth reusing,implemented_unverified,migration/inbox/export-05/ASSETS.md,historical,migration/inbox/export-05/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-05-A-004,Rejected Part 1 films,rejected,migration/inbox/export-05/ASSETS.md,rejected-recorded,migration/inbox/export-05/ASSETS.md,stays in the archive only
+EXP-05-C-001,Low-poly wording against the brick look,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-002,No Yale in the picture,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-003,Episode length,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-004,Frame rate,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-005,Voice source,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-006,Part and episode numbers,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-007,Origin of the reference clip,unresolved,migration/inbox/export-05/CONFLICTS.md,open-question,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-05-C-008,Helper use,superseded,migration/inbox/export-05/CONFLICTS.md,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-D-001,Part 1 v1 turned down,rejected,migration/inbox/export-05/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-05-D-002,edge-tts narrator turned down,rejected,migration/inbox/export-05/DECISIONS.md,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-05-D-003,Keep the quality of the reference clip,user_approved,migration/inbox/export-05/DECISIONS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+EXP-05-D-004,Expand the story to work against study,user_approved,migration/inbox/export-05/DECISIONS.md,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-05-D-005,"Work freely, but mind the limit","user_approved, superseded",migration/inbox/export-05/DECISIONS.md,superseded,migration/inbox/export-05/DECISIONS.md,"older method, replaced; archive only"
+EXP-05-D-006,"Rebuild plan accepted, then stopped",superseded,migration/inbox/export-05/DECISIONS.md,superseded,migration/inbox/export-05/DECISIONS.md,"older method, replaced; archive only"
+EXP-05-D-007,Local models instead of a paid service,superseded,migration/inbox/export-05/DECISIONS.md,superseded,migration/inbox/export-05/DECISIONS.md,"older method, replaced; archive only"
+EXP-05-K-001,Filter-safe wording for hosted video models,superseded,migration/inbox/export-05/KNOWLEDGE.md,superseded,migration/inbox/export-05/KNOWLEDGE.md,"older method, replaced; archive only"
+EXP-05-K-002,One beat per clip,superseded,migration/inbox/export-05/KNOWLEDGE.md,superseded,migration/inbox/export-05/KNOWLEDGE.md,"older method, replaced; archive only"
+EXP-05-K-003,What image-to-video needs,experimental,migration/inbox/export-05/KNOWLEDGE.md,historical,migration/inbox/export-05/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-05-K-004,Free cloud video quota,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/production/rejected.md,
+EXP-05-K-005,More helpers did not fix the bottleneck,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/production/rejected.md,
+EXP-05-K-006,Causes of the stutter the user saw,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-05-K-007,Converting 16 fps to 24 fps,experimental,migration/inbox/export-05/KNOWLEDGE.md,historical,migration/inbox/export-05/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-05-K-008,HUD and caption lessons from Part 1,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/production/on-screen-panels.md,
+EXP-05-K-009,Mix settings that measured well,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,merged,knowledge/audio/mix.md,agrees with the targets already there
+EXP-05-K-010,Effects must survive phone speakers,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/audio/mix.md,
+EXP-05-K-011,Do not trim voices too tightly,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/audio/mix.md,
+EXP-05-K-012,This PC and its traps,implemented_verified,migration/inbox/export-05/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-05-K-013,Local AI video never ran here,experimental,migration/inbox/export-05/KNOWLEDGE.md,canonical,knowledge/production/rejected.md,
+EXP-05-K-014,Story beats that fit the user's own request,proposed,migration/inbox/export-05/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-05-P-001,Verified winning prompt,superseded,migration/inbox/export-05/PROMPTS.md,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-P-002,Prompt of clip p1_c2a,experimental,migration/inbox/export-05/PROMPTS.md,historical,migration/inbox/export-05/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-05-P-003,Prompt of clip p1_c2b,experimental,migration/inbox/export-05/PROMPTS.md,historical,migration/inbox/export-05/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-05-P-004,Shared prompt parts,superseded,migration/inbox/export-05/PROMPTS.md,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-P-005,Story v2 shot and start-frame prompts,"proposed, superseded",migration/inbox/export-05/PROMPTS.md,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-P-006,Helper task texts,superseded,migration/inbox/export-05/PROMPTS.md,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-S-001,Stopped at the user's request,superseded,migration/inbox/export-05/CURRENT_STATE.md,superseded,migration/inbox/export-05/CURRENT_STATE.md,"older method, replaced; archive only"
+EXP-05-S-002,The pipeline is half changed,unresolved,migration/inbox/export-05/CURRENT_STATE.md,historical,migration/inbox/export-05/CURRENT_STATE.md,concerns an older project or this migration; archive only
+EXP-05-S-003,Daily task is switched off,"implemented_verified, superseded",migration/inbox/export-05/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-05-S-004,Files at risk,unresolved,migration/inbox/export-05/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-05-W-001,The Corner Booth pipeline,"implemented_verified, superseded",migration/inbox/export-05/WORKFLOWS.md,superseded,migration/inbox/export-05/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-05-W-002,Keep one character across generated clips,experimental,migration/inbox/export-05/WORKFLOWS.md,historical,migration/inbox/export-05/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-05-W-003,Check a render for stutter,implemented_unverified,migration/inbox/export-05/WORKFLOWS.md,merged,knowledge/production/motion.md,
+EXP-05-W-004,Independent review with fix list,implemented_verified,migration/inbox/export-05/WORKFLOWS.md,merged,knowledge/production/motion.md,
+EXP-05-W-005,Running several helpers safely,implemented_verified,migration/inbox/export-05/WORKFLOWS.md,historical,migration/inbox/export-05/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-05-W-006,Planned local AI route,"proposed, superseded",migration/inbox/export-05/WORKFLOWS.md,superseded,migration/inbox/export-05/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-06-A-001,The seven Higgsfield clips,implemented_verified,migration/inbox/export-06/ASSETS.md,historical,migration/inbox/export-06/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-06-A-002,Line-up pictures,implemented_verified,migration/inbox/export-06/ASSETS.md,historical,migration/inbox/export-06/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-06-A-003,17 clean start pictures,implemented_verified,migration/inbox/export-06/ASSETS.md,historical,migration/inbox/export-06/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-06-A-004,"Kit, scripts and studio code","implemented_verified, superseded",migration/inbox/export-06/ASSETS.md,superseded,migration/inbox/export-06/ASSETS.md,"older method, replaced; archive only"
+EXP-06-A-005,Large videos that were not copied,"implemented_verified, superseded",migration/inbox/export-06/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-06-C-001,"The old segments are three.js, not Blender",unresolved,migration/inbox/export-06/CONFLICTS.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-06-C-002,"Who Mr. Whitfield is, and other name changes",unresolved,migration/inbox/export-06/CONFLICTS.md,open-question,projects/corner-booth-to-yale/characters/README.md,the user decides
+EXP-06-C-003,Where the original clip came from,unresolved,migration/inbox/export-06/CONFLICTS.md,open-question,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-C-004,Quality checking: skip or strict,unresolved,migration/inbox/export-06/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-C-005,Credits: use them or not,unresolved,migration/inbox/export-06/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-C-006,Format: wide 30 s scenes or vertical 35 to 45 s,unresolved,migration/inbox/export-06/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-D-001,Turn the script into videos and expand it,user_approved,migration/inbox/export-06/DECISIONS.md,historical,migration/inbox/export-06/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-06-D-002,Higgsfield instead of the 3D season,"user_approved, superseded",migration/inbox/export-06/DECISIONS.md,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-003,"Longer scenes, almost always talking, funny side characters","user_approved, superseded",migration/inbox/export-06/DECISIONS.md,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-06-D-004,Six episodes that come together at the end,"user_approved, superseded",migration/inbox/export-06/DECISIONS.md,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-005,No quality check of generated clips,"user_approved, superseded",migration/inbox/export-06/DECISIONS.md,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-006,Keep the Higgsfield clips as references,user_approved,migration/inbox/export-06/DECISIONS.md,historical,migration/inbox/export-06/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-06-D-007,"Learn from Higgsfield, do not depend on it",user_approved,migration/inbox/export-06/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-D-008,Use Higgsfield with the credits,"user_approved, superseded",migration/inbox/export-06/DECISIONS.md,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-009,Map the story before making anything,user_approved,migration/inbox/export-06/DECISIONS.md,canonical,knowledge/story/script-format.md,
+EXP-06-D-010,"Work starts on ""go"" and must not crash the PC",user_approved,migration/inbox/export-06/DECISIONS.md,merged,projects/USER_RULES.md,already held from other exports
+EXP-06-D-011,"Pictures first in HyperFrames, sound later","user_approved, superseded",migration/inbox/export-06/DECISIONS.md,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-K-001,Which prompt made which Higgsfield clip,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-K-002,What the 306 s compilation is made of,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-06-K-003,A quest panel in a reference picture gets copied,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-K-004,One line-up picture per group keeps a cast consistent,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-005,Order that worked for a long scene prompt,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-06-K-006,The user's four directing rules,user_approved,migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-06-K-007,Character definitions as first written,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-06-K-008,Season story map,"user_approved, superseded",migration/inbox/export-06/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-06-K-009,How the script was made clear for strangers,implemented_unverified,migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/story/script-format.md,
+EXP-06-K-010,Rules for a shot that starts from one picture,implemented_unverified,migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/story/script-format.md,
+EXP-06-K-011,Higgsfield limits and prices as measured,"implemented_verified, superseded",migration/inbox/export-06/KNOWLEDGE.md,superseded,migration/inbox/export-06/KNOWLEDGE.md,"older method, replaced; archive only"
+EXP-06-K-012,When the site filter flags a harmless scene,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-013,Seedance and Kling with the same prompt,implemented_unverified,migration/inbox/export-06/KNOWLEDGE.md,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-014,Local three.js film engine,"implemented_verified, superseded",migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/production/rejected.md,
+EXP-06-K-015,Sound effects made from formulas,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-016,"Putting panels, captions and music onto a finished clip",implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/production/on-screen-panels.md,
+EXP-06-K-017,HyperFrames on this PC,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-018,Local AI video route (LTX-2.3) was never tested,experimental,migration/inbox/export-06/KNOWLEDGE.md,canonical,knowledge/production/rejected.md,
+EXP-06-K-019,Protecting the PC during long jobs,implemented_unverified,migration/inbox/export-06/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-06-K-020,Small technical traps,implemented_verified,migration/inbox/export-06/KNOWLEDGE.md,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-06-P-001,Template for long scene prompts,implemented_verified,migration/inbox/export-06/PROMPTS.md,historical,migration/inbox/export-06/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-06-P-002,Main cast line-up picture,implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-003,Funny cast line-up picture,implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-004,"Clip 065214: Ep 1 shot 2, first test",rejected,migration/inbox/export-06/PROMPTS.md,rejected-recorded,migration/inbox/export-06/PROMPTS.md,stays in the archive only
+EXP-06-P-005,"Clip 065707: Ep 1 shot 2, redone",implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-006,"""I got in!"", version blocked by the filter",rejected,migration/inbox/export-06/PROMPTS.md,rejected-recorded,migration/inbox/export-06/PROMPTS.md,stays in the archive only
+EXP-06-P-007,"Clip 070050: ""I got in!""",implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-008,"Whitfield at the table, short version, never generated",superseded,migration/inbox/export-06/PROMPTS.md,superseded,migration/inbox/export-06/PROMPTS.md,"older method, replaced; archive only"
+EXP-06-P-009,"Clip 070359: Whitfield, tea and dumplings",implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-010,Clip 142457: Ep 1 scene A,implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-011,Clips 142827 and 142946: Ep 1 scene B,implemented_verified,migration/inbox/export-06/PROMPTS.md,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-012,"HyperFrames scene brief, Ep 2 scene A",implemented_unverified,migration/inbox/export-06/PROMPTS.md,historical,migration/inbox/export-06/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-06-P-013,Prompts written but not used for a Higgsfield clip,"implemented_unverified, superseded",migration/inbox/export-06/PROMPTS.md,superseded,migration/inbox/export-06/PROMPTS.md,"older method, replaced; archive only"
+EXP-06-S-001,Where this chat stopped,implemented_verified,migration/inbox/export-06/CURRENT_STATE.md,historical,migration/inbox/export-06/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+EXP-06-S-002,What is still useful for new videos,proposed,migration/inbox/export-06/CURRENT_STATE.md,historical,migration/inbox/export-06/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+EXP-06-S-003,Leftovers on the C drive,unresolved,migration/inbox/export-06/CURRENT_STATE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-06-W-001,From characters to a finished long scene,"implemented_verified, superseded",migration/inbox/export-06/WORKFLOWS.md,superseded,migration/inbox/export-06/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-06-W-002,Turn a 30 s script scene into short shots,implemented_unverified,migration/inbox/export-06/WORKFLOWS.md,historical,migration/inbox/export-06/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-06-W-003,Build a scene with local HyperFrames,implemented_verified,migration/inbox/export-06/WORKFLOWS.md,historical,migration/inbox/export-06/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-06-W-004,Let several helpers animate at once,implemented_verified,migration/inbox/export-06/WORKFLOWS.md,historical,migration/inbox/export-06/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-07-A-001,First 3D Leo,"implemented_verified, superseded",migration/inbox/export-07/ASSETS.md,superseded,migration/inbox/export-07/ASSETS.md,"older method, replaced; archive only"
+EXP-07-A-002,Two saves of the character file,implemented_verified,migration/inbox/export-07/ASSETS.md,historical,migration/inbox/export-07/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-07-A-003,Generated set pictures,implemented_verified,migration/inbox/export-07/ASSETS.md,historical,migration/inbox/export-07/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-07-C-001,Who may push,superseded,migration/inbox/export-07/CONFLICTS.md,superseded,migration/inbox/export-07/CONFLICTS.md,"older method, replaced; archive only"
+EXP-07-C-002,Submission notes,unresolved,migration/inbox/export-07/CONFLICTS.md,historical,migration/inbox/export-07/CONFLICTS.md,concerns an older project or this migration; archive only
+EXP-07-C-003,Did the user prefer 3D here?,unresolved,migration/inbox/export-07/CONFLICTS.md,historical,migration/inbox/export-07/CONFLICTS.md,concerns an older project or this migration; archive only
+EXP-07-C-004,One merge sentence can be read two ways,superseded,migration/inbox/export-07/CONFLICTS.md,superseded,migration/inbox/export-07/CONFLICTS.md,"older method, replaced; archive only"
+EXP-07-D-001,"Entertainment series in parts, like the reference",user_approved,migration/inbox/export-07/DECISIONS.md,historical,migration/inbox/export-07/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-07-D-002,20 s silent test first,"user_approved, superseded",migration/inbox/export-07/DECISIONS.md,superseded,migration/inbox/export-07/DECISIONS.md,"older method, replaced; archive only"
+EXP-07-D-003,Make it in Blender,"user_approved, implemented_verified",migration/inbox/export-07/DECISIONS.md,historical,migration/inbox/export-07/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-07-D-004,Save the character,"user_approved, implemented_verified",migration/inbox/export-07/DECISIONS.md,historical,migration/inbox/export-07/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-07-D-005,Older rule: approve every Git change,"user_approved, superseded",migration/inbox/export-07/DECISIONS.md,superseded,migration/inbox/export-07/DECISIONS.md,"older method, replaced; archive only"
+EXP-07-D-006,Spoken go-ahead was not used for an upload,superseded,migration/inbox/export-07/DECISIONS.md,superseded,migration/inbox/export-07/DECISIONS.md,"older method, replaced; archive only"
+EXP-07-D-007,Quest card must not cover the face,implemented_verified,migration/inbox/export-07/DECISIONS.md,canonical,knowledge/production/on-screen-panels.md,
+EXP-07-K-001,Quest card drawn in code,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,canonical,knowledge/production/on-screen-panels.md,
+EXP-07-K-002,Wide shot inside a vertical video,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-003,Arms that follow a target,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-004,Swapping faces by visibility,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,canonical,knowledge/production/rendering.md,
+EXP-07-K-005,Falling props with weight,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-07-K-006,"Several cameras, one render",implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,canonical,knowledge/production/rendering.md,
+EXP-07-K-007,Shadow memory error in EEVEE,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-008,Animation curves in Blender 5.3,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,canonical,knowledge/production/rendering.md,
+EXP-07-K-009,Measured render times,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-010,Open Skydive does not make videos,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-011,Quality request: check everything two or three times,user_approved,migration/inbox/export-07/KNOWLEDGE.md,merged,projects/USER_RULES.md,already held from other exports
+EXP-07-K-012,The reference is the root clip of today's show,implemented_verified,migration/inbox/export-07/KNOWLEDGE.md,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-P-001,The user's brief for the first clip,user_approved,migration/inbox/export-07/PROMPTS.md,historical,migration/inbox/export-07/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-07-S-001,What was finished,implemented_verified,migration/inbox/export-07/CURRENT_STATE.md,historical,migration/inbox/export-07/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+EXP-07-S-002,What was open at the end,superseded,migration/inbox/export-07/CURRENT_STATE.md,superseded,migration/inbox/export-07/CURRENT_STATE.md,"older method, replaced; archive only"
+EXP-07-S-003,Known flaws of the 3D clip,unresolved,migration/inbox/export-07/CURRENT_STATE.md,historical,migration/inbox/export-07/CURRENT_STATE.md,concerns an older project or this migration; archive only
+EXP-07-W-001,From script to checked clip,implemented_verified,migration/inbox/export-07/WORKFLOWS.md,historical,migration/inbox/export-07/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-07-W-002,Save one character out of a scene,implemented_verified,migration/inbox/export-07/WORKFLOWS.md,canonical,knowledge/production/rendering.md,
+EXP-07-W-003,Rebuild Part 1,"implemented_verified, superseded",migration/inbox/export-07/WORKFLOWS.md,superseded,migration/inbox/export-07/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-08-A-001,The two Kinora files,"implemented_verified, superseded",migration/inbox/export-08/ASSETS.md,superseded,migration/inbox/export-08/ASSETS.md,"older method, replaced; archive only"
+EXP-08-C-001,"""Delete the key"" against what was possible",unresolved,migration/inbox/export-08/CONFLICTS.md,historical,migration/inbox/export-08/CONFLICTS.md,concerns an older project or this migration; archive only
+EXP-08-C-002,Paid images against free tools only,superseded,migration/inbox/export-08/CONFLICTS.md,superseded,migration/inbox/export-08/CONFLICTS.md,"older method, replaced; archive only"
+EXP-08-C-003,Technical defaults differ from the show,superseded,migration/inbox/export-08/CONFLICTS.md,superseded,migration/inbox/export-08/CONFLICTS.md,"older method, replaced; archive only"
+EXP-08-D-001,Build an own Higgsfield-like tool,"user_approved, superseded",migration/inbox/export-08/DECISIONS.md,superseded,migration/inbox/export-08/DECISIONS.md,"older method, replaced; archive only"
+EXP-08-D-002,Local version with OpenRouter,"user_approved, superseded",migration/inbox/export-08/DECISIONS.md,superseded,migration/inbox/export-08/DECISIONS.md,"older method, replaced; archive only"
+EXP-08-D-003,Free text model for planning,"implemented_unverified, superseded",migration/inbox/export-08/DECISIONS.md,superseded,migration/inbox/export-08/DECISIONS.md,"older method, replaced; archive only"
+EXP-08-D-004,Keys never go into files or chats,implemented_verified,migration/inbox/export-08/DECISIONS.md,merged,projects/USER_RULES.md,already held from other exports
+EXP-08-K-001,Fourteen camera moves with exact timing,implemented_unverified,migration/inbox/export-08/KNOWLEDGE.md,canonical,knowledge/production/motion.md,
+EXP-08-K-002,Depth from flat layers,implemented_unverified,migration/inbox/export-08/KNOWLEDGE.md,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-K-003,Check a model's storyboard before using it,implemented_verified,migration/inbox/export-08/KNOWLEDGE.md,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-K-004,Browser recording runs in real time,implemented_verified,migration/inbox/export-08/KNOWLEDGE.md,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-K-005,Claude pages cannot call outside services,implemented_unverified,migration/inbox/export-08/KNOWLEDGE.md,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-P-001,Storyboard planner,implemented_unverified,migration/inbox/export-08/PROMPTS.md,historical,migration/inbox/export-08/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-08-P-002,AI film still,superseded,migration/inbox/export-08/PROMPTS.md,superseded,migration/inbox/export-08/PROMPTS.md,"older method, replaced; archive only"
+EXP-08-S-001,What works,"implemented_verified, superseded",migration/inbox/export-08/CURRENT_STATE.md,superseded,migration/inbox/export-08/CURRENT_STATE.md,"older method, replaced; archive only"
+EXP-08-S-002,Open: revoke the exposed key,unresolved,migration/inbox/export-08/CURRENT_STATE.md,open-question,migration/CONSOLIDATION_REPORT.md,the user must cancel the key
+EXP-08-W-001,Idea or photos to a quick moving storyboard,proposed,migration/inbox/export-08/WORKFLOWS.md,historical,migration/inbox/export-08/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-08-W-002,Test a paid service without spending,implemented_verified,migration/inbox/export-08/WORKFLOWS.md,historical,migration/inbox/export-08/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+LOC-A-001,What this package contains,implemented_verified,migration/inbox/local-environment/ASSETS.md,historical,migration/inbox/local-environment/ASSETS.md,"reference only, not a rule; full text in the archive"
+LOC-A-002,Original clip,implemented_verified,migration/inbox/local-environment/ASSETS.md,historical,migration/inbox/local-environment/ASSETS.md,"reference only, not a rule; full text in the archive"
+LOC-A-003,Episode 4 kit,implemented_unverified,migration/inbox/local-environment/ASSETS.md,canonical,studio/render/README.md,
+LOC-A-004,Files changed before committing,implemented_verified,migration/inbox/local-environment/ASSETS.md,historical,migration/inbox/local-environment/ASSETS.md,"reference only, not a rule; full text in the archive"
+LOC-A-005,Private or large files that are only referenced,implemented_verified,migration/inbox/local-environment/ASSETS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-C-001,Two different Episode 1 and 2,unresolved,migration/inbox/local-environment/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-002,Two sets of YouTube numbers,unresolved,migration/inbox/local-environment/CONFLICTS.md,open-question,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-003,Higgsfield or local only,unresolved,migration/inbox/local-environment/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-004,Git approval,unresolved,migration/inbox/local-environment/CONFLICTS.md,merged,projects/USER_RULES.md,already held from other exports
+LOC-C-005,Many series names,unresolved,migration/inbox/local-environment/CONFLICTS.md,historical,migration/inbox/local-environment/CONFLICTS.md,concerns an older project or this migration; archive only
+LOC-C-006,Character names,unresolved,migration/inbox/local-environment/CONFLICTS.md,open-question,projects/corner-booth-to-yale/characters/README.md,the user decides
+LOC-C-007,Voices,unresolved,migration/inbox/local-environment/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-008,Length and checking,unresolved,migration/inbox/local-environment/CONFLICTS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-009,How much of look4 is backed up,unresolved,migration/inbox/local-environment/CONFLICTS.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-D-001,Locked voices,user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
+LOC-D-002,"Mandarin allowed, English captions",user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
+LOC-D-003,Do not work on the C: drive,user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-004,Approved quality is a minimum,user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-005,Build tools that work for any video,implemented_unverified,migration/inbox/local-environment/DECISIONS.md,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-006,"Leo sounds truly mad, at his own pitch",user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
+LOC-D-007,"Episode 3 sound approved, aim higher next",user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+LOC-D-008,Episode 4 look approved,user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+LOC-D-009,"Episode 3 uses the ""geeked"" alley version",user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+LOC-D-010,"Claude pushes branches, the user merges",user_approved,migration/inbox/local-environment/DECISIONS.md,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-011,Older rule: ask before every Git action,superseded,migration/inbox/local-environment/DECISIONS.md,superseded,migration/inbox/local-environment/DECISIONS.md,"older method, replaced; archive only"
+LOC-D-012,Older rule: long scenes for Main Quest,superseded,migration/inbox/local-environment/DECISIONS.md,superseded,migration/inbox/local-environment/DECISIONS.md,"older method, replaced; archive only"
+LOC-D-013,Move away from Higgsfield,user_approved,migration/inbox/local-environment/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-D-014,Do not copy the look4 folder now,user_approved,migration/inbox/local-environment/DECISIONS.md,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-K-001,Where the video work is stored on this PC,implemented_verified,migration/inbox/local-environment/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-K-002,Live render files sit in a Windows temp folder,implemented_verified,migration/inbox/local-environment/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-K-003,Some render code has no identical loose copy,implemented_verified,migration/inbox/local-environment/KNOWLEDGE.md,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-K-004,PC and Mac render the same test frame,implemented_unverified,migration/inbox/local-environment/KNOWLEDGE.md,canonical,knowledge/production/rendering.md,
+LOC-K-005,YouTube result that drove the shorter format,implemented_unverified,migration/inbox/local-environment/KNOWLEDGE.md,merged,knowledge/publishing/analytics.md,
+LOC-K-006,Viral research package,proposed,migration/inbox/local-environment/KNOWLEDGE.md,merged,knowledge/research/README.md,
+LOC-K-007,How Higgsfield prompts were studied,superseded,migration/inbox/local-environment/KNOWLEDGE.md,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-008,Leo's Quest rig and films,superseded,migration/inbox/local-environment/KNOWLEDGE.md,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-009,Corner Booth pipeline,superseded,migration/inbox/local-environment/KNOWLEDGE.md,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-010,AI SLOP TIME folder,superseded,migration/inbox/local-environment/KNOWLEDGE.md,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-011,The file named as style reference is the user's own season,implemented_verified,migration/inbox/local-environment/KNOWLEDGE.md,historical,migration/inbox/local-environment/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+LOC-K-012,Kinora prototypes,superseded,migration/inbox/local-environment/KNOWLEDGE.md,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-013,Installed plugins and skills,implemented_verified,migration/inbox/local-environment/KNOWLEDGE.md,historical,migration/inbox/local-environment/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+LOC-K-014,Third-party material left out,implemented_verified,migration/inbox/local-environment/KNOWLEDGE.md,historical,migration/inbox/local-environment/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+LOC-P-001,Four directing rules for video prompts,user_approved,migration/inbox/local-environment/PROMPTS.md,canonical,knowledge/production/motion.md,
+LOC-P-002,Main Quest scene prompts,superseded,migration/inbox/local-environment/PROMPTS.md,superseded,migration/inbox/local-environment/PROMPTS.md,"older method, replaced; archive only"
+LOC-P-003,Corner Booth shot prompts,superseded,migration/inbox/local-environment/PROMPTS.md,superseded,migration/inbox/local-environment/PROMPTS.md,"older method, replaced; archive only"
+LOC-P-004,Brief for all render helpers,implemented_unverified,migration/inbox/local-environment/PROMPTS.md,historical,migration/inbox/local-environment/PROMPTS.md,"reference only, not a rule; full text in the archive"
+LOC-S-001,Production is paused,user_approved,migration/inbox/local-environment/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-002,Episode 3 finishing steps still open,unresolved,migration/inbox/local-environment/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-003,Episode 4 open shots,unresolved,migration/inbox/local-environment/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-004,Episode 5 waits,implemented_unverified,migration/inbox/local-environment/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-005,Older projects are stopped,implemented_unverified,migration/inbox/local-environment/CURRENT_STATE.md,historical,migration/inbox/local-environment/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+LOC-S-006,Parked laundry room,unresolved,migration/inbox/local-environment/CURRENT_STATE.md,merged,projects/corner-booth-to-yale/script-ideas/README.md,parked
+LOC-S-007,What this export did not check,unresolved,migration/inbox/local-environment/CURRENT_STATE.md,historical,migration/inbox/local-environment/CURRENT_STATE.md,concerns an older project or this migration; archive only
+LOC-W-001,Assemble an episode with studio,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,merged,studio/pipeline/README.md,
+LOC-W-002,Share a render between PC and Mac,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,canonical,knowledge/production/rendering.md,
+LOC-W-003,Make the mad voice,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,superseded,projects/corner-booth-to-yale/voices/README.md,the locked AI voices are used now; the user does not record lines
+LOC-W-004,Keep likeness and quality while building shots,implemented_unverified,migration/inbox/local-environment/WORKFLOWS.md,merged,knowledge/production/motion.md,
+LOC-W-005,Older run order for Main Quest,superseded,migration/inbox/local-environment/WORKFLOWS.md,superseded,migration/inbox/local-environment/WORKFLOWS.md,"older method, replaced; archive only"
+LOC-W-006,Rebuild Leo's Quest Part 1,superseded,migration/inbox/local-environment/WORKFLOWS.md,superseded,migration/inbox/local-environment/WORKFLOWS.md,"older method, replaced; archive only"

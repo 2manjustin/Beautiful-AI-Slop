@@ -81,5 +81,5 @@ Evidence: `migration/audit/pc-check-2026-12-23.md`, `migration/chat-recovery/cur
 
 ## Does not exist
 - Happy or full-body Chef, Bao-Bot with other eye shapes, a sharp back view of Leo (EXP-04-K-062)
-- Prompts behind the user's own video clips (EXP-04-F-233)
+- Prompt of the first 10 s pennant clip. The others were found: `migration/inbox/export-06/PROMPTS.md`
 - Modern figures of Chef, Bao-Bot and Mr. Wu: only old-look figures were made

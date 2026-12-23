@@ -4,6 +4,7 @@ What was learned about pictures, movement, rendering and checking. For any serie
 | Page | Read it when |
 |---|---|
 | `look-and-light.md` | You build a figure, a room or light |
+| `on-screen-panels.md` | Placing game panels and captions |
 | `motion.md` | You animate or stage a shot |
 | `rendering.md` | You render, or a render is slow, crashed or looks different |
 | `grading.md` | You judge a still, a clip or a film |

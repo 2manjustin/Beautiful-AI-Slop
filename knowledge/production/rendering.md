@@ -47,3 +47,13 @@ The three differences come from the correction to EXP-04-K-040. The beauty look 
 - The Mac's address is private and never goes into the repo.
 
 Tools: `studio/render/tools/`. Longer history: `migration/inbox/export-02/originals/plans/REVIEW_LOG.md`.
+
+## Small Blender techniques (EXP-07, Blender 5.3.1, simple test scene)
+- `action.fcurves` can be missing: use `bpy_extras.anim_utils.action_get_channelbag_for_slot(action, action_slot).fcurves`.
+- Hiding a parent does not hide its children: switch face parts through all children.
+- One camera per timeline marker, and Blender cuts by itself.
+- After saving a character file, reopen it in a new Blender process and check object count, leftover animation, visible faces and missing pictures.
+- Render to numbered PNG files, never straight to video.
+
+## Two computers
+Same test frame on the PC and the MacBook: difference 0.15 of 255 (LOC-K-004). Split by whole shots, compare one frame first (LOC-W-002).

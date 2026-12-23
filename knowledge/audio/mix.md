@@ -18,6 +18,10 @@ Built by `studio/pipeline/build_audio.py` from the episode's `config.json`. How 
 - **Loudness trap:** never run dynamic levelling (`loudnorm` and the like) after shouts are placed. It flattened them. Use one gain per line, `file_gain` in the settings. (EXP-02-K-054)
 - A shout must stay louder than the talking beside it.
 
+## Phone speakers (EXP-05-K-010)
+Thuds and heartbeats need energy between 180 and 1600 Hz. Avoid harsh dings at 2 to 5 kHz and delayed left/right copies, which cancel out in mono.
+Trimming silence at -42 dB cut soft word endings; -60 dBFS with 0.05 s before and 0.12 s after kept them (EXP-05-K-011).
+
 ## Silence and restraint
 - Music low under dialogue. Cut it hard, do not fade, just before the joke.
 - Jokes get silence around them. Few sounds at once. The user: "not too much", no hiss.
@@ -33,5 +37,5 @@ Built by `studio/pipeline/build_audio.py` from the episode's `config.json`. How 
 - **Style A is the one to use** for every mood (lofi, boss, piano, violin, organ). B was rejected as white noise. One reader of the archive notes that A was chosen mainly because B was noise, so a better idea may still be offered as a sample. (EXP-02-K-056)
 - Hip-hop, arcade and funk backgrounds: rejected.
 - All sounds are made by our own code, so no licence is needed. Of 39 effects the user approved 16 plus the organ by ear ("the sample sounds sound great!"); the others were only used in films.
-- **The finished effect files (39) are not in this repository.** Another chat was packaging them for branch migration/local-environment. They can be made again with `python studio/pipeline/build_audio.py --sfx-bank`; whether the result equals the PC files was not compared.
+- **The finished effect files (39) are not in this repository.** They are on branch kit/blender-video-kit, folder sound_and_captions/assets/sfx, until that kit is finished. They can be made again with `python studio/pipeline/build_audio.py --sfx-bank`; whether the result equals the PC files was not compared.
 - Level reference the user approved: `samples/ep1_music_and_effects_lighter.mp3` in the PC's project folder.

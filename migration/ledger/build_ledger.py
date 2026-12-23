@@ -8,10 +8,10 @@ ALLOWED = {"canonical", "merged", "historical", "rejected-recorded", "open-quest
 
 def entries():
     out = {}
-    for path in sorted(glob.glob(f"{ROOT}/migration/inbox/export-*/*.md")):
+    for path in sorted(glob.glob(f"{ROOT}/migration/inbox/*/*.md")):
         text = open(path, encoding="utf-8").read()
-        for block in re.split(r"(?m)^(?=### EXP-\d+-[A-Z]-\d+:)", text)[1:]:
-            eid, title = re.match(r"### (EXP-\S+): (.*)", block).groups()
+        for block in re.split(r"(?m)^(?=### (?:EXP-\d+|LOC)-[A-Z]-\d+:)", text)[1:]:
+            eid, title = re.match(r"### (\S+): (.*)", block).groups()
             auth = re.search(r"(?m)^- authority: (.*)", block)
             out[eid] = (title.strip(), auth[1].strip() if auth else "", os.path.relpath(path, ROOT).replace("\\", "/"))
     return out

@@ -102,3 +102,17 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 - **Scores for design C** came from its own builder, so they are not independent (CHAT-CHARACTER-03). The user's choice of B stands.
 - **Approval covers less than it seems** (EXP-04): likeness was asked for, "caps a frame at 7" is Claude's rule (K-001). Grading and redo under 8 were asked for, the steps are Claude's (W-004).
 - **EXP-02-K-051 "natural speed only"** is labelled rejected by mistake. It is a current rule, confirmed by its author (CHAT-VIDEO-14).
+
+## Added from exports 05 to 08 and the PC package
+| Point | Valid now | Evidence |
+|---|---|---|
+| First Part 1 (40 s) with online narrator | Rejected: stutter, "very lackluster", voice "very lacking" | EXP-05-D-001, D-002 |
+| Learn from Higgsfield, do not depend on it | Valid. Reason for our own studio | EXP-06-D-007, LOC-D-013 |
+| "i ahve credits now" | Replaced by the later ban on spending | EXP-06-C-005 |
+| Drafts need no quality check | Only for those free drafts. Now: 8 of 10 with an outside check | EXP-06-C-004 |
+| Wide 30 s scenes | Replaced: vertical, 35 to 45 s | EXP-06-C-006, LOC-C-008 |
+| Two different Episodes 1 and 2 | Older series used the same numbers. Always name the series | LOC-C-001 |
+| Older voices (Edge, Windows) | Never reuse | LOC-C-007 |
+| Two sets of YouTube numbers | **Open.** Different uploads; the account was not checked | LOC-C-002 |
+| Origin of the first pennant clip | **Open**, matters only for rights | EXP-05-C-007, EXP-06-C-003 |
+| Copy the 60 GB work folder | "Not now" | LOC-D-014 |

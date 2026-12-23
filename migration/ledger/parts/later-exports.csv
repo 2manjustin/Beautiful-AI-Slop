@@ -1,0 +1,223 @@
+entry_id,disposition,destination,note
+EXP-05-A-001,historical,migration/inbox/export-05/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-05-A-002,historical,migration/inbox/export-05/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-05-A-003,historical,migration/inbox/export-05/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-05-A-004,rejected-recorded,migration/inbox/export-05/ASSETS.md,stays in the archive only
+EXP-05-C-001,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-002,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-003,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-004,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-005,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-006,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-C-007,open-question,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-05-C-008,superseded,migration/inbox/export-05/CONFLICTS.md,"older method, replaced; archive only"
+EXP-05-S-001,superseded,migration/inbox/export-05/CURRENT_STATE.md,"older method, replaced; archive only"
+EXP-05-S-002,historical,migration/inbox/export-05/CURRENT_STATE.md,concerns an older project or this migration; archive only
+EXP-05-S-003,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-05-S-004,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-05-D-001,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-05-D-002,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-05-D-003,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+EXP-05-D-004,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-05-D-005,superseded,migration/inbox/export-05/DECISIONS.md,"older method, replaced; archive only"
+EXP-05-D-006,superseded,migration/inbox/export-05/DECISIONS.md,"older method, replaced; archive only"
+EXP-05-D-007,superseded,migration/inbox/export-05/DECISIONS.md,"older method, replaced; archive only"
+EXP-05-K-001,superseded,migration/inbox/export-05/KNOWLEDGE.md,"older method, replaced; archive only"
+EXP-05-K-002,superseded,migration/inbox/export-05/KNOWLEDGE.md,"older method, replaced; archive only"
+EXP-05-K-003,historical,migration/inbox/export-05/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-05-K-004,canonical,knowledge/production/rejected.md,
+EXP-05-K-005,canonical,knowledge/production/rejected.md,
+EXP-05-K-006,canonical,knowledge/production/motion.md,
+EXP-05-K-007,historical,migration/inbox/export-05/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-05-K-008,canonical,knowledge/production/on-screen-panels.md,
+EXP-05-K-009,merged,knowledge/audio/mix.md,agrees with the targets already there
+EXP-05-K-010,canonical,knowledge/audio/mix.md,
+EXP-05-K-011,canonical,knowledge/audio/mix.md,
+EXP-05-K-012,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-05-K-013,canonical,knowledge/production/rejected.md,
+EXP-05-K-014,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-05-P-001,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-P-002,historical,migration/inbox/export-05/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-05-P-003,historical,migration/inbox/export-05/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-05-P-004,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-P-005,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-P-006,superseded,migration/inbox/export-05/PROMPTS.md,"older method, replaced; archive only"
+EXP-05-W-001,superseded,migration/inbox/export-05/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-05-W-002,historical,migration/inbox/export-05/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-05-W-003,merged,knowledge/production/motion.md,
+EXP-05-W-004,merged,knowledge/production/motion.md,
+EXP-05-W-005,historical,migration/inbox/export-05/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-05-W-006,superseded,migration/inbox/export-05/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-06-A-001,historical,migration/inbox/export-06/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-06-A-002,historical,migration/inbox/export-06/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-06-A-003,historical,migration/inbox/export-06/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-06-A-004,superseded,migration/inbox/export-06/ASSETS.md,"older method, replaced; archive only"
+EXP-06-A-005,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-06-C-001,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-06-C-002,open-question,projects/corner-booth-to-yale/characters/README.md,the user decides
+EXP-06-C-003,open-question,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-C-004,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-C-005,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-C-006,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-S-001,historical,migration/inbox/export-06/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+EXP-06-S-002,historical,migration/inbox/export-06/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+EXP-06-S-003,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-06-D-001,historical,migration/inbox/export-06/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-06-D-002,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-003,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-06-D-004,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-005,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-006,historical,migration/inbox/export-06/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-06-D-007,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-06-D-008,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-D-009,canonical,knowledge/story/script-format.md,
+EXP-06-D-010,merged,projects/USER_RULES.md,already held from other exports
+EXP-06-D-011,superseded,migration/inbox/export-06/DECISIONS.md,"older method, replaced; archive only"
+EXP-06-K-001,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-K-002,canonical,projects/corner-booth-to-yale/look/README.md,
+EXP-06-K-003,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-K-004,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-005,canonical,knowledge/production/motion.md,
+EXP-06-K-006,canonical,knowledge/production/motion.md,
+EXP-06-K-007,canonical,projects/corner-booth-to-yale/characters/README.md,
+EXP-06-K-008,canonical,projects/corner-booth-to-yale/script-ideas/running-jokes.md,
+EXP-06-K-009,canonical,knowledge/story/script-format.md,
+EXP-06-K-010,canonical,knowledge/story/script-format.md,
+EXP-06-K-011,superseded,migration/inbox/export-06/KNOWLEDGE.md,"older method, replaced; archive only"
+EXP-06-K-012,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-013,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-014,canonical,knowledge/production/rejected.md,
+EXP-06-K-015,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-016,canonical,knowledge/production/on-screen-panels.md,
+EXP-06-K-017,historical,migration/inbox/export-06/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-06-K-018,canonical,knowledge/production/rejected.md,
+EXP-06-K-019,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-06-K-020,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-06-P-001,historical,migration/inbox/export-06/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-06-P-002,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-003,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-004,rejected-recorded,migration/inbox/export-06/PROMPTS.md,stays in the archive only
+EXP-06-P-005,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-006,rejected-recorded,migration/inbox/export-06/PROMPTS.md,stays in the archive only
+EXP-06-P-007,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-008,superseded,migration/inbox/export-06/PROMPTS.md,"older method, replaced; archive only"
+EXP-06-P-009,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-010,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-011,canonical,providers/higgsfield.md,full text stays in the archive
+EXP-06-P-012,historical,migration/inbox/export-06/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-06-P-013,superseded,migration/inbox/export-06/PROMPTS.md,"older method, replaced; archive only"
+EXP-06-W-001,superseded,migration/inbox/export-06/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-06-W-002,historical,migration/inbox/export-06/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-06-W-003,historical,migration/inbox/export-06/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-06-W-004,historical,migration/inbox/export-06/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-07-A-001,superseded,migration/inbox/export-07/ASSETS.md,"older method, replaced; archive only"
+EXP-07-A-002,historical,migration/inbox/export-07/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-07-A-003,historical,migration/inbox/export-07/ASSETS.md,"reference only, not a rule; full text in the archive"
+EXP-07-C-001,superseded,migration/inbox/export-07/CONFLICTS.md,"older method, replaced; archive only"
+EXP-07-C-002,historical,migration/inbox/export-07/CONFLICTS.md,concerns an older project or this migration; archive only
+EXP-07-C-003,historical,migration/inbox/export-07/CONFLICTS.md,concerns an older project or this migration; archive only
+EXP-07-C-004,superseded,migration/inbox/export-07/CONFLICTS.md,"older method, replaced; archive only"
+EXP-07-S-001,historical,migration/inbox/export-07/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+EXP-07-S-002,superseded,migration/inbox/export-07/CURRENT_STATE.md,"older method, replaced; archive only"
+EXP-07-S-003,historical,migration/inbox/export-07/CURRENT_STATE.md,concerns an older project or this migration; archive only
+EXP-07-D-001,historical,migration/inbox/export-07/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-07-D-002,superseded,migration/inbox/export-07/DECISIONS.md,"older method, replaced; archive only"
+EXP-07-D-003,historical,migration/inbox/export-07/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-07-D-004,historical,migration/inbox/export-07/DECISIONS.md,"reference only, not a rule; full text in the archive"
+EXP-07-D-005,superseded,migration/inbox/export-07/DECISIONS.md,"older method, replaced; archive only"
+EXP-07-D-006,superseded,migration/inbox/export-07/DECISIONS.md,"older method, replaced; archive only"
+EXP-07-D-007,canonical,knowledge/production/on-screen-panels.md,
+EXP-07-K-001,canonical,knowledge/production/on-screen-panels.md,
+EXP-07-K-002,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-003,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-004,canonical,knowledge/production/rendering.md,
+EXP-07-K-005,canonical,knowledge/production/motion.md,
+EXP-07-K-006,canonical,knowledge/production/rendering.md,
+EXP-07-K-007,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-008,canonical,knowledge/production/rendering.md,
+EXP-07-K-009,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-010,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-012,historical,migration/inbox/export-07/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-07-K-011,merged,projects/USER_RULES.md,already held from other exports
+EXP-07-P-001,historical,migration/inbox/export-07/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-07-W-001,historical,migration/inbox/export-07/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-07-W-002,canonical,knowledge/production/rendering.md,
+EXP-07-W-003,superseded,migration/inbox/export-07/WORKFLOWS.md,"older method, replaced; archive only"
+EXP-08-A-001,superseded,migration/inbox/export-08/ASSETS.md,"older method, replaced; archive only"
+EXP-08-C-001,historical,migration/inbox/export-08/CONFLICTS.md,concerns an older project or this migration; archive only
+EXP-08-C-002,superseded,migration/inbox/export-08/CONFLICTS.md,"older method, replaced; archive only"
+EXP-08-C-003,superseded,migration/inbox/export-08/CONFLICTS.md,"older method, replaced; archive only"
+EXP-08-S-001,superseded,migration/inbox/export-08/CURRENT_STATE.md,"older method, replaced; archive only"
+EXP-08-S-002,open-question,migration/CONSOLIDATION_REPORT.md,the user must cancel the key
+EXP-08-D-001,superseded,migration/inbox/export-08/DECISIONS.md,"older method, replaced; archive only"
+EXP-08-D-002,superseded,migration/inbox/export-08/DECISIONS.md,"older method, replaced; archive only"
+EXP-08-D-003,superseded,migration/inbox/export-08/DECISIONS.md,"older method, replaced; archive only"
+EXP-08-D-004,merged,projects/USER_RULES.md,already held from other exports
+EXP-08-K-001,canonical,knowledge/production/motion.md,
+EXP-08-K-002,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-K-003,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-K-004,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-K-005,historical,migration/inbox/export-08/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+EXP-08-P-001,historical,migration/inbox/export-08/PROMPTS.md,"reference only, not a rule; full text in the archive"
+EXP-08-P-002,superseded,migration/inbox/export-08/PROMPTS.md,"older method, replaced; archive only"
+EXP-08-W-001,historical,migration/inbox/export-08/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+EXP-08-W-002,historical,migration/inbox/export-08/WORKFLOWS.md,"reference only, not a rule; full text in the archive"
+LOC-A-001,historical,migration/inbox/local-environment/ASSETS.md,"reference only, not a rule; full text in the archive"
+LOC-A-002,historical,migration/inbox/local-environment/ASSETS.md,"reference only, not a rule; full text in the archive"
+LOC-A-003,canonical,studio/render/README.md,
+LOC-A-004,historical,migration/inbox/local-environment/ASSETS.md,"reference only, not a rule; full text in the archive"
+LOC-A-005,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-C-001,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-002,open-question,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-003,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-004,merged,projects/USER_RULES.md,already held from other exports
+LOC-C-005,historical,migration/inbox/local-environment/CONFLICTS.md,concerns an older project or this migration; archive only
+LOC-C-006,open-question,projects/corner-booth-to-yale/characters/README.md,the user decides
+LOC-C-007,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-008,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-C-009,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-S-001,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-002,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-003,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-004,merged,projects/corner-booth-to-yale/STATE.json,already in the state file
+LOC-S-005,historical,migration/inbox/local-environment/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
+LOC-S-006,merged,projects/corner-booth-to-yale/script-ideas/README.md,parked
+LOC-S-007,historical,migration/inbox/local-environment/CURRENT_STATE.md,concerns an older project or this migration; archive only
+LOC-D-001,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
+LOC-D-002,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
+LOC-D-003,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-004,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-005,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-006,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
+LOC-D-007,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+LOC-D-008,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+LOC-D-009,merged,projects/corner-booth-to-yale/DECISIONS.md,already held from other exports
+LOC-D-010,merged,projects/USER_RULES.md,already held from other exports
+LOC-D-011,superseded,migration/inbox/local-environment/DECISIONS.md,"older method, replaced; archive only"
+LOC-D-012,superseded,migration/inbox/local-environment/DECISIONS.md,"older method, replaced; archive only"
+LOC-D-013,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-D-014,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+LOC-K-001,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-K-002,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-K-003,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+LOC-K-004,canonical,knowledge/production/rendering.md,
+LOC-K-005,merged,knowledge/publishing/analytics.md,
+LOC-K-006,merged,knowledge/research/README.md,
+LOC-K-007,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-008,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-009,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-010,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-011,historical,migration/inbox/local-environment/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+LOC-K-012,superseded,migration/inbox/local-environment/KNOWLEDGE.md,"older method, replaced; archive only"
+LOC-K-013,historical,migration/inbox/local-environment/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+LOC-K-014,historical,migration/inbox/local-environment/KNOWLEDGE.md,"reference only, not a rule; full text in the archive"
+LOC-P-001,canonical,knowledge/production/motion.md,
+LOC-P-002,superseded,migration/inbox/local-environment/PROMPTS.md,"older method, replaced; archive only"
+LOC-P-003,superseded,migration/inbox/local-environment/PROMPTS.md,"older method, replaced; archive only"
+LOC-P-004,historical,migration/inbox/local-environment/PROMPTS.md,"reference only, not a rule; full text in the archive"
+LOC-W-001,merged,studio/pipeline/README.md,
+LOC-W-002,canonical,knowledge/production/rendering.md,
+LOC-W-003,superseded,projects/corner-booth-to-yale/voices/README.md,the locked AI voices are used now; the user does not record lines
+LOC-W-004,merged,knowledge/production/motion.md,
+LOC-W-005,superseded,migration/inbox/local-environment/WORKFLOWS.md,"older method, replaced; archive only"
+LOC-W-006,superseded,migration/inbox/local-environment/WORKFLOWS.md,"older method, replaced; archive only"

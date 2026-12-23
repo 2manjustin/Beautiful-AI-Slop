@@ -28,6 +28,11 @@ Lead's decision: one sentence
 - Write a bleep as `f—[BLEEP]—ing`.
 - Keep old versions out of this file, so only one script is valid.
 
+## Before the script is built: a story table
+One line per scene with "what happens" and "hook", shown to the user before any work. They accepted this at once (EXP-06-D-009).
+Length check: about 0.45 s per spoken word plus 1.5 s per shot, at most two speakers and three lines in one shot (EXP-06-K-010, a rule of thumb).
+To make it clear for strangers, add the explaining words around the user's lines and keep the lines exact; ask first (EXP-06-K-009).
+
 ## From script to config
 
 | Script | Field in `config.json` | Notes |

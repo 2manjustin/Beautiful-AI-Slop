@@ -9,6 +9,10 @@ List of every picture with approval and checksum: `ASSETS.md` and `ASSETS.json`.
 - From Episode 2 on: prettier than Episode 1 (EXP-02-K-032). Approved stills: `ep1_approved_stills/`, 12 pictures.
 - One look through the whole film. Never cut the old videos next to our renders (EXP-02-K-030).
 
+## What to compare with in the 306 s film (EXP-06-K-002)
+Only these parts show the wanted look; the rest is quick browser 3D and title cards:
+3.0 to 13.0 s (the user's own pennant clip), 13.0 to 71.1 s (Episode 1 scenes), 192.7 to 219.7 s (tea and dumplings), 276.7 to 284.8 s ("I got in!").
+
 ## The restaurant
 See `ep1_approved_stills/clip_4a.png` (room) and `clip_3b.png` (kitchen side).
 - Tan plaster above dark wood, cream tiled ceiling with dark beams, dark wood column beside Booth Four.

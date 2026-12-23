@@ -6,7 +6,8 @@
 
 **Where the complete kit is**
 1. On the user's PC: `D:/AI slop for claude/project_backup/current_kit_2026-12-23/E4/` (8,540 files, about 2.1 GB). Take the whole folder; it loads through `kit_env.py`. Its own chat says this is the current one (CHAT-VIDEO-04, CHAT-VIDEO-16).
-2. Expected on GitHub: branch `kit/blender-video-kit`, folder `blender-kit/`, about 422 MB. **Not there when checked on 2026-12-23.** Use it only after its fresh-copy test has passed.
+2. On GitHub: branch `kit/blender-video-kit` (452 MB, seen 2026-12-23 at 4f44a0a). Rendering code, scenes, textures, voices, 39 sounds, setup guide and code review. **Its own chat is still repairing and testing it, so it is not in `main` yet.** To use it, get that branch into its own folder and start with setup_and_render/README.md there.
+3. More episode code, not run: `migration/inbox/local-environment/originals/main/project_backup/` (closes most of the gap in export 02).
 
 The files here are the Episode 1 kit and the Episode 2 and 3 light code from export 02. Where the complete kit has a newer file, use the newer file.
 

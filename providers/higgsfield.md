@@ -13,7 +13,8 @@ The user made their first videos with it: 6 clips with Seedance 2.5, 1 with Klin
 | Prompt packs per character, never run | `migration/inbox/export-03/originals/brick-sitcom-studio/characters/<ID>/forge/` |
 | Style text | EXP-02-P-001 in `migration/inbox/export-02/PROMPTS.md` |
 
-The prompts behind the user's own clips could not be recovered (EXP-04-F-233).
+**The prompts were recovered** (EXP-06-K-001): all seven clips and both lineup pictures, word for word with model, settings and reference pictures, in `migration/inbox/export-06/PROMPTS.md`. Only the first 10 s pennant clip has no known prompt. Use their light, camera and acting words as descriptions for our own Blender shots.
+Lesson for any picture tool: text and panels in a reference picture get copied, so use clean references and add panels afterwards (EXP-06-K-003).
 
 ## If the user ever allows it
 1. Ask for the exact job, the model and the cost limit.
