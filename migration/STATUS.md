@@ -1,22 +1,30 @@
 # Migration status
 
-Updated 2026-12-23 by the initializer. Short summary of `REGISTRY.json`, which wins if they differ. Master session only.
+Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json`, which wins if they differ. Master session only.
 
 **Initialization commit:** `b9de296eee89987d82eb5062bc9992c994cdd1ac` (start of every extraction branch)
 
-**Phase:** initialization done; waiting for extractions. Consolidation has not started.
+**Phase:** extraction. Consolidation has not started and is not ready to start.
 
-| Export | Source | Status |
-|---|---|---|
-| EXP-01 to EXP-10 | Not assigned yet | pending |
-| LOC | Local computer | pending |
+| Export | Source | Status | Class |
+|---|---|---|---|
+| EXP-01 | AI voice creation app | verified | READY |
+| EXP-02 | Video rendering model selection | pending | INCOMPLETE |
+| EXP-03 | Continue brick sitcom renders | verified | READY |
+| EXP-04 | Character creation refinement for brick-sitcom-studio | exported | REQUIRES REVIEW |
+| EXP-05 | Not assigned | pending | INCOMPLETE |
+| EXP-06 | Not assigned | pending | INCOMPLETE |
+| EXP-07 | Not assigned | pending | INCOMPLETE |
+| EXP-08 | Not assigned | pending | INCOMPLETE |
+| EXP-09 | Not assigned | pending | INCOMPLETE |
+| EXP-10 | Not assigned | pending | INCOMPLETE |
+| LOC | Local computer | pending | INCOMPLETE |
 
-**Next**
+Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md)
 
-1. The user gives each relevant conversation a number and pastes the prompt from `EXTRACTION_PROMPT.md`.
-2. The local-environment export runs early, because some production files are in a temporary folder.
+**Before consolidation**
 
-**Open decisions for the user**
-
-- Which conversations are in scope (candidates are listed in `REGISTRY.json`).
-- Where large assets will live. Decide after the manifests show the total size.
+1. Export 02 has to be pushed.
+2. The local-environment export has to be made.
+3. Someone other than its author reads export 04.
+4. The user decides which other conversations count, and what happens to pull requests 1 and 2.

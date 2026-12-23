@@ -10,55 +10,66 @@
   "exports": [
     {
       "export_id": "EXP-01",
-      "source_title": null,
-      "source_environment": null,
+      "source_title": "AI voice creation app",
+      "source_environment": "claude_code_local",
       "branch": "migration/export-01",
       "directory": "migration/inbox/export-01",
-      "status": "pending",
-      "commit": null,
-      "asset_availability": "unknown",
-      "verification": "not_started",
+      "status": "verified",
+      "commit": "cc8b0627074724660071dbe2e52a59138ca64cf2",
+      "asset_availability": "39 files committed, 11 referenced on the user's PC (all found; the 5 that have checksums match), 1 missing",
+      "verification": "validator --git passed, remote hash confirmed, entries read, secrets scan clean",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "READY",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-02",
-      "source_title": null,
-      "source_environment": null,
+      "source_title": "Video rendering model selection",
+      "source_environment": "claude_code_local",
       "branch": "migration/export-02",
       "directory": "migration/inbox/export-02",
       "status": "pending",
       "commit": null,
-      "asset_availability": "unknown",
-      "verification": "not_started",
-      "blockers": [],
-      "consolidation": "not_started"
+      "asset_availability": "package exists only on the user's PC: D:/AI slop for claude/migration_export/export-02 (388 files, 2.9 MB)",
+      "verification": "branch still at the initialization commit",
+      "blockers": [
+        "Not pushed to GitHub",
+        "Local package uses E02- IDs and artifacts/ instead of the schema's EXP-02- IDs and originals/"
+      ],
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-03",
-      "source_title": null,
-      "source_environment": null,
+      "source_title": "Continue brick sitcom renders",
+      "source_environment": "claude_code_local",
       "branch": "migration/export-03",
       "directory": "migration/inbox/export-03",
-      "status": "pending",
-      "commit": null,
-      "asset_availability": "unknown",
-      "verification": "not_started",
+      "status": "verified",
+      "commit": "ffb45b2f8bb486bfd325662e9c825abf4cddff98",
+      "asset_availability": "545 assets listed; checksummed references on the user's PC matched at f079ef7",
+      "verification": "validator --git passed, remote hash confirmed, entries read, secrets scan clean",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "READY",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-04",
-      "source_title": null,
-      "source_environment": null,
+      "source_title": "Character creation refinement for brick-sitcom-studio",
+      "source_environment": "claude_code_local",
       "branch": "migration/export-04",
       "directory": "migration/inbox/export-04",
-      "status": "pending",
-      "commit": null,
-      "asset_availability": "unknown",
-      "verification": "not_started",
+      "status": "exported",
+      "commit": "b69a4351163b6aa0c56b4f892265e863b490ba9c",
+      "asset_availability": "218 files committed; checksummed references on the user's PC match; 3 missing",
+      "verification": "validator --git passed on a fresh clone, remote hash confirmed, secrets scan clean; NOT independently read: the auditing session wrote this export",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "REQUIRES REVIEW",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-05",
@@ -69,9 +80,11 @@
       "status": "pending",
       "commit": null,
       "asset_availability": "unknown",
-      "verification": "not_started",
+      "verification": "branch reserved, no commits after the initialization commit; no conversation known to have this number",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-06",
@@ -82,9 +95,11 @@
       "status": "pending",
       "commit": null,
       "asset_availability": "unknown",
-      "verification": "not_started",
+      "verification": "branch reserved, no commits after the initialization commit; no conversation known to have this number",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-07",
@@ -95,9 +110,11 @@
       "status": "pending",
       "commit": null,
       "asset_availability": "unknown",
-      "verification": "not_started",
+      "verification": "branch reserved, no commits after the initialization commit; no conversation known to have this number",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-08",
@@ -108,9 +125,11 @@
       "status": "pending",
       "commit": null,
       "asset_availability": "unknown",
-      "verification": "not_started",
+      "verification": "branch reserved, no commits after the initialization commit; no conversation known to have this number",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-09",
@@ -121,9 +140,11 @@
       "status": "pending",
       "commit": null,
       "asset_availability": "unknown",
-      "verification": "not_started",
+      "verification": "branch reserved, no commits after the initialization commit; no conversation known to have this number",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "EXP-10",
@@ -134,9 +155,11 @@
       "status": "pending",
       "commit": null,
       "asset_availability": "unknown",
-      "verification": "not_started",
+      "verification": "branch reserved, no commits after the initialization commit; no conversation known to have this number",
       "blockers": [],
-      "consolidation": "not_started"
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     },
     {
       "export_id": "LOC",
@@ -146,10 +169,14 @@
       "directory": "migration/inbox/local-environment",
       "status": "pending",
       "commit": null,
-      "asset_availability": "unknown",
-      "verification": "not_started",
-      "blockers": [],
-      "consolidation": "not_started"
+      "asset_availability": "not inventoried; see audit/verification-2026-12-23.md",
+      "verification": "branch reserved, no commits; the local audit has not been done",
+      "blockers": [
+        "No local-environment export exists"
+      ],
+      "consolidation": "not_started",
+      "classification": "INCOMPLETE",
+      "checked": "2026-12-23"
     }
   ],
   "candidate_sources": {
@@ -211,5 +238,35 @@
         "environment": "claude_code_local"
       }
     ]
-  }
+  },
+  "other_branches": [
+    {
+      "branch": "claude/project-thread-2owar2",
+      "commit": "3b97d76",
+      "pull_request": 2,
+      "classification": "REQUIRES REVIEW",
+      "content": "Reference reels, transcripts, research on what to post, story rules, viral content database and brief",
+      "concerns": [
+        "Not in the schema and not in an export folder",
+        "Two videos over the 10 MiB limit (36.5 and 25.7 MiB)",
+        "Videos belong to other creators",
+        "library/STORY_RULES.md differs from the copy in the user's project folder",
+        "Open pull request into main"
+      ]
+    }
+  ],
+  "open_pull_requests": [
+    {
+      "number": 1,
+      "head": "migration/export-09",
+      "base": "main",
+      "concern": "The protocol allows no pull requests. Merging would put the migration folder on main, and any later export-09 commits would join it"
+    },
+    {
+      "number": 2,
+      "head": "claude/project-thread-2owar2",
+      "base": "main",
+      "concern": "Merging before consolidation would change main"
+    }
+  ]
 }
