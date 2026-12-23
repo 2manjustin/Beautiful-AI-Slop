@@ -1,0 +1,109 @@
+{
+  "total": 88.041,
+  "beats": [
+    {
+      "id": "s1_hook",
+      "shot": "leo_booth",
+      "speaker": "LEO",
+      "start": 0.0,
+      "duration": 6.314,
+      "end": 6.594
+    },
+    {
+      "id": "s2_mom_call",
+      "shot": "mom_window",
+      "speaker": "MOM",
+      "start": 6.594,
+      "duration": 5.529,
+      "end": 12.363
+    },
+    {
+      "id": "s3_walk",
+      "shot": "leo_walk",
+      "speaker": "LEO",
+      "start": 12.363,
+      "duration": 6.531,
+      "end": 19.174
+    },
+    {
+      "id": "s4_grandma",
+      "shot": "elders_booth",
+      "speaker": "GRANDMA",
+      "start": 19.174,
+      "duration": 4.134,
+      "end": 23.487
+    },
+    {
+      "id": "s5_grandpa",
+      "shot": "elders_booth",
+      "speaker": "GRANDPA",
+      "start": 23.487,
+      "duration": 5.69,
+      "end": 29.477
+    },
+    {
+      "id": "s6_wu",
+      "shot": "wu_counter",
+      "speaker": "MR_WU",
+      "start": 29.477,
+      "duration": 7.001,
+      "end": 36.798
+    },
+    {
+      "id": "s7_leo_essay",
+      "shot": "leo_booth_close",
+      "speaker": "LEO",
+      "start": 36.798,
+      "duration": 8.224,
+      "end": 45.322
+    },
+    {
+      "id": "s8_mom_quiet",
+      "shot": "mom_window_soft",
+      "speaker": "MOM",
+      "start": 45.322,
+      "duration": 6.691,
+      "end": 52.313
+    },
+    {
+      "id": "s9_leo_heart",
+      "shot": "leo_booth_warm",
+      "speaker": "LEO",
+      "start": 52.313,
+      "duration": 6.176,
+      "end": 58.768
+    },
+    {
+      "id": "s10_baobot",
+      "shot": "bot_leo",
+      "speaker": "BAOBOT",
+      "start": 58.768,
+      "duration": 7.15,
+      "end": 66.179
+    },
+    {
+      "id": "s11_leo_focus",
+      "shot": "leo_booth_close",
+      "speaker": "LEO",
+      "start": 66.179,
+      "duration": 7.219,
+      "end": 73.658
+    },
+    {
+      "id": "s12_cliffhanger",
+      "shot": "wu_counter",
+      "speaker": "MR_WU",
+      "start": 73.658,
+      "duration": 5.987,
+      "end": 79.906
+    },
+    {
+      "id": "s13_outro",
+      "shot": "bot_leo",
+      "speaker": "BAOBOT",
+      "start": 79.906,
+      "duration": 7.915,
+      "end": 88.041
+    }
+  ]
+}

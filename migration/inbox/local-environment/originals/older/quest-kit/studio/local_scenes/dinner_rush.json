@@ -1,0 +1,26 @@
+{
+ "style": "Glossy plastic blocky toy-figure characters with square box heads in a cozy Chinese restaurant, stylized 3D animated film, shallow depth of field. Characters keep exactly the same design as the first frame. Every movement eases in and out, never one steady speed. One warm bright spot on the character who is talking, everything else at least twice as dark. No text or captions.",
+ "sound": "Clear spoken dialogue with lip movement, quiet restaurant chatter and kitchen sizzle in the background, no music.",
+ "shots": [
+  {
+   "start": "mom_window",
+   "sec": 5,
+   "action": "The camera begins on the whole steamy kitchen window. Mom pulls back slightly, takes a breath, then leans out toward us and calls in a brisk motherly voice: \"Leo! Table six needs water!\" Her hands land on the steel counter with a solid metal thump. Her body stops and her hair settles a moment later, steam curling after her. The camera eases in just after she leans and ends close on her face."
+  },
+  {
+   "start": "leo_pillar",
+   "sec": 4,
+   "action": "The teenage boy dips down slightly as a wind-up, then springs up, eyes bright, and says in an energetic young male voice: \"On it!\" His hand grabs the metal pitcher and it clanks exactly on contact. He dashes out to the right, his jacket settling late. The warm light slides from the boy to the pitcher just before he grabs it. The camera follows a moment after he moves."
+  },
+  {
+   "start": "whitfield_leo_tea",
+   "sec": 8,
+   "action": "The camera starts wide on the table. The warm light rests on the elderly man with the white mustache, who turns slowly and says in a deep, warm old man's voice: \"Fastest service in town, son.\" The light eases over to the boy, who lifts his chin and answers proudly in a young male voice: \"I'm grinding XP.\" The tea stops pouring. Half a second of complete silence. The old man leans back, then asks, worried: \"Is that contagious?\" The camera eases in and ends close on the old man's face."
+  },
+  {
+   "start": "nainai_whitfield_leo",
+   "sec": 6,
+   "action": "The camera starts wide on all three. The warm light rests on the steaming dumplings. The grandmother in the green cardigan pulls back slightly, then plants her hands on her hips and says in a raspy, loving old woman's voice: \"Brain food. Eat.\" A beat of silence. The light moves to the boy on the right, who breaks into a smile and says in a young male voice: \"Thanks, Nai Nai.\" The old man in the middle chuckles. The camera eases in close on the boy's face."
+  }
+ ]
+}

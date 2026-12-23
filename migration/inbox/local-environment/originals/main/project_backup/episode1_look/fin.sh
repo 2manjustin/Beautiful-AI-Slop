@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; bash all.sh "$1" "$2" 32 1080x1920 $3; for n in ${1//,/ } ${2//,/ }; do [ -f work/g_$n.png ] && cp work/g_$n.png final/$n.png && cp work/b_$n.jpg final/board_$n.jpg; done; echo FINALDONE

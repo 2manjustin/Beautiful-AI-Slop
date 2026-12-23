@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; P=/c/Users/justi/.cache/brick-sitcom/venv/Scripts/python.exe; rm -f mo/t3b.log; bash rb.sh 3b; rm -rf mo/t3b; GPU_TEST=1 BRICK_GPU=1 bash ../../gpu.sh $P clip_f1.py render mo/c3b_ride.blend mo/t3b 540 12 1 24 1 >/dev/null 2>&1; $P sh.py mo/t3b mo/t3b.jpg 230 8 3,4,5,6,7,8,9,10,11,12,13,14,15,16,18,24; echo T-END > mo/t3b.log

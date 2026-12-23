@@ -1,0 +1,22 @@
+- [Samples before renders](samples-before-renders.md) — show sample shots and get approval before full episode renders
+- [Brick sitcom look](brick-sitcom-look.md) — character likeness to Higgsfield cast is #1; keep game-HUD bars; YALE crest; smooth motion
+- [Frame QA loop](frame-qa-loop.md) — grade every frame 1-10 vs HQ clips + ref sheets, redo under 8, agent double-check
+- [One continuous look](one-continuous-look.md) — rebuild Higgsfield parts too; whole video in our render style
+- [Match Higgsfield in everything](match-higgsfield-everything.md) — set, light, camera, acting and figures must match the user's own clips side by side
+- [Design B people](design-b-people.md) — user picked design B's faces/figures + C's dumplings; push closer to the Higgsfield original
+- [Handoff for new chats](handoff-new-chat.md) — read HANDOFF_new_chat.md first; user wants lean agent use
+- [MacBook as second renderer](macbook-second-renderer.md) — M4 Pro should share renders with the PC; whole shots only, check match first
+- [Reusable studio goal](reusable-studio-goal.md) — build tools for ANY video; user writes the scripts; old video is only the style reference
+- [Quality floor](quality-floor.md) — `quality_benchmark/` picture is the MINIMUM for every render; double-check against it
+- [Story research file](story-research-file.md) — use `story_research/STORY_RULES.md` + the 3 pilot scripts for every video; vertical Reels
+- [Episode 1 approved stills](episode1-approved-stills.md) — look locked; voices from the user's acting; self-approve at 8+ using WOULD_JUSTIN_WANT_IT.md
+- [Episode status](episode-status.md) — Ep 1, 2 and 3 done (3 sent 2026-12-23); Ep 4 rendering; Ep 3+4 use the user's own 43 s scripts of 2026-12-22 (saved in story_research)
+- [Project folder on D](project-folder-on-d.md) — real folder is `D:\AI slop for claude` since 2026-12-22; old C path is only a link
+- [Voice app project](voice-app-project.md) — free local ElevenLabs-style app in `VoiceStudio/`; Leo, Mom and Grandpa voices approved 2026-12-22 (locked in `VoiceStudio/voices/`); app not built yet
+- [Approved voices](approved-voices.md) — Leo 04, Mom strong_4, Grandpa strong_2 all locked; a little real Mandarin allowed; free models only; ear beats measurements
+- [No C drive](no-c-drive.md) — user: "DO NOT use the C drive"; all work, temp and caches go to D even if slower
+- [Push the beauty](push-the-beauty.md) — from Ep 2 on: "GIVE me everything you got", as beautiful as possible; beauty pass + side-by-side samples before finals
+- [V2 brief: retention](v2-brief-retention.md) — 35-45 s episodes, hook on frame 1, returning prop; new Ep 2 script; Ep 1 numbers
+- [Studio pipeline](studio-pipeline.md) — `studio/`: one settings file per episode -> sound, preview, final, automatic check; use it for every episode
+- [Voice like screaming](upbeat-sound.md) — Leo genuinely MAD and loud, "talking in all caps", at his own pitch; never up-pitched or forced; no hip-hop background
+- [Push yourself, user merges](push-yourself-user-merges.md) — push work branches without asking; merging into main is always the user

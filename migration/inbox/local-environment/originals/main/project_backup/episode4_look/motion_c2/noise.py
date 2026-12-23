@@ -1,0 +1,6 @@
+"""noise.py FRAME x0 y0 x1 y1 : (gpu.sh) the same crop at 48 samples with another seed, and at 256 samples as reference -> work/noise/"""
+import bpy, sys, os, json, time; H=os.path.dirname(os.path.abspath(__file__)).replace("\\","/"); B=json.load(open(H+"/work/built.json")); f,x0,y0,x1,y1=map(int,sys.argv[1:6]); bpy.ops.wm.open_mainfile(filepath=f"{H}/work/pack/{B['code']}.blend"); sc=bpy.context.scene; c,r=sc.cycles,sc.render; p=bpy.context.preferences.addons["cycles"].preferences; p.compute_device_type="OPTIX"; p.get_devices()
+for d in p.devices: d.use=d.type=="OPTIX"
+c.device="GPU"; c.denoising_use_gpu=True; r.resolution_x,r.resolution_y,r.resolution_percentage=1080,1920,100; r.use_border=True; r.use_crop_to_border=True; r.border_min_x,r.border_max_x,r.border_min_y,r.border_max_y=x0/1080,x1/1080,1-y1/1920,1-y0/1920; r.image_settings.file_format="PNG"; r.image_settings.color_mode="RGB"; c.use_animated_seed=False; sc.frame_set(f); os.makedirs(H+"/work/noise",exist_ok=True)
+for n,s,th,sd in (("a",48,.03,11),("b",48,.03,977),("ref",256,.005,5000)):
+    t=time.time(); c.samples,c.adaptive_threshold,c.seed=s,th,sd; r.filepath=f"{H}/work/noise/{f:04d}_{n}.png"; bpy.ops.render.render(write_still=True); print("NOISE",f,n,round(time.time()-t,1),"s",flush=True)

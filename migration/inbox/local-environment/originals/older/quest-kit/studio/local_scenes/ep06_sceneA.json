@@ -1,0 +1,40 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": null,
+   "sec": 6,
+   "action": "The camera starts wide on a cozy Chinese restaurant on packing day, where the teenage boy with messy black hair and a blue jacket sits squashed on top of an overstuffed suitcase that bulges at its zipper. He leans back slightly as a wind-up, then asks in an energetic young male voice: \"How many dumplings fit in one suitcase?\" The small grandmother with gray curls, round glasses and a green cardigan sets another takeout box on a wobbling pile with a soft thud and answers in a raspy, loving old woman's voice: \"All of them.\" The light moves from the boy to her, and the camera eases in, ending close on her satisfied smile."
+  },
+  {
+   "part": 1,
+   "start": "servo_floor",
+   "sec": 4,
+   "action": "The camera starts wide on the restaurant floor, where a battered open suitcase waits at the edge of the frame. The small white robot on wheels with blue dot eyes and a crooked bow tie dips back a little, then rolls forward and tips itself into the suitcase, its eyes blinking proudly as it says in a flat robotic voice: \"Beep. I also fit.\" The suitcase lid snaps shut on its bow tie with a sharp latch click, the tie wobbling late. From off-screen the teenage boy says in an energetic young male voice: \"Out.\" The camera eases in, ending close on the robot's eyes."
+  },
+  {
+   "part": 2,
+   "start": "mom_window",
+   "sec": 6,
+   "action": "The camera starts wide on the steamy kitchen window. The mother in the red apron pulls her arm back slightly, then lifts a white flashcard toward us with a trembling smile, her eyes glistening, and says in a brisk, warm woman's voice: \"Pop quiz! Homesick.\" The card taps the counter with a small clack. From off-screen the teenage boy answers softly in an energetic young male voice: \"Missing the best table in the house.\" One bright spot stays on her face, the rest of the kitchen twice as dark, steam curling up after her. The camera eases in, ending close on her wobbling smile."
+  },
+  {
+   "part": 2,
+   "start": "last",
+   "sec": 8,
+   "action": "The camera holds on the steamy kitchen window. The mother in the red apron nods firmly, dabs the corner of her eye with the edge of her apron, then says in a brisk, warm woman's voice: \"Correct. I am not crying. It is the onions.\" Her hair and apron settle a moment late. Half a second of complete silence. Then from off-screen a booming dramatic man's voice shouts: \"We have no onions!\" The mother freezes with the apron against her cheek, her eyes widening, as the camera eases in, ending close on her caught, guilty face."
+  },
+  {
+   "part": 3,
+   "start": "whitfield_leo_seated",
+   "sec": 6,
+   "action": "The camera starts wide on the table. The elderly man with the white mustache and tweed jacket draws his hand back slightly, then slides a small gift box across the table. The box lid pops open with a soft click, showing a red bow tie inside. He says in a deep, warm old man's voice: \"Every Yale man needs one, son.\" The light eases to the teenage boy with messy black hair and a blue jacket, who stares at the tie, swallows, and answers sincerely in an energetic young male voice: \"I won't let you down.\" The camera eases in, ending close on the boy's shining eyes."
+  },
+  {
+   "part": 3,
+   "start": "gary_door",
+   "sec": 4,
+   "action": "The camera starts wide on the restaurant door, where the tired bald man in a tan raincoat stands dripping in the doorway. He shifts his weight back slightly, then leans in toward us with a flat, weary stare, one eyebrow slowly rising, and says in a flat tired man's voice: \"So who is making my order?\" His raincoat settles a moment late, a drip falling from his sleeve. One bright spot rests on his face while the rest of the room stays twice as dark. The camera eases in just after he leans, ending close on his unimpressed face."
+  }
+ ]
+}

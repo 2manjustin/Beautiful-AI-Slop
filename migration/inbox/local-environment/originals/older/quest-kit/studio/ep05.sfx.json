@@ -1,0 +1,5 @@
+{"shot01":[{"t":1,"s":"pop"},{"t":2,"s":"tick"},{"t":3,"s":"tick"},{"t":5,"s":"tick"},{"t":6,"s":"tick"},{"t":7,"s":"tick"}],
+"shot02":[{"t":0.5,"s":"heartbeat"},{"t":1.6,"s":"heartbeat"},{"t":2.7,"s":"heartbeat"},{"t":3.85,"s":"pop"}],
+"shot03":[{"t":2,"s":"cheer"},{"t":3,"s":"victory"}],
+"shot03b":[{"t":5.9,"s":"sparkle"}],
+"shot04":[{"t":2.6,"s":"levelup"},{"t":4.8,"s":"glitch"},{"t":5.5,"s":"pop"},{"t":8,"s":"boom"}]}

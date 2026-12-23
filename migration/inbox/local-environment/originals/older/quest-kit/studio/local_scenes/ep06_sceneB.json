@@ -1,0 +1,40 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "leo_dorm",
+   "sec": 5,
+   "action": "Wide shot of a cozy stone-walled dorm room at night, one warm desk lamp glowing on the teenage boy with messy black hair and a blue jacket while the rest of the room stays twice as dark. A battered suitcase sits at the foot of the bed. He pulls his hand back slightly, then presses a faded photo of a small restaurant onto the wall; the tape sticks with a soft press on stone. He steps back and smiles with his eyes closed, saying in an energetic young male voice, \"There. Now it's home.\" The camera eases slowly closer to his face."
+  },
+  {
+   "part": 1,
+   "start": "last",
+   "sec": 6,
+   "action": "Continuing in the dim dorm room, the battered suitcase beside the bed shudders, then pops open with a sharp latch snap. The small white robot on wheels with blue dot eyes and a crooked bow tie rises slowly out of it, a sock draped over its head, and the lamplight shifts to catch it first. It says in a flat robotic voice, \"Beep. Nice place.\" Half a second of silence. The teenage boy with messy black hair and a blue jacket spins around, jaw dropping, and gasps in an energetic young male voice, \"Servo?!\" The camera eases closer to his shocked face."
+  },
+  {
+   "part": 2,
+   "start": "leo_dorm",
+   "sec": 4,
+   "action": "Wide shot of the dorm desk later that night, the lamp's bright spot resting on the exhausted teenage boy with messy black hair and a blue jacket, buried behind tall stacks of thick books while the room stays dark around him. A stack wobbles, then settles late with a heavy thud. He slumps until his forehead rests on a book and groans in an energetic young male voice, \"Who wrote all of these?\" The camera creeps in closer on his tired face."
+  },
+  {
+   "part": 2,
+   "start": "last",
+   "sec": 7,
+   "action": "The small white robot on wheels with blue dot eyes and a crooked bow tie rolls in from the dark edge of the frame and gently holds out a steaming dumpling, the lamplight moving to it first. The teenage boy with messy black hair and a blue jacket sits up, pops the whole dumpling in his mouth with puffed cheeks, swallows, and says in an energetic young male voice, \"Brain food. Okay. Let's do this.\" The robot tilts its head and replies in a flat robotic voice, \"Beep. You always say that.\" The camera eases closer to the boy's determined face."
+  },
+  {
+   "part": 3,
+   "start": "leo_dorm",
+   "sec": 6,
+   "action": "Wide shot of the dorm room, the lamp's bright spot on the teenage boy with messy black hair and a blue jacket as he pulls his phone back slightly, then holds it up on a video call. On its glowing screen the mother in the red apron and the small grandmother with gray curls, round glasses and a green cardigan squeeze together, the grandmother holding up a dumpling. The mother calls in a brisk warm woman's voice, \"Leo! Table six misses you!\" The grandmother adds in a raspy loving old woman's voice, \"Are you eating?\" The camera eases closer to the phone."
+  },
+  {
+   "part": 3,
+   "start": "last",
+   "sec": 5,
+   "action": "Close on the teenage boy with messy black hair and a blue jacket in the warm lamplight, the dark dorm room fading behind him as he lowers the phone slightly and then raises it again. After half a second of silence he breaks into a laugh, his eyes bright, and says in an energetic young male voice, \"Tell table six I'm coming home.\" The camera arrives slowly on his smiling face just after he speaks."
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf8"><body><script type="module">
+const p=new URLSearchParams(location.search),q={ep:p.get('ep'),shot:p.get('shot'),step:+p.get('step')||1};
+const err=e=>fetch(`/err?ep=${q.ep}&shot=load`,{method:'POST',body:String(e.stack||e.message||e)}).then(()=>fetch(`/done?ep=${q.ep}`,{method:'POST'}));
+try{const E=await import('./engine.js');const m=await import(`./ep${q.ep}.js`);const l=await(await fetch(`ep${q.ep}.lines.json`)).json();await E.run(m.default,l,q);}catch(e){await err(e)}
+</script>

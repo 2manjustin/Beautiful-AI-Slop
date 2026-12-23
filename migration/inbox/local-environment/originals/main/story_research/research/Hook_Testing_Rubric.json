@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "purpose": "Evaluate an original opening, not market opportunity or predicted view count.",
+  "criteria": [
+    {
+      "criterion": "curiosity_gap",
+      "initial_weight": 20,
+      "definition": "A specific question whose answer the story can deliver.",
+      "anchor_0_2": "No question or only a vague promise.",
+      "anchor_5_6": "Clear question but obvious or low personal relevance.",
+      "anchor_9_10": "Specific answer matters, is withheld fairly and the scene is understandable."
+    },
+    {
+      "criterion": "immediate_attention",
+      "initial_weight": 15,
+      "definition": "Legible first shot, motion or concrete words within opening seconds.",
+      "anchor_0_2": "Caption or prior context required to identify the subject.",
+      "anchor_5_6": "Clear subject but delayed point of interest.",
+      "anchor_9_10": "Subject and change are distinguishable immediately on mobile/mute."
+    },
+    {
+      "criterion": "emotional_investment",
+      "initial_weight": 15,
+      "definition": "Motivation and an identifiable human cost.",
+      "anchor_0_2": "Unattached audience lacks reasons to care.",
+      "anchor_5_6": "Legible motive with familiar but abstract emotion.",
+      "anchor_9_10": "Specific relationship and credible, earned consequence."
+    },
+    {
+      "criterion": "stakes_tension",
+      "initial_weight": 10,
+      "definition": "Something meaningful changes depending on an action.",
+      "anchor_0_2": "Nothing materially changes.",
+      "anchor_5_6": "One understandable cost.",
+      "anchor_9_10": "Costs on both options are legible and create pressure without coercive hype."
+    },
+    {
+      "criterion": "premise_clarity",
+      "initial_weight": 10,
+      "definition": "Can a fresh viewer explain who wants what and why?",
+      "anchor_0_2": "Requires extra episode or glossary.",
+      "anchor_5_6": "Core idea works after some context.",
+      "anchor_9_10": "Protagonist, constraint and question are legible within one opening beat."
+    },
+    {
+      "criterion": "originality",
+      "initial_weight": 10,
+      "definition": "Distinct world, choice and payoff, not borrowed expression.",
+      "anchor_0_2": "A reskin of a specific source script or character.",
+      "anchor_5_6": "New setting and at least one fresh action.",
+      "anchor_9_10": "Different expressive choices, meaningful conflict and original payoff."
+    },
+    {
+      "criterion": "historical_evidence",
+      "initial_weight": 10,
+      "definition": "Strength of evidence for this mechanism in comparable conditions.",
+      "anchor_0_2": "Reliable contrary evidence or very poor match; leave unknown absent source.",
+      "anchor_5_6": "At least one verified relevant example, weak match.",
+      "anchor_9_10": "Multiple independently matched examples or strong comparable internal test, with no important unresolved conflicts."
+    },
+    {
+      "criterion": "visual_potential",
+      "initial_weight": 5,
+      "definition": "Opening communicates on screen even without a long voiceover.",
+      "anchor_0_2": "Generic talking head or decorative image.",
+      "anchor_5_6": "Clear illustration of existing line.",
+      "anchor_9_10": "Visible proof, conflict or contradiction drives the hook."
+    },
+    {
+      "criterion": "payoff_potential",
+      "initial_weight": 5,
+      "definition": "A plausible specific later action fulfills the promise.",
+      "anchor_0_2": "Opening promises something the outline cannot deliver.",
+      "anchor_5_6": "Outline plausibly resolves the question.",
+      "anchor_9_10": "Earned visible ending answers the question and changes what the opening meant."
+    }
+  ],
+  "missing_data": "Leave criterion null. Report observed weight and normalized editorial score separately; under 75% scored weight or no relevant historical evidence means provisional only.",
+  "anchors": "3–4 and 7–8 interpolate between adjacent anchors; 0 is affirmative evidence of failure, not absence of data.",
+  "support_cases": [
+    {
+      "comparison": "P001",
+      "hook_ids": [
+        "H009"
+      ],
+      "video_ids": [
+        "V0011",
+        "V0012"
+      ],
+      "lesson": "Repeat the original frustration in the reversal shot rather than introducing an unrelated ability.",
+      "confidence": "Medium for contrast; low for cause"
+    },
+    {
+      "comparison": "P002",
+      "hook_ids": [
+        "H009"
+      ],
+      "video_ids": [
+        "V0010",
+        "V0012"
+      ],
+      "lesson": "Keep one object, one injustice, one visible consequence.",
+      "confidence": "Medium for contrast; low for cause"
+    },
+    {
+      "comparison": "P003",
+      "hook_ids": [
+        "H014"
+      ],
+      "video_ids": [
+        "V0019",
+        "V0024"
+      ],
+      "lesson": "Give the lead an action that changes something before the closing line.",
+      "confidence": "Medium for script contrast; low for cause"
+    },
+    {
+      "comparison": "P004",
+      "hook_ids": [
+        "H008"
+      ],
+      "video_ids": [
+        "V0009",
+        "V0025"
+      ],
+      "lesson": "Keep the setting and structure fixed; vary the entry cue or protector, not both.",
+      "confidence": "Medium for contrast; low for cause"
+    },
+    {
+      "comparison": "P005",
+      "hook_ids": [
+        "H007",
+        "H004"
+      ],
+      "video_ids": [
+        "V0016",
+        "V0017"
+      ],
+      "lesson": "Test a payoff prop against a clean escalation joke in separate matched scripts.",
+      "confidence": "Low"
+    },
+    {
+      "comparison": "P006",
+      "hook_ids": [
+        "H011",
+        "H010"
+      ],
+      "video_ids": [
+        "V0014",
+        "V0013"
+      ],
+      "lesson": "Give each episode a standalone immediate goal and one new development.",
+      "confidence": "Low"
+    },
+    {
+      "comparison": "P007",
+      "hook_ids": [
+        "H017",
+        "H018"
+      ],
+      "video_ids": [
+        "V0022",
+        "V0023"
+      ],
+      "lesson": "Track visual rule and character empathy as separate mechanisms.",
+      "confidence": "Low"
+    },
+    {
+      "comparison": "P008",
+      "hook_ids": [
+        "H013"
+      ],
+      "video_ids": [
+        "V0018",
+        "V0027"
+      ],
+      "lesson": "Don't force a uniform opening speed; show the distinctive relationship between trait and setting.",
+      "confidence": "Medium for counterexample; no cause"
+    }
+  ],
+  "calibration": "Do not tune weights on this selected sample. After 20 clips audit data quality, after 50 inspect comparable series, after 100 test revised weights against chronological holdout if sample composition supports it. No automated recommendations without calibration."
+}

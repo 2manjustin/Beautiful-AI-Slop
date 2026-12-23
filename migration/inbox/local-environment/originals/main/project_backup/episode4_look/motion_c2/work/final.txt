@@ -1,0 +1,42 @@
+TO DO 168 of 168
+13:53:44 PC takes c2 1-8 (8 frames)
+13:53:44 Mac takes c2 9-32 (24 frames)
+13:54:24 PC finished c2 1-8 41s | 8/8 frames | FARM f010480973 done 8 frames, 4.82s per frame
+13:54:24 render time 41s
+13:54:24 PC takes c2 33-40 (8 frames)
+13:55:13 PC finished c2 33-40 49s | 8/8 frames | FARM f010480973 done 8 frames, 5.88s per frame
+13:55:13 render time 49s
+13:55:13 PC takes c2 41-48 (8 frames)
+13:56:03 PC finished c2 41-48 49s | 8/8 frames | Error: Not freed memory blocks: 1, total unfreed memory 0.000023 MB
+13:56:03 render time 49s
+13:56:03 PC takes c2 49-56 (8 frames)
+13:56:51 PC finished c2 49-56 48s | 8/8 frames | FARM f010480973 done 8 frames, 5.72s per frame
+13:56:51 render time 48s
+13:56:51 PC takes c2 57-64 (8 frames)
+13:57:39 PC finished c2 57-64 48s | 8/8 frames | FARM f010480973 done 8 frames, 5.73s per frame
+13:57:39 render time 48s
+13:57:39 PC takes c2 65-72 (8 frames)
+13:58:56 Mac finished c2 9-32 312s | 24/24 frames | FARM f010480973 done 24 frames, 11.87s per frame
+13:58:56 render time 312s
+13:58:56 Mac takes c2 73-96 (24 frames)
+13:59:27 PC finished c2 65-72 108s | 8/8 frames | FARM f010480973 done 8 frames, 6.37s per frame
+13:59:27 render time 108s
+13:59:27 PC takes c2 97-104 (8 frames)
+14:02:03 PC finished c2 97-104 156s | 8/8 frames | FARM f010480973 done 8 frames, 6.43s per frame
+14:02:03 render time 156s
+14:02:03 PC takes c2 105-112 (8 frames)
+14:05:33 Mac finished c2 73-96 397s | 24/24 frames | FARM f010480973 done 24 frames, 15.39s per frame
+14:05:33 render time 397s
+14:05:33 Mac takes c2 113-136 (24 frames)
+14:08:53 PC finished c2 105-112 410s | 8/8 frames | FARM f010480973 done 8 frames, 51.02s per frame
+14:08:53 render time 410s
+14:08:53 PC takes c2 137-144 (8 frames)
+14:13:08 Mac finished c2 113-136 454s | 24/24 frames | FARM f010480973 done 24 frames, 17.40s per frame
+14:13:08 render time 454s
+14:13:08 Mac takes c2 145-168 (24 frames)
+14:20:20 Mac finished c2 145-168 432s | 24/24 frames | FARM f010480973 done 24 frames, 16.43s per frame
+14:20:20 render time 432s
+14:32:55 PC finished c2 137-144 1441s | 8/8 frames | FARM f010480973 done 8 frames, 92.32s per frame
+14:32:55 render time 1441s
+FINAL c2 f010480973 video 1080,1920,24/1,168 | decode errors: none | black/wrong size: [] | brightness steps > 2 after frame 20: [146] | computer changes at [9, 33, 73, 97, 113, 137, 145] | 2524s
+ALLDONE
