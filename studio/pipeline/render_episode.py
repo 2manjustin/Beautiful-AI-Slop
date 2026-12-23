@@ -89,6 +89,7 @@ if __name__ == "__main__":
     if final and "--no-audio" in sys.argv: sys.exit("STOP: a final always has sound; --no-audio is only for a preview")
     import check_config
     if check_config.report(a[0], final): sys.exit("STOP: the settings file has faults, nothing made")
+    if final: machine.pause_warning(machine.locate(a[0])[0])
     if "--no-audio" not in sys.argv and subprocess.run([sys.executable, "-X", "utf8", H + "/build_audio.py", a[0]]).returncode: sys.exit(1)
     E = M.Episode(a[0])
     if final and subprocess.run([sys.executable, "-X", "utf8", H + "/qa_check.py", a[0], "--before-final"]).returncode: sys.exit("STOP: the check found something, nothing rendered")

@@ -11,7 +11,7 @@ Takes  projects/SLUG/voices/work/EP/<line>_t<n>.wav + takes.json   (not in git; 
 Approved takes: byte-exact copy in projects/SLUG/voices/takes/EP/ + approved.json.
 Run it in the Voice Studio Python (qwen-tts). It can be stopped and started again: finished batches are kept.
 """
-import argparse, math, time
+import argparse, json, math, time
 from pathlib import Path
 import voicelib as V
 
@@ -31,6 +31,13 @@ def identity(P, l):
 def is_done(R, P, l, n):
     r = R.get(f"{l['id']}_t{n}")
     return bool(r) and all(r.get(k) == v for k, v in identity(P, l).items())
+
+
+def paused(project):
+    """says loudly when the series is paused in its STATE.json; it does not block"""
+    try: p = json.loads((project / "STATE.json").read_text(encoding="utf-8-sig")).get("pause") or {}
+    except (OSError, ValueError): return
+    if p.get("paused"): print(f"WARNING: production of this series is PAUSED. Go on only if the user has said \"{p.get('resume_word', 'continue')}\".", flush=True)
 
 
 def main():
@@ -55,6 +62,7 @@ def main():
             stale = ok and ok["spoken"] != l["spoken"]
             print(f"{l['id']:10} {l['character']:10} {'voice locked ' if P.has_voice(l['character']) else 'NO VOICE YET '} takes {n:2}  " + ("APPROVED TAKE HAS OTHER WORDS " if stale else "") + (f"{ok['status']}: {ok['file']}" if ok else "not approved") + f"  | {l['text']}")
         return
+    paused(P.root)
     miss = sorted({l["character"] for l in L if not P.has_voice(l["character"])})
     if a.dry_run:
         print(f"{P.root.name} {ep}: {len(L)} lines, {batches * a.batch} takes each -> {V.shown(out)}")

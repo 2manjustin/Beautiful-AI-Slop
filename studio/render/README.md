@@ -2,6 +2,8 @@
 
 > **New shots cannot be rendered from this folder alone.** 14 Blender helper modules, the textures and the scenes are not in this repository. The code here shows how it is done and is ready for the day they arrive. Existing finished frames can be assembled without it: `studio/pipeline/`.
 
+> **The kits belong to one series.** `kits/` and `look/` build the cast, restaurant and light of Corner Booth to Yale. For another series reuse the queue (`tools/`), grading, checks, cameras and the way of working, and build a new cast and set.
+
 **Where the complete kit is**
 1. On the user's PC: `D:/AI slop for claude/project_backup/current_kit_2026-12-23/E4/` (8,540 files, about 2.1 GB). Take the whole folder; it loads through `kit_env.py`. Its own chat says this is the current one (CHAT-VIDEO-04, CHAT-VIDEO-16).
 2. Expected on GitHub: branch `kit/blender-video-kit`, folder `blender-kit/`, about 422 MB. **Not there when checked on 2026-12-23.** Use it only after its fresh-copy test has passed.

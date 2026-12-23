@@ -156,5 +156,9 @@ if __name__ == "__main__":
     if "--lines" in a: [print(f"{l['id']:8} {l['character']:8} {'cached ' if l['words'] else 'TAKE   ' if E.source(l) else 'MISSING'} " + (f"{l['start']:6.2f}-{l['end']:.2f} s  " if l["words"] else "") + l["text"]) for l in E.d["vo_lines"]]
     elif "--reroll" in a: k = a.index("--reroll"); known(E, a, k, 1); l = E.lines[a[k + 1]]; print("\n".join(takes(E, l, int(a[k + 2]) if len(a) > k + 2 else 4)))
     elif "--use" in a:
-        k = a.index("--use"); known(E, a, k, 2); d = J(E.path); l = next(x for x in d["vo_lines"] if x["id"] == a[k + 1]); l["take"] = os.path.basename(a[k + 2]) + "_" + sha(open(a[k + 2], "rb").read().hex())[:8]; f = os.path.abspath(a[k + 2]).replace("\\", "/"); l["import_from"] = f[len(E.project) + 1:] if f.startswith(E.project + "/") else f; dump(E.path, d); mix(ensure(M.Episode(a[0])))
+        k = a.index("--use"); known(E, a, k, 2); d = J(E.path); l = next(x for x in d["vo_lines"] if x["id"] == a[k + 1]); l["take"] = os.path.basename(a[k + 2]) + "_" + sha(open(a[k + 2], "rb").read().hex())[:8]; f = os.path.abspath(a[k + 2]).replace("\\", "/"); l["import_from"] = f[len(E.project) + 1:] if f.startswith(E.project + "/") else f; old = open(E.path, encoding="utf-8", newline="").read(); dump(E.path, d)
+        try: mix(ensure(M.Episode(a[0])))
+        except SystemExit:
+            if l["id"] in M.Episode(a[0]).missing: open(E.path, "w", encoding="utf-8", newline="").write(old); print(f"line {l['id']} was not taken over, the settings file is as before")
+            raise
     else: mix(ensure(E))

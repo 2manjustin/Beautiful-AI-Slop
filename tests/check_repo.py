@@ -110,7 +110,13 @@ def big_and_same():
         h = hashlib.sha256(open(p, "rb").read()).hexdigest()
         if h in seen: warn("same file twice", f"{f} = {seen[h]}")
         seen.setdefault(h, f)
+    for f in ALL:
+        if re.search(r"^projects/[^/]+/episodes/.*/\d{4}\.png$", f) and tracked(f): fail("rendered frames in git", f); break
     counts["files"] = len(ALL); counts["MB"] = round(size / 2**20)
+
+
+def tracked(f):
+    return not shutil.which("git") or subprocess.run(["git", "-C", ROOT, "check-ignore", "-q", f]).returncode != 0
 
 
 def inbox():

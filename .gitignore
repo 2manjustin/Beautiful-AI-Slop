@@ -4,5 +4,9 @@ __pycache__/
 build/
 machine.local.json
 projects/*/voices/work/
+# rendered frames and films: the repository holds tools, not videos
+projects/*/episodes/*/pictures/
+projects/*/episodes/*/tests/
+projects/*/episodes/*/*.mp4
 .claude/settings.local.json
 CLAUDE.local.md

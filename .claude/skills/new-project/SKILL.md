@@ -5,7 +5,7 @@ description: Start a new video series or a one-off video as its own project fold
 
 # Start a new project
 
-The tools in `studio/` and the lessons in `knowledge/` work for any series. Only `projects/<slug>/` is new.
+`studio/pipeline`, `studio/voice` and the lessons in `knowledge/` work for any series. **`studio/render/kits` does not:** it builds the Corner Booth cast and restaurant. A new series needs its own figures and rooms. Only `projects/<slug>/` is new.
 
 ## 1. Ask, briefly
 Skip what the user already said. One message, with your suggestion for each:
@@ -31,7 +31,7 @@ Then check it with skill `write-script-notes`. Report problems as suggestions.
 | Carries over | Does not, unless the user asks |
 |---|---|
 | `projects/USER_RULES.md` | Cast, faces, clothes, places |
-| `studio/` tools, `knowledge/` | Locked voices |
+| `studio/pipeline`, `studio/voice`, `knowledge/`; from `studio/render` the queue, grading and checks | Locked voices, `studio/render/kits` |
 | Format and quality bar | Running jokes, signs, panel texts, name of the series |
 | General sound rules | Approvals. Each project needs its own |
 

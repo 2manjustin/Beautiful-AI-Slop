@@ -13,6 +13,11 @@ def main(ep, before, video):
     if o: a, m, z = E.t(o["opens"]), E.t(o["second_loop"]), E.t(o["answered"]); add(a <= 3, "opening question in the first 3 s", f"{a:.1f} s"); add(z >= E.length * .55, "answer not too early", f"answered at {z:.1f} s = {z / E.length:.0%} of the film (goal: final third)", z < E.length * .4); add(15 <= m <= 25, "second question around 20 s", f"{m:.1f} s", False)
     else: add(False, "open loop described", "open_loop is missing in the settings file")
     for p in D.get("props", []): a, z = E.t(p["planted"]), E.t(p["returns"]); add(a <= 6 and z >= E.length * .66, f"prop comes back: {p['name']}", f"{a:.1f} s -> {z:.1f} s", False)
+    spoken = sorted((l for l in E.d["vo_lines"] if l["words"]), key=lambda l: l["start"])
+    for l in spoken: l["end"] > E.length + .02 and add(False, "every line ends before the film ends", f"line {l['id']} ends at {l['end']:.2f} s, the film at {E.length:.2f} s")
+    for k, l in enumerate(spoken):
+        for m in spoken[k + 1:]:
+            if l["end"] - m["start"] > .05: add(False, "lines do not talk over each other", f"{l['id']} and {m['id']} overlap by {min(l['end'], m['end']) - m['start']:.2f} s", l["character"] == m["character"])
     reg = J(ROOT + "/templates/sfx.json"); miss = sorted({s["sound"] for s in D["sfx"]} - set(reg) - {f[:-4] for f in M.own_sounds(E.project)}); add(not miss, "all sounds exist", " ".join(miss))
     add(not E.missing, "all voices exist", " ".join(E.missing)); mix = E.build + "/audio/mix.wav"; rep = E.build + "/audio/report.json"
     if os.path.exists(rep) and os.path.exists(mix):

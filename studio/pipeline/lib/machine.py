@@ -26,7 +26,7 @@ def settings():
     if _seen: return _seen
     f = os.environ.get("STUDIO_MACHINE") or PIPE + "/machine.local.json"; d = {}
     if os.path.exists(f):
-        try: d = json.load(open(f, encoding="utf-8"))
+        try: d = json.load(open(f, encoding="utf-8-sig"))
         except ValueError as e: stop(f"{f} is not valid JSON: {e}")
         bad = [k for k in d if not k.startswith("_") and k not in DEFAULT]
         if bad: stop(f"{f}: unknown setting {', '.join(bad)}. Known: {', '.join(DEFAULT)}")
@@ -101,3 +101,11 @@ if __name__ == "__main__":
     print(); activate(); print("ffmpeg:", shutil.which("ffmpeg")); sys.path.insert(0, PIPE + "/lib")
     import finish_kit; print("caption font:", " ".join(finish_kit.font(40).getname()), "(approved: Segoe UI Semibold)")
     print("new voices:", "possible" if s["voice_studio"] and (s["voice_python"] or s["voice_command"]) else "not set up (voice_studio, voice_python)"); print("word times:", "possible" if s["whisper_python"] else "not set up (whisper_python)")
+
+
+def pause_warning(project):
+    """says loudly when the series is paused in its STATE.json; the person or session decides, the tool does not block"""
+    try: p = json.load(open(project + "/STATE.json", encoding="utf-8-sig")).get("pause") or {}
+    except (OSError, ValueError): return False
+    if p.get("paused"): print(f"WARNING: production of this series is PAUSED. Go on only if the user has said \"{p.get('resume_word', 'continue')}\".", flush=True)
+    return bool(p.get("paused"))

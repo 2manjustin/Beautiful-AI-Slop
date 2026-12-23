@@ -15,7 +15,7 @@ Result: a short scored list. **The user chooses. The user writes the script.** N
 3. `knowledge/story/story-rules.md`, sections 1 to 6.
 4. From `knowledge/research/README.md`, only the file you need. Usually `database/hook-families.csv` or
    `database/frameworks.csv`. Never the whole workbook.
-5. Ideas that already exist: `knowledge/research/what-to-post.md`, `projects/corner-booth-to-yale/script-ideas/`, and `projects/<slug>/ideas.md` if it exists.
+5. Ideas that already exist: `projects/<slug>/script-ideas/` and `projects/<slug>/ideas.md` if they exist. Only for Corner Booth to Yale or the unused pilot scripts: `knowledge/research/what-to-post.md` and `projects/corner-booth-to-yale/script-ideas/`.
 
 ## 2. Look outside only if it helps
 

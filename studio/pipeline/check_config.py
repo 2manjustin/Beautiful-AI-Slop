@@ -146,9 +146,13 @@ class Check:
         for where, l in V: self.line(where, l)
         self.sounds(d); self.pictures(d); self.captions(d); self.story(d)
         if getattr(self, "foreign", False): self.note("pictures are on a Windows drive that this computer does not have: set path_map in studio/pipeline/machine.local.json, otherwise the shots are grey cards")
+        for name, L in (("shots", S), ("voice lines", V)):
+            wait = [str(x.get("id")) for _, x in L if isinstance(x.get("approval"), dict) and x["approval"].get("status") == "pending"]
+            if self.final and wait: self.note(f"the user has not approved these {name} yet: {' '.join(wait)}")
         if d.get("open_points"): self.note(f"{len(d['open_points'])} open points are written in the file")
 
     def line(self, where, l):
+        self.levels(where, l)
         T = M.tokens(str(l.get("text", ""))); W = M.tokens(str(l.get("say") or l.get("text", ""))); self.time(l.get("at"), f"{where} 'at'"); self.approval(where, l)
         if "say" in l and len(W) != len(T): self.note(f"{where}: 'say' has {len(W)} words and 'text' has {len(T)}. Whisper cannot match them: give the word times in a .json beside the take")
         if re.search(r"[^\x00-\x7f—…’\u3400-\u9fff\u3000-\u303f\uff00-\uffef]", " ".join(W)): self.note(f"{where}: special letters or quotation marks in the spoken words are timed like a foreign exclamation. Use plain letters in 'say'")
@@ -163,18 +167,22 @@ class Check:
         if not (l.get("voice_settings") or {}).get("language"): self.note(f"{where}: voice_settings.language is missing, a voice cannot be made without it")
         if l.get("import_from") and any(isinstance(a, dict) and a.get("take") in (l["import_from"], os.path.basename(l["import_from"]), l.get("take")) for a in l.get("avoid_takes", [])): self.fault(f"{where}: the chosen take is in its own avoid_takes list")
 
+    def levels(self, where, x):
+        for k in ("gain", "file_gain", "talk", "loud", "duck", "fade_in"):
+            if k in x and x[k] is not None: self.number(where, x, k)
+
     def sounds(self, d):
         import sound_kit
         reg = {k for k in M.J(M.ROOT + "/templates/sfx.json") if k != "_"} | {f[:-4] for f in M.own_sounds(self.project)}
         for where, s in self.blocks("sfx", "sound", "sound", ("sound", "at")):
-            a = self.time(s.get("at"), f"{where} 'at'"); name = str(s.get("sound"))
+            self.levels(where, s); a = self.time(s.get("at"), f"{where} 'at'"); name = str(s.get("sound"))
             if name not in reg: near = difflib.get_close_matches(name, reg, 1); self.fault(f"{where}: there is no such sound" + (f", did you mean '{near[0]}'?" if near else f". See templates/sfx.json or put {name}.wav into projects/{self.series}/sounds"))
             if s.get("bus", "sfx") not in BUSES: self.fault(f"{where}: bus '{s['bus']}' is unknown, use {', '.join(BUSES)}")
             if "until" in s: b = self.time(s["until"], f"{where} 'until'"); a is not None and b is not None and b <= a and self.fault(f"{where}: it ends before it starts")
             elif s.get("fill") or s.get("gap_after"): self.fault(f"{where}: 'fill' and 'gap_after' need 'until'")
             if s.get("gap_after"): self.time(s["gap_after"] + ".end", f"{where} 'gap_after'")
         for where, s in self.blocks("music", "music cue", "style", ("style", "from", "until")):
-            self.span(s, "from", "until", where)
+            self.levels(where, s); self.span(s, "from", "until", where)
             if s.get("style") not in sound_kit.STYLES: self.fault(f"{where}: unknown style, use {', '.join(sound_kit.STYLES)}")
         for where, s in self.blocks("music_mute_windows", "silence", "why", ("before",)): self.time(s.get("before"), f"{where} 'before'")
 

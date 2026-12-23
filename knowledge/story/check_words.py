@@ -8,6 +8,8 @@ LOOK = not a fault, but a person should check it. No extra packages needed.
 """
 import difflib, json, re, sys
 
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")      # Windows windows cannot always show Chinese
+
 
 def words(text):
     text = re.sub(r"['’‘]", "", text.lower().replace("*", ""))

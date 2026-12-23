@@ -21,7 +21,7 @@ Install leftovers in `<project>/VoiceStudio` (`dl-venv`, `dl-tmp`, `pip-cache`) 
 | F-161 | `<project>/samples/ep3_ep4_sounds/sounds_ep3_ep4.mp3` | 16 effects and organ | user approved |
 | F-162 | `<project>/samples/ep1_music_and_effects_lighter.mp3` | Music A, level reference | recorded as approved |
 | F-166 | `<project>/samples/ep1_stills` | 12 Episode 1 stills | user approved |
-| F-167 | `<project>/samples/ep3_alley` | Alley stills and film | user approved |
+| F-167 | `<project>/samples/ep3_alley` | Alley stills and film | stills approved by the user, film not separately |
 | F-168 | `<project>/samples/ep4_v3_samples` | Episode 4 looks | first approved, second no answer |
 | F-169 | `<project>/samples/thumbnails` | Older covers, Episodes 1 to 4 | no answer; Ep 2 and 3 replaced |
 | F-170 | `<project>/samples/profile_pictures` | Three profile pictures (red, lanterns, phone panic) and bio | no answer |

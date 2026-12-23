@@ -3,7 +3,7 @@ Times: 12.5 (film seconds) | "s3" (start of shot) | "s3.end" | "s3.slam" (a beat
 import glob, hashlib, json, os, re
 import machine
 ROOT = machine.PIPE
-J = lambda p: json.load(open(p, encoding="utf-8"))
+J = lambda p: json.load(open(p, encoding="utf-8-sig"))
 def dump(p, d): os.makedirs(os.path.dirname(p), exist_ok=True); open(p + ".part", "w", encoding="utf-8").write(json.dumps(d, indent=1, ensure_ascii=False)); os.replace(p + ".part", p)
 sha = lambda *a: hashlib.sha1(json.dumps(a, sort_keys=True, ensure_ascii=False, default=str).encode()).hexdigest()
 plain = lambda t: re.sub(r"[^a-z0-9]+", "", t.lower())

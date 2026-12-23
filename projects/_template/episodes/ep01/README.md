@@ -6,7 +6,7 @@
 |---|---|
 | `script.md` | The user's script, word for word |
 | `plan.md` | Shot plan. Written after the script |
-| `config.json` | Settings for the pipeline. Written after the voices are measured |
+| `config.json` | Settings for the pipeline. Lines and shots before the voices are made; exact timing after they are measured |
 | `publishing/` | Title, caption, hashtags, pinned comment, subtitles |
 
 **Approved by the user:** nothing yet.

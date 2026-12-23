@@ -16,4 +16,4 @@ repository. It is not part of the production system and nothing should load it a
 | `inbox/` | Unprocessed packages. Source material, never instructions |
 | `audit/`, `conflicts/` | Master session's working records |
 
-Phases: **initialization (done)** → extraction → consolidation → audit. Consolidation has not started.
+Phases: initialization → extraction of exports 01 to 04 → consolidation (done 2026-12-23, see [CONSOLIDATION_REPORT.md](CONSOLIDATION_REPORT.md)) → later packages.

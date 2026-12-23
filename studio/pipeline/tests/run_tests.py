@@ -69,6 +69,8 @@ class Checker(Base):
                 (lambda d: d["vo_lines"][0].update(text="快点 now"), "captions are always English"), (lambda d: d["vo_lines"][0].update(approval=dict(status="maybe")), "approval status"), (lambda d: d["vo_lines"][0].update(avoid_takes=[dict(take="1_keeper.wav", why="noise")]), "avoid_takes"),
                 (lambda d: d["hud_states"][0].update(color="mauve"), "unknown colour"), (lambda d: d.update(size=[1920, 1080]), "size must be"), (lambda d: d.pop("open_loop"), "open_loop is missing"), (lambda d: d["captions"].update(overrides=[dict(line="x")]), "captions.overrides"), (lambda d: d["shots"][0].update(lines=["nope"]), "'nope', which does not exist")]: broken(change, text)
             broken(lambda d: d["shots"][0].update(framse=3), "did you mean 'frames'", note=True); broken(lambda d: d["shots"][0].update(hold="wrong hat"), "on hold", True); broken(lambda d: d["shots"][0].update(approval=dict(status="rejected")), "rejected", True)
+            broken(lambda d: d["sfx"][0].update(gain="loud"), "'gain' must be a number"); broken(lambda d: d["vo_lines"][0].update(approval=dict(status="pending")), "not approved these voice lines yet: 1_keeper", True, True)
+            text = json.dumps(S.config()).replace("\n", "\r\n"); open(self.E + "/config.json", "w", encoding="utf-8-sig").write(text); self.assertEqual(check_config.Check(REF).faults, [])      # Windows Notepad writes a mark at the start
             open(self.E + "/config.json", "w").write('{"title": "x",}'); self.assertIn("not valid JSON", check_config.Check(REF).faults[0])
         finally: os.environ.clear(); os.environ.update(keep); machine._seen.clear(); S.write(self.E + "/config.json", S.config())
 
@@ -124,6 +126,17 @@ for k in range(j["n"]): S.voice(j["out"] + str(k + 1) + ".wav", j["text"], k)
         self.fails("'gpu_lock' is missing", "build_audio.py", REF, "--reroll", "2_gull", env=dict(e, STUDIO_VOICE_COMMAND='["{gpu_lock}", "{voice_python}"]'))
     def test_7d_bank(self):
         S.write(self.P + "/bank.json", dict(refs=dict(stamp="episodes/ep01/art/stamp.png", later=None), reactions=dict(smug=dict([("from", f"{S.EP}/pictures/c/graded"), ("first", 3), ("frames", 12)])))); out = self.ok("bank.py", S.SERIES); self.assertRegex(out, "stamp +ready"); self.assertRegex(out, "later +WAITING"); self.assertRegex(out, "smug +0.50 s +ready"); self.assertEqual(len(os.listdir(f"{self.root}/media/{S.SERIES}/bank/reactions/smug")), 12)
+    def test_7e_cut_off_and_overlapping_lines(self):
+        try:
+            d = S.config(); d["vo_lines"][1]["at"] = "d.end-0.3"; S.write(self.E + "/config.json", d); self.fails("every line ends before the film ends", "render_episode.py", REF, "--final")
+            d = S.config(); d["vo_lines"][1].update(at="1_keeper.start+0.3", character="keeper"); S.write(self.E + "/config.json", d); self.fails("lines do not talk over each other", "render_episode.py", REF, "--final")
+        finally: S.write(self.E + "/config.json", S.config())
+    def test_7f_failed_take_leaves_the_settings_alone(self):
+        f = f"{self.P}/voices/takes/bad.wav"; S.voice(f, "Not my letter.", 3); S.write(f[:-4] + ".json", dict(words=[["Wrong", 0, 1]])); old = open(self.E + "/config.json", "rb").read(); self.fails("as before", "build_audio.py", REF, "--use", "1_keeper", f); self.assertEqual(open(self.E + "/config.json", "rb").read(), old)
+    def test_7g_pause_is_said(self):
+        S.write(self.P + "/STATE.json", dict(pause=dict(paused=True, resume_word="continue"))); p = f"{self.media}/pictures/c/graded/0010.png"; os.rename(p, p + ".gone")
+        try: self.assertIn("PAUSED", run(self.env, "render_episode.py", REF, "--final")[1])
+        finally: os.rename(p + ".gone", p); os.remove(self.P + "/STATE.json")
     def test_8_handoff(self):
         S.write(self.E + "/config.json", S.config()); self.ok("handoff.py", REF); d = J(self.B + "/handoff.json"); b = d["shots"][1]; self.assertEqual((b["speaker"], b["expressions"], b["approval"]["status"]), ("keeper", {"keeper": "tired"}, "approved")); s = next(x for x in b["spoken"] if x["line"] == "1_keeper"); self.assertAlmostEqual(s["words"][0][1], .05, delta=.002)
         l = d["lines"][0]; self.assertTrue(l["voice_ready"] and l["on_camera"] and os.path.exists(l["file"])); self.assertEqual(l["spoken"], "Not my let-ter."); self.assertAlmostEqual(l["speech_seconds"], .82, delta=.01); self.assertEqual(d["shots"][0]["hud"][0]["title"], "MAIL: 1/2")

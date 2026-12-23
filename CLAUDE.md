@@ -36,7 +36,7 @@ Full list with evidence: `projects/USER_RULES.md`.
 | Folder | Content |
 |---|---|
 | `projects/<slug>/` | One series: state, decisions, rules, characters, look, voices, episodes |
-| `studio/` | Reusable tools: `pipeline` (sound, captions, final file), `render` (Blender), `voice` |
+| `studio/` | Reusable tools: `pipeline` (sound, captions, final file), `voice`, and `render` (Blender queue and review tools, plus the figures and rooms of Corner Booth to Yale) |
 | `knowledge/` | Reusable lessons: story, research, production, audio, publishing |
 | `providers/` | One page per outside tool: allowed or not, limits |
 | `docs/PIPELINE_MAP.md` | Every stage from idea to analytics, how it hands over, and how far it was tested |
