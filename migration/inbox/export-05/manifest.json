@@ -1,0 +1,1011 @@
+{
+ "schema_version": 1,
+ "export_id": "EXP-05",
+ "branch": "migration/export-05",
+ "export_directory": "migration/inbox/export-05",
+ "source": {
+  "title": "Corner Booth to Yale video pipeline",
+  "environment": "claude_code_local",
+  "reference": "session 61cb4925-7197-4724-9d7b-8d2a6c2bcfd5 on the user's Windows PC",
+  "dates": "2026-12-20"
+ },
+ "status": "exported",
+ "delivery": "git",
+ "github_access": {
+  "read": "verified",
+  "push": "verified"
+ },
+ "coverage": {
+  "reviewed": "All user messages and the prepared session transcript, the 14 helper task texts and the ends of the helper reports, the session's project folder (compared by checksum with the local-environment export), and a listing of D:/CornerBoothAI.",
+  "gaps": [
+   "Helpers' step-by-step logs were not read in full, only their task texts, final messages and last steps.",
+   "No video was watched playing and no sound was heard; only stills and comparison sheets were viewed.",
+   "No script was run for this export; scripts were only checked for valid syntax.",
+   "check_cadence.py has no confirmed run.",
+   "The local video helper's task text and plan are left out because they contain a network address.",
+   "The origin of the reference clip (Veo or Higgsfield) is not proven.",
+   "The prompt tests behind the user's 'proven' rules happened before this session and are not documented here.",
+   "GitHub access was not tested by this helper; the main chat checks and pushes."
+  ]
+ },
+ "assets": [
+  {
+   "id": "EXP-05-F-001",
+   "type": "other",
+   "description": "The brief the user pasted at L4, complete: proven prompt rules, pipeline steps, starter manifest for Part 1",
+   "storage": "committed",
+   "path": "originals/prompts/USER_PASTED_BRIEF_verbatim.md",
+   "source_location": "User's Windows PC: session record 61cb4925, line 4",
+   "size_bytes": 7627,
+   "sha256": "ab1d8d562e4304c06227d2f3304cabfb11e360c3ee9a294c1b89734ad8e25352",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-002",
+   "type": "other",
+   "description": "Exact task text given to helper agent audio",
+   "storage": "committed",
+   "path": "originals/prompts/agents/01_audio.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a4190bd272dd70b97",
+   "size_bytes": 4512,
+   "sha256": "e9f6f95f703e27d1d11c064df89c1ca91e83d570df1b8cc369f247168a5cd833",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-003",
+   "type": "other",
+   "description": "Exact task text given to helper agent compositor",
+   "storage": "committed",
+   "path": "originals/prompts/agents/02_compositor.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper aae2d60d3cecfe007",
+   "size_bytes": 6390,
+   "sha256": "689da1725721abc8f8621060475384aa4398b5ba6f17c01636ce952fff1bd42b",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-004",
+   "type": "other",
+   "description": "Exact task text given to helper agent i2v_prompts",
+   "storage": "committed",
+   "path": "originals/prompts/agents/03_i2v_prompts.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a6bd241ccd4f58d55",
+   "size_bytes": 3294,
+   "sha256": "a418150a444502b3e534a5223c948ea97057cb48a3d54672354be6d9bb13b285",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-005",
+   "type": "other",
+   "description": "Exact task text given to helper agent audio_qa",
+   "storage": "committed",
+   "path": "originals/prompts/agents/04_audio_qa.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a98245c90ef133171",
+   "size_bytes": 2385,
+   "sha256": "c233ec9a9583899f57f52d4854b2932f5b10a5862d5b103ed8450a31bbe2c28c",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-006",
+   "type": "other",
+   "description": "Exact task text given to helper agent part1_reviewer",
+   "storage": "committed",
+   "path": "originals/prompts/agents/05_part1_reviewer.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a22f373171583ae1b",
+   "size_bytes": 3529,
+   "sha256": "8e45b239db2e7d4d8b478417968da3a682b23b8e7219e219ecf1ac029b458ee4",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-007",
+   "type": "other",
+   "description": "Exact task text given to helper agent extras",
+   "storage": "committed",
+   "path": "originals/prompts/agents/06_extras.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a038d11ba675aaf7a",
+   "size_bytes": 2869,
+   "sha256": "994fad78670249875bc4c41e04b9ec31f6ebae2db9b0cc3a78a1cc254872620c",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-008",
+   "type": "other",
+   "description": "Exact task text given to helper agent stopgap_shots",
+   "storage": "committed",
+   "path": "originals/prompts/agents/07_stopgap_shots.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a768211e39ce11795",
+   "size_bytes": 3287,
+   "sha256": "8361f11e2a1488ac556da06edabb03a45b56f6a1ea9d87645c397834571d1f95",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-009",
+   "type": "other",
+   "description": "Exact task text given to helper agent story_v2",
+   "storage": "committed",
+   "path": "originals/prompts/agents/08_story_v2.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper aed0b36c89e6b01b5",
+   "size_bytes": 6260,
+   "sha256": "629ab42fdf868d6c01b3c73f6c19749d9d8837f2c59b88a1fa9c19a2f9fc71b9",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-010",
+   "type": "other",
+   "description": "Exact task text given to helper agent voice_clone",
+   "storage": "committed",
+   "path": "originals/prompts/agents/09_voice_clone.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a1f40664a5b999426",
+   "size_bytes": 4121,
+   "sha256": "1aa3a68472125b6250e9e2d847ef906e296c383c64328e362f892743498752cb",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-011",
+   "type": "other",
+   "description": "Exact task text given to helper agent keyframes",
+   "storage": "committed",
+   "path": "originals/prompts/agents/10_keyframes.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper ab7cfe41a0ddc5c57",
+   "size_bytes": 4331,
+   "sha256": "eedcf1dc46d8a8f8384224ab2bbdf0665eea5b14c694ca9cb37d4de1456abd31",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-012",
+   "type": "other",
+   "description": "Exact task text given to helper agent smooth_renderer",
+   "storage": "committed",
+   "path": "originals/prompts/agents/11_smooth_renderer.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper ad7bf233527a32bce",
+   "size_bytes": 4684,
+   "sha256": "05087795a532664004311639e61918d19e1b13d943133bdec283b9ba80723c84",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-013",
+   "type": "other",
+   "description": "Exact task text given to helper agent music",
+   "storage": "committed",
+   "path": "originals/prompts/agents/12_music.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a3b18d79ddcffec0a",
+   "size_bytes": 4060,
+   "sha256": "d9842cf0c45df1044b5c5e79778caaced1be291ad75f03a3ec44ef1e29e8bca8",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-014",
+   "type": "other",
+   "description": "Exact task text given to helper agent extras_v2",
+   "storage": "committed",
+   "path": "originals/prompts/agents/13_extras_v2.txt",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a0b4495a4bf55fced",
+   "size_bytes": 2169,
+   "sha256": "89687e0fb0f5f91d73a811c1fe43daf16955440aa825be4342a1cbffa967eaae",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-015",
+   "type": "other",
+   "description": "Part 1 reviewer's final report: 14 findings, fixes, loudness figures",
+   "storage": "committed",
+   "path": "originals/reviews/part1_review_report.md",
+   "source_location": "User's Windows PC: session record 61cb4925, helper a22f373171583ae1b",
+   "size_bytes": 5359,
+   "sha256": "74807d094f8eb1d318da627821920b42407e682057987628e15cd4bf82bebed6",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-016",
+   "type": "other",
+   "description": "Part 1 vertical: before and after the HUD and caption fixes",
+   "storage": "committed",
+   "path": "originals/reviews/compare_vertical.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/review/compare_vertical.jpg",
+   "size_bytes": 608324,
+   "sha256": "9c574ed2b9d18fd1e8895b57d7351c1ce87c66f6afe209c07eeb56f2fa448d89",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-017",
+   "type": "other",
+   "description": "Part 1 horizontal: before and after the HUD and caption fixes",
+   "storage": "committed",
+   "path": "originals/reviews/compare_horizontal.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/review/compare_horizontal.jpg",
+   "size_bytes": 479847,
+   "sha256": "4f36fa27baa1b40cda704a634038e37544d21e512d2ae7c5c09fec0e32294d3d",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-018",
+   "type": "other",
+   "description": "16 to 24 fps test, same 12 frames: frames repeated",
+   "storage": "committed",
+   "path": "originals/reviews/interpolation/dup_86.png",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/smooth/interp/dup_86.png",
+   "size_bytes": 933352,
+   "sha256": "6c3a33c7cc722f4236405c818439cbb67d98090967d1aeaf57f9a86ab942806f",
+   "authority": [
+    "experimental"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-019",
+   "type": "other",
+   "description": "16 to 24 fps test, same 12 frames: motion interpolation: torn hands and laptop edges",
+   "storage": "committed",
+   "path": "originals/reviews/interpolation/mci_86.png",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/smooth/interp/mci_86.png",
+   "size_bytes": 1083588,
+   "sha256": "15c9d17f86a82e7579f64b5585173fab8408df10db7e0fc23c0a09b061850389",
+   "authority": [
+    "experimental"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-020",
+   "type": "other",
+   "description": "16 to 24 fps test, same 12 frames: frame blending: ghosted edges on fast motion",
+   "storage": "committed",
+   "path": "originals/reviews/interpolation/blend_86.png",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/smooth/interp/blend_86.png",
+   "size_bytes": 1090195,
+   "sha256": "1a0f2ff222f1046e724516c66c0b9826b60b0f4b958b0abe62bb09c57443e97a",
+   "authority": [
+    "experimental"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-021",
+   "type": "video",
+   "description": "Wan 2.2 image-to-video result from ref_face.png, 832x480, 16 fps, about 5 s",
+   "storage": "committed",
+   "path": "originals/clips/p1_c2a_wan22.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/clips/p1_c2a.mp4",
+   "size_bytes": 557229,
+   "sha256": "27b59734939e014692d3fb1d0390e4bdf557e77dfabefcce0fc3f3e538a1b1ca",
+   "authority": [
+    "experimental"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-022",
+   "type": "video",
+   "description": "Wan 2.2 image-to-video result chained from the last frame of p1_c2a",
+   "storage": "committed",
+   "path": "originals/clips/p1_c2b_wan22.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/clips/p1_c2b.mp4",
+   "size_bytes": 322316,
+   "sha256": "46f3d4c9cebf2810cc6217c8598abc95dcf2c88973103d32b446524b9fada561",
+   "authority": [
+    "experimental"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-023",
+   "type": "script",
+   "description": "Builds the story v2 part and keyframe settings",
+   "storage": "committed",
+   "path": "originals/scripts/build_story.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/story/build_story.py",
+   "size_bytes": 32716,
+   "sha256": "225785841b66f92871b164172e798b84042ba1342ac9b759568e147e10358ca8",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-024",
+   "type": "script",
+   "description": "Checks story settings",
+   "storage": "committed",
+   "path": "originals/scripts/validate_story.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/story/validate_story.py",
+   "size_bytes": 3321,
+   "sha256": "69f7623b5b62dcd9850f96cf452d67ade87f4d6965815b6107fc9e82eac54066",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-025",
+   "type": "script",
+   "description": "Prepares a reference voice clip for cloning",
+   "storage": "committed",
+   "path": "originals/scripts/prep_voice.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/voice/tools/prep_voice.py",
+   "size_bytes": 2396,
+   "sha256": "0b11adc2b8b7a1a99dadb0da4b76680dbd91b94f1a6825ac4df826c97ac8cd90",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-026",
+   "type": "script",
+   "description": "Resumable model download attempt (never completed)",
+   "storage": "committed",
+   "path": "originals/scripts/dl_models.ps1",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/dl_models.ps1",
+   "size_bytes": 2094,
+   "sha256": "8b03e98ed54a0a2b4ae178ac1fe3013a39a38448450fc991823a804ef8f979b6",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-027",
+   "type": "script",
+   "description": "Image-edit model download attempt (never completed)",
+   "storage": "committed",
+   "path": "originals/scripts/dl_models.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/dl_models.py",
+   "size_bytes": 1321,
+   "sha256": "ce915b6a678acb4e74215df0312fc2411b64d0405934c7c65a250fa03a9a4f45",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-028",
+   "type": "script",
+   "description": "Video model download attempt (never completed)",
+   "storage": "committed",
+   "path": "originals/scripts/hf_dl.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/hf_dl.py",
+   "size_bytes": 1808,
+   "sha256": "a78e69047050b5f3d4859b82ae153fa54a2b774a858fd5aeb1aaeb113623e7e8",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-029",
+   "type": "script",
+   "description": "common.py that matches the committed render_episode.py (30 fps, before the unfinished 24 fps change)",
+   "storage": "committed",
+   "path": "originals/scripts/common_before_24fps.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/164568186216/scratchpad/smooth/backup_scripts/common.py",
+   "size_bytes": 3737,
+   "sha256": "83eea09ab7e5a0e5f61a56e09f83d9b8804b946b0a626a4e66791ef613a9adb4",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-030",
+   "type": "other",
+   "description": "Plan written in plan mode: plan_13_extras_v2",
+   "storage": "committed",
+   "path": "originals/plans/plan_13_extras_v2.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/plans/abundant-growing-conway-agent-a0b4495a4bf55fced.md",
+   "size_bytes": 4905,
+   "sha256": "8b1465a0e8ef1557c7b0b4b6ad5f06120e24ba1c0ded842f3933f71724bab88c",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-031",
+   "type": "other",
+   "description": "Plan written in plan mode: plan_09_voice_clone",
+   "storage": "committed",
+   "path": "originals/plans/plan_09_voice_clone.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/plans/abundant-growing-conway-agent-a1f40664a5b999426.md",
+   "size_bytes": 9455,
+   "sha256": "092d96ed634068fdf35f608c628ee1c7b3399c5a42068444654234e4f04d0c10",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-032",
+   "type": "other",
+   "description": "Plan written in plan mode: plan_10_keyframes",
+   "storage": "committed",
+   "path": "originals/plans/plan_10_keyframes.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/plans/abundant-growing-conway-agent-ab7cfe41a0ddc5c57.md",
+   "size_bytes": 8169,
+   "sha256": "4b798a979e1cd751f8d368e86a64926b1b30034dc6cfdb93b0f10329c645832e",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-033",
+   "type": "other",
+   "description": "Plan written in plan mode: plan_11_smooth_renderer",
+   "storage": "committed",
+   "path": "originals/plans/plan_11_smooth_renderer.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/plans/abundant-growing-conway-agent-ad7bf233527a32bce.md",
+   "size_bytes": 8160,
+   "sha256": "d199b7051f79ef61e97375fb8bad3f79c6e24cfcd7285206c735c9eaaa9b8817",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-034",
+   "type": "other",
+   "description": "Plan written in plan mode: 00_main_plan",
+   "storage": "committed",
+   "path": "originals/plans/00_main_plan.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/plans/abundant-growing-conway.md",
+   "size_bytes": 6602,
+   "sha256": "ddb5239423794edd92b091efbfdd47ba3398e3535ccb955f5beb40d2eb877a9f",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-035",
+   "type": "script",
+   "description": "Pipeline script check_cadence.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/check_cadence.py",
+   "size_bytes": 10125,
+   "sha256": "709765556ccd28ffe16a5aa1e74d0d6854ee48bb9fe7f0269104d1d91b0aa878",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/check_cadence.py (LOC-F-651)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-036",
+   "type": "script",
+   "description": "Pipeline script common.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/common.py",
+   "size_bytes": 6192,
+   "sha256": "4c7fca8d2b4eb8ccdbef7e435a682adee7027a77bb0f866b21eb2ec9a9dbc675",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/common.py (LOC-F-652)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-037",
+   "type": "script",
+   "description": "Pipeline script daily_job.ps1",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/daily_job.ps1",
+   "size_bytes": 1922,
+   "sha256": "862389a52a17af30dfb5b2b32602fa4aab00099139cdf52c673a67be50f7508c",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/daily_job.ps1 (LOC-F-653)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-038",
+   "type": "script",
+   "description": "Pipeline script enhance_clips.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/enhance_clips.py",
+   "size_bytes": 2294,
+   "sha256": "dccd71fd0c78ac97e605cca7d40d71106b07b6d8d70cd057e7bf5254cd92de57",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/enhance_clips.py (LOC-F-654)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-039",
+   "type": "script",
+   "description": "Pipeline script generate_audio.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/generate_audio.py",
+   "size_bytes": 11479,
+   "sha256": "4356011a6faaaa1fe1d62ef0d7cea0e8371851d9a5570eb5cabd8dd2766b5fa1",
+   "authority": [
+    "implemented_verified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/generate_audio.py (LOC-F-655)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-040",
+   "type": "script",
+   "description": "Pipeline script generate_clips.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/generate_clips.py",
+   "size_bytes": 12157,
+   "sha256": "6cb2d94cb5e7e420e13da022c40dcc2a315cade2f72f8cec20ebfd4fe58799bf",
+   "authority": [
+    "implemented_verified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/generate_clips.py (LOC-F-656)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-041",
+   "type": "script",
+   "description": "Pipeline script generate_sfx.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/generate_sfx.py",
+   "size_bytes": 33994,
+   "sha256": "6ee425dd49f96645cdc5a033dad495e70f535a0eb4032c1423a7dd51c4683b0e",
+   "authority": [
+    "implemented_verified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/generate_sfx.py (LOC-F-657)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-042",
+   "type": "script",
+   "description": "Pipeline script gpu_lock.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/gpu_lock.py",
+   "size_bytes": 2368,
+   "sha256": "103e84a37429c1e242a9984710cf1a151ac389371436d03dc9034f8615c8d184",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/gpu_lock.py (LOC-F-658)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-043",
+   "type": "script",
+   "description": "Pipeline script make_extras.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/make_extras.py",
+   "size_bytes": 34446,
+   "sha256": "67dd9b77bdcd2fcd337952e9f3f8d5f94e7830efec10b53436493d8183d0f3bd",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/make_extras.py (LOC-F-659)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-044",
+   "type": "script",
+   "description": "Pipeline script make_keyframes.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/make_keyframes.py",
+   "size_bytes": 18586,
+   "sha256": "6e497908f054972d88fa433ff2946e7c7c3e659ee7b4c0787374fc9a759d967d",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/make_keyframes.py (LOC-F-660)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-045",
+   "type": "script",
+   "description": "Pipeline script render_episode.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/render_episode.py",
+   "size_bytes": 88259,
+   "sha256": "9a25f813395310818235e914b87beae19e02fbcf7989c9b8147c3b7601402e76",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/render_episode.py (LOC-F-661)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-046",
+   "type": "script",
+   "description": "Pipeline script tts_clone.py",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/scripts/tts_clone.py",
+   "size_bytes": 13707,
+   "sha256": "fb2d5d5db94bb40f29d744346a25e8ddbc7219d37f8148ad1f5addb17cb5d9df",
+   "authority": [
+    "implemented_unverified",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/scripts/tts_clone.py (LOC-F-662)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-047",
+   "type": "configuration",
+   "description": "Settings episodes.json",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/config/episodes.json",
+   "size_bytes": 263,
+   "sha256": "9355981048b3109602270ce685b57cb662f8c62eed3a235cbd5a9699061e1a06",
+   "authority": [
+    "proposed",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/config/episodes.json (LOC-F-670)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-048",
+   "type": "configuration",
+   "description": "Settings keyframes.json",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/config/keyframes.json",
+   "size_bytes": 8468,
+   "sha256": "71bec6c2150afcc486ece317b8191198be7bd8d32e30aa6fdf588778ee04460b",
+   "authority": [
+    "proposed",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/config/keyframes.json (LOC-F-671)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-049",
+   "type": "configuration",
+   "description": "Settings part1.json (story v2)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/config/part1.json",
+   "size_bytes": 9938,
+   "sha256": "9ff49ca745dba83a063970bfe294785fb53d382975d42cb9719cb6d20df70f4c",
+   "authority": [
+    "proposed",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/config/part1.json (LOC-F-672)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-050",
+   "type": "configuration",
+   "description": "Settings part2.json (story v2)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/config/part2.json",
+   "size_bytes": 10061,
+   "sha256": "9a3b4af23b2ec3ab0aae52c41d7578af7a2b13de0315f7eefb4c09ef1fc2dfff",
+   "authority": [
+    "proposed",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/config/part2.json (LOC-F-673)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-051",
+   "type": "configuration",
+   "description": "Settings part3.json (story v2)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/config/part3.json",
+   "size_bytes": 9684,
+   "sha256": "97d88672100fe364e41cb23addb93ff041354a905d1df8aa683c8232911d8371",
+   "authority": [
+    "proposed",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/config/part3.json (LOC-F-674)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-052",
+   "type": "configuration",
+   "description": "Settings part4.json (story v2)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/config/part4.json",
+   "size_bytes": 10559,
+   "sha256": "2c2b0d1cf52b0caf338ff0ab7c464dff01430cc0fb8f52333e53d9c51c09616b",
+   "authority": [
+    "proposed",
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/config/part4.json (LOC-F-675)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-053",
+   "type": "video",
+   "description": "Reference clip1_reference.mp4",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/reference/clip1_reference.mp4",
+   "size_bytes": 4054240,
+   "sha256": "68bbae8cdc373083a9c9a1a8ec9ddfb9249881c09d3c122d64e81bea2ab7a8e8",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/quest-kit/kit/yale-quest-kit/clips/ep01/shot01.mp4 (LOC-F-565)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-054",
+   "type": "character_image",
+   "description": "Reference ref_face.png",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/reference/ref_face.png",
+   "size_bytes": 704134,
+   "sha256": "ebfe8c3679fecb76fce69b0eb4dd1aff37fb148c3078439e21cbc394898021a7",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/assets/reference/ref_face.png (LOC-F-676)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-055",
+   "type": "character_image",
+   "description": "Reference ref_frame.png",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/reference/ref_frame.png",
+   "size_bytes": 655311,
+   "sha256": "57165f8d30aa4cef23e3fabb8f79b422bff6574948a0b80fabcc966613aa0d27",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/assets/reference/ref_frame.png (LOC-F-677)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-056",
+   "type": "character_image",
+   "description": "Reference ref_wide.png",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/reference/ref_wide.png",
+   "size_bytes": 728881,
+   "sha256": "1f0aa312adfdab6b6d6e026933b0abdea3e7631ab194c46cb96798df9d4d629c",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/assets/reference/ref_wide.png (LOC-F-678)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-057",
+   "type": "character_image",
+   "description": "Last frame of p1_c2a, start frame of p1_c2b",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/assets/clips/keyframes/p1_c2a_last.png",
+   "size_bytes": 301415,
+   "sha256": "328c613cd1cc4f8ba42a659a7b103b33f4dd520d29e677e435c895078ef47af6",
+   "authority": [
+    "experimental"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/assets/clips/keyframes/p1_c2a_last.png (LOC-F-679)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-058",
+   "type": "other",
+   "description": "Old-story output or text: README.md",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/README.md",
+   "size_bytes": 2344,
+   "sha256": "613f416f38986b0953e09aa72fcf5644b80a8563955dc53eb6e9f9999f0f9c95",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/README.md (LOC-F-650)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-059",
+   "type": "other",
+   "description": "Old-story output or text: part1.srt",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part1.srt",
+   "size_bytes": 1024,
+   "sha256": "643ede6692467d8c58e118434cf2866352301c1ca91bf4dfe9292fe583243bb5",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/part1.srt (LOC-F-663)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-060",
+   "type": "other",
+   "description": "Old-story output or text: part1_thumb_horizontal.png",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part1_thumb_horizontal.png",
+   "size_bytes": 653318,
+   "sha256": "387d18143b9419cefa4bfffd3b0a533d2b8b92ac0828500220dd1aa16b79a58a",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/part1_thumb_horizontal.png (LOC-F-664)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-061",
+   "type": "other",
+   "description": "Old-story output or text: part1_thumb_vertical.png",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part1_thumb_vertical.png",
+   "size_bytes": 1122964,
+   "sha256": "a1cb4434a3d7670cbe5deaa8a9138614ffcb4c61fcb1f691de64e2ffa7c12d68",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/part1_thumb_vertical.png (LOC-F-665)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-062",
+   "type": "other",
+   "description": "Old-story output or text: part2.srt",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part2.srt",
+   "size_bytes": 1064,
+   "sha256": "c10413c589d9474ec57096862057a3803af99c4ce35aaa8f7c359f3a7d84bc02",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/part2.srt (LOC-F-666)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-063",
+   "type": "other",
+   "description": "Old-story output or text: part3.srt",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part3.srt",
+   "size_bytes": 821,
+   "sha256": "1a267ff5bb1b84a06a39eab159cb8c9e47aaa451139d6d39447594e0f6b4afaa",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/part3.srt (LOC-F-667)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-064",
+   "type": "other",
+   "description": "Old-story output or text: part4.srt",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part4.srt",
+   "size_bytes": 767,
+   "sha256": "700bd693bf4cd85db2bfacca6db342ea9bb2b8cc9b2a2f2debe80fd30d65bfcf",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/part4.srt (LOC-F-668)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-065",
+   "type": "other",
+   "description": "Old-story output or text: posting_kit.md",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/posting_kit.md",
+   "size_bytes": 743,
+   "sha256": "063a6f79f8ed6f7e8b4f8e7a88d7c074562c3d60baa1c3ebb8a17bf2bcde1297",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Committed on branch migration/local-environment as migration/inbox/local-environment/originals/older/corner-booth-pipeline/output/posting_kit.md (LOC-F-669)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-05-F-066",
+   "type": "video",
+   "description": "Part 1 v1, vertical, 40 s; rejected by the user",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part1_vertical.mp4",
+   "size_bytes": 28656073,
+   "sha256": "35b5f3f4a9c9d670a4ea3b389fbf12007469815dce3f76f78b0f94cba1a7d6c8",
+   "authority": [
+    "rejected"
+   ],
+   "retrieval": "Only on this PC. Deleting session 61cb4925 deletes its folder; copy the file first if wanted.",
+   "at_risk": true
+  },
+  {
+   "id": "EXP-05-F-067",
+   "type": "video",
+   "description": "Part 1 v1, horizontal, 40 s; rejected by the user",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/fdb14bde-400e-4145-9217-defae8995132/40be5b5f-4918-4ec3-88f9-0a7fc9487466/scratch-2026-12-20-2784e1/output/part1_horizontal.mp4",
+   "size_bytes": 25656481,
+   "sha256": "c7d70fd3ebb76100c461821da0718df363ac2be1e52244f2cf110e4f1f438e61",
+   "authority": [
+    "rejected"
+   ],
+   "retrieval": "Only on this PC. Deleting session 61cb4925 deletes its folder; copy the file first if wanted.",
+   "at_risk": true
+  },
+  {
+   "id": "EXP-05-F-068",
+   "type": "other",
+   "description": "D:/CornerBoothAI: ComfyUI, tool folders and one unfinished 1.37 GB model part. No finished model.",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/CornerBoothAI",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "experimental",
+    "superseded"
+   ],
+   "retrieval": "Folder on the PC, also listed as LOC-F-860. Nothing irreplaceable; listed only.",
+   "at_risk": false
+  }
+ ],
+ "blockers": []
+}
