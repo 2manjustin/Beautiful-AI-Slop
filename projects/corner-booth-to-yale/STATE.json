@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep04",
     "stage": "review",
-    "do": "Episode 4: whole-film review, then the user watches it with sound and decides on the voices.",
+    "do": "Episode 4: build version 2, score the whole film again, then the user watches it with sound and decides on the voices.",
     "then": "Episode 5: finish the shots, at most 45.0 s. Then finish Episode 3 (caption frames, phone copy)."
   },
   "episodes": [
@@ -77,8 +77,8 @@
         "sound": {"status": "in_progress", "note": "Full mix built and measured. The user has not heard it. It must be better than Episode 3's."},
         "captions": {"status": "done"},
         "assembly": {"status": "done", "note": "45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
-        "review": {"status": "in_progress", "note": "Single shots passed. Whole-film review running."},
-        "publish": {"status": "in_progress", "note": "Title and caption drafted. No cover yet. The user uploads."}
+        "review": {"status": "in_progress", "note": "Version 1 as a whole: 7 of 10. Faults are being fixed, then version 2 is scored again."},
+        "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A, B and C wait for the user's choice. The user uploads."}
       }
     },
     {
@@ -88,7 +88,7 @@
         "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
         "voices": {"status": "in_progress", "note": "Takes picked by measuring, heard by nobody. Reported from the PC, 2026-12-23 10:00 UTC."},
         "stills": {"status": "in_progress", "note": "Cellmate, officer and handcuffs scored 8 or more. Several poses scored 5 to 7 and are redone. Places built; shot list has 22 shots, 44.75 s. The user has seen none of it."},
-        "motion": {"status": "in_progress", "note": "Mugshot opening final, 8 in all parts. Police car, cell entry, interrogation being repaired. Cellmate scene, lobby and ending being built. The plan is 45.5 s and must come down to 45.0 s."},
+        "motion": {"status": "in_progress", "note": "Mugshot opening final, 8 in all parts. Police car, cell entry, interrogation being repaired. Cellmate scene, lobby and ending being built. Planned at 45.0 s."},
         "finals": {"status": "not_started"},
         "sound": {"status": "not_started"},
         "captions": {"status": "not_started"},

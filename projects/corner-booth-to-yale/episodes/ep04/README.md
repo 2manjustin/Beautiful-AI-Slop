@@ -16,7 +16,9 @@
 
 ## Shots
 Reported from the PC on 2026-12-23: all 23 shots final, 1,080 frames, film built (45.0 s). Automatic check: 0 faults, 1 warning (one cut in the first 3 seconds, the rule asks for two).
-Independent review: 8 or more in every part for all shots from c3a on. h1 to h3c passed on 22 Dec, and that log has no scores. The review of the whole film is still running, and the user has not seen or heard it.
+Independent review: 8 or more in every part for all shots from c3a on. h1 to h3c passed on 22 Dec, and that log has no scores. The user has not seen or heard it.
+
+**Whole-film review of version 1: 7 of 10, so it does not pass.** Story 8, pictures 8, movement and cuts 7, captions and boxes 7, sound 7 (measured). Fixed, not scored again: last caption over the PASSED stamp, scream level, door-kick timing, louder flight and applause, two captions over a mouth, larger odds box. In work: Leo's book and cracked cup are missing in c8a and c8c, the cup also in c3b. Left as small: book cover differs between opening and end, Grandpa's white cuff in c9.
 
 On the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: `ep4_full_film.mp4`, the phone copy (16 MB), and the voice picks with the other takes.
 
@@ -43,9 +45,9 @@ Speed that night: PC 7 to 9 s a frame, Mac 11 to 13 s for most shots; h3b 20 to 
 **Checked in the cloud on 2026-12-23:** the settings file has 0 faults (23 shots, 45.00 s) and a silent preview with grey cards builds. Twelve raw h3b frames (34 to 41 and 43 to 46) and its packed scene are in the GitHub release `macbook-brick-render-2026-12-23`, shot code b2c490906c. No other Episode 4 shot was found there.
 
 ## What remains
-1. Whole-film review by someone who did not build it.
+1. Build version 2 and have the whole film scored again.
 2. The user watches it with sound and decides on the voices. The customer voices are new. The sound must be better than Episode 3's (EXP-02-D-021).
-3. Cover: three variants, the user chooses. Title and caption: draft in `publishing/`. Subtitles: copy the SRT of the final build there.
+3. Cover: the user chooses A (scream), B (Leo, arms out) or C (twitching eye), in the review folder. Title and caption: draft in `publishing/`. Subtitles: copy the SRT of the final build there.
 
 **Story limits:** before 0:18 nothing hints at the kick or the sun except the word "felony". The baby stays a hard toy. See `projects/corner-booth-to-yale/rules/STORY_RULES.md`.
 **Questions for the user:** baby shaking strength, second look, real app names in the lines. All in `projects/corner-booth-to-yale/STATE.json`.
