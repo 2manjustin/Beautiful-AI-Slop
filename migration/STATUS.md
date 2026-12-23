@@ -31,5 +31,5 @@ Older conversations: [audit/exports-05-to-08.md](audit/exports-05-to-08.md)
 
 0. Export 02 needs its last four missing look modules (`beauty`, `dress`, `farm3`, `post`), or a decision to reference them.
 1. 27.3 GB of the Blender work folder has no backup found and sits in the Windows temporary folder. The user said "Not now" to copying it.
-2. The MacBook is not covered by any export.
+2. The MacBook: `~/brick_render` was added on 2026-12-23 (LOC-S-008, GitHub release `macbook-brick-render-2026-12-23`). Nobody has graded those frames.
 3. The user decides which other conversations count, and what happens to pull requests 1 and 2.

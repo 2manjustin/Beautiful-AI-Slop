@@ -168,12 +168,10 @@
       "branch": "migration/local-environment",
       "directory": "migration/inbox/local-environment",
       "status": "consolidated",
-      "commit": "2d2ac3332947cf2f901840d51c944b8550e36f58",
-      "asset_availability": "830 committed, 34 referenced, 2 missing (the MacBook folder, one file that is empty at its source); 5 folders at risk. In the Blender work folder (60.6 GB, Windows temporary folder) 27.3 GB has no copy found by name and size",
-      "verification": "validator --git passed (59 entries, 866 assets, 0 errors), remote hash confirmed, isolation, duplicates, references and private-data scan checked, see audit/local-environment.md",
-      "blockers": [
-        "The MacBook's brick_render folder is not covered"
-      ],
+      "commit": "a9bbb5ee63eab02502702d6a4fb83a180a939eb8",
+      "asset_availability": "831 committed, 36 referenced (the MacBook folder is in the GitHub release macbook-brick-render-2026-12-23), 1 missing (a file that is empty at its source); 5 folders at risk. In the Blender work folder (60.6 GB, Windows temporary folder) 27.3 GB has no copy found by name and size",
+      "verification": "validator --git passed (60 entries, 868 assets, 0 errors), remote hash confirmed; the MacBook addition (LOC-S-008) had no independent review; earlier content: isolation, duplicates, references and private-data scan checked, see audit/local-environment.md",
+      "blockers": [],
       "consolidation": "consolidated",
       "classification": "READY",
       "checked": "2026-12-23"

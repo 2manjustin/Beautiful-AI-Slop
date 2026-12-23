@@ -86,7 +86,7 @@ Average 88. **The goal of 99 is not reached.** The scores were not raised after 
 2. First real voice line and first real assembly on the PC. Suggestion: an Episode 3 preview, compared with the existing film.
 3. 27.3 GB of Blender work has no known copy and sits in a Windows temporary folder. The user said "Not now".
 4. A secret key was pasted into an old chat (EXP-08-S-002). It is not in this repository. **The user must cancel it.**
-5. The MacBook was never looked at.
+5. The MacBook: `~/brick_render` was added after this report (LOC-S-008). Nobody has graded those frames.
 6. The user's 22 open questions: `projects/corner-booth-to-yale/STATE.json`.
 7. The archive contains the user's Windows user name in paths, and seven old voice clips of unclear origin. Keep the repository private.
 

@@ -183,6 +183,7 @@ LOC-S-004,merged,projects/corner-booth-to-yale/STATE.json,already in the state f
 LOC-S-005,historical,migration/inbox/local-environment/CURRENT_STATE.md,"reference only, not a rule; full text in the archive"
 LOC-S-006,merged,projects/corner-booth-to-yale/script-ideas/README.md,parked
 LOC-S-007,historical,migration/inbox/local-environment/CURRENT_STATE.md,concerns an older project or this migration; archive only
+LOC-S-008,historical,migration/inbox/local-environment/CURRENT_STATE.md,where the MacBook render files are; archive only
 LOC-D-001,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
 LOC-D-002,merged,projects/corner-booth-to-yale/voices/README.md,already held from exports 01 and 02
 LOC-D-003,merged,projects/USER_RULES.md,already held from other exports
