@@ -28,7 +28,7 @@ Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12).
 **Known fault:** Leo's resting hands cut into his cuffs. Proposed fix: one shared resting-hand pose for all shots, `D:/AI slop for claude/render_work/swarm/look4/E4_v3/shared/rest_hand.py` on the PC.
 `plan.md` is older (22 Dec, 22:00) and lists h3a and c9 as passed. The state above wins.
 
-**Checked in the cloud on 2026-12-23:** the settings file has 0 faults (23 shots, 45.00 s) and a silent preview with grey cards builds. Twelve raw h3b frames (34 to 41 and 43 to 46) and its packed scene are in the GitHub release `macbook-brick-render-2026-12-23`, folder `studio/shots/b2c490906c`. No other Episode 4 shot was found there.
+**Checked in the cloud on 2026-12-23:** the settings file has 0 faults (23 shots, 45.00 s) and a silent preview with grey cards builds. Twelve raw h3b frames (34 to 41 and 43 to 46) and its packed scene are in the GitHub release `macbook-brick-render-2026-12-23`, shot code b2c490906c. No other Episode 4 shot was found there.
 
 ## What remains
 1. **Voices first, but ask.** The user stopped the voice and sound helpers: do not restart them without the user. Leo takes exist and nobody approved them (CHAT-VIDEO-13). After the go: make one Leo sample and let the user hear it. Proposed shouts: line 1 "CAUGHT A FELONY", line 4 "MY FUCKING PROBLEM", line 8 "FOR YALE!"; line 7 whispered, line 10 deadpan (EXP-02-S-005, never heard by the user). The sound must be better than Episode 3's (EXP-02-D-021). Try one natural take instead of joined pieces.
