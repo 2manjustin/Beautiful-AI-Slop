@@ -1,0 +1,1 @@
+cd /c/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/N_mo; bash mo/b1.sh | grep -v handL; bash mo/low.sh c1 day 142 0 5.9167 mo/panels_c1.json; ffmpeg -y -v error -i mo/low_c1.mp4 -i mo/snd_c1.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k mo/low_c1_voice.mp4; echo ALL1-END

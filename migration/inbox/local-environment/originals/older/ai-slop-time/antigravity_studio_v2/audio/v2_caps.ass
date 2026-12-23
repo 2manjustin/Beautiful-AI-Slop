@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Arial Black,84,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,60,60,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.58,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}WELCOME TO
+Dialogue: 0,0:00:00.58,0:00:00.78,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}THE {\c&H00D7FF&}NIGHT{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.78,0:00:01.80,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}SHIFT.{\c&H00FFFFFF&} {\c&H00D7FF&}MAIN{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.80,0:00:02.74,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}QUEST?{\c&H00FFFFFF&} GET
+Dialogue: 0,0:00:02.74,0:00:03.04,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}INTO {\c&H00D7FF&}YALE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.04,0:00:03.68,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}BEFORE ANYONE
+Dialogue: 0,0:00:03.68,0:00:04.28,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}CATCHES ME
+Dialogue: 0,0:00:04.28,0:00:04.58,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}STUDYING.
+Dialogue: 0,0:00:05.04,0:00:06.24,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}LEO,{\c&H00FFFF&} TABLE
+Dialogue: 0,0:00:06.24,0:00:06.74,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}4 NEEDS
+Dialogue: 0,0:00:06.74,0:00:07.30,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}HOT {\c&H00D7FF&}DUMPLINGS{\c&H00FFFF&}
+Dialogue: 0,0:00:07.30,0:00:07.84,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}RIGHT {\c&H00D7FF&}NOW.{\c&H00FFFF&}
+Dialogue: 0,0:00:08.36,0:00:08.74,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}MOVE{\c&H00FFFF&} IT.
+Dialogue: 0,0:00:09.07,0:00:09.97,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}LOOK, I
+Dialogue: 0,0:00:09.97,0:00:10.29,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}HATE{\c&H00FFFFFF&} THIS
+Dialogue: 0,0:00:10.29,0:00:11.35,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}STUFF.{\c&H00FFFFFF&} PLATES
+Dialogue: 0,0:00:11.35,0:00:11.73,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}BY DAY,
+Dialogue: 0,0:00:12.21,0:00:12.57,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}IVY{\c&H00FFFFFF&} {\c&H00D7FF&}LEAGUE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.57,0:00:13.17,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}DREAMS BY
+Dialogue: 0,0:00:13.17,0:00:13.43,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}NIGHT.
+Dialogue: 0,0:00:13.85,0:00:14.65,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}EAT{\c&H00FFAA&} {\c&H00D7FF&}FIRST{\c&H00FFAA&}
+Dialogue: 0,0:00:14.65,0:00:15.63,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}STEADY SECOND,
+Dialogue: 0,0:00:15.95,0:00:17.13,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}GRANDSON. YOU
+Dialogue: 0,0:00:17.13,0:00:17.79,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}CANNOT ENTER
+Dialogue: 0,0:00:17.79,0:00:18.23,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}YALE{\c&H00FFAA&} ON
+Dialogue: 0,0:00:18.23,0:00:18.59,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}AN {\c&H00D7FF&}EMPTY{\c&H00FFAA&}
+Dialogue: 0,0:00:18.59,0:00:19.01,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}STOMACH.{\c&H00FFAA&}
+Dialogue: 0,0:00:19.56,0:00:20.34,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}THAT {\c&H00D7FF&}COLLEGE{\c&H00D7FF&}
+Dialogue: 0,0:00:20.34,0:00:21.16,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}COSTS MORE
+Dialogue: 0,0:00:21.16,0:00:21.58,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}THAN THIS
+Dialogue: 0,0:00:21.58,0:00:23.26,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}BUILDING.{\c&H00D7FF&} LOOK
+Dialogue: 0,0:00:23.26,0:00:23.64,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}AT THESE
+Dialogue: 0,0:00:23.64,0:00:24.38,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}OVERDUE{\c&H00D7FF&} {\c&H00D7FF&}BILLS.{\c&H00D7FF&}
+Dialogue: 0,0:00:25.68,0:00:26.42,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}{\c&H00D7FF&}BEEP{\c&H00FFD8&} {\c&H00D7FF&}BOOP.{\c&H00FFD8&}
+Dialogue: 0,0:00:26.98,0:00:28.00,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}ACCEPTANCE ODDS
+Dialogue: 0,0:00:28.00,0:00:28.46,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}ARE {\c&H00D7FF&}LOW.{\c&H00FFD8&}
+Dialogue: 0,0:00:29.22,0:00:30.30,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}DEPLOYING EMERGENCY
+Dialogue: 0,0:00:30.30,0:00:30.90,Pop,,0,0,0,,{\fscx86\fscy86\t(0,65,\fscx107\fscy107)\t(65,120,\fscx100\fscy100)}BOW {\c&H00D7FF&}BUNS.{\c&H00FFD8&}

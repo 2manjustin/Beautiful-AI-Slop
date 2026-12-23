@@ -1,0 +1,53 @@
+# look4 files with no copy found by file name and size, 2026-12-23 01:37 local time
+# folder: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4
+# not hashed; a same-name, same-size file elsewhere counted as a possible copy
+
+# by top folder: files, bytes, folder
+26253	6818783558	s5
+10123	5897063869	e3
+1489	3555727115	s3
+1604	3394379714	s1
+630	1726086074	s7
+1636	1535836057	s4
+90	1019497958	s2
+1709	952273337	e2
+411	888445795	e4
+38	678908206	s6
+14	323548217	n
+159	120762174	segs
+19	109104122	h1
+2	108902344	m
+56	89222522	n_bg
+19	43935854	speed
+21	18414560	a
+40	16521842	n_ch
+8	15178866	qb
+7	4466538	hair_black
+4	1169682	(top level)
+2	91325	d
+
+# by file type: files, bytes, type
+42203	16059995394	.png
+316	8046217626	.blend
+78	2077168702	.blend1
+316	794530352	.wav
+404	160121690	.jpg
+50	78795505	.mp4
+11	49387752	.mkv
+24	25292898	.npz
+2	18123639	.exr
+427	3034597	.json
+36	2681283	.pyc
+1	1099821	.mp3
+165	578818	.txt
+256	431823	.log
+18	320528	.py
+5	275440	.npy
+2	73223	.bak1
+3	67688	.md
+1	52537	.bak2
+6	44782	.full
+1	16088	.diff
+2	5202	.srt
+4	4193	.sh
+3	148	(none)

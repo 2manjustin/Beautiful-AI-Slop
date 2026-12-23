@@ -34,7 +34,7 @@
       "asset_availability": "149 files committed; 38 referenced, all found on the user's PC and every file checksum matches; 2 missing (never made). The Blender work folder (about 54 GB) is in a Windows temporary folder: AT RISK",
       "verification": "validator passed, remote hash confirmed, secrets scan clean; independent review by the EXP-01 session, see audit/export-02.md for approvals that need care. Second reading by the session that wrote EXP-04: validator, isolation and scan repeated; all entries read in shortened form. K-051 (natural speed only) is mislabelled 'rejected' with a reason copied from K-062: it is a current voice rule",
       "blockers": [
-        "Packaged look code imports modules that no export contains (acts_ep2, beauty, dress, farm3, kit_env, move_kit, post, props_day, props_desk, props_ep2, props_ep3, room2, studio_build and others): new shots cannot be rendered from the package",
+        "Packaged look code imports four modules that no export contains: beauty, dress, farm3, post. The others are now in LOC by name; versions not compared. Some new shots cannot be rendered from the package",
         "About 9 approvals are overstated, see audit/export-02.md"
       ],
       "consolidation": "consolidated",
@@ -167,17 +167,15 @@
       "source_environment": "local_computer",
       "branch": "migration/local-environment",
       "directory": "migration/inbox/local-environment",
-      "status": "pending",
-      "commit": null,
-      "asset_availability": "partly inventoried by a read-only PC check, see audit/pc-check-2026-12-23.md; the Blender work folder (60.6 GB, Windows temporary folder) is AT RISK and mostly has no backup that was found",
-      "verification": "branch reserved, no commits. A read-only PC check covered git, skills, asset folders and at-risk files; it is not an export",
+      "status": "verified",
+      "commit": "2d2ac3332947cf2f901840d51c944b8550e36f58",
+      "asset_availability": "830 committed, 34 referenced, 2 missing (the MacBook folder, one file that is empty at its source); 5 folders at risk. In the Blender work folder (60.6 GB, Windows temporary folder) 27.3 GB has no copy found by name and size",
+      "verification": "validator --git passed (59 entries, 866 assets, 0 errors), remote hash confirmed, isolation, duplicates, references and private-data scan checked, see audit/local-environment.md",
       "blockers": [
-        "No local-environment export exists",
-        "Video work in no export: leos-quest and the 2026-12-20 scratch workspaces, Desktop/AI SLOP TIME, video files in Downloads, D:/CornerBoothAI, mac_render_test, the MacBook's brick_render folder",
-        "The user has not decided which of these belong in the export"
+        "The MacBook's brick_render folder is not covered"
       ],
       "consolidation": "not_started",
-      "classification": "INCOMPLETE",
+      "classification": "READY",
       "checked": "2026-12-23"
     }
   ],

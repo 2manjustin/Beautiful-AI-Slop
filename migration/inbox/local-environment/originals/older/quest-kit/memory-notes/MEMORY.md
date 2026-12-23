@@ -1,0 +1,4 @@
+- [Video series workflow](video-series-workflow.md) — long talking scenes, reference look, free Higgsfield drafts only
+- [Prompt directing rules](prompt-directing-rules.md) — easing, one bright spot, contact sounds, silence before payoff, wide to close
+- [Say "go"](say-go.md) — "go" means run studio/GO.md: make all the videos locally
+- [Own video maker](own-video-maker.md) — make videos on their PC, Higgsfield clips are only references

@@ -1,0 +1,46 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "nainai_whitfield_leo",
+   "sec": 7,
+   "action": "The camera begins wide on the dumpling table, the elderly man with a white mustache and tweed jacket listening quietly and the teenage boy with messy black hair and a blue jacket watching. The small grandmother with gray curls, round glasses and a green cardigan pulls her hand back slightly, then slides an old faded photo of a small restaurant across the wood; it lands with a soft scrape and settles late. She says in a raspy loving old woman's voice: \"When we opened, we had four tables and one wok. And a lot of hope.\" The warm light rests on her, the table twice as dark. The camera eases in and ends close on her misty eyes."
+  },
+  {
+   "part": 1,
+   "start": "last",
+   "sec": 5,
+   "action": "The teenage boy with messy black hair and a blue jacket leans in over the photo, eyes wide, and asks in an energetic young male voice: \"Weren't you scared?\" The warm light slides from him to the small grandmother with gray curls and round glasses, who smiles and taps the photo. Half a second of quiet, then she says in a raspy loving old woman's voice: \"Terrified. I cooked anyway.\" A gentle wok clang rings from the kitchen as she finishes. The camera eases closer, ending on her smiling face."
+  },
+  {
+   "part": 2,
+   "start": null,
+   "sec": 6,
+   "action": "Golden sepia flashback, opening day, in a tiny cozy Chinese restaurant with four empty wooden tables. The camera starts wide on the doorway. A young woman with dark curly hair, round glasses and a white apron, holding a wok, steps forward after a small pull-back and says in a brisk bright young woman's voice: \"Welcome! You are our very first customer!\" A young man with a brown mustache and tweed jacket steps in through the door, grinning, and says in a deep warm voice: \"Then I'll have everything.\" Warm light on her, the room dark. The camera eases in to his face."
+  },
+  {
+   "part": 2,
+   "start": "last",
+   "sec": 4,
+   "action": "Same sepia restaurant. The young woman with dark curly hair, round glasses and a white apron turns to the stove, lifts the wok slightly, then lowers it with a solid clang, and says in a brisk bright voice: \"Everything is one dumpling.\" The young man with the brown mustache and tweed jacket grins and says in a deep warm voice: \"Then make it two.\" The warm light slides from her to him as he speaks, steam settling late behind them. The camera eases in and ends close on his grin."
+  },
+  {
+   "part": 3,
+   "start": "bao_window",
+   "sec": 4,
+   "action": "Today. The camera begins on the whole steamy kitchen window. The huge chef with a big black mustache and tiny white hat leans back slightly, then thrusts forward, eyes huge, staring toward the dining room, and booms in a booming dramatic man's voice: \"He types like a wok on fire!\" His fist lands on the counter with a heavy thump, and his tiny hat settles late. One warm bright spot on his face, the kitchen twice as dark. The camera eases in and ends close on his mustache."
+  },
+  {
+   "part": 3,
+   "start": "leo_laptop",
+   "sec": 4,
+   "action": "The camera starts wide on the booth. The teenage boy with messy black hair and a blue jacket types furiously behind the open laptop, then pulls his hands back slightly and throws both arms up, grinning, shouting in an energetic young male voice: \"Four tables. One wok. Done! My essay is done!\" The final key clacks sharply just before his arms rise. The warm light stays on him, the cook behind him twice as dark. The camera eases in and ends close on his triumphant face."
+  },
+  {
+   "part": 3,
+   "start": "servo_floor",
+   "sec": 4,
+   "action": "The camera begins wide on the restaurant floor. The small white robot on wheels with blue dot eyes and a crooked bow tie rolls back slightly, then glides forward and stops, its bow tie swinging and settling late. A tiny drop of oil slides down beside one blue eye. Half a second of silence, then it says in a flat robotic voice: \"Beep. My eyes are leaking oil.\" A soft beep sounds as it stops. One warm bright spot on the robot, the floor twice as dark. The camera eases in and ends close on its face."
+  }
+ ]
+}

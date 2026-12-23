@@ -1,0 +1,2 @@
+- [Git approval required](git-approval-required.md) — never change the user's Git/GitHub or merge without explicit approval; they write submission notes
+- [Leo's Quest project](leos-quest-project.md) — 9:16 animated series, 2D+3D (Blender) pipeline, README holds full context

@@ -1,0 +1,4 @@
+MATCH 0007 {'mean': 0.059, 'p999': 1.0, 'shift': 0.059, 'patch': 1.0}
+MATCH 0122 {'mean': 0.073, 'p999': 1.0, 'shift': 0.071, 'patch': 1.0}
+MATCH 0160 {'mean': 0.073, 'p999': 1.0, 'shift': 0.068, 'patch': 1.0}
+MATCH OK (limits of 255: mean 1.0, colour shift .25, 17-pixel patch 4)

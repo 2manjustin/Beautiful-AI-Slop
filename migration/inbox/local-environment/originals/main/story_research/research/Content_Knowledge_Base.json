@@ -1,0 +1,2923 @@
+{
+  "metadata": {
+    "research_run_id": "R20261220-01",
+    "database_version": "1.0",
+    "schema_version": "1.0",
+    "research_date_local": "2026-12-20",
+    "timezone": "America/New_York",
+    "target_primary_period_start": "2026-06-23",
+    "target_primary_period_end": "2026-12-20",
+    "scope": "Instagram animated and transferable short-form story research; stages 1–3. Historical context and longer adjacent reference clips are not genre-matched controls.",
+    "counts": {
+      "all_candidate_records": 394,
+      "external_catalog_unique": 271,
+      "screened": 151,
+      "discovery_only": 243,
+      "unique_native_metric_reels": 142,
+      "valid_native_snapshots": 183,
+      "rejected_native_sightings": 4,
+      "reviewed": 27,
+      "fully_verified": 20,
+      "content_verified_only": 7,
+      "verified_viral": 10,
+      "near_viral": 3,
+      "reviewed_below_500k": 7,
+      "observed_1m_boundary": 1,
+      "low_comparators": 5,
+      "hook_families": 19,
+      "creators_reviewed_count": 8,
+      "all_identified_creator_handles": 203,
+      "creator_profiles": 12,
+      "emerging_all": 6,
+      "emerging_narrative": 3,
+      "authorized_transcripts": 0,
+      "frameworks": 16,
+      "failure_patterns": 8,
+      "original_concepts": 10,
+      "comparison_rows": 8,
+      "native_review_median": 1517000,
+      "native_review_mean": 17183815,
+      "median_conflict_viral": 2.0
+    }
+  },
+  "hook_family_index": [
+    {
+      "hook_id": "H008",
+      "family": "Ordinary protector, extraordinary threat",
+      "formula": "A familiar [guardian] notices [impossible sign] while [person] remains unaware.",
+      "representative_video_ids": [
+        "V0009",
+        "V0025"
+      ],
+      "evidence_confidence": "Medium for within-creator contrast",
+      "linked_opportunity": "O003"
+    },
+    {
+      "hook_id": "H007",
+      "family": "Care becomes visible through an object",
+      "formula": "Show [object with unexplained marks]. Connect each mark to one unpaid act of care.",
+      "representative_video_ids": [
+        "V0016",
+        "V0008"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O001"
+    },
+    {
+      "hook_id": "H009",
+      "family": "The consequence mirrors the offense",
+      "formula": "[Person] misuses [object] against someone. Later the same [object] makes the offender face the cost.",
+      "representative_video_ids": [
+        "V0010",
+        "V0011",
+        "V0012"
+      ],
+      "evidence_confidence": "Medium for within-creator contrast",
+      "linked_opportunity": "O002"
+    },
+    {
+      "hook_id": "H014",
+      "family": "Invisible labor becomes a boundary",
+      "formula": "Place a [specific unpaid favor] at the same time as [lead's own need].",
+      "representative_video_ids": [
+        "V0019",
+        "V0024"
+      ],
+      "evidence_confidence": "Medium for within-creator contrast",
+      "linked_opportunity": "O004"
+    },
+    {
+      "hook_id": "H019",
+      "family": "One rule, then a real audience choice",
+      "formula": "Make [rule] visible; make [deadline] real; give [two consequential choices].",
+      "representative_video_ids": [
+        "V0026"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O008"
+    },
+    {
+      "hook_id": "H017",
+      "family": "The customer becomes subject to the rule",
+      "formula": "Offer [desirable service] under [hidden cost]; make the visitor pay by the same rule.",
+      "representative_video_ids": [
+        "V0022"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O005"
+    },
+    {
+      "hook_id": "H013",
+      "family": "A real-world trait breaks a human rule",
+      "formula": "Show [human norm] immediately, then an ordinary action by [character with real trait].",
+      "representative_video_ids": [
+        "V0018",
+        "V0027"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O007"
+    },
+    {
+      "hook_id": "H001",
+      "family": "The misread gesture",
+      "formula": "[Person] stops [meaningful moment] to notice [object]. What did they really notice?",
+      "representative_video_ids": [
+        "V0001"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O006"
+    },
+    {
+      "hook_id": "H015",
+      "family": "The end goal was already here",
+      "formula": "[Advisor] offers [ambitious ladder] to reach [reward the lead already has].",
+      "representative_video_ids": [
+        "V0020"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O010"
+    },
+    {
+      "hook_id": "H010",
+      "family": "The rescued person has agency",
+      "formula": "[Rescuer] reaches [person] first; an earlier clue shows who has really been making decisions.",
+      "representative_video_ids": [
+        "V0013"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": "O009"
+    },
+    {
+      "hook_id": "H011",
+      "family": "Visible rule change under pressure",
+      "formula": "Show [current disadvantage] and [changed condition] before a brief recap becomes necessary.",
+      "representative_video_ids": [
+        "V0014"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H002",
+      "family": "Familiar person, unfamiliar face",
+      "formula": "Show [familiar person] losing [recognition cue], then let [observer] judge.",
+      "representative_video_ids": [
+        "V0002"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H003",
+      "family": "Mimicry becomes a role swap",
+      "formula": "Place [two characters] at [shared task]. One copies [visible ritual]; the other repurposes it.",
+      "representative_video_ids": [
+        "V0003"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H004",
+      "family": "Escalating everyday ritual",
+      "formula": "Start with [recognizable routine]; repeat it twice with a different consequence.",
+      "representative_video_ids": [
+        "V0017",
+        "V0004"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H005",
+      "family": "Domestic mismatch in one visual",
+      "formula": "Frame [two people] and one [shared resource] neither wants to yield.",
+      "representative_video_ids": [
+        "V0005",
+        "V0006"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H006",
+      "family": "Wrong reveal, warm answer",
+      "formula": "Show [empty place] and [searcher]; a familiar object hints where [missing person] is.",
+      "representative_video_ids": [
+        "V0007"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H012",
+      "family": "Evidence almost exposes a small secret",
+      "formula": "Let [character] take [object]; put [physical clue] between them and [observer].",
+      "representative_video_ids": [
+        "V0015"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H016",
+      "family": "Scale reveal changes who matters",
+      "formula": "Start close on [grand achievement], then reveal what [outside observer] sees.",
+      "representative_video_ids": [
+        "V0021"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    },
+    {
+      "hook_id": "H018",
+      "family": "Kindness breaks a local norm",
+      "formula": "Put [vulnerable figure] near [bystanders avoiding a cost]; one person acts.",
+      "representative_video_ids": [
+        "V0023"
+      ],
+      "evidence_confidence": "Low for generalization; single creator",
+      "linked_opportunity": null
+    }
+  ],
+  "framework_index": [
+    {
+      "framework_id": "F001",
+      "name": "The proof object",
+      "hook_id": "H007",
+      "support_video_ids": [
+        "V0016",
+        "V0008"
+      ]
+    },
+    {
+      "framework_id": "F002",
+      "name": "Mirror consequence",
+      "hook_id": "H009",
+      "support_video_ids": [
+        "V0010",
+        "V0011",
+        "V0012"
+      ]
+    },
+    {
+      "framework_id": "F003",
+      "name": "Unseen protector",
+      "hook_id": "H008",
+      "support_video_ids": [
+        "V0009",
+        "V0025"
+      ]
+    },
+    {
+      "framework_id": "F004",
+      "name": "Grounded boundary",
+      "hook_id": "H014",
+      "support_video_ids": [
+        "V0019",
+        "V0024"
+      ]
+    },
+    {
+      "framework_id": "F005",
+      "name": "The benefit comes with a rule",
+      "hook_id": "H017",
+      "support_video_ids": [
+        "V0022"
+      ]
+    },
+    {
+      "framework_id": "F006",
+      "name": "The mistaken motive",
+      "hook_id": "H001",
+      "support_video_ids": [
+        "V0001"
+      ]
+    },
+    {
+      "framework_id": "F007",
+      "name": "Recognition without explanation",
+      "hook_id": "H002",
+      "support_video_ids": [
+        "V0002"
+      ]
+    },
+    {
+      "framework_id": "F008",
+      "name": "Mirror ritual, new leader",
+      "hook_id": "H003",
+      "support_video_ids": [
+        "V0003"
+      ]
+    },
+    {
+      "framework_id": "F009",
+      "name": "One trait meets one human task",
+      "hook_id": "H013",
+      "support_video_ids": [
+        "V0018",
+        "V0027"
+      ]
+    },
+    {
+      "framework_id": "F010",
+      "name": "Agency flips the rescue",
+      "hook_id": "H010",
+      "support_video_ids": [
+        "V0013"
+      ]
+    },
+    {
+      "framework_id": "F011",
+      "name": "Pay before using the advantage",
+      "hook_id": "H011",
+      "support_video_ids": [
+        "V0014"
+      ]
+    },
+    {
+      "framework_id": "F012",
+      "name": "Secret moves closer to discovery",
+      "hook_id": "H012",
+      "support_video_ids": [
+        "V0015"
+      ]
+    },
+    {
+      "framework_id": "F013",
+      "name": "What you wanted is already here",
+      "hook_id": "H015",
+      "support_video_ids": [
+        "V0020"
+      ]
+    },
+    {
+      "framework_id": "F014",
+      "name": "Reframe with one wider shot",
+      "hook_id": "H016",
+      "support_video_ids": [
+        "V0021"
+      ]
+    },
+    {
+      "framework_id": "F015",
+      "name": "Audience choice with a paid-off scene",
+      "hook_id": "H019",
+      "support_video_ids": [
+        "V0026"
+      ]
+    },
+    {
+      "framework_id": "F016",
+      "name": "The favor that changes a room",
+      "hook_id": "H018",
+      "support_video_ids": [
+        "V0023"
+      ]
+    }
+  ],
+  "video_index": [
+    {
+      "video_id": "V0001",
+      "shortcode": "DetZgL7Dneq",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/chikooaibaby/reel/DetZgL7Dneq/",
+      "hook_id": "H001",
+      "script_id": "S0001",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Exceptional viral"
+    },
+    {
+      "video_id": "V0002",
+      "shortcode": "Dev227mDhs0",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/chikooaibaby/reel/Dev227mDhs0/",
+      "hook_id": "H002",
+      "script_id": "S0002",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Exceptional viral"
+    },
+    {
+      "video_id": "V0003",
+      "shortcode": "Dedr09MDKL6",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/chikooaibaby/reel/Dedr09MDKL6/",
+      "hook_id": "H003",
+      "script_id": "S0003",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Exceptional viral"
+    },
+    {
+      "video_id": "V0004",
+      "shortcode": "DeVnAK1DXpJ",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/reel/DeVnAK1DXpJ/",
+      "hook_id": "H004",
+      "script_id": "S0004",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0005",
+      "shortcode": "DePElYHEStf",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/reel/DePElYHEStf/",
+      "hook_id": "H005",
+      "script_id": "S0005",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0006",
+      "shortcode": "DfB6t7fiB8z",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/reel/DfB6t7fiB8z/",
+      "hook_id": "H005",
+      "script_id": "S0006",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0007",
+      "shortcode": "DeQXFn-itqi",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/reel/DeQXFn-itqi/",
+      "hook_id": "H006",
+      "script_id": "S0007",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0008",
+      "shortcode": "Dee7GWLCZbh",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/reel/Dee7GWLCZbh/",
+      "hook_id": "H007",
+      "script_id": "S0008",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0009",
+      "shortcode": "DhDy_LsPCSR",
+      "creator_id": "C0003",
+      "handle": "ernur.aifilms",
+      "instagram_url": "https://www.instagram.com/ernur.aifilms/reel/DhDy_LsPCSR/",
+      "hook_id": "H008",
+      "script_id": "S0009",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Highly viral"
+    },
+    {
+      "video_id": "V0010",
+      "shortcode": "Dg2EZNhCvbG",
+      "creator_id": "C0002",
+      "handle": "jangpa_ai",
+      "instagram_url": "https://www.instagram.com/jangpa_ai/reel/Dg2EZNhCvbG/",
+      "hook_id": "H009",
+      "script_id": "S0010",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Near viral"
+    },
+    {
+      "video_id": "V0011",
+      "shortcode": "Dg-F1b0iUBh",
+      "creator_id": "C0002",
+      "handle": "jangpa_ai",
+      "instagram_url": "https://www.instagram.com/jangpa_ai/reel/Dg-F1b0iUBh/",
+      "hook_id": "H009",
+      "script_id": "S0011",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Near viral"
+    },
+    {
+      "video_id": "V0012",
+      "shortcode": "Dg4wz3jCTSg",
+      "creator_id": "C0002",
+      "handle": "jangpa_ai",
+      "instagram_url": "https://www.instagram.com/jangpa_ai/reel/Dg4wz3jCTSg/",
+      "hook_id": "H009",
+      "script_id": "S0012",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Developing"
+    },
+    {
+      "video_id": "V0013",
+      "shortcode": "DhH4Ldui1Ir",
+      "creator_id": "C0002",
+      "handle": "jangpa_ai",
+      "instagram_url": "https://www.instagram.com/jangpa_ai/reel/DhH4Ldui1Ir/",
+      "hook_id": "H010",
+      "script_id": "S0013",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Developing"
+    },
+    {
+      "video_id": "V0014",
+      "shortcode": "DhIkjhsiiFz",
+      "creator_id": "C0002",
+      "handle": "jangpa_ai",
+      "instagram_url": "https://www.instagram.com/jangpa_ai/reel/DhIkjhsiiFz/",
+      "hook_id": "H011",
+      "script_id": "S0014",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Strong performing"
+    },
+    {
+      "video_id": "V0015",
+      "shortcode": "DhIy_RFhg-p",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/chikooaibaby/reel/DhIy_RFhg-p/",
+      "hook_id": "H012",
+      "script_id": "S0015",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Developing"
+    },
+    {
+      "video_id": "V0016",
+      "shortcode": "DhKzKnBuTb0",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/chikooaibaby/reel/DhKzKnBuTb0/",
+      "hook_id": "H007",
+      "script_id": "S0016",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Viral"
+    },
+    {
+      "video_id": "V0017",
+      "shortcode": "DhJB3h4hoXc",
+      "creator_id": "C0001",
+      "handle": "chikooaibaby",
+      "instagram_url": "https://www.instagram.com/chikooaibaby/reel/DhJB3h4hoXc/",
+      "hook_id": "H004",
+      "script_id": "S0017",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Strong performing"
+    },
+    {
+      "video_id": "V0018",
+      "shortcode": "DfpiHltgEb8",
+      "creator_id": "C0005",
+      "handle": "naturalhabitatshorts",
+      "instagram_url": "https://www.instagram.com/naturalhabitatshorts/reel/DfpiHltgEb8/",
+      "hook_id": "H013",
+      "script_id": "S0018",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Highly viral"
+    },
+    {
+      "video_id": "V0019",
+      "shortcode": "DgrPIT9IIki",
+      "creator_id": "C0004",
+      "handle": "liro_ai",
+      "instagram_url": "https://www.instagram.com/liro_ai/reel/DgrPIT9IIki/",
+      "hook_id": "H014",
+      "script_id": "S0019",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Viral"
+    },
+    {
+      "video_id": "V0020",
+      "shortcode": "Dfz4RVFqjMM",
+      "creator_id": "C0011",
+      "handle": "mrstickman_1",
+      "instagram_url": "https://www.instagram.com/mrstickman_1/reel/Dfz4RVFqjMM/",
+      "hook_id": "H015",
+      "script_id": "S0020",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0021",
+      "shortcode": "DgDTnKTodBD",
+      "creator_id": "C0006",
+      "handle": "gossipgoblin",
+      "instagram_url": "https://www.instagram.com/gossipgoblin/reel/DgDTnKTodBD/",
+      "hook_id": "H016",
+      "script_id": "S0021",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Viral"
+    },
+    {
+      "video_id": "V0022",
+      "shortcode": "DfFYar2IHNm",
+      "creator_id": "C0006",
+      "handle": "gossipgoblin",
+      "instagram_url": "https://www.instagram.com/gossipgoblin/reel/DfFYar2IHNm/",
+      "hook_id": "H017",
+      "script_id": "S0022",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Highly viral"
+    },
+    {
+      "video_id": "V0023",
+      "shortcode": "Dg7759QItW8",
+      "creator_id": "C0006",
+      "handle": "gossipgoblin",
+      "instagram_url": "https://www.instagram.com/gossipgoblin/reel/Dg7759QItW8/",
+      "hook_id": "H018",
+      "script_id": "S0023",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Near viral"
+    },
+    {
+      "video_id": "V0024",
+      "shortcode": "DgolwlKoOZN",
+      "creator_id": "C0004",
+      "handle": "liro_ai",
+      "instagram_url": "https://www.instagram.com/liro_ai/reel/DgolwlKoOZN/",
+      "hook_id": "H014",
+      "script_id": "S0024",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Strong performing"
+    },
+    {
+      "video_id": "V0025",
+      "shortcode": "DhGH3S4sSaS",
+      "creator_id": "C0003",
+      "handle": "ernur.aifilms",
+      "instagram_url": "https://www.instagram.com/ernur.aifilms/reel/DhGH3S4sSaS/",
+      "hook_id": "H008",
+      "script_id": "S0025",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Developing"
+    },
+    {
+      "video_id": "V0026",
+      "shortcode": "DfIjwMcN-XQ",
+      "creator_id": "C0007",
+      "handle": "play.malo",
+      "instagram_url": "https://www.instagram.com/play.malo/reel/DfIjwMcN-XQ/",
+      "hook_id": "H019",
+      "script_id": "S0026",
+      "verification_status": "Content verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": null
+    },
+    {
+      "video_id": "V0027",
+      "shortcode": "Dgfm0oahXPK",
+      "creator_id": "C0005",
+      "handle": "naturalhabitatshorts",
+      "instagram_url": "https://www.instagram.com/naturalhabitatshorts/reel/Dgfm0oahXPK/",
+      "hook_id": "H013",
+      "script_id": "S0027",
+      "verification_status": "Fully verified",
+      "analysis_status": "Narrative reviewed",
+      "viral_band": "Viral"
+    }
+  ],
+  "creators": [
+    {
+      "handle": "ernur.aifilms",
+      "monitor_rank": 1,
+      "niche": "Wordless horror / protector",
+      "signature": "Clear small protector against a big threat; useful contrast with similar 35-second clip.",
+      "adaptation": "Test animal affinity vs first-frame legibility without copying an episode.",
+      "qualification": "Narrative qualified; breakout example",
+      "creator_id": "C0003",
+      "creator_category": "Micro",
+      "followers_numeric": 16500,
+      "followers_display": "16.5K",
+      "snapshot_utc": "2026-12-21T03:46:37.757Z",
+      "grid_url": "https://www.instagram.com/ernur.aifilms/reels/",
+      "profile_url": "https://www.instagram.com/ernur.aifilms/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 23200.0,
+      "highest_observed_grid_views": 8200000,
+      "highest_grid_reel": "https://www.instagram.com/ernur.aifilms/reel/DhDy_LsPCSR/",
+      "narrative_review_count": 2,
+      "evidence_video_ids": [
+        "V0009",
+        "V0025"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/ernur.aifilms/reel/DhDy_LsPCSR/",
+      "production_evidence_reference": null
+    },
+    {
+      "handle": "jangpa_ai",
+      "monitor_rank": 2,
+      "niche": "Korean supernatural shorts",
+      "signature": "Turns petty injustices into visually matched consequences.",
+      "adaptation": "Compare frame-one clarity and mirrored payoffs through a 30-second pilot.",
+      "qualification": "Narrative qualified; strongest subviral control",
+      "creator_id": "C0002",
+      "creator_category": "Nano",
+      "followers_numeric": 5440,
+      "followers_display": "5,440",
+      "snapshot_utc": "2026-12-21T03:45:03.207Z",
+      "grid_url": "https://www.instagram.com/jangpa_ai/reels/",
+      "profile_url": "https://www.instagram.com/jangpa_ai/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 15,
+      "creator_grid_median": 37500,
+      "highest_observed_grid_views": 834000,
+      "highest_grid_reel": "https://www.instagram.com/jangpa_ai/reel/Dg2EZNhCvbG/",
+      "narrative_review_count": 5,
+      "evidence_video_ids": [
+        "V0011",
+        "V0012",
+        "V0010"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/jangpa_ai/reel/Dg-F1b0iUBh/",
+      "production_evidence_reference": "https://jangpa-ai.github.io/"
+    },
+    {
+      "handle": "liro_ai",
+      "monitor_rank": 3,
+      "niche": "Work and domestic drama",
+      "signature": "Visible boundaries and unequal labor; two closely timed stories.",
+      "adaptation": "Try shorter original pilots as hypotheses; actual examples run ~141 seconds.",
+      "qualification": "Narrative qualified; breakout example",
+      "creator_id": "C0004",
+      "creator_category": "Micro",
+      "followers_numeric": 27400,
+      "followers_display": "27.4K",
+      "snapshot_utc": "2026-12-21T03:42:33.999Z",
+      "grid_url": "https://www.instagram.com/liro_ai/reels/",
+      "profile_url": "https://www.instagram.com/liro_ai/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 11,
+      "creator_grid_median": 74900,
+      "highest_observed_grid_views": 4900000,
+      "highest_grid_reel": "https://www.instagram.com/liro_ai/reel/DgrPIT9IIki/",
+      "narrative_review_count": 2,
+      "evidence_video_ids": [
+        "V0019",
+        "V0024"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/liro_ai/reel/DgrPIT9IIki/",
+      "production_evidence_reference": null
+    },
+    {
+      "handle": "chikooaibaby",
+      "monitor_rank": 4,
+      "niche": "Domestic / family shorts",
+      "signature": "Starts with a familiar prop or custom, then pays off with proof or reaction.",
+      "adaptation": "Track consecutive recent episodes separately from very old or pinned winners.",
+      "qualification": "Narrative qualified; established benchmark",
+      "creator_id": "C0001",
+      "creator_category": "Established",
+      "followers_numeric": 580000,
+      "followers_display": "580K",
+      "snapshot_utc": "2026-12-21T03:38:54.995Z",
+      "grid_url": "https://www.instagram.com/chikooaibaby/reels/",
+      "profile_url": "https://www.instagram.com/chikooaibaby/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 6,
+      "creator_grid_median": null,
+      "highest_observed_grid_views": 107000000,
+      "highest_grid_reel": "https://www.instagram.com/chikooaibaby/reel/DetZgL7Dneq/",
+      "narrative_review_count": 11,
+      "evidence_video_ids": [
+        "V0016",
+        "V0017",
+        "V0001"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/chikooaibaby/reel/DhKzKnBuTb0/",
+      "production_evidence_reference": "https://www.chikooaistudio.com/"
+    },
+    {
+      "handle": "naturalhabitatshorts",
+      "monitor_rank": 5,
+      "niche": "Educational character sitcom",
+      "signature": "Marries verified biology and an immediately recognizable human setting.",
+      "adaptation": "Write a change to the character's day, and research the nature fact independently.",
+      "qualification": "Narrative qualified; conventional benchmark",
+      "creator_id": "C0005",
+      "creator_category": "Established",
+      "followers_numeric": 4000000,
+      "followers_display": "4M",
+      "snapshot_utc": "2026-12-21T03:39:28.769Z",
+      "grid_url": "https://www.instagram.com/naturalhabitatshorts/reels/",
+      "profile_url": "https://www.instagram.com/naturalhabitatshorts/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 4250000.0,
+      "highest_observed_grid_views": 22600000,
+      "highest_grid_reel": "https://www.instagram.com/naturalhabitatshorts/reel/Dc1MhLmREWw/",
+      "narrative_review_count": 2,
+      "evidence_video_ids": [
+        "V0018",
+        "V0027"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/naturalhabitatshorts/reel/DfpiHltgEb8/",
+      "production_evidence_reference": "https://www.naturalhabitatshorts.com/aboutus"
+    },
+    {
+      "handle": "play.malo",
+      "monitor_rank": 6,
+      "niche": "Interactive suspense",
+      "signature": "Clear rule, deadline and real fork for the audience.",
+      "adaptation": "Test a choice once production can support the chosen branch.",
+      "qualification": "Narrative qualified; analyzed Reel lacks native views",
+      "creator_id": "C0007",
+      "creator_category": "Established",
+      "followers_numeric": 191000,
+      "followers_display": "191K",
+      "snapshot_utc": "2026-12-21T03:48:29.491Z",
+      "grid_url": "https://www.instagram.com/play.malo/reels/",
+      "profile_url": "https://www.instagram.com/play.malo/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 124500.0,
+      "highest_observed_grid_views": 940000,
+      "highest_grid_reel": "https://www.instagram.com/play.malo/reel/DfxZeY0N3MP/",
+      "narrative_review_count": 1,
+      "evidence_video_ids": [
+        "V0026"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/play.malo/reel/DfIjwMcN-XQ/",
+      "production_evidence_reference": "https://refs.video/channels/play-malo"
+    },
+    {
+      "handle": "segmentzerostories",
+      "monitor_rank": 7,
+      "niche": "Animated history/explainer",
+      "signature": "Makes objects and diagrams readable; possible cross-genre pacing reference.",
+      "adaptation": "Verify historical claims separately; example formats are not matched fiction.",
+      "qualification": "Provisional monitor; explainer rather than narrative comparison",
+      "creator_id": "C0008",
+      "creator_category": "Micro",
+      "followers_numeric": 22900,
+      "followers_display": "22.9K",
+      "snapshot_utc": "2026-12-21T03:43:33.285Z",
+      "grid_url": "https://www.instagram.com/segmentzerostories/reels/",
+      "profile_url": "https://www.instagram.com/segmentzerostories/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 159500.0,
+      "highest_observed_grid_views": 1800000,
+      "highest_grid_reel": "https://www.instagram.com/segmentzerostories/reel/DgkVmguOWkH/",
+      "narrative_review_count": 0,
+      "evidence_video_ids": [
+        "V0328",
+        "V0329"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/segmentzerostories/reel/DgkVmguOWkH/",
+      "production_evidence_reference": null
+    },
+    {
+      "handle": "gossipgoblin",
+      "monitor_rank": 8,
+      "niche": "Dystopian anthology",
+      "signature": "Gives policy or class difference a visible transaction and reversal.",
+      "adaptation": "Test shorter story engines without removing the paid cost.",
+      "qualification": "Narrative qualified; established reference",
+      "creator_id": "C0006",
+      "creator_category": "Established",
+      "followers_numeric": 1600000,
+      "followers_display": "1.6M",
+      "snapshot_utc": "2026-12-21T03:40:07.241Z",
+      "grid_url": "https://www.instagram.com/gossipgoblin/reels/",
+      "profile_url": "https://www.instagram.com/gossipgoblin/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 10,
+      "creator_grid_median": 1900000.0,
+      "highest_observed_grid_views": 6900000,
+      "highest_grid_reel": "https://www.instagram.com/gossipgoblin/reel/DfFYar2IHNm/",
+      "narrative_review_count": 3,
+      "evidence_video_ids": [
+        "V0022",
+        "V0023"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/gossipgoblin/reel/DfFYar2IHNm/",
+      "production_evidence_reference": "https://theailiveshow.com/creators/gossip-goblin/"
+    },
+    {
+      "handle": "mrstickman_1",
+      "monitor_rank": 9,
+      "niche": "Illustrated fable",
+      "signature": "Contrasts an ambition pitch with a closing visual that changes its value.",
+      "adaptation": "Verify native views on the reviewed fisherman story before treating it as a benchmark.",
+      "qualification": "Narrative qualified; analyzed Reel lacks native views",
+      "creator_id": "C0011",
+      "creator_category": "Established",
+      "followers_numeric": 135000,
+      "followers_display": "135K",
+      "snapshot_utc": "2026-12-21T03:44:51.611Z",
+      "grid_url": "https://www.instagram.com/mrstickman_1/reels/",
+      "profile_url": "https://www.instagram.com/mrstickman_1/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 15000.0,
+      "highest_observed_grid_views": 46500,
+      "highest_grid_reel": "https://www.instagram.com/mrstickman_1/reel/DhK0MemhaL8/",
+      "narrative_review_count": 1,
+      "evidence_video_ids": [
+        "V0020"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/mrstickman_1/reel/Dfz4RVFqjMM/",
+      "production_evidence_reference": null
+    },
+    {
+      "handle": "camillo_sancisi",
+      "monitor_rank": 10,
+      "niche": "Crafted visual designs",
+      "signature": "Mechanism and motion are legible with minimal description.",
+      "adaptation": "Use as staging or transition reference. Find a character-led episode before scoring.",
+      "qualification": "Provisional monitor; reviewed examples outside narrative scope",
+      "creator_id": "C0010",
+      "creator_category": "Micro",
+      "followers_numeric": 36100,
+      "followers_display": "36.1K",
+      "snapshot_utc": "2026-12-21T03:39:45.449Z",
+      "grid_url": "https://www.instagram.com/camillo_sancisi/reels/",
+      "profile_url": "https://www.instagram.com/camillo_sancisi/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 10750.0,
+      "highest_observed_grid_views": 188000,
+      "highest_grid_reel": "https://www.instagram.com/camillo_sancisi/reel/DdEVNlQuLwX/",
+      "narrative_review_count": 0,
+      "evidence_video_ids": [
+        "V0075",
+        "V0337"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/camillo_sancisi/reel/DdEVNlQuLwX/",
+      "production_evidence_reference": "https://www.camillosancisi.com/animation/viral-reels-2026"
+    },
+    {
+      "handle": "skizodraws",
+      "monitor_rank": 11,
+      "niche": "2D illustrated quote/character loop",
+      "signature": "Clear readability on a short hold and a repeatable character silhouette.",
+      "adaptation": "Use as visual timing reference, not as a viral screenplay case.",
+      "qualification": "Provisional visual monitor, excluded quote/loop examples",
+      "creator_id": "C0009",
+      "creator_category": "Established",
+      "followers_numeric": 563000,
+      "followers_display": "563K",
+      "snapshot_utc": "2026-12-21T03:40:37.457Z",
+      "grid_url": "https://www.instagram.com/skizodraws/reels/",
+      "profile_url": "https://www.instagram.com/skizodraws/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 9,
+      "creator_grid_median": null,
+      "highest_observed_grid_views": 22400000,
+      "highest_grid_reel": "https://www.instagram.com/skizodraws/reel/DNDZIosxIE1/",
+      "narrative_review_count": 0,
+      "evidence_video_ids": [
+        "V0032",
+        "V0314"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/skizodraws/reel/DWch8hxlg_F/",
+      "production_evidence_reference": null
+    },
+    {
+      "handle": "strigoi_relic",
+      "monitor_rank": 12,
+      "niche": "Blender and animation process",
+      "signature": "Skilled craftsmanship in tutorials; not yet verified as story evidence.",
+      "adaptation": "Search and review a narrative post before placing on the storytelling shortlist.",
+      "qualification": "Research lead only; tutorial screened out",
+      "creator_id": "C0012",
+      "creator_category": "Micro",
+      "followers_numeric": 10700,
+      "followers_display": "10.7K",
+      "snapshot_utc": "2026-12-21T03:44:27.364Z",
+      "grid_url": "https://www.instagram.com/strigoi_relic/reels/",
+      "profile_url": "https://www.instagram.com/strigoi_relic/",
+      "typical_posting_frequency": null,
+      "grid_baseline_n": 12,
+      "creator_grid_median": 6819.5,
+      "highest_observed_grid_views": 51600,
+      "highest_grid_reel": "https://www.instagram.com/strigoi_relic/reel/Df9aHR2IMxf/",
+      "narrative_review_count": 0,
+      "evidence_video_ids": [
+        "V0317"
+      ],
+      "interesting_reel_url": "https://www.instagram.com/strigoi_relic/reel/DgZ_cvQocTJ/",
+      "production_evidence_reference": null
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison_id": "P001",
+      "comparison_type": "Near-viral vs lower",
+      "match_quality": "Strong match on creator, language, style and 30-second duration; two calendar days apart",
+      "primary_script_difference": "The specific seat misuse becomes the consequence; classroom revenge pivots to a fantastical detour.",
+      "hypothesis": "A mirrored consequence may make a payoff easier to predict and more satisfying to watch.",
+      "confounders": "Setting and thumbnail differ; no impressions, traffic sources or promotion status.",
+      "confidence": "Medium for contrast; low for cause",
+      "actionable_lesson": "Repeat the original frustration in the reversal shot rather than introducing an unrelated ability.",
+      "higher_video_id": "V0011",
+      "lower_video_id": "V0012",
+      "higher_reel": "https://www.instagram.com/jangpa_ai/reel/Dg-F1b0iUBh/",
+      "lower_reel": "https://www.instagram.com/jangpa_ai/reel/Dg4wz3jCTSg/",
+      "higher_views": 755000,
+      "lower_views": 59200,
+      "views_multiplier": 12.75,
+      "higher_duration_s": 30.1,
+      "lower_duration_s": 30.0,
+      "hook_ids": [
+        "H009"
+      ],
+      "higher_first_visual": "Cinema side angle shows the lead directly in front of a smug viewer.",
+      "lower_first_visual": "A red pen is already making a glowing mark on a notebook.",
+      "higher_conflict_est_s": 1,
+      "lower_conflict_est_s": 2,
+      "higher_payoff_est_s": 16,
+      "lower_payoff_est_s": 15,
+      "higher_display_date": "2026-12-15",
+      "lower_display_date": "2026-12-13",
+      "follower_snapshot": "5,440"
+    },
+    {
+      "comparison_id": "P002",
+      "comparison_type": "Near-viral vs lower",
+      "match_quality": "Same creator, language, style and ~30 seconds; posted one calendar day apart",
+      "primary_script_difference": "A street splash drives a comeback built on the same vehicle and water beat.",
+      "hypothesis": "The physical callback may close the loop more cleanly than a new creature does.",
+      "confounders": "Shares the same lower example as P001; not an independent replicate. Outdoor spectacle and distribution may matter.",
+      "confidence": "Medium for contrast; low for cause",
+      "actionable_lesson": "Keep one object, one injustice, one visible consequence.",
+      "higher_video_id": "V0010",
+      "lower_video_id": "V0012",
+      "higher_reel": "https://www.instagram.com/jangpa_ai/reel/Dg2EZNhCvbG/",
+      "lower_reel": "https://www.instagram.com/jangpa_ai/reel/Dg4wz3jCTSg/",
+      "higher_views": 834000,
+      "lower_views": 59200,
+      "views_multiplier": 14.09,
+      "higher_duration_s": 30.1,
+      "lower_duration_s": 30.0,
+      "hook_ids": [
+        "H009"
+      ],
+      "higher_first_visual": "Woman with an umbrella walks along a neon-lit street as a car approaches.",
+      "lower_first_visual": "A red pen is already making a glowing mark on a notebook.",
+      "higher_conflict_est_s": 2,
+      "lower_conflict_est_s": 2,
+      "higher_payoff_est_s": 16,
+      "lower_payoff_est_s": 15,
+      "higher_display_date": "2026-12-12",
+      "lower_display_date": "2026-12-13",
+      "follower_snapshot": "5,440"
+    },
+    {
+      "comparison_id": "P003",
+      "comparison_type": "Verified viral vs lower",
+      "match_quality": "Same account, language, character lane and ~141 seconds; display dates one day apart; higher Reel timestamp gives a two-day gap in New York",
+      "primary_script_difference": "The higher Reel shows consequences after the lead refuses; the comparison spends more time showing the repeated load and ends around a stated intention.",
+      "hypothesis": "Observable behavioral change may offer a more complete emotional payoff.",
+      "confounders": "Likely serial relationship, algorithmic distribution unknown, exact date conflict on high; not an experiment.",
+      "confidence": "Medium for script contrast; low for cause",
+      "actionable_lesson": "Give the lead an action that changes something before the closing line.",
+      "higher_video_id": "V0019",
+      "lower_video_id": "V0024",
+      "higher_reel": "https://www.instagram.com/liro_ai/reel/DgrPIT9IIki/",
+      "lower_reel": "https://www.instagram.com/liro_ai/reel/DgolwlKoOZN/",
+      "higher_views": 4900000,
+      "lower_views": 138000,
+      "views_multiplier": 35.51,
+      "higher_duration_s": 140.9,
+      "lower_duration_s": 140.6,
+      "hook_ids": [
+        "H014"
+      ],
+      "higher_first_visual": "Breakfast table presents a seated partner before the lead states a new boundary.",
+      "lower_first_visual": "Family dinner with a quiet statement of exhaustion.",
+      "higher_conflict_est_s": 7,
+      "lower_conflict_est_s": 3,
+      "higher_payoff_est_s": 61,
+      "lower_payoff_est_s": 128,
+      "higher_display_date": "2026-12-07",
+      "lower_display_date": "2026-12-06",
+      "follower_snapshot": "27.4K"
+    },
+    {
+      "comparison_id": "P004",
+      "comparison_type": "Verified viral vs lower",
+      "match_quality": "Same creator, near publication window, identical measured duration and creator-disclosed Kling animation lane",
+      "primary_script_difference": "An everyday cat responds to a poster breach; the other uses a toy bear and closet threat. Both then protect a sleeper.",
+      "hypothesis": "Familiar-animal attachment and a clear visual entry point are worth isolating in a test.",
+      "confounders": "Character, initial composition and share copy differ; high Reel date conflicts; distribution unknown.",
+      "confidence": "Medium for contrast; low for cause",
+      "actionable_lesson": "Keep the setting and structure fixed; vary the entry cue or protector, not both.",
+      "higher_video_id": "V0009",
+      "lower_video_id": "V0025",
+      "higher_reel": "https://www.instagram.com/ernur.aifilms/reel/DhDy_LsPCSR/",
+      "lower_reel": "https://www.instagram.com/ernur.aifilms/reel/DhGH3S4sSaS/",
+      "higher_views": 8200000,
+      "lower_views": 19300,
+      "views_multiplier": 424.87,
+      "higher_duration_s": 35.1,
+      "lower_duration_s": 35.1,
+      "hook_ids": [
+        "H008"
+      ],
+      "higher_first_visual": "Letterboxed nighttime bedroom, framed poster and sleeping cat.",
+      "lower_first_visual": "Sleeping child, toy bear and a dark bedroom establish complementary silhouettes.",
+      "higher_conflict_est_s": 2,
+      "lower_conflict_est_s": 5,
+      "higher_payoff_est_s": 28,
+      "lower_payoff_est_s": 29,
+      "higher_display_date": "2026-12-17",
+      "lower_display_date": "2026-12-18",
+      "follower_snapshot": "16.5K"
+    },
+    {
+      "comparison_id": "P005",
+      "comparison_type": "Verified viral vs lower",
+      "match_quality": "Same account, 22-second lane and publication one calendar day apart; exact exposure age differs",
+      "primary_script_difference": "Repeated care accumulates into a proof object; the bathroom bit cycles through irritations without that kind of closure.",
+      "hypothesis": "A material payoff may carry adjacent emotional stories; no claim that all comedies need an emotional ending.",
+      "confounders": "Genre, theme, possible sponsor markers and time since publication differ.",
+      "confidence": "Low",
+      "actionable_lesson": "Test a payoff prop against a clean escalation joke in separate matched scripts.",
+      "higher_video_id": "V0016",
+      "lower_video_id": "V0017",
+      "higher_reel": "https://www.instagram.com/chikooaibaby/reel/DhKzKnBuTb0/",
+      "lower_reel": "https://www.instagram.com/chikooaibaby/reel/DhJB3h4hoXc/",
+      "higher_views": 3600000,
+      "lower_views": 112000,
+      "views_multiplier": 32.14,
+      "higher_duration_s": 21.6,
+      "lower_duration_s": 22.1,
+      "hook_ids": [
+        "H007",
+        "H004"
+      ],
+      "higher_first_visual": "Partner holds back hair and brings comfort by a sink.",
+      "lower_first_visual": "Man is shaving while the opening establishes a shared bathroom.",
+      "higher_conflict_est_s": 1,
+      "lower_conflict_est_s": 2,
+      "higher_payoff_est_s": 14,
+      "lower_payoff_est_s": 19,
+      "higher_display_date": "2026-12-20",
+      "lower_display_date": "2026-12-19",
+      "follower_snapshot": "580K"
+    },
+    {
+      "comparison_id": "P006",
+      "comparison_type": "Subviral serial contrast",
+      "match_quality": "Same-day episodes, creator, audience and sampled world; 60 vs 49 seconds",
+      "primary_script_difference": "Follow-up opens with the existing threat and shows the lead change the power balance; the other spends more time on rescue before revealing agency.",
+      "hypothesis": "Make the episode's new pressure clear without requiring a heavy recap.",
+      "confounders": "Episode order, exposure, audience context and age differ.",
+      "confidence": "Low",
+      "actionable_lesson": "Give each episode a standalone immediate goal and one new development.",
+      "higher_video_id": "V0014",
+      "lower_video_id": "V0013",
+      "higher_reel": "https://www.instagram.com/jangpa_ai/reel/DhIkjhsiiFz/",
+      "lower_reel": "https://www.instagram.com/jangpa_ai/reel/DhH4Ldui1Ir/",
+      "higher_views": 342000,
+      "lower_views": 17200,
+      "views_multiplier": 19.88,
+      "higher_duration_s": 60.1,
+      "lower_duration_s": 49.4,
+      "hook_ids": [
+        "H011",
+        "H010"
+      ],
+      "higher_first_visual": "Young antagonist, yellow balloon and looming shadow visually introduce the mismatch.",
+      "lower_first_visual": "Girl in teal moves through an unnaturally suspended city scene.",
+      "higher_conflict_est_s": 4,
+      "lower_conflict_est_s": 4,
+      "higher_payoff_est_s": 44,
+      "lower_payoff_est_s": 41,
+      "higher_display_date": "2026-12-19",
+      "lower_display_date": "2026-12-19",
+      "follower_snapshot": "5,440"
+    },
+    {
+      "comparison_id": "P007",
+      "comparison_type": "Viral vs near-viral, loose reference",
+      "match_quality": "Creator and durations roughly comparable; topics and dates not matched",
+      "primary_script_difference": "One pays off an institutional rule by applying it to the visitor; the other ends on a character's compassion.",
+      "hypothesis": "A rule paid off on-screen may be easier to articulate than an atmosphere-first premise.",
+      "confounders": "Different themes and substantial age difference.",
+      "confidence": "Low",
+      "actionable_lesson": "Track visual rule and character empathy as separate mechanisms.",
+      "higher_video_id": "V0022",
+      "lower_video_id": "V0023",
+      "higher_reel": "https://www.instagram.com/gossipgoblin/reel/DfFYar2IHNm/",
+      "lower_reel": "https://www.instagram.com/gossipgoblin/reel/Dg7759QItW8/",
+      "higher_views": 6900000,
+      "lower_views": 830000,
+      "views_multiplier": 8.31,
+      "higher_duration_s": 178.6,
+      "lower_duration_s": 168.1,
+      "hook_ids": [
+        "H017",
+        "H018"
+      ],
+      "higher_first_visual": "A guide and visitor tour a heavily industrialized red-lit facility.",
+      "lower_first_visual": "A market worker and an animal enclosure introduce a tangible problem amid dense world design.",
+      "higher_conflict_est_s": null,
+      "lower_conflict_est_s": null,
+      "higher_payoff_est_s": 140,
+      "lower_payoff_est_s": null,
+      "higher_display_date": "2026-10-29",
+      "lower_display_date": "2026-12-14",
+      "follower_snapshot": "1.6M"
+    },
+    {
+      "comparison_id": "P008",
+      "comparison_type": "Both viral, counterexample",
+      "match_quality": "Same animated series, 44 vs 42 seconds, dates about three weeks apart",
+      "primary_script_difference": "Physical food-capacity gag versus a workplace flashback and dialogue-driven species reveal.",
+      "hypothesis": "Different opening speeds and presentation styles can both reach millions within one format.",
+      "confounders": "Publication age, occasion and subject differ; not a low comparison.",
+      "confidence": "Medium for counterexample; no cause",
+      "actionable_lesson": "Don't force a uniform opening speed; show the distinctive relationship between trait and setting.",
+      "higher_video_id": "V0018",
+      "lower_video_id": "V0027",
+      "higher_reel": "https://www.instagram.com/naturalhabitatshorts/reel/DfpiHltgEb8/",
+      "lower_reel": "https://www.instagram.com/naturalhabitatshorts/reel/Dgfm0oahXPK/",
+      "higher_views": 5200000,
+      "lower_views": 2800000,
+      "views_multiplier": 1.86,
+      "higher_duration_s": 44.3,
+      "lower_duration_s": 41.6,
+      "hook_ids": [
+        "H013"
+      ],
+      "higher_first_visual": "Animated diner booth and waiter asking a customer whether he is ready for the check.",
+      "lower_first_visual": "Two roaches in party hats with an office farewell banner and cake.",
+      "higher_conflict_est_s": 2,
+      "lower_conflict_est_s": 8,
+      "higher_payoff_est_s": 35,
+      "lower_payoff_est_s": 36,
+      "higher_display_date": "2026-11-12",
+      "lower_display_date": "2026-12-03",
+      "follower_snapshot": "4M"
+    }
+  ],
+  "opportunities": [
+    {
+      "opportunity_id": "O003",
+      "title": "Last Stop, Lost Time",
+      "framework_id": "F003",
+      "duration": "25–35s",
+      "perspective": "Wordless third person",
+      "premise": "A battered bus-stop clock stops time to protect the driver asleep on the final layover.",
+      "synopsis": "A cargo strap ticks in rhythm but time outside starts repeating. The clock drops a minute to move a barrier across the repeating door before the driver wakes.",
+      "twist": "The clock has been losing one minute after every night shift because it has done this before.",
+      "ending": "Driver replaces a dead battery and never sees the tiny saved minute.",
+      "hook_a_curiosity": "Curiosity: Every night the last clock on Route 9 loses exactly one minute.",
+      "hook_b_emotion": "Emotion: The night driver never knew who stayed awake with her.",
+      "hook_c_stakes": "Stakes: If the clock reached twelve again, the driver would never finish the route.",
+      "emotion": "Suspense and affection",
+      "feasibility": "One bus shelter plus simple interior; test silhouettes on mute.",
+      "risks": "Don't copy animal/bedroom/martial patterns; one rule only.",
+      "audience": "Animation and short suspense viewers",
+      "hook_id": "H008",
+      "support_video_ids": [
+        "V0009",
+        "V0025"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Wordless urban fantasy / suspense series with original choices, setting and payoff",
+      "evidence_confidence": "Medium for within-creator contrast",
+      "components": {
+        "viral_evidence": 8,
+        "hook_strength": 8,
+        "retention_potential": 8,
+        "emotional_appeal": 8,
+        "repeatability": 8,
+        "originality": 9,
+        "market_opportunity": null,
+        "animation_adaptability": 8,
+        "serial_potential": 9,
+        "creator_adjusted": 9
+      },
+      "known_weight": 90,
+      "priority_score": 82.2,
+      "floor_score": 74.0,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 1
+    },
+    {
+      "opportunity_id": "O001",
+      "title": "The Punch Card",
+      "framework_id": "F001",
+      "duration": "22–28s",
+      "perspective": "Close third person",
+      "premise": "A teen finally understands why their older sister kept all the old bus punch cards.",
+      "synopsis": "Lead finds the pile in a jar. Cuts reveal the sister taking extra trips to get the teen home safely after practice. Lead circles next week's bus-time and shows up for her early shift.",
+      "twist": "The last card has the date of tomorrow's audition, not an old trip.",
+      "ending": "The teen makes the first ride for her.",
+      "hook_a_curiosity": "Curiosity: Why did my sister keep forty bus tickets with my name on them?",
+      "hook_b_emotion": "Emotion: My sister used to say the bus was on her way. It never was.",
+      "hook_c_stakes": "Stakes: The only ride to my audition was the one I'd already promised my sister.",
+      "emotion": "Gratitude and reciprocal care",
+      "feasibility": "Two interiors and a bus-stop plate; readable cards.",
+      "risks": "Avoid making the sister's sacrifice unlimited; actions must be specific.",
+      "audience": "Young adults; family ambition stories",
+      "hook_id": "H007",
+      "support_video_ids": [
+        "V0016",
+        "V0008"
+      ],
+      "series_potential": "Better as repeatable anthology than sequel",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Emotional neighborhood or family anthology with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": 8,
+        "hook_strength": 8,
+        "retention_potential": 8,
+        "emotional_appeal": 9,
+        "repeatability": 8,
+        "originality": 8,
+        "market_opportunity": null,
+        "animation_adaptability": 9,
+        "serial_potential": 7,
+        "creator_adjusted": null
+      },
+      "known_weight": 85,
+      "priority_score": 81.2,
+      "floor_score": 69.0,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 2
+    },
+    {
+      "opportunity_id": "O002",
+      "title": "The Last Dryer",
+      "framework_id": "F002",
+      "duration": "22–30s",
+      "perspective": "Third person",
+      "premise": "A tenant saves all the dryers for himself until the same timer becomes his deadline.",
+      "synopsis": "The lead watches him reset a reserved dryer without asking. They tape a household timer near a fair public schedule. As the last machine buzzes the hoarder has to make a choice about his other loads.",
+      "twist": "Another neighbor refuses to hold the machines for him.",
+      "ending": "Everyone uses one machine and the same agreed timer.",
+      "hook_a_curiosity": "Curiosity: He took all three dryers. Then all three started counting down at once.",
+      "hook_b_emotion": "Emotion: She brought one wet school uniform and had twenty minutes before pickup.",
+      "hook_c_stakes": "Stakes: The laundry room locked at nine, and only one machine still had heat.",
+      "emotion": "Fairness and comic release",
+      "feasibility": "One set, two leads, optional neighbor silhouettes.",
+      "risks": "Do not treat a vigilante act as necessary; use a fair consequence.",
+      "audience": "Young adults familiar with shared spaces",
+      "hook_id": "H009",
+      "support_video_ids": [
+        "V0010",
+        "V0011",
+        "V0012"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Episodic neighborhood fantasy with original choices, setting and payoff",
+      "evidence_confidence": "Medium for within-creator contrast",
+      "components": {
+        "viral_evidence": 6,
+        "hook_strength": 9,
+        "retention_potential": 8,
+        "emotional_appeal": 8,
+        "repeatability": 9,
+        "originality": 8,
+        "market_opportunity": null,
+        "animation_adaptability": 9,
+        "serial_potential": 8,
+        "creator_adjusted": 8
+      },
+      "known_weight": 90,
+      "priority_score": 80.0,
+      "floor_score": 72.0,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 3
+    },
+    {
+      "opportunity_id": "O004",
+      "title": "Not On the Schedule",
+      "framework_id": "F004",
+      "duration": "30–40s",
+      "perspective": "Close third person",
+      "premise": "A line cook preserves their first audition by saying no to a familiar last-minute favor.",
+      "synopsis": "Two small favors stack. Another request arrives exactly when the lead needs to leave. They put a coverage plan on the fridge and walk out, then return to find a coworker handled part of it.",
+      "twist": "The coworker had never been told they could take the task.",
+      "ending": "The lead hears their own name called at the audition.",
+      "hook_a_curiosity": "Curiosity: Why was my audition taped over on next week's shift schedule?",
+      "hook_b_emotion": "Emotion: They didn't know I practiced my first song in the walk-in after closing.",
+      "hook_c_stakes": "Stakes: Miss the 6:10 bus and the part goes to the standby.",
+      "emotion": "Agency and realistic pressure",
+      "feasibility": "Kitchen, doorway and one audition shot.",
+      "risks": "Give co-workers real motives; a boundary is an action, not a lecture.",
+      "audience": "Students and early-career workers",
+      "hook_id": "H014",
+      "support_video_ids": [
+        "V0019",
+        "V0024"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Work, family, upward-mobility stories with original choices, setting and payoff",
+      "evidence_confidence": "Medium for within-creator contrast",
+      "components": {
+        "viral_evidence": 7,
+        "hook_strength": 8,
+        "retention_potential": 8,
+        "emotional_appeal": 9,
+        "repeatability": 8,
+        "originality": 8,
+        "market_opportunity": null,
+        "animation_adaptability": 8,
+        "serial_potential": 8,
+        "creator_adjusted": 8
+      },
+      "known_weight": 90,
+      "priority_score": 79.4,
+      "floor_score": 71.5,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 4
+    },
+    {
+      "opportunity_id": "O005",
+      "title": "Borrow One Day",
+      "framework_id": "F005",
+      "duration": "35–45s",
+      "perspective": "Close third person",
+      "premise": "A building manager who sells tenants an extra day has to borrow one back from them.",
+      "synopsis": "A lobby kiosk offers one extra day to finish a task. The manager makes a tenant give up a future favor as the fee. When the lift breaks, the kiosk says they need that tenant's day.",
+      "twist": "The manager signed the same obligation without reading their own receipt.",
+      "ending": "They use their own time instead and accept the cost on-screen.",
+      "hook_a_curiosity": "Curiosity: The lobby kiosk sold extra days, but every receipt had the same name on it.",
+      "hook_b_emotion": "Emotion: She asked for one more day in her apartment. He didn't think he'd ever need to ask her.",
+      "hook_c_stakes": "Stakes: One day until repairs or the only tenant who can fix the lift moves out.",
+      "emotion": "Moral pressure and reversal",
+      "feasibility": "One prop UI and two rooms; limit explanatory text.",
+      "risks": "Avoid abstract economics; show one fee clearly and resolve one decision.",
+      "audience": "Speculative fiction and social drama viewers",
+      "hook_id": "H017",
+      "support_video_ids": [
+        "V0022"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Dystopian anthology with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": 7,
+        "hook_strength": 8,
+        "retention_potential": 7,
+        "emotional_appeal": 8,
+        "repeatability": 8,
+        "originality": 9,
+        "market_opportunity": null,
+        "animation_adaptability": 7,
+        "serial_potential": 9,
+        "creator_adjusted": null
+      },
+      "known_weight": 85,
+      "priority_score": 77.6,
+      "floor_score": 66.0,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 5
+    },
+    {
+      "opportunity_id": "O007",
+      "title": "The Photo That Heard Us",
+      "framework_id": "F009",
+      "duration": "30–38s",
+      "perspective": "Third person",
+      "premise": "On neighborhood photo day, a bat volunteer keeps disappearing whenever the group calls for a retake.",
+      "synopsis": "Natural crowd noise makes the volunteer step away. They return when an item is lost after sunset; their natural space-sensing ability finally changes the humans' routine.",
+      "twist": "The missing item is what the volunteer came back to find, not what everyone assumes they were avoiding.",
+      "ending": "Everyone moves photo day to a calmer time and makes space in the frame.",
+      "hook_a_curiosity": "Curiosity: The volunteer who kept leaving the photo was the only one who knew where the key went.",
+      "hook_b_emotion": "Emotion: Nobody noticed the photographer had never been in their group picture.",
+      "hook_c_stakes": "Stakes: The light went out and the keys to the only open shop went missing.",
+      "emotion": "Character comedy and discovery",
+      "feasibility": "One group tableau; animate a clear readable search and reaction.",
+      "risks": "Verify species specifics before script lock. Don't treat the ability as magic.",
+      "audience": "Educational animation and character-sitcom viewers",
+      "hook_id": "H013",
+      "support_video_ids": [
+        "V0018",
+        "V0027"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Educational character comedy with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": 8,
+        "hook_strength": 7,
+        "retention_potential": 7,
+        "emotional_appeal": 8,
+        "repeatability": 9,
+        "originality": 8,
+        "market_opportunity": null,
+        "animation_adaptability": 7,
+        "serial_potential": 9,
+        "creator_adjusted": 5
+      },
+      "known_weight": 90,
+      "priority_score": 76.1,
+      "floor_score": 68.5,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 6
+    },
+    {
+      "opportunity_id": "O006",
+      "title": "Empty Seat in Row Three",
+      "framework_id": "F006",
+      "duration": "20–27s",
+      "perspective": "Close third person",
+      "premise": "A brother leaves the school recital seconds before his sister's solo, then returns with the one listener she wanted.",
+      "synopsis": "Sister clocks an empty seat, goes back onstage hurt, and notices a live call on the brother's glowing phone just before singing.",
+      "twist": "Brother left to find enough reception to reach their grandmother.",
+      "ending": "The final shot shows the sister asking him to hold the screen up.",
+      "hook_a_curiosity": "Curiosity: He left row three empty until the last possible second.",
+      "hook_b_emotion": "Emotion: My first solo started with two seats I couldn't look at.",
+      "hook_c_stakes": "Stakes: Thirty seconds to curtain, and the only relative she wanted was three states away.",
+      "emotion": "Fear of being let down; recognition",
+      "feasibility": "Two sets and minimal crowd work.",
+      "risks": "Don't manufacture abandonment with confusing blocking.",
+      "audience": "Family, school and music audiences",
+      "hook_id": "H001",
+      "support_video_ids": [
+        "V0001"
+      ],
+      "series_potential": "Better as repeatable anthology than sequel",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Romance, family, friendship with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": 7,
+        "hook_strength": 8,
+        "retention_potential": 7,
+        "emotional_appeal": 9,
+        "repeatability": 7,
+        "originality": 7,
+        "market_opportunity": null,
+        "animation_adaptability": 9,
+        "serial_potential": 6,
+        "creator_adjusted": null
+      },
+      "known_weight": 85,
+      "priority_score": 74.7,
+      "floor_score": 63.5,
+      "evidence_gate": "Editorial test; not a production guarantee",
+      "priority_rank": 7
+    },
+    {
+      "opportunity_id": "O008",
+      "title": "One Street Gets the Call",
+      "framework_id": "F015",
+      "duration": "45–60s",
+      "perspective": "Second-person orientation",
+      "premise": "A closed community radio booth has one outgoing call left, and two blocks ask for it.",
+      "synopsis": "A volunteer keeps the booth open through the first missed call and discovers only one more will transmit. Both callers need a different warning. The volunteer gets one message confirmed, then lets viewers choose the destination.",
+      "twist": "The warning is useful for both streets, but choosing either takes something different away.",
+      "ending": "Show one complete choice next episode and recap it visually.",
+      "hook_a_curiosity": "Curiosity: A closed radio station got a call that was marked tomorrow.",
+      "hook_b_emotion": "Emotion: The last caller was the woman who taught me how to use the booth.",
+      "hook_c_stakes": "Stakes: One call before the tower closes. Which street do you warn?",
+      "emotion": "Tension and agency",
+      "feasibility": "One booth, two sounds, short visual reaction shots.",
+      "risks": "Branch must ship; do not fake competing outcomes or force a binary if one is absurd.",
+      "audience": "Suspense serial and interactive-animation viewers",
+      "hook_id": "H019",
+      "support_video_ids": [
+        "V0026"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Interactive mystery series with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": null,
+        "hook_strength": 8,
+        "retention_potential": 7,
+        "emotional_appeal": 7,
+        "repeatability": 8,
+        "originality": 9,
+        "market_opportunity": null,
+        "animation_adaptability": 9,
+        "serial_potential": 9,
+        "creator_adjusted": null
+      },
+      "known_weight": 70,
+      "priority_score": 79.3,
+      "floor_score": 55.5,
+      "evidence_gate": "Pilot only",
+      "priority_rank": 8
+    },
+    {
+      "opportunity_id": "O010",
+      "title": "Ten Minutes on the Shop Clock",
+      "framework_id": "F013",
+      "duration": "25–35s",
+      "perspective": "First person",
+      "premise": "A talented baker is offered an extra paid shift at the exact time they teach a free community class.",
+      "synopsis": "Owner sells the extra hours as the path to teaching some day. Baker looks at the sign-in book with eight class names, then works out one paid delivery instead of giving up the class.",
+      "twist": "The promised future class is already happening in the way they value.",
+      "ending": "The baker still earns something and starts class on time.",
+      "hook_a_curiosity": "Curiosity: My boss promised me the class I'd already been teaching every Tuesday.",
+      "hook_b_emotion": "Emotion: My first student was older than me and brought her own apron every week.",
+      "hook_c_stakes": "Stakes: Take the shift or fall short on rent; skip class and eight people lose their only lesson.",
+      "emotion": "Security and meaning",
+      "feasibility": "Two sets, one book, no crowd animation required.",
+      "risks": "Don't flatten the money conflict or use a moralizing voice-over.",
+      "audience": "Viewers balancing income, family and creative work",
+      "hook_id": "H015",
+      "support_video_ids": [
+        "V0020"
+      ],
+      "series_potential": "Better as repeatable anthology than sequel",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Motivational fable, work-life story with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": null,
+        "hook_strength": 7,
+        "retention_potential": 7,
+        "emotional_appeal": 8,
+        "repeatability": 7,
+        "originality": 8,
+        "market_opportunity": null,
+        "animation_adaptability": 9,
+        "serial_potential": 7,
+        "creator_adjusted": null
+      },
+      "known_weight": 70,
+      "priority_score": 74.3,
+      "floor_score": 52.0,
+      "evidence_gate": "Pilot only",
+      "priority_rank": 9
+    },
+    {
+      "opportunity_id": "O009",
+      "title": "Lights on Court Two",
+      "framework_id": "F010",
+      "duration": "30–42s",
+      "perspective": "Close third person",
+      "premise": "A mentor shows up to save a basketball scrimmage and learns the quietest kid has already restored most of the gym.",
+      "synopsis": "Mentor arrives with advice but the court lights keep failing. The kid reroutes the practice to a lit court and pulls a list of checked rooms from a pocket.",
+      "twist": "They left the last court dark so a third party would get a chance to decide.",
+      "ending": "The kid calls the first play; reserve the larger gym decision for a next episode.",
+      "hook_a_curiosity": "Curiosity: Every light came back on except court two. The quietest kid had left it that way.",
+      "hook_b_emotion": "Emotion: He thought nobody listened when he suggested moving practice last week.",
+      "hook_c_stakes": "Stakes: The supervisor comes in five minutes. If no court is lit, the team loses practice.",
+      "emotion": "Competence and belonging",
+      "feasibility": "One gym; continuity on one sign and one ball.",
+      "risks": "No technical repair tutorial. Make the kid's contribution visible early.",
+      "audience": "Youth and neighborhood drama viewers",
+      "hook_id": "H010",
+      "support_video_ids": [
+        "V0013"
+      ],
+      "series_potential": "Yes, with standalone payoff",
+      "market_saturation": "Insufficient evidence; no comparable market prevalence",
+      "differentiation": "Urban mystery and character serial with original choices, setting and payoff",
+      "evidence_confidence": "Low for generalization; single creator",
+      "components": {
+        "viral_evidence": 4,
+        "hook_strength": 8,
+        "retention_potential": 7,
+        "emotional_appeal": 8,
+        "repeatability": 8,
+        "originality": 8,
+        "market_opportunity": null,
+        "animation_adaptability": 8,
+        "serial_potential": 8,
+        "creator_adjusted": 4
+      },
+      "known_weight": 90,
+      "priority_score": 69.4,
+      "floor_score": 62.5,
+      "evidence_gate": "Pilot only",
+      "priority_rank": 10
+    }
+  ],
+  "mechanism_index": [
+    {
+      "mechanism_id": "MECH01",
+      "mechanism": "emotional identification",
+      "observed_count": 7,
+      "verified_viral_in_review": 2,
+      "native_n": 5,
+      "descriptive_median_views": 830000,
+      "hook_ids": [
+        "H001",
+        "H005",
+        "H007",
+        "H018",
+        "H014",
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0001",
+        "V0005",
+        "V0008",
+        "V0016",
+        "V0023",
+        "V0024",
+        "V0025"
+      ],
+      "definition": "The viewer can recognize the desire, cost or relationship.",
+      "implementation": "Give the character one specific unpaid favor or loss.",
+      "common_mistake": "Ask for sympathy with no visible behavior.",
+      "original_example": "A worker practices their audition in a closed shop after everyone leaves.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH02",
+      "mechanism": "unfairness",
+      "observed_count": 5,
+      "verified_viral_in_review": 1,
+      "native_n": 5,
+      "descriptive_median_views": 755000,
+      "hook_ids": [
+        "H009",
+        "H014"
+      ],
+      "support_video_ids": [
+        "V0010",
+        "V0011",
+        "V0012",
+        "V0019",
+        "V0024"
+      ],
+      "definition": "A shared rule or expected courtesy is violated.",
+      "implementation": "Stage a believable small cost and a legible remedy.",
+      "common_mistake": "Raise punishment so far it replaces the fairness story.",
+      "original_example": "A court reservation gets erased while the next team is already waiting.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH03",
+      "mechanism": "dramatic irony",
+      "observed_count": 3,
+      "verified_viral_in_review": 2,
+      "native_n": 3,
+      "descriptive_median_views": 2800000,
+      "hook_ids": [
+        "H002",
+        "H012",
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0002",
+        "V0015",
+        "V0027"
+      ],
+      "definition": "The audience knows a fact an affected character does not.",
+      "implementation": "Show the cause openly; make the reaction the curiosity.",
+      "common_mistake": "Hide the key fact so both viewer and character are lost.",
+      "original_example": "The buyer thinks the alarm is faulty; the viewer saw who keeps winding it.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH04",
+      "mechanism": "reaction payoff",
+      "observed_count": 3,
+      "verified_viral_in_review": 2,
+      "native_n": 2,
+      "descriptive_median_views": 50750000.0,
+      "hook_ids": [
+        "H002",
+        "H005",
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0002",
+        "V0006",
+        "V0027"
+      ],
+      "definition": null,
+      "implementation": "Make the change legible without dialogue; let the least informed character supply the final judgment.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH05",
+      "mechanism": "pattern",
+      "observed_count": 3,
+      "verified_viral_in_review": 2,
+      "native_n": 3,
+      "descriptive_median_views": 2800000,
+      "hook_ids": [
+        "H003",
+        "H014",
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0003",
+        "V0024",
+        "V0027"
+      ],
+      "definition": "Behavior repeats in a recognizable form.",
+      "implementation": "Change what each repeat costs.",
+      "common_mistake": "Repeat only the wording or camera angle.",
+      "original_example": "The last empty chair matters more each time someone stays late.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH06",
+      "mechanism": "escalation",
+      "observed_count": 3,
+      "verified_viral_in_review": 1,
+      "native_n": 2,
+      "descriptive_median_views": 2656000.0,
+      "hook_ids": [
+        "H004",
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0004",
+        "V0017",
+        "V0018"
+      ],
+      "definition": null,
+      "implementation": "Build three rounds. Change the setting, then the cost, then the person who performs the action.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH07",
+      "mechanism": "status reversal",
+      "observed_count": 3,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 6900000,
+      "hook_ids": [
+        "H004",
+        "H015",
+        "H017"
+      ],
+      "support_video_ids": [
+        "V0004",
+        "V0020",
+        "V0022"
+      ],
+      "definition": null,
+      "implementation": "Build three rounds. Change the setting, then the cost, then the person who performs the action.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH08",
+      "mechanism": "visible proof",
+      "observed_count": 2,
+      "verified_viral_in_review": 1,
+      "native_n": 2,
+      "descriptive_median_views": 53569000.0,
+      "hook_ids": [
+        "H001",
+        "H014"
+      ],
+      "support_video_ids": [
+        "V0001",
+        "V0024"
+      ],
+      "definition": "A physical object verifies a change or prior effort.",
+      "implementation": "Repeat the object in different contexts before the reveal.",
+      "common_mistake": "Use the object only as generic set dressing.",
+      "original_example": "Scuff marks on a stool count the mornings someone opened the bakery early.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH09",
+      "mechanism": "role reversal",
+      "observed_count": 2,
+      "verified_viral_in_review": 1,
+      "native_n": 2,
+      "descriptive_median_views": 50671000.0,
+      "hook_ids": [
+        "H003",
+        "H011"
+      ],
+      "support_video_ids": [
+        "V0003",
+        "V0014"
+      ],
+      "definition": null,
+      "implementation": "Show competing hand actions in one frame and end with a visibly changed reaction in the starting composition.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH10",
+      "mechanism": "repetition",
+      "observed_count": 2,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 112000,
+      "hook_ids": [
+        "H004"
+      ],
+      "support_video_ids": [
+        "V0004",
+        "V0017"
+      ],
+      "definition": null,
+      "implementation": "Build three rounds. Change the setting, then the cost, then the person who performs the action.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH11",
+      "mechanism": "visible cause and effect",
+      "observed_count": 2,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 755000,
+      "hook_ids": [
+        "H005",
+        "H009"
+      ],
+      "support_video_ids": [
+        "V0006",
+        "V0011"
+      ],
+      "definition": null,
+      "implementation": "Use one readable control as a causal prop and change the body, light or sound on the same beat.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH12",
+      "mechanism": "changed behavior",
+      "observed_count": 2,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 4900000,
+      "hook_ids": [
+        "H007",
+        "H014"
+      ],
+      "support_video_ids": [
+        "V0008",
+        "V0019"
+      ],
+      "definition": null,
+      "implementation": "Choose a meaningful handmade object and end with a concrete behavior change rather than a line explaining the moral.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH13",
+      "mechanism": "reciprocity",
+      "observed_count": 2,
+      "verified_viral_in_review": 0,
+      "native_n": 2,
+      "descriptive_median_views": 794500.0,
+      "hook_ids": [
+        "H009"
+      ],
+      "support_video_ids": [
+        "V0010",
+        "V0011"
+      ],
+      "definition": null,
+      "implementation": "Make the response use the same object the antagonist used, and design a composition that proves who controlled it.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH14",
+      "mechanism": "spectacle",
+      "observed_count": 2,
+      "verified_viral_in_review": 0,
+      "native_n": 2,
+      "descriptive_median_views": 446600.0,
+      "hook_ids": [
+        "H009"
+      ],
+      "support_video_ids": [
+        "V0010",
+        "V0012"
+      ],
+      "definition": null,
+      "implementation": "Make the response use the same object the antagonist used, and design a composition that proves who controlled it.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH15",
+      "mechanism": "callback",
+      "observed_count": 2,
+      "verified_viral_in_review": 0,
+      "native_n": 2,
+      "descriptive_median_views": 794500.0,
+      "hook_ids": [
+        "H009"
+      ],
+      "support_video_ids": [
+        "V0010",
+        "V0011"
+      ],
+      "definition": null,
+      "implementation": "Make the response use the same object the antagonist used, and design a composition that proves who controlled it.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH16",
+      "mechanism": "world rule",
+      "observed_count": 2,
+      "verified_viral_in_review": 2,
+      "native_n": 2,
+      "descriptive_median_views": 4550000.0,
+      "hook_ids": [
+        "H016",
+        "H017"
+      ],
+      "support_video_ids": [
+        "V0021",
+        "V0022"
+      ],
+      "definition": null,
+      "implementation": "Test a shorter version with an early physically impossible detail, so the late outside view pays off a promise rather than simply changing the subject.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH17",
+      "mechanism": "mystery",
+      "observed_count": 2,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 19300,
+      "hook_ids": [
+        "H008",
+        "H019"
+      ],
+      "support_video_ids": [
+        "V0025",
+        "V0026"
+      ],
+      "definition": "Something visible has no immediate explanation.",
+      "implementation": "Show a narrow anomaly that promises an answer.",
+      "common_mistake": "Use atmosphere without a question.",
+      "original_example": "Two apartment buzzers ring at the same exact minute every morning.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH18",
+      "mechanism": "visible rule",
+      "observed_count": 2,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 2800000,
+      "hook_ids": [
+        "H019",
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0026",
+        "V0027"
+      ],
+      "definition": "A constraint is legible by watching an action or seeing a named object.",
+      "implementation": "Demonstrate it through one consequence instead of a speech.",
+      "common_mistake": "Add a second rule before the first outcome is clear.",
+      "original_example": "The elevator refuses more than one person from each floor.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH19",
+      "mechanism": "information asymmetry",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 107000000,
+      "hook_ids": [
+        "H001"
+      ],
+      "support_video_ids": [
+        "V0001"
+      ],
+      "definition": "The viewer and character know different things.",
+      "implementation": "Hide motive, show the observable action.",
+      "common_mistake": "Withhold basic orientation or use an impossible misunderstanding.",
+      "original_example": "A hurried teenager already knows what is inside her brother's envelope.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH20",
+      "mechanism": "reversal",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 107000000,
+      "hook_ids": [
+        "H001"
+      ],
+      "support_video_ids": [
+        "V0001"
+      ],
+      "definition": "A later fact changes the meaning of earlier behavior.",
+      "implementation": "Plant one detail that reads both ways.",
+      "common_mistake": "Introduce all the necessary facts only in the last shot.",
+      "original_example": "A returned key was the building's only spare, not a sign of eviction.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH21",
+      "mechanism": "identity mismatch",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 98700000,
+      "hook_ids": [
+        "H002"
+      ],
+      "support_video_ids": [
+        "V0002"
+      ],
+      "definition": null,
+      "implementation": "Make the change legible without dialogue; let the least informed character supply the final judgment.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH22",
+      "mechanism": "loop",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 101000000,
+      "hook_ids": [
+        "H003"
+      ],
+      "support_video_ids": [
+        "V0003"
+      ],
+      "definition": null,
+      "implementation": "Show competing hand actions in one frame and end with a visibly changed reaction in the starting composition.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH23",
+      "mechanism": "spatial storytelling",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H005"
+      ],
+      "support_video_ids": [
+        "V0005"
+      ],
+      "definition": null,
+      "implementation": "Make the spatial problem readable before cutting tighter; show the relationship through blocked movement.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH24",
+      "mechanism": "gentle reversal",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H005"
+      ],
+      "support_video_ids": [
+        "V0005"
+      ],
+      "definition": null,
+      "implementation": "Make the spatial problem readable before cutting tighter; show the relationship through blocked movement.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH25",
+      "mechanism": "exaggeration",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H005"
+      ],
+      "support_video_ids": [
+        "V0006"
+      ],
+      "definition": null,
+      "implementation": "Use one readable control as a causal prop and change the body, light or sound on the same beat.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH26",
+      "mechanism": "open loop",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H006"
+      ],
+      "support_video_ids": [
+        "V0007"
+      ],
+      "definition": null,
+      "implementation": "Let viewers see just enough to play along, then pay off the child's small uncertainty with warmth.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH27",
+      "mechanism": "visual object",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H006"
+      ],
+      "support_video_ids": [
+        "V0007"
+      ],
+      "definition": null,
+      "implementation": "Let viewers see just enough to play along, then pay off the child's small uncertainty with warmth.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH28",
+      "mechanism": "relief",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H006"
+      ],
+      "support_video_ids": [
+        "V0007"
+      ],
+      "definition": null,
+      "implementation": "Let viewers see just enough to play along, then pay off the child's small uncertainty with warmth.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH29",
+      "mechanism": "object reveal",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H007"
+      ],
+      "support_video_ids": [
+        "V0008"
+      ],
+      "definition": null,
+      "implementation": "Choose a meaningful handmade object and end with a concrete behavior change rather than a line explaining the moral.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH30",
+      "mechanism": "pattern interruption",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 8200000,
+      "hook_ids": [
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0009"
+      ],
+      "definition": null,
+      "implementation": "Use a clear refuge, a creature rule and a secret competence reveal; reset one object to prove the danger ended.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH31",
+      "mechanism": "secret protector",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 8200000,
+      "hook_ids": [
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0009"
+      ],
+      "definition": null,
+      "implementation": "Use a clear refuge, a creature rule and a secret competence reveal; reset one object to prove the danger ended.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH32",
+      "mechanism": "visual loop",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 8200000,
+      "hook_ids": [
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0009"
+      ],
+      "definition": null,
+      "implementation": "Use a clear refuge, a creature rule and a secret competence reveal; reset one object to prove the danger ended.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH33",
+      "mechanism": "threat escalation",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 8200000,
+      "hook_ids": [
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0009"
+      ],
+      "definition": null,
+      "implementation": "Use a clear refuge, a creature rule and a secret competence reveal; reset one object to prove the danger ended.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH34",
+      "mechanism": "reset",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 59200,
+      "hook_ids": [
+        "H009"
+      ],
+      "support_video_ids": [
+        "V0012"
+      ],
+      "definition": null,
+      "implementation": "Tie the response to the precise offense. If the surreal detour needs its own explanation, tighten the revenge premise or show the causal connection visually.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH35",
+      "mechanism": "innocence reversal",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 17200,
+      "hook_ids": [
+        "H010"
+      ],
+      "support_video_ids": [
+        "V0013"
+      ],
+      "definition": null,
+      "implementation": "Introduce one innocent object on first sight; change its apparent owner or purpose to make a clean ending handoff.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH36",
+      "mechanism": "series open loop",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 17200,
+      "hook_ids": [
+        "H010"
+      ],
+      "support_video_ids": [
+        "V0013"
+      ],
+      "definition": null,
+      "implementation": "Introduce one innocent object on first sight; change its apparent owner or purpose to make a clean ending handoff.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH37",
+      "mechanism": "visual rule",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 17200,
+      "hook_ids": [
+        "H010"
+      ],
+      "support_video_ids": [
+        "V0013"
+      ],
+      "definition": null,
+      "implementation": "Introduce one innocent object on first sight; change its apparent owner or purpose to make a clean ending handoff.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH38",
+      "mechanism": "delayed power reveal",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 342000,
+      "hook_ids": [
+        "H011"
+      ],
+      "support_video_ids": [
+        "V0014"
+      ],
+      "definition": null,
+      "implementation": "After a reveal episode, open the sequel on the concrete cost; deliver a new power shift rather than restaging the surprise.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH39",
+      "mechanism": "revenge",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 342000,
+      "hook_ids": [
+        "H011"
+      ],
+      "support_video_ids": [
+        "V0014"
+      ],
+      "definition": null,
+      "implementation": "After a reveal episode, open the sequel on the concrete cost; deliver a new power shift rather than restaging the surprise.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH40",
+      "mechanism": "object clue",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 69600,
+      "hook_ids": [
+        "H012"
+      ],
+      "support_video_ids": [
+        "V0015"
+      ],
+      "definition": null,
+      "implementation": "The audience can know the answer early if it is waiting for another character to discover it. Use a single readable clue.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH41",
+      "mechanism": "recognition",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 69600,
+      "hook_ids": [
+        "H012"
+      ],
+      "support_video_ids": [
+        "V0015"
+      ],
+      "definition": null,
+      "implementation": "The audience can know the answer early if it is waiting for another character to discover it. Use a single readable clue.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH42",
+      "mechanism": "payoff object",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 3600000,
+      "hook_ids": [
+        "H007"
+      ],
+      "support_video_ids": [
+        "V0016"
+      ],
+      "definition": null,
+      "implementation": "The object should contain details viewers can recognize from the opening rather than an abstract declaration of love.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH43",
+      "mechanism": "time compression",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 3600000,
+      "hook_ids": [
+        "H007"
+      ],
+      "support_video_ids": [
+        "V0016"
+      ],
+      "definition": null,
+      "implementation": "The object should contain details viewers can recognize from the opening rather than an abstract declaration of love.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH44",
+      "mechanism": "visible prop",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 112000,
+      "hook_ids": [
+        "H004"
+      ],
+      "support_video_ids": [
+        "V0017"
+      ],
+      "definition": null,
+      "implementation": "If the recurring gag builds one-sided frustration, give the observer agency and a payoff that changes the relationship.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH45",
+      "mechanism": "waiter/customer status",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 5200000,
+      "hook_ids": [
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0018"
+      ],
+      "definition": null,
+      "implementation": "Animate a living example of the educational detail and turn it into a problem someone else has to solve.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH46",
+      "mechanism": "absurd literal rule",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 5200000,
+      "hook_ids": [
+        "H013"
+      ],
+      "support_video_ids": [
+        "V0018"
+      ],
+      "definition": null,
+      "implementation": "Animate a living example of the educational detail and turn it into a problem someone else has to solve.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH47",
+      "mechanism": "social comparison",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 4900000,
+      "hook_ids": [
+        "H014"
+      ],
+      "support_video_ids": [
+        "V0019"
+      ],
+      "definition": null,
+      "implementation": "For a 40-second original, dramatize two requests rather than explain ten. Give the final boundary an observable consequence.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH48",
+      "mechanism": "boundary setting",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 4900000,
+      "hook_ids": [
+        "H014"
+      ],
+      "support_video_ids": [
+        "V0019"
+      ],
+      "definition": null,
+      "implementation": "For a 40-second original, dramatize two requests rather than explain ten. Give the final boundary an observable consequence.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH49",
+      "mechanism": "logic trap",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H015"
+      ],
+      "support_video_ids": [
+        "V0020"
+      ],
+      "definition": null,
+      "implementation": "Write a chain of advice where the end accidentally describes the starting frame. Avoid pushing a moral that has not been dramatized.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH50",
+      "mechanism": "simple visual roles",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H015"
+      ],
+      "support_video_ids": [
+        "V0020"
+      ],
+      "definition": null,
+      "implementation": "Write a chain of advice where the end accidentally describes the starting frame. Avoid pushing a moral that has not been dramatized.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH51",
+      "mechanism": "scale reversal",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 2200000,
+      "hook_ids": [
+        "H016"
+      ],
+      "support_video_ids": [
+        "V0021"
+      ],
+      "definition": null,
+      "implementation": "Test a shorter version with an early physically impossible detail, so the late outside view pays off a promise rather than simply changing the subject.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH52",
+      "mechanism": "delayed payoff",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 2200000,
+      "hook_ids": [
+        "H016"
+      ],
+      "support_video_ids": [
+        "V0021"
+      ],
+      "definition": null,
+      "implementation": "Test a shorter version with an early physically impossible detail, so the late outside view pays off a promise rather than simply changing the subject.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH53",
+      "mechanism": "loss aversion",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 6900000,
+      "hook_ids": [
+        "H017"
+      ],
+      "support_video_ids": [
+        "V0022"
+      ],
+      "definition": null,
+      "implementation": "Use a concrete transaction plus a personal receipt or rule to turn an exposition tour into character jeopardy.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH54",
+      "mechanism": "transaction",
+      "observed_count": 1,
+      "verified_viral_in_review": 1,
+      "native_n": 1,
+      "descriptive_median_views": 6900000,
+      "hook_ids": [
+        "H017"
+      ],
+      "support_video_ids": [
+        "V0022"
+      ],
+      "definition": null,
+      "implementation": "Use a concrete transaction plus a personal receipt or rule to turn an exposition tour into character jeopardy.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH55",
+      "mechanism": "value conflict",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 830000,
+      "hook_ids": [
+        "H018"
+      ],
+      "support_video_ids": [
+        "V0023"
+      ],
+      "definition": null,
+      "implementation": "Tie a worldbuilding conversation back to one thing we saw a character risk or give up. Keep exact lore details out until the choice demands them.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH56",
+      "mechanism": "world shown through action",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 830000,
+      "hook_ids": [
+        "H018"
+      ],
+      "support_video_ids": [
+        "V0023"
+      ],
+      "definition": null,
+      "implementation": "Tie a worldbuilding conversation back to one thing we saw a character risk or give up. Keep exact lore details out until the choice demands them.",
+      "common_mistake": null,
+      "original_example": null,
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH57",
+      "mechanism": "unexpected protector",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 19300,
+      "hook_ids": [
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0025"
+      ],
+      "definition": "A familiar unassuming figure defends a vulnerable party.",
+      "implementation": "Show the vulnerability and an actionable threat from the same viewpoint.",
+      "common_mistake": "Show elaborate powers before the audience knows whom they protect.",
+      "original_example": "A lampshade sends a signal when the youngest tenant walks home alone.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH58",
+      "mechanism": "visual escalation",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 1,
+      "descriptive_median_views": 19300,
+      "hook_ids": [
+        "H008"
+      ],
+      "support_video_ids": [
+        "V0025"
+      ],
+      "definition": "Each composition makes the threat or consequence physically harder to ignore.",
+      "implementation": "Raise distance, number of obstacles or visible cost.",
+      "common_mistake": "Only raise color, noise or complexity.",
+      "original_example": "The flood line moves one stair closer each time a tenant returns.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH59",
+      "mechanism": "countdown",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H019"
+      ],
+      "support_video_ids": [
+        "V0026"
+      ],
+      "definition": "A finite deadline makes waiting costly.",
+      "implementation": "Show what changes when time runs out.",
+      "common_mistake": "Use a clock with no consequence.",
+      "original_example": "The ride arrives in one minute, but someone is still looking for a key.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    },
+    {
+      "mechanism_id": "MECH60",
+      "mechanism": "audience participation",
+      "observed_count": 1,
+      "verified_viral_in_review": 0,
+      "native_n": 0,
+      "descriptive_median_views": null,
+      "hook_ids": [
+        "H019"
+      ],
+      "support_video_ids": [
+        "V0026"
+      ],
+      "definition": "A viewer choice shapes a declared future branch.",
+      "implementation": "Give two options with distinct costs and follow through.",
+      "common_mistake": "Fake the vote or make one option impossible.",
+      "original_example": "Decide which of two letters the librarian saves before dawn.",
+      "evidence_label": "Analyst-coded mechanism; no measured retention or predictive effect"
+    }
+  ],
+  "artifacts": {
+    "videos": "Video_Database.csv",
+    "uncoded_candidates": "Filter analysis_status and verification_status in Video_Database.csv",
+    "scripts": "Script_Library.jsonl",
+    "historical_metrics": "Historical_Metrics.jsonl",
+    "sources": "Evidence_Sources.csv"
+  }
+}

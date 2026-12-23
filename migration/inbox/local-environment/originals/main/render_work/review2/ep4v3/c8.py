@@ -1,0 +1,6 @@
+exec(open('D:/AI slop for claude/render_work/review2/ep4v3/sh.py').read())
+print(op('m8/c8c_v8',1).size)
+sheet('c8a.png',[('m8/c8a_v2',f) for f in (1,3,5,7,9,11,13,15,17,19,21,24)],None,330,6)
+sheet('c8c.png',[('m8/c8c_v8',f) for f in (1,15,30,45,55,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72)],None,290,7)
+sheet('c8cz.png',[('m8/c8c_v8',f) for f in (1,57,60,63,68,72)],None,432,6)
+jumps('m8/c8c_v8',72); jumps('m8/c8a_v2',24)
