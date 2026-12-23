@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "export_id": "EXP-08",
+  "branch": "migration/export-08",
+  "export_directory": "migration/inbox/export-08",
+  "source": {
+    "title": "Higgsfield clone for video generation",
+    "environment": "claude_code_local",
+    "reference": "session c12d2b26",
+    "dates": "2026-12-20"
+  },
+  "status": "exported",
+  "delivery": "git",
+  "github_access": {
+    "read": "verified",
+    "push": "verified"
+  },
+  "coverage": {
+    "reviewed": "Every user message, the whole prepared transcript, and the script of the local Kinora page except part of its interface code; the first version was compared at the planner prompt and by checksum",
+    "gaps": [
+      "Long tool outputs were cut in the prepared transcript. The original log was not opened because it holds an exposed key.",
+      "Kinora was not run for this export. Test results come from the conversation.",
+      "The user never judged the result, so its creative value is unknown.",
+      "The online artifact was not opened. Whether the exposed key was revoked is unknown."
+    ]
+  },
+  "assets": [
+    {
+      "id": "EXP-08-F-001",
+      "type": "script",
+      "description": "Kinora studio, first version (single HTML page)",
+      "storage": "referenced",
+      "source_location": "local-environment export, migration/inbox/local-environment/originals/older/kinora/kinora/index.html",
+      "size_bytes": 43855,
+      "sha256": "b194043e4ba0ceb02e0c294fc37a1e5ac98fb41eb953850f579adf6641ffb0e3",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "open the file in the local-environment package (LOC-F-649)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-08-F-002",
+      "type": "script",
+      "description": "Kinora local version with key box, AI images and Plan with AI (single HTML page)",
+      "storage": "referenced",
+      "source_location": "local-environment export, migration/inbox/local-environment/originals/older/kinora/kinora-local/index.html",
+      "size_bytes": 51311,
+      "sha256": "9e2da5a3cf26c1203b06c1070dc6acb8f4d75c44ca345892843e94297ea60309",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "open the file in the local-environment package (LOC-F-648)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-08-F-003",
+      "type": "other",
+      "description": "Kinora studio as a private Claude artifact (first version)",
+      "storage": "referenced",
+      "source_location": "the user's claude.ai artifacts, title \"Kinora studio\"",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "the user opens it from their artifact list on claude.ai",
+      "at_risk": false
+    }
+  ],
+  "blockers": []
+}
