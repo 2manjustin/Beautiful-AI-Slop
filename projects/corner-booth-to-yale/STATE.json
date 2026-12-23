@@ -67,7 +67,7 @@
     },
     {
       "id": "ep04", "title": "Projectile Motion", "status": "in_progress",
-      "files": {"folder": "episodes/ep04", "script": "episodes/ep04/script.md", "plan": "episodes/ep04/plan.md", "config": "episodes/ep04/config.json"},
+      "files": {"folder": "episodes/ep04", "script": "episodes/ep04/script.md", "plan": "episodes/ep04/plan.md", "config": "episodes/ep04/config.json", "publishing": "episodes/ep04/publishing"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep04-script"},
         "voices": {"status": "in_progress", "note": "Leo takes exist, nobody approved them. The user stopped the voice and sound helpers: do not restart them without the user (CHAT-VIDEO-13). Mom and Customer 2 do not exist. Customer 1 unknown."},

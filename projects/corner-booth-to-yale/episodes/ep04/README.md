@@ -7,6 +7,7 @@
 | `script.md` | The user's scripts for Episodes 3 and 4, exact. **For this episode use the Episode 4 table in Part 2 with "Fix 2"** |
 | `config.json` | Settings so far. Not verified, voice takes are placeholders |
 | `plan.md` | Shot table, timing, builders, story limits |
+| `publishing/` | Draft title, caption and pinned comment. Not approved |
 
 **The replaced line (0:01.8):** "This screaming baby is the reason I just caught a felony while studying for Yale." The older "air-raid siren" line is dead.
 
@@ -27,12 +28,14 @@ Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12).
 **Known fault:** Leo's resting hands cut into his cuffs. Proposed fix: one shared resting-hand pose for all shots, `D:/AI slop for claude/render_work/swarm/look4/E4_v3/shared/rest_hand.py` on the PC.
 `plan.md` is older (22 Dec, 22:00) and lists h3a and c9 as passed. The state above wins.
 
+**Checked in the cloud on 2026-12-23:** the settings file has 0 faults (23 shots, 45.00 s) and a silent preview with grey cards builds. Twelve raw h3b frames (34 to 41 and 43 to 46) and its packed scene are in the GitHub release `macbook-brick-render-2026-12-23`, folder `studio/shots/b2c490906c`. No other Episode 4 shot was found there.
+
 ## What remains
 1. **Voices first, but ask.** The user stopped the voice and sound helpers: do not restart them without the user. Leo takes exist and nobody approved them (CHAT-VIDEO-13). After the go: make one Leo sample and let the user hear it. Proposed shouts: line 1 "CAUGHT A FELONY", line 4 "MY FUCKING PROBLEM", line 8 "FOR YALE!"; line 7 whispered, line 10 deadpan (EXP-02-S-005, never heard by the user). The sound must be better than Episode 3's (EXP-02-D-021). Try one natural take instead of joined pieces.
 2. Voices for Mom and Customer 2 do not exist. Whether Customer 1 has a usable take is unknown. Customer voices need the user's ear.
 3. Fix frame counts from the real takes. 45.0 s is the hard limit: extra time comes from shots without speech.
 4. Finish and review the open shots, then finals, captions, assembly, whole-film review.
-5. Cover, title, caption, subtitles. None exist for this episode yet, only an older cover without an answer.
+5. Cover and subtitles do not exist yet, only an older cover without an answer. Title and caption: draft in `publishing/`.
 
 **Story limits:** before 0:18 nothing hints at the kick or the sun except the word "felony". The baby stays a hard toy. See `projects/corner-booth-to-yale/rules/STORY_RULES.md`.
 **Questions for the user:** length, baby shaking strength, second look, real app names in the lines. All in `projects/corner-booth-to-yale/STATE.json`.
