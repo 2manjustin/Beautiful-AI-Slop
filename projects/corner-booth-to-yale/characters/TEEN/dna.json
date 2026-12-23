@@ -1,0 +1,48 @@
+{
+  "id": "TEEN",
+  "display": "LEO",
+  "role": "Lead. 17-year-old who works the floor of his family's restaurant while chasing his dream school.",
+  "age": "teen (17)",
+  "personality": "Upbeat, cheeky, overworked, quietly determined. Nickname 'Tenacious' (from Mei).",
+  "silhouette": "Tall square figure with a big glossy black hair helmet and a bright royal-blue open jacket over a white tee",
+  "build": {
+    "height": "1.00 (the cast's reference adult height)",
+    "body": "Square blocky torso as wide as it is tall, flush square block arms, straight block legs",
+    "head": "Rounded-cube head about 0.85x torso width including hair, soft beveled corners"
+  },
+  "head": {
+    "skin": "warm peach",
+    "skin_hex": "#F2C29B",
+    "eyes": "two small black vertical-oval printed dot eyes with a tiny white glint upper-right, set wide",
+    "brows": "short thin black slightly arched printed brows",
+    "mouth": "small one-line printed smile, slightly lopsided",
+    "nose": "no nose print",
+    "extras": "clean face, no blush, no wrinkles"
+  },
+  "hair": {
+    "style": "thick sculpted molded-plastic hair piece: voluminous wavy top made of 5-6 chunky rounded locks, short fringe over the top of the forehead, squared sideburns down to mid-ear",
+    "color": "glossy jet black",
+    "hex": "#0E0E11",
+    "detail": "hair sits like a helmet slightly wider than the head; crown as wide as the sides (one fused piece, never separate side blobs)"
+  },
+  "outfit": [
+    {"item": "open denim jacket", "color": "royal blue", "hex": "#2457C2", "material": "denim with soft fold creases",
+     "detail": "pointed collar, two chest flap pockets with buttons, visible zipper edges down the open front, gold-white-gold striped band on the hem and both sleeve cuffs"},
+    {"item": "crew-neck tee", "color": "white", "hex": "#F6F6F2", "material": "cotton", "detail": "plain, visible in the jacket opening"},
+    {"item": "jeans", "color": "mid blue", "hex": "#3D5F96", "material": "denim", "detail": "front pocket stitching, centre seam line, straight block legs"},
+    {"item": "canvas sneakers", "color": "denim blue", "hex": "#4F79B5", "material": "canvas-textured plastic", "detail": "white rubber toe cap, white laces, white sole"}
+  ],
+  "hands": "peach C-shaped claw hands",
+  "accessories": [],
+  "signature_props": ["dumpling serving tray", "silver laptop", "flashcards", "envelope letter"],
+  "expressions": {"default": "smile", "range": ["smile", "grin", "open", "shock", "worried", "flat", "smirk", "sad"]},
+  "signature_poses": ["carrying a dumpling tray at chest height with both hands", "hunched over a glowing laptop at night", "one hand up mid-sentence"],
+  "never": ["no hat", "no glasses", "jacket stays royal blue and open (never closed, never another colour)", "hair never brown, never short buzz cut", "no nose, no realistic human face"],
+  "voice": {"kokoro": "am_puck", "speed": 1.08, "cents": 120,
+            "higgsfield": "bright, quick, slightly cracking teenage boy voice, friendly and cheeky"},
+  "sheet": {"file": "sheet_A.png", "position": "1st from left"},
+  "blender": {"skin": "#F2C29B", "hair": "swoop", "hair_color": "#0E0E11", "brow": "#141414",
+              "jacket": true, "jacket_c": "#2457C2", "jacket_kind": "denim", "zipper": true, "cuff": "#D4A94A",
+              "inner": "#F6F6F2", "shirt": "#F6F6F2", "pants": "#3D5F96", "seam": "#24406E", "pants_kind": "denim",
+              "shoes": "#F6F6F6", "sole": "#24407A", "sneakers": true}
+}

@@ -1,0 +1,4 @@
+{
+ "_": "Caption colours of this series. The builder adds them to studio/pipeline/templates/captions.json. Shouted words are red there.",
+ "colors": {"leo": "#FFFFFF", "mom": "#FFD84A", "grandpa": "#FFD84A", "grandma": "#FFD84A", "mei": "#FFFFFF"}
+}

@@ -1,0 +1,46 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "mom_window",
+   "sec": 8,
+   "action": "Wide view of a warm restaurant kitchen window, a soft bright light on the mother in the red apron while the room around her stays twice as dark. She leans slightly back, then forward over the counter, arms folded, and says in a brisk warm woman's voice: \"Leo. That table is already clean.\" Off screen, an energetic young male voice answers: \"Yale answers today. It could be cleaner.\" Cloth squeaks on wood. The camera eases in slowly as she lifts one eyebrow, squints at the table below, and says in the same brisk warm voice: \"I can see my ancestors in it.\""
+  },
+  {
+   "part": 1,
+   "start": "servo_floor",
+   "sec": 3,
+   "action": "Wide shot of the restaurant floor, a gentle light moving onto the small white robot on wheels with blue dot eyes and a crooked bow tie while the shiny wooden tables behind it fall dark. It rolls back a little, then glides forward and gives a polite little nod, its bow tie swinging. The camera eases closer to its blue eyes as it says in a flat robotic voice: \"Beep. They say hello.\" A small wheel squeak lands exactly as it stops."
+  },
+  {
+   "part": 2,
+   "start": "family_booth",
+   "sec": 6,
+   "action": "Wide view of the crowded restaurant booth, one warm spot of light on the small grandmother with gray curls, round glasses and a green cardigan, everyone else in deeper shadow. She leans back, then forward, finger pressed to her lips, and whispers in a raspy loving old woman's voice: \"Nobody breathe.\" Off screen, a booming dramatic man's voice calls: \"I have soup on the stove!\" She snaps her head toward the kitchen with a stern squint, then the camera eases in to her face and she says in the same raspy voice: \"The soup can wait.\""
+  },
+  {
+   "part": 2,
+   "start": "gary_door",
+   "sec": 3,
+   "action": "Wide shot of the restaurant doorway, a dim light settling on the tired bald man in a tan raincoat while the room behind him stays dark. He shifts his weight back, then leans slightly forward with drooping shoulders and a long slow blink. The camera eases in to his weary face as he says in a flat tired man's voice: \"I have also been waiting.\" His raincoat rustles softly as he stops."
+  },
+  {
+   "part": 3,
+   "start": "leo_closeup",
+   "sec": 4,
+   "action": "Medium shot of the teenage boy with messy black hair and a blue jacket, a cool blue laptop glow lighting his worried face while the dark room around him stays twice as dim. He breathes in, shoulders pulling back, swallows once, then settles with a small firm nod. The camera eases closer to his eyes as he says in an energetic young male voice, softly and steadily: \"Whatever happens, I'm still me.\""
+  },
+  {
+   "part": 3,
+   "start": "mia_table",
+   "sec": 3,
+   "action": "Wide shot of a table with a plate of dumplings, one soft light on the tiny girl with pigtails and a yellow sweater, the restaurant behind her dark. She leans back, then pops forward over the table with wide eyes, pointing one bossy finger toward the off-screen laptop. The camera eases in to her face as she whispers in a bossy little girl's voice: \"Click it!\" An off-screen trackpad click sounds exactly on her last word."
+  },
+  {
+   "part": 3,
+   "start": "leo_closeup",
+   "sec": 4,
+   "action": "Close shot of the teenage boy with messy black hair and a blue jacket in blue laptop light. He tenses back, then squeezes his eyes shut, nose scrunched, as a trackpad click lands. A heartbeat thumps twice, then half a second of total silence. The camera eases in to his scrunched face as he whispers in an energetic young male voice: \"I can't look.\" The room stays still and quiet."
+  }
+ ]
+}

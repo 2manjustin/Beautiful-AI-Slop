@@ -1,0 +1,282 @@
+{
+ "leo_1_t1": {
+  "sec": 2.08,
+  "like": 0.99,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t2": {
+  "sec": 2.48,
+  "like": 0.987,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t3": {
+  "sec": 2.32,
+  "like": 0.987,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t4": {
+  "sec": 2.24,
+  "like": 0.988,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t5": {
+  "sec": 2.16,
+  "like": 0.986,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t6": {
+  "sec": 2.24,
+  "like": 0.989,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t7": {
+  "sec": 2.24,
+  "like": 0.989,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_1_t8": {
+  "sec": 2.72,
+  "like": 0.989,
+  "text": "Ten minutes. Eight words left."
+ },
+ "leo_2_t1": {
+  "sec": 3.12,
+  "like": 0.991,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t2": {
+  "sec": 2.96,
+  "like": 0.99,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t3": {
+  "sec": 3.52,
+  "like": 0.99,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t4": {
+  "sec": 3.2,
+  "like": 0.99,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t5": {
+  "sec": 3.2,
+  "like": 0.989,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t6": {
+  "sec": 3.2,
+  "like": 0.99,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t7": {
+  "sec": 3.52,
+  "like": 0.993,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "leo_2_t8": {
+  "sec": 2.72,
+  "like": 0.986,
+  "text": "Eight minutes fifty-five. Then I'm all yours."
+ },
+ "mom_1_t1": {
+  "sec": 1.28,
+  "like": 0.983,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t2": {
+  "sec": 1.04,
+  "like": 0.978,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t3": {
+  "sec": 1.12,
+  "like": 0.979,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t4": {
+  "sec": 0.88,
+  "like": 0.977,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t5": {
+  "sec": 0.72,
+  "like": 0.972,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t6": {
+  "sec": 0.88,
+  "like": 0.973,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t7": {
+  "sec": 0.88,
+  "like": 0.976,
+  "text": "Dishes. Now."
+ },
+ "mom_1_t8": {
+  "sec": 0.8,
+  "like": 0.974,
+  "text": "Dishes. Now."
+ },
+ "mom_2_t1": {
+  "sec": 1.52,
+  "like": 0.984,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t2": {
+  "sec": 1.52,
+  "like": 0.985,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t3": {
+  "sec": 1.52,
+  "like": 0.986,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t4": {
+  "sec": 1.44,
+  "like": 0.981,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t5": {
+  "sec": 1.36,
+  "like": 0.984,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t6": {
+  "sec": 1.44,
+  "like": 0.983,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t7": {
+  "sec": 1.52,
+  "like": 0.984,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_2_t8": {
+  "sec": 1.44,
+  "like": 0.977,
+  "text": "So… you're not doing the dishes?"
+ },
+ "mom_4_t1": {
+  "sec": 1.28,
+  "like": 0.983,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t2": {
+  "sec": 1.44,
+  "like": 0.985,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t3": {
+  "sec": 1.6,
+  "like": 0.983,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t4": {
+  "sec": 1.2,
+  "like": 0.981,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t5": {
+  "sec": 1.44,
+  "like": 0.983,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t6": {
+  "sec": 2.08,
+  "like": 0.983,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t7": {
+  "sec": 1.36,
+  "like": 0.983,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_4_t8": {
+  "sec": 1.6,
+  "like": 0.985,
+  "text": "Trash. Ten minutes."
+ },
+ "mom_3_t1": {
+  "sec": 5.76,
+  "like": 0.993,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t2": {
+  "sec": 6.16,
+  "like": 0.994,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t3": {
+  "sec": 6.24,
+  "like": 0.995,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t4": {
+  "sec": 6.08,
+  "like": 0.995,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t5": {
+  "sec": 6.08,
+  "like": 0.996,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t6": {
+  "sec": 7.04,
+  "like": 0.996,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t7": {
+  "sec": 6.48,
+  "like": 0.996,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_t8": {
+  "sec": 6.24,
+  "like": 0.995,
+  "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t1": {
+  "sec": 6.24,
+  "like": 0.995,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t2": {
+  "sec": 6.64,
+  "like": 0.996,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t3": {
+  "sec": 6.24,
+  "like": 0.994,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t4": {
+  "sec": 6.48,
+  "like": 0.996,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t5": {
+  "sec": 6.08,
+  "like": 0.995,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t6": {
+  "sec": 6.96,
+  "like": 0.996,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t7": {
+  "sec": 6.8,
+  "like": 0.995,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ },
+ "mom_3_MANDARIN_t8": {
+  "sec": 6.16,
+  "like": 0.995,
+  "text": "哎呀！Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?"
+ }
+}

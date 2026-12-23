@@ -1,0 +1,418 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 3.04,
+  "kind": "card_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/00.jpg"
+ },
+ {
+  "i": 1,
+  "start": 3.04,
+  "end": 13.04,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/01.jpg"
+ },
+ {
+  "i": 2,
+  "start": 13.04,
+  "end": 42.29,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/02.jpg"
+ },
+ {
+  "i": 3,
+  "start": 42.29,
+  "end": 43.08,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/03.jpg"
+ },
+ {
+  "i": 4,
+  "start": 43.08,
+  "end": 46.0,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/04.jpg"
+ },
+ {
+  "i": 5,
+  "start": 46.0,
+  "end": 48.58,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/05.jpg"
+ },
+ {
+  "i": 6,
+  "start": 48.58,
+  "end": 51.17,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/06.jpg"
+ },
+ {
+  "i": 7,
+  "start": 51.17,
+  "end": 55.96,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/07.jpg"
+ },
+ {
+  "i": 8,
+  "start": 55.96,
+  "end": 59.29,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/08.jpg"
+ },
+ {
+  "i": 9,
+  "start": 59.29,
+  "end": 71.12,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/09.jpg"
+ },
+ {
+  "i": 10,
+  "start": 71.12,
+  "end": 77.67,
+  "kind": "card_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/10.jpg"
+ },
+ {
+  "i": 11,
+  "start": 77.67,
+  "end": 85.5,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/11.jpg"
+ },
+ {
+  "i": 12,
+  "start": 85.5,
+  "end": 93.5,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/12.jpg"
+ },
+ {
+  "i": 13,
+  "start": 93.5,
+  "end": 102.0,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/13.jpg"
+ },
+ {
+  "i": 14,
+  "start": 102.0,
+  "end": 111.0,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/14.jpg"
+ },
+ {
+  "i": 15,
+  "start": 111.0,
+  "end": 114.75,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/15.jpg"
+ },
+ {
+  "i": 16,
+  "start": 114.75,
+  "end": 116.12,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/16.jpg"
+ },
+ {
+  "i": 17,
+  "start": 116.12,
+  "end": 119.0,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/17.jpg"
+ },
+ {
+  "i": 18,
+  "start": 119.0,
+  "end": 124.08,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/18.jpg"
+ },
+ {
+  "i": 19,
+  "start": 124.08,
+  "end": 127.5,
+  "kind": "rebuild",
+  "owner": "EP2",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/19.jpg"
+ },
+ {
+  "i": 20,
+  "start": 127.5,
+  "end": 134.23,
+  "kind": "card_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/20.jpg"
+ },
+ {
+  "i": 21,
+  "start": 134.23,
+  "end": 137.15,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/21.jpg"
+ },
+ {
+  "i": 22,
+  "start": 137.15,
+  "end": 143.02,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/22.jpg"
+ },
+ {
+  "i": 23,
+  "start": 143.02,
+  "end": 151.02,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/23.jpg"
+ },
+ {
+  "i": 24,
+  "start": 151.02,
+  "end": 159.02,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/24.jpg"
+ },
+ {
+  "i": 25,
+  "start": 159.02,
+  "end": 162.15,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/25.jpg"
+ },
+ {
+  "i": 26,
+  "start": 162.15,
+  "end": 164.15,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/26.jpg"
+ },
+ {
+  "i": 27,
+  "start": 164.15,
+  "end": 168.02,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/27.jpg"
+ },
+ {
+  "i": 28,
+  "start": 168.02,
+  "end": 177.02,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/28.jpg"
+ },
+ {
+  "i": 29,
+  "start": 177.02,
+  "end": 179.56,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/29.jpg"
+ },
+ {
+  "i": 30,
+  "start": 179.56,
+  "end": 181.36,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/30.jpg"
+ },
+ {
+  "i": 31,
+  "start": 181.36,
+  "end": 182.36,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/31.jpg"
+ },
+ {
+  "i": 32,
+  "start": 182.36,
+  "end": 186.02,
+  "kind": "rebuild",
+  "owner": "EP3",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/32.jpg"
+ },
+ {
+  "i": 33,
+  "start": 186.02,
+  "end": 192.67,
+  "kind": "card_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/33.jpg"
+ },
+ {
+  "i": 34,
+  "start": 192.67,
+  "end": 201.46,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/34.jpg"
+ },
+ {
+  "i": 35,
+  "start": 201.46,
+  "end": 201.96,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/35.jpg"
+ },
+ {
+  "i": 36,
+  "start": 201.96,
+  "end": 202.79,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/36.jpg"
+ },
+ {
+  "i": 37,
+  "start": 202.79,
+  "end": 209.67,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/37.jpg"
+ },
+ {
+  "i": 38,
+  "start": 209.67,
+  "end": 217.75,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/38.jpg"
+ },
+ {
+  "i": 39,
+  "start": 217.75,
+  "end": 219.71,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/39.jpg"
+ },
+ {
+  "i": 40,
+  "start": 219.71,
+  "end": 228.59,
+  "kind": "rebuild",
+  "owner": "EP4",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/40.jpg"
+ },
+ {
+  "i": 41,
+  "start": 228.59,
+  "end": 237.09,
+  "kind": "rebuild",
+  "owner": "EP4",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/41.jpg"
+ },
+ {
+  "i": 42,
+  "start": 237.09,
+  "end": 239.42,
+  "kind": "rebuild",
+  "owner": "EP4",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/42.jpg"
+ },
+ {
+  "i": 43,
+  "start": 239.42,
+  "end": 246.09,
+  "kind": "rebuild",
+  "owner": "EP4",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/43.jpg"
+ },
+ {
+  "i": 44,
+  "start": 246.09,
+  "end": 252.82,
+  "kind": "card_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/44.jpg"
+ },
+ {
+  "i": 45,
+  "start": 252.82,
+  "end": 260.61,
+  "kind": "rebuild",
+  "owner": "EP5",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/45.jpg"
+ },
+ {
+  "i": 46,
+  "start": 260.61,
+  "end": 268.61,
+  "kind": "rebuild",
+  "owner": "EP5",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/46.jpg"
+ },
+ {
+  "i": 47,
+  "start": 268.61,
+  "end": 276.69,
+  "kind": "rebuild",
+  "owner": "EP5",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/47.jpg"
+ },
+ {
+  "i": 48,
+  "start": 276.69,
+  "end": 284.77,
+  "kind": "hq_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/48.jpg"
+ },
+ {
+  "i": 49,
+  "start": 284.77,
+  "end": 293.65,
+  "kind": "rebuild",
+  "owner": "EP5",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/49.jpg"
+ },
+ {
+  "i": 50,
+  "start": 293.65,
+  "end": 302.65,
+  "kind": "rebuild",
+  "owner": "EP5",
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/50.jpg"
+ },
+ {
+  "i": 51,
+  "start": 302.65,
+  "end": 306.29,
+  "kind": "card_keep",
+  "owner": null,
+  "thumb": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segs/51.jpg"
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "leo_laptop",
+   "sec": 4,
+   "action": "The camera starts wide on the booth, one bright spot on the teenage boy with messy black hair and a blue jacket behind the open laptop, the rest of the restaurant twice as dark. His eyes are squeezed shut; he pulls back a little, then pops them open, grins, and throws both arms up as his hands slap the table edge on contact. The camera eases in to his beaming face just after the jump. Energetic young male voice: \"I got in! I got into Yale!\" Soft cheers rise behind him."
+  },
+  {
+   "part": 1,
+   "start": "mom_window",
+   "sec": 4,
+   "action": "The camera starts wide on the kitchen window, a single warm bright spot on the mother in the red apron, the kitchen behind her twice as dark. She leans back slightly, then claps her hands together with a crisp sound on contact, her eyes shining and her apron settling late. The camera eases in to her proud face just after the clap. Brisk warm woman's voice: \"My boy! I knew it!\" Happy cheering murmurs in the background."
+  },
+  {
+   "part": 1,
+   "start": "bao_window",
+   "sec": 3,
+   "action": "The camera starts wide on the kitchen window, one bright spot on the huge chef with a big black mustache and tiny white hat, the steamy kitchen behind him twice as dark. He pulls back a little, then thrusts a big wooden ladle in the air with a booming flourish, his mustache bouncing and settling late. The camera eases in to his delighted face just after the move. Booming dramatic man's voice: \"Free soup!\" A ladle clinks on a pot."
+  },
+  {
+   "part": 1,
+   "start": "mom_window",
+   "sec": 4,
+   "action": "The camera starts wide on the kitchen window, one bright spot on the mother in the red apron, the kitchen twice as dark. She turns to the side toward the unseen chef with a small pull-back, wags one finger firmly, then throws both hands up in cheerful surrender. White napkins flutter past the window like confetti and settle late on the counter. The camera eases in to her laughing face. Brisk warm woman's voice: \"Half price! No. Free soup!\""
+  },
+  {
+   "part": 2,
+   "start": null,
+   "sec": 8,
+   "action": "Later, quiet, a cozy restaurant booth at night, empty except for two people. The camera starts wide, one bright spot on the teenage boy with messy black hair and a blue jacket on the right and the small grandmother with gray curls, round glasses and a green cardigan on the left, an old faded photo of a tiny restaurant between them; the room is twice as dark. Raspy loving old woman's voice, tapping the photo: \"Four tables. One wok. And now, you.\" Energetic young male voice, softly, as he tucks the photo into his jacket pocket: \"I'm taking this photo with me.\" She pokes his chest, raspy loving old woman's voice: \"Good. Bring it back with a diploma.\" The camera eases closer to their faces."
+  },
+  {
+   "part": 3,
+   "start": "leo_pillar",
+   "sec": 3,
+   "action": "Late night, one lantern lit. The camera starts wide, one bright spot on the teenage boy with messy black hair and a blue jacket, everything else twice as dark. He pulls his hand back a little, then straightens the pennant on the pillar with a soft cloth tap, and smiles with his eyes closed as the pennant settles late. The camera eases in to his peaceful face just after the move. Energetic young male voice: \"Main quest complete.\""
+  },
+  {
+   "part": 3,
+   "start": "servo_floor",
+   "sec": 4,
+   "action": "The camera starts wide on the dim restaurant floor, one bright spot on the small white robot on wheels with blue dot eyes and a crooked bow tie, the room twice as dark. It rolls forward with a soft rubber rumble, rocks back slightly, then stops with a small bounce, its bow tie spinning once and settling late. The camera eases in to its glowing blue eyes just after it stops. Flat robotic voice: \"Beep. New quest detected. Freshman year.\""
+  },
+  {
+   "part": 3,
+   "start": "leo_closeup",
+   "sec": 3,
+   "action": "Half a second of silence, then the camera starts close on the face of the teenage boy with messy black hair and a blue jacket in one bright spot, the dim background twice as dark. His mouth twitches, then one eye slowly cracks wide open and his brow crumples, his hair settling late. The camera eases in to his face just after the move, a small gulp sounding on contact. Energetic young male voice, weary: \"...Oh no.\""
+  }
+ ]
+}

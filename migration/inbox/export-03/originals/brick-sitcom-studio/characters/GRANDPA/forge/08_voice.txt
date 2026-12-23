@@ -1,0 +1,5 @@
+Voice reference for GRANDPA: deep, slow, formal grandfather voice with a lecturing cadence.
+Make a clean 5-10 s clip of the character speaking with no music or background noise. Two easy sources:
+  a) Lane A's local Kokoro voice (bm_george, speed 0.9, pitch -120 cents): run scripts/voices.py on any episode and take one of GRANDPA's line files from OUT/voice/.
+  b) The approved test clip: ffmpeg -i characters/GRANDPA/refs/test_clip.mp4 -ss 3 -t 5 -vn -ac 1 -ar 44100 voice.wav
+Then: character_forge.py add GRANDPA voice voice.wav. Episode packs attach it to Seedance as an audio reference.

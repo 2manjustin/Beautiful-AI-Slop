@@ -1,0 +1,207 @@
+{
+  "database_version": "1.0",
+  "schema_version": "1.0",
+  "research_run_id": "R20261220-01",
+  "research_date_local": "2026-12-20",
+  "timezone": "America/New_York",
+  "target_research_period": {
+    "primary": [
+      "2026-06-23",
+      "2026-12-20"
+    ],
+    "historical": "Selected evergreen cases, not exhaustive"
+  },
+  "record_counts": {
+    "all_candidate_records": 394,
+    "external_catalog_unique": 271,
+    "screened": 151,
+    "discovery_only": 243,
+    "unique_native_metric_reels": 142,
+    "valid_native_snapshots": 183,
+    "rejected_native_sightings": 4,
+    "reviewed": 27,
+    "fully_verified": 20,
+    "content_verified_only": 7,
+    "verified_viral": 10,
+    "near_viral": 3,
+    "reviewed_below_500k": 7,
+    "observed_1m_boundary": 1,
+    "low_comparators": 5,
+    "hook_families": 19,
+    "creators_reviewed_count": 8,
+    "all_identified_creator_handles": 203,
+    "creator_profiles": 12,
+    "emerging_all": 6,
+    "emerging_narrative": 3,
+    "authorized_transcripts": 0,
+    "frameworks": 16,
+    "failure_patterns": 8,
+    "original_concepts": 10,
+    "comparison_rows": 8,
+    "native_review_median": 1517000,
+    "native_review_mean": 17183815,
+    "median_conflict_viral": 2.0
+  },
+  "files": {
+    "AI_Context_Compact.md": {
+      "bytes": 1843,
+      "purpose": "AI Context Compact"
+    },
+    "Claude_Research_Handoff.md": {
+      "bytes": 3027,
+      "purpose": "Claude Research Handoff"
+    },
+    "Content_Knowledge_Base.json": {
+      "bytes": 111603,
+      "purpose": "Content Knowledge Base"
+    },
+    "Creator_Watchlist.csv": {
+      "bytes": 7042,
+      "purpose": "Creator Watchlist"
+    },
+    "Data_Dictionary.md": {
+      "bytes": 4265,
+      "purpose": "Data Dictionary"
+    },
+    "Evidence_Sources.csv": {
+      "bytes": 152725,
+      "purpose": "Evidence Sources"
+    },
+    "Executive_Research_Summary.md": {
+      "bytes": 6466,
+      "purpose": "Executive Research Summary"
+    },
+    "Historical_Metrics.jsonl": {
+      "bytes": 123662,
+      "purpose": "Historical Metrics"
+    },
+    "Hook_Evaluation_Guidelines.md": {
+      "bytes": 2625,
+      "purpose": "Hook Evaluation Guidelines"
+    },
+    "Hook_Frequency.csv": {
+      "bytes": 7248,
+      "purpose": "Hook Frequency"
+    },
+    "Hook_Generation_Frameworks.json": {
+      "bytes": 43376,
+      "purpose": "Hook Generation Frameworks"
+    },
+    "Hook_Testing_Rubric.json": {
+      "bytes": 6689,
+      "purpose": "Hook Testing Rubric"
+    },
+    "Immediate_Actionable_Leads.md": {
+      "bytes": 6429,
+      "purpose": "Immediate Actionable Leads"
+    },
+    "Independent_QA_Report.md": {
+      "bytes": 5829,
+      "purpose": "Independent QA Report"
+    },
+    "Internal_Content_Performance.jsonl": {
+      "bytes": 0,
+      "purpose": "Internal Content Performance"
+    },
+    "Priority_Opportunities.csv": {
+      "bytes": 14513,
+      "purpose": "Priority Opportunities"
+    },
+    "Rejected_Metric_Sightings.csv": {
+      "bytes": 862,
+      "purpose": "Rejected Metric Sightings"
+    },
+    "Research_Changelog.jsonl": {
+      "bytes": 993,
+      "purpose": "Research Changelog"
+    },
+    "Research_Methodology.md": {
+      "bytes": 6677,
+      "purpose": "Research Methodology"
+    },
+    "Research_Questions.md": {
+      "bytes": 5332,
+      "purpose": "Research Questions"
+    },
+    "Research_Update_Instructions.md": {
+      "bytes": 2401,
+      "purpose": "Research Update Instructions"
+    },
+    "SCRIPT_FAILURES.md": {
+      "bytes": 7164,
+      "purpose": "SCRIPT FAILURES"
+    },
+    "Script_Anti_Patterns.json": {
+      "bytes": 10018,
+      "purpose": "Script Anti Patterns"
+    },
+    "Script_Library.jsonl": {
+      "bytes": 42881,
+      "purpose": "Script Library"
+    },
+    "Scriptwriting_Playbook.md": {
+      "bytes": 2259,
+      "purpose": "Scriptwriting Playbook"
+    },
+    "Video_Database.csv": {
+      "bytes": 198360,
+      "purpose": "Video Database"
+    },
+    "Viral_Hooks_Master.csv": {
+      "bytes": 19011,
+      "purpose": "Viral Hooks Master"
+    },
+    "Viral_vs_Nonviral_Comparisons.csv": {
+      "bytes": 7340,
+      "purpose": "Viral vs Nonviral Comparisons"
+    }
+  },
+  "workbook": "Viral_Content_Intelligence_Database.xlsx (companion file, outside ZIP)",
+  "relationships": {
+    "video_id": [
+      "Video_Database.csv",
+      "Script_Library.jsonl",
+      "Evidence_Sources.csv",
+      "Historical_Metrics.jsonl",
+      "Viral_vs_Nonviral_Comparisons.csv"
+    ],
+    "hook_id": [
+      "Viral_Hooks_Master.csv",
+      "Video_Database.csv",
+      "Script_Library.jsonl",
+      "Hook_Generation_Frameworks.json"
+    ],
+    "creator_id": [
+      "Creator_Watchlist.csv",
+      "Video_Database.csv"
+    ],
+    "opportunity_id": [
+      "Priority_Opportunities.csv",
+      "Hook_Generation_Frameworks.json"
+    ],
+    "source_id": [
+      "Evidence_Sources.csv",
+      "Historical_Metrics.jsonl"
+    ],
+    "run_id": [
+      "Research_Changelog.jsonl",
+      "Historical_Metrics.jsonl"
+    ]
+  },
+  "dependencies": "No proprietary dependencies for research exports. Use Excel or compatible editor for XLSX formulas. No production skills or repository mutation.",
+  "load_order": [
+    "AI_Context_Compact.md",
+    "Claude_Research_Handoff.md",
+    "Content_Knowledge_Base.json",
+    "Only referenced rows in evidence files"
+  ],
+  "known_limitations": [
+    "Nonrandom catalog and limited native-grid sampling",
+    "No private audience analytics or platform-level estimates",
+    "Abbreviated view counts",
+    "Some date conflicts or unavailable dates",
+    "No authorized verbatim transcript exports",
+    "No comprehensive reupload scan"
+  ],
+  "self_manifested_file": "Research_Manifest.json"
+}

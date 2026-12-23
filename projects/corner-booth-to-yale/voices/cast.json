@@ -1,0 +1,56 @@
+{
+ "_": "Who has a voice. Read by the tools in studio/voice. A voice is locked only when the user picked it by ear. pitch_ok_hz is a working guess, pace is only for rough length estimates before takes exist.",
+ "voices": {
+  "leo": {
+   "state": "locked",
+   "sample": "leo_new_voice_04.mp3",
+   "language": "English",
+   "locked_pitch_hz": 182,
+   "pitch_ok_hz": [
+    160,
+    210
+   ],
+   "pace": {
+    "seconds_per_syllable": 0.204,
+    "seconds_per_break": 0.35
+   },
+   "user_words": "Leos best voice is this please",
+   "recipe": "recipes/leo.json",
+   "evidence": "EXP-01-D-006"
+  },
+  "mom": {
+   "state": "locked",
+   "sample": "mom_strong_4.mp3",
+   "language": "Chinese",
+   "locked_pitch_hz": 222,
+   "pace": {
+    "seconds_per_syllable": 0.13,
+    "seconds_per_break": 0.66
+   },
+   "user_words": "both soudn good",
+   "recipe": "recipes/mom.json",
+   "evidence": "EXP-01-D-007"
+  },
+  "grandpa": {
+   "state": "locked, in reserve: he is silent in this series",
+   "sample": "grandpa_strong_2.mp3",
+   "language": "Chinese",
+   "user_words": "both soudn good",
+   "recipe": "recipes/grandpa.json",
+   "evidence": "EXP-01-D-008",
+   "note": "No line was ever cloned from this voice, so language=Chinese is taken over from Mom and untested for him.",
+   "locked_pitch_hz": 94
+  }
+ },
+ "no_voice_yet": {
+  "customer1": "Episode 4, line 3_cust1. No voice exists on the PC.",
+  "customer2": "Episode 4, line 5_cust2. Never made.",
+  "cellmate": "Episode 5 draft, not started. Script says: deep, scary; later terrified.",
+  "cop": "Episode 5 draft, not started. Script says: exhausted.",
+  "grandma": "No spoken line in the current scripts.",
+  "mei": "No spoken line in the current scripts."
+ },
+ "not_a_voice": {
+  "baby": "The scream is a made sound effect (baby_wail), not a cloned voice."
+ }
+}

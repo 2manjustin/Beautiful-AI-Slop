@@ -1,0 +1,8 @@
+ROBOT reference sheets, assembled from existing approved assets only (no new generations, no credits):
+hero.png         crop from the approved lineup sheet (sheet_A or sheet_B)
+turnaround.png   lineup front + angles cut from the Season 1 Higgsfield videos (Seedance 2.5, 480p)
+expressions.png  face close-ups from the same videos
+actions.png      poses from the same videos
+details.png      zooms of the lineup sheet (face, outfit, shoes, props)
+Notes: turnaround: lineup front + 3/4 views lit by night scenes. expressions: the eye screen only shows round ovals in the footage; happy-arc and sad eyes still need a reference.
+Real-world logos (laptop logo, school pennant) are not part of any character.

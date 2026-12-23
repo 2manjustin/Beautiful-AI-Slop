@@ -1,0 +1,7 @@
+# belongs to one computer, or can be made again: never commit
+machine.local.json
+build/
+media/
+voice_cache/
+__pycache__/
+*.pyc

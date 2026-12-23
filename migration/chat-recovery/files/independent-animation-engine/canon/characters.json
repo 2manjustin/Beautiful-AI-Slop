@@ -1,0 +1,279 @@
+{
+  "_doc": "CANONICAL CHARACTER SPEC. Source of truth = references/original-character-lineup/family_lineup_ORIGINAL.png. All *_px values are measured on that 1672x941 image (ground line y=758); they are converted to metres with px_to_m so that CHAR_01 = 1.80 m. Measurement tolerance ~\u00b15 px; the lineup is a perspective render, so depths are ESTIMATED from the supporting side views. Supporting model sheets only fill in unseen geometry (backs, sides, bun, bow). Where a sheet conflicts with the lineup, the lineup wins (see conflicts). Do not edit without re-approval; bump version and re-run scripts/build_character.py + tests.",
+  "version": "1.0.1-proposed",
+  "status": "PROPOSED - awaiting owner approval before freeze",
+  "px_to_m": 0.002995,
+  "ground_px": 758,
+  "relative_height_measured": {
+    "CHAR_01": 1.0,
+    "CHAR_02": 1.008,
+    "CHAR_03": 0.892,
+    "CHAR_04": 1.002
+  },
+  "characters": {
+    "CHAR_01": {
+      "name": "Protagonist",
+      "role": "young male protagonist",
+      "landmarks_px": {
+        "hair_top": 157,
+        "head_top": 200,
+        "chin": 345,
+        "torso_top": 358,
+        "torso_bottom": 592,
+        "hand_bottom": 576,
+        "pant_bottom": 712,
+        "shoe_top": 712
+      },
+      "widths_px": {
+        "head": 152,
+        "hair": 185,
+        "torso": 200,
+        "arm": 64,
+        "leg": 90
+      },
+      "face": {
+        "eye_y": 0.52,
+        "eye_dx": 0.14,
+        "eye_w": 0.115,
+        "eye_h": 0.17,
+        "brow_y": 0.31,
+        "brow_style": "thick_dark_straight",
+        "mouth_y": 0.76,
+        "mouth_w": 0.22,
+        "lashes": false,
+        "wrinkles": false,
+        "blush": false,
+        "lip_color": null
+      },
+      "hair": {
+        "style": "curly_top_short_sides",
+        "note": "tight rounded curls on crown, straight slab sideburns to just above jaw, short back"
+      },
+      "outfit": [
+        "open royal-blue zip jacket with chest flap pockets",
+        "white crew tee",
+        "gold + white striped hem band and cuffs",
+        "mid-blue jeans with back pockets",
+        "blue sneakers with white soles, toe caps and laces"
+      ],
+      "palette": {
+        "hair": "#383534",
+        "skin": "#f2bc8f",
+        "jacket": "#1a59a9",
+        "tee": "#ede6de",
+        "trim_gold": "#d9a441",
+        "trim_white": "#f3efe8",
+        "jeans": "#3a62a0",
+        "shoe": "#2a62b8",
+        "sole": "#ede6de",
+        "eye": "#141210",
+        "brow": "#2a2624",
+        "mouth": "#3a2018"
+      }
+    },
+    "CHAR_02": {
+      "name": "Mother",
+      "role": "mother, runs the family restaurant",
+      "landmarks_px": {
+        "hair_top": 152,
+        "head_top": 210,
+        "chin": 348,
+        "torso_top": 362,
+        "torso_bottom": 592,
+        "hand_bottom": 575,
+        "pant_bottom": 705,
+        "shoe_top": 726
+      },
+      "widths_px": {
+        "head": 152,
+        "hair": 190,
+        "torso": 196,
+        "arm": 64,
+        "leg": 88
+      },
+      "face": {
+        "eye_y": 0.46,
+        "eye_dx": 0.14,
+        "eye_w": 0.105,
+        "eye_h": 0.15,
+        "brow_y": 0.27,
+        "brow_style": "thin_arched",
+        "mouth_y": 0.7,
+        "mouth_w": 0.2,
+        "lashes": true,
+        "wrinkles": false,
+        "blush": true,
+        "lip_color": "#d0605a"
+      },
+      "hair": {
+        "style": "side_swept_bob_low_bun",
+        "note": "smooth black hair, deep side part swept to her left, volume to chin on both sides, low bun at nape (from CHAR_02 sheet back/side views)"
+      },
+      "outfit": [
+        "cream short-sleeve blouse with small split neckline",
+        "red bib apron with darker stitching, straps over shoulders crossing to a bow at the back",
+        "dark navy cropped trousers showing ankles",
+        "black flats"
+      ],
+      "palette": {
+        "hair": "#3c3a38",
+        "skin": "#f5c299",
+        "blouse": "#ede3d6",
+        "apron": "#c23738",
+        "apron_stitch": "#8e2526",
+        "pants": "#2b2a33",
+        "shoe": "#1f1d1c",
+        "eye": "#141210",
+        "brow": "#2a2624",
+        "mouth": "#7a3028"
+      }
+    },
+    "CHAR_03": {
+      "name": "Grandmother",
+      "role": "grandmother",
+      "landmarks_px": {
+        "hair_top": 222,
+        "head_top": 290,
+        "chin": 405,
+        "torso_top": 418,
+        "torso_bottom": 632,
+        "hand_bottom": 617,
+        "pant_bottom": 718,
+        "shoe_top": 718
+      },
+      "widths_px": {
+        "head": 138,
+        "hair": 225,
+        "torso": 190,
+        "arm": 66,
+        "leg": 82
+      },
+      "face": {
+        "eye_y": 0.5,
+        "eye_dx": 0.15,
+        "eye_w": 0.095,
+        "eye_h": 0.135,
+        "brow_y": 0.3,
+        "brow_style": "thin_grey",
+        "mouth_y": 0.8,
+        "mouth_w": 0.16,
+        "lashes": true,
+        "wrinkles": true,
+        "blush": true,
+        "lip_color": null
+      },
+      "hair": {
+        "style": "voluminous_soft_curls",
+        "note": "light silver-grey (LINEUP colour), cloud of soft rounded curls wider than head, covers ears"
+      },
+      "accessories": [
+        "round thin metal glasses, silver-grey frames"
+      ],
+      "outfit": [
+        "bright green cable-knit V-neck cardigan with three brown buttons and ribbed cuffs/hem",
+        "cream collared blouse",
+        "black trousers",
+        "dark shoes"
+      ],
+      "palette": {
+        "hair": "#b8b4b2",
+        "skin": "#f4bf94",
+        "cardigan": "#57894b",
+        "blouse": "#e9dcc0",
+        "button": "#5a3a26",
+        "pants": "#26231f",
+        "shoe": "#2e2a27",
+        "glasses": "#8c8c8c",
+        "eye": "#141210",
+        "brow": "#8a8582",
+        "mouth": "#6a3028"
+      }
+    },
+    "CHAR_04": {
+      "name": "Grandfather",
+      "role": "grandfather",
+      "landmarks_px": {
+        "hair_top": 156,
+        "head_top": 212,
+        "chin": 348,
+        "torso_top": 358,
+        "torso_bottom": 592,
+        "hand_bottom": 576,
+        "pant_bottom": 712,
+        "shoe_top": 712
+      },
+      "widths_px": {
+        "head": 145,
+        "hair": 185,
+        "torso": 206,
+        "arm": 66,
+        "leg": 90
+      },
+      "face": {
+        "eye_y": 0.54,
+        "eye_dx": 0.15,
+        "eye_w": 0.1,
+        "eye_h": 0.15,
+        "brow_y": 0.36,
+        "brow_style": "bushy_white",
+        "mouth_y": 0.9,
+        "mouth_w": 0.16,
+        "lashes": false,
+        "wrinkles": true,
+        "blush": false,
+        "lip_color": null
+      },
+      "hair": {
+        "style": "swept_back_waves",
+        "note": "white, swept back in thick waves with volume at sides; 3-D white handlebar moustache"
+      },
+      "accessories": [
+        "3-D white moustache",
+        "burgundy bow tie",
+        "gold belt buckle"
+      ],
+      "outfit": [
+        "brown herringbone tweed blazer with notch lapels and flap pockets",
+        "cream button shirt with visible cuffs",
+        "dark brown belt",
+        "mid-brown trousers (LINEUP)",
+        "dark brown leather shoes"
+      ],
+      "palette": {
+        "hair": "#e4e0dc",
+        "skin": "#f3be93",
+        "blazer": "#774d2f",
+        "shirt": "#efe4d4",
+        "bowtie": "#8c2027",
+        "belt": "#3e2618",
+        "buckle": "#c99a3e",
+        "pants": "#6b4630",
+        "shoe": "#2e211b",
+        "eye": "#141210",
+        "brow": "#f2efec",
+        "mouth": "#6a3028"
+      }
+    }
+  },
+  "conflicts_resolved_in_favour_of_lineup": [
+    "CHAR_03 hair: supporting sheet shows dark charcoal grey; lineup shows light silver grey -> silver grey.",
+    "CHAR_03 cardigan: supporting sheet shows dark olive green; lineup shows bright medium green -> bright green #4f9a45.",
+    "CHAR_04 trousers: supporting sheet shows very dark brown; lineup shows mid brown -> #6b4630.",
+    "CHAR_04 face: lineup shows mild cheek/eye wrinkles; kept as subtle texture lines only."
+  ],
+  "rendering_style": "soft-bevelled toy-like plastic figures (rounded block anatomy, rigid limbs, C-shaped hands), low-gloss plastic skin, fabric-textured clothing, warm cinematic lighting with shallow depth of field. Rigid parts: limbs never bend; heads never deform.",
+  "render_calibration": {
+    "_doc": "Render-only albedo adjustments so EEVEE output under the studio_sheet preset matches the lineup (measured with tests/palette_check.py). Not design changes.",
+    "white_albedo_scale": 0.84,
+    "white_luminance_threshold": 0.8,
+    "hair_albedo_scale": {
+      "CHAR_01": 0.6,
+      "CHAR_02": 0.5,
+      "CHAR_03": 0.62,
+      "CHAR_04": 1.0
+    }
+  },
+  "measurement_notes": [
+    "v1.0.1: shoe/pant landmarks re-measured (visible footwear starts ~y712, not y740)."
+  ]
+}

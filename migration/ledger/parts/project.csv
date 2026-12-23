@@ -1,0 +1,162 @@
+entry_id,disposition,destination,note
+EXP-01-S-001,merged,projects/corner-booth-to-yale/STATE.json,approval A-voices
+EXP-01-S-002,open-question,projects/corner-booth-to-yale/STATE.json,Q-voice-app
+EXP-01-S-003,merged,projects/corner-booth-to-yale/STATE.json,later Ep 3 and 4 state from EXP-02 wins
+EXP-01-S-004,open-question,projects/corner-booth-to-yale/STATE.json,Q-mandarin; for voice: Act it out was never tried with the clean Leo 04 clip
+EXP-01-S-005,historical,migration/inbox/export-01/CURRENT_STATE.md,proposals only; app question kept in STATE.json
+EXP-01-S-006,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-01-K-009,canonical,projects/USER_RULES.md,
+EXP-01-W-006,merged,studio/pipeline/handoff.py,"for engine: hand over line id, file, text, English caption, seconds, on camera, approval words"
+EXP-02-A-001,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-002,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-003,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-004,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-005,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-006,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-007,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-008,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-009,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-010,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-011,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-012,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-013,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-014,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-015,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-016,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-017,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-018,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-019,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-020,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-021,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-022,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-023,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-024,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-025,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-026,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-027,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-028,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-029,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-030,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-031,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-032,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-033,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-034,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-035,canonical,projects/corner-booth-to-yale/PC_FILES.md,listed under History only
+EXP-02-A-036,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-A-037,canonical,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-02-C-001,merged,projects/corner-booth-to-yale/DECISIONS.md,also Q-elevenlabs
+EXP-02-C-002,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-C-003,superseded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-004,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-005,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-006,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-007,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-008,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-009,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-C-010,superseded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-011,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-C-012,open-question,projects/corner-booth-to-yale/STATE.json,Q-numbers; Leo 04 prompt answered by EXP-01-P-001; speed goal unmeasured in DECISIONS.md
+EXP-02-S-001,canonical,projects/corner-booth-to-yale/episodes/ep01/README.md,
+EXP-02-S-002,canonical,projects/corner-booth-to-yale/episodes/ep02/README.md,
+EXP-02-S-003,canonical,projects/corner-booth-to-yale/episodes/ep03/README.md,"updated by CHAT-VIDEO-08, 09"
+EXP-02-S-004,canonical,projects/corner-booth-to-yale/episodes/ep04/README.md,updated by CHAT-VIDEO-11 to 13
+EXP-02-S-005,open-question,projects/corner-booth-to-yale/episodes/ep04/README.md,
+EXP-02-S-006,canonical,projects/corner-booth-to-yale/episodes/ep05/README.md,
+EXP-02-S-007,merged,projects/corner-booth-to-yale/PC_FILES.md,reuse of the bank not proven; pipeline itself is in studio/pipeline (engine)
+EXP-02-S-008,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-S-009,superseded,projects/corner-booth-to-yale/DECISIONS.md,old skill not to be installed; skills in this repo replace it
+EXP-02-S-010,merged,.claude/skills/resume-production/SKILL.md,"user uploads, listens and brings numbers"
+EXP-02-S-011,open-question,projects/corner-booth-to-yale/STATE.json,
+EXP-02-S-012,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-S-013,canonical,projects/corner-booth-to-yale/STATE.json,
+EXP-02-S-014,canonical,projects/corner-booth-to-yale/STATE.json,
+EXP-02-D-001,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-002,canonical,projects/corner-booth-to-yale/DECISIONS.md,weak evidence flagged
+EXP-02-D-003,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-004,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-005,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-006,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-007,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-008,superseded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-009,canonical,projects/corner-booth-to-yale/DECISIONS.md,confirmed through EXP-01
+EXP-02-D-010,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-011,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-012,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-013,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-014,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-015,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-016,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-017,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-018,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-019,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-020,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-021,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-022,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-023,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-024,open-question,projects/corner-booth-to-yale/DECISIONS.md,also Q-ep04-length in STATE.json
+EXP-02-D-025,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-026,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-027,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-028,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-029,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-D-030,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-02-K-001,canonical,projects/USER_RULES.md,
+EXP-02-K-002,canonical,projects/USER_RULES.md,
+EXP-02-K-003,canonical,projects/USER_RULES.md,
+EXP-02-K-004,canonical,projects/USER_RULES.md,
+EXP-02-K-005,canonical,projects/USER_RULES.md,
+EXP-02-K-006,canonical,projects/USER_RULES.md,
+EXP-02-K-007,canonical,projects/USER_RULES.md,
+EXP-02-K-008,canonical,projects/USER_RULES.md,
+EXP-02-K-009,canonical,projects/USER_RULES.md,
+EXP-02-K-011,canonical,projects/USER_RULES.md,
+EXP-02-K-040,canonical,projects/corner-booth-to-yale/rules/STORY_RULES.md,only the scream is approved
+EXP-02-W-001,merged,.claude/skills/make-episode/SKILL.md,"for engine: the nine steps, user approvals and recovery"
+EXP-03-A-001,historical,migration/inbox/export-03/ASSETS.md,design C not chosen; rejection in DECISIONS.md; code stays in the inbox
+EXP-03-C-002,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-C-003,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-S-001,historical,migration/inbox/export-03/CURRENT_STATE.md,"old look work, replaced by later production"
+EXP-03-S-002,historical,migration/inbox/export-03/CURRENT_STATE.md,"old look work, replaced by later production"
+EXP-03-S-003,superseded,projects/corner-booth-to-yale/STATE.json,newer state from EXP-02 and CHAT ids
+EXP-03-S-004,merged,projects/corner-booth-to-yale/PC_FILES.md,at-risk folder; Q-temp-folder in STATE.json
+EXP-03-D-006,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-D-007,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-D-008,rejected-recorded,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-03-K-004,merged,projects/USER_RULES.md,
+EXP-03-K-005,canonical,projects/USER_RULES.md,
+EXP-03-K-010,superseded,projects/corner-booth-to-yale/DECISIONS.md,remake dropped; one look still in USER_RULES.md
+EXP-03-K-011,superseded,projects/corner-booth-to-yale/DECISIONS.md,remake dropped; original stays a style reference
+EXP-03-K-020,merged,knowledge/production/,for look: cast-only light method and values
+EXP-03-K-021,merged,knowledge/production/,"for look: close key burns faces, one light off at a time"
+EXP-03-P-001,historical,migration/inbox/export-03/PROMPTS.md,finished one-time brief for the old look rounds
+EXP-03-P-003,historical,migration/inbox/export-03/PROMPTS.md,finished one-time brief for the old look rounds
+EXP-03-P-004,historical,migration/inbox/export-03/PROMPTS.md,finished one-time brief for the old look rounds
+EXP-03-W-001,merged,knowledge/production/,for look: rebuild a look against reference frames
+EXP-03-W-005,merged,knowledge/production/,for look: light diagnosis steps
+EXP-04-A-004,merged,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-04-A-005,merged,projects/corner-booth-to-yale/PC_FILES.md,
+EXP-04-C-009,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-S-001,historical,migration/inbox/export-04/CURRENT_STATE.md,old engine and look
+EXP-04-S-002,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-S-003,historical,migration/inbox/export-04/CURRENT_STATE.md,replaced by the Episode 1 look; speaker question in DECISIONS.md
+EXP-04-S-004,merged,providers/higgsfield.md,for look: blocked by the no-credits rule
+EXP-04-S-005,superseded,projects/corner-booth-to-yale/STATE.json,
+EXP-04-S-006,historical,migration/inbox/export-04/CURRENT_STATE.md,"advice for this consolidation, followed"
+EXP-04-D-002,canonical,projects/USER_RULES.md,
+EXP-04-D-009,canonical,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-D-012,merged,projects/corner-booth-to-yale/DECISIONS.md,
+EXP-04-K-002,merged,projects/USER_RULES.md,
+EXP-04-K-006,canonical,projects/USER_RULES.md,
+EXP-04-K-010,merged,projects/USER_RULES.md,visible change rule; for look: background and light matter as much as figures
+EXP-04-K-048,merged,providers/higgsfield.md,for look: connected tool is read-only
+EXP-04-K-049,merged,providers/higgsfield.md,for look: unverified Seedance and Kling limits
+EXP-04-K-071,merged,.claude/skills/resume-production/SKILL.md,research to publishing chain is covered by the skills table
+EXP-04-P-002,historical,migration/inbox/export-04/PROMPTS.md,"source record, used as evidence in DECISIONS.md"
+EXP-04-P-003,superseded,projects/corner-booth-to-yale/DECISIONS.md,"old skill, do not install"
+EXP-04-P-006,historical,migration/inbox/export-04/PROMPTS.md,compilation remake dropped
+EXP-04-P-007,historical,migration/inbox/export-04/PROMPTS.md,compilation remake dropped
+EXP-04-P-011,historical,migration/inbox/export-04/PROMPTS.md,"files are in the older repo brick-sitcom-rebuild, never run"
+EXP-04-P-014,historical,migration/inbox/export-04/PROMPTS.md,compilation remake dropped
+EXP-04-P-023,merged,projects/USER_RULES.md,memory notes; the rules are in USER_RULES.md and DECISIONS.md
+EXP-04-W-002,superseded,studio/pipeline/render_episode.py,for engine: old director.py chain replaced
+EXP-04-W-008,merged,providers/higgsfield.md,"for look: prompt pack stops before Generate, never run"

@@ -110,7 +110,7 @@ One folder or picture alone: `PY -X utf8 sound_and_checks/quality_floor.py FOLDE
 
 ## Settings of this computer
 
-Write them into `pipeline/paths.local.json`. It is never committed.
+Write them into `paths.local.json` in the `pipeline` folder. It is never committed.
 
 | Name | What for |
 |---|---|

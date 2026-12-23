@@ -1,0 +1,3098 @@
+{
+ "schema_version": 1,
+ "export_id": "EXP-04",
+ "branch": "migration/export-04",
+ "export_directory": "migration/inbox/export-04",
+ "source": {
+  "title": "Local brick-toy sitcom video pipeline: characters, look matching, grading, splicing, motion test, render speed",
+  "environment": "claude_code_local",
+  "reference": "session 8b2be8ac-2549-44a7-a91a-4c59ed103d17 on the user's Windows PC",
+  "dates": "2026-12-21 to 2026-12-23"
+ },
+ "status": "exported",
+ "delivery": "git",
+ "github_access": {
+  "read": "verified",
+  "push": "verified"
+ },
+ "coverage": {
+  "reviewed": "The complete local session record, including parts older than the context compactions: all user and assistant messages, plus the files this conversation produced that are still on disk.",
+  "gaps": [
+   "Helper agents' own transcripts were not reread; their briefs, notes, reviews and code are exported.",
+   "The user's 42,599-character research prompt is preserved verbatim, but its middle part was only skimmed.",
+   "Audio was never judged by ear; pictures and clips were not re-graded for this export.",
+   "Exported code was not run again. Some files in tools/look4 may have been changed by later chats before copying.",
+   "The state after 2026-12-22 01:28 UTC is known only second-hand from other chats' notes.",
+   "The user's request for this export and the repository link are not in the verbatim message file."
+  ]
+ },
+ "assets": [
+  {
+   "id": "EXP-04-F-001",
+   "type": "other",
+   "description": "Brief given to helper agents: agent-briefs/look4_BRIEF.md",
+   "storage": "committed",
+   "path": "originals/agent-briefs/look4_BRIEF.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/BRIEF.md",
+   "size_bytes": 4378,
+   "sha256": "b9226281482679105ad937551c0ce339fa85e29ad3c7b7940cb0cf2dbb9bb46b",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-002",
+   "type": "other",
+   "description": "Brief given to helper agents: agent-briefs/look4_BRIEF2.md",
+   "storage": "committed",
+   "path": "originals/agent-briefs/look4_BRIEF2.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/BRIEF2.md",
+   "size_bytes": 4672,
+   "sha256": "9955b6166941e3290c0808e4de1a7167a4651ab29d66a4286160b91dd1c182cd",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-003",
+   "type": "other",
+   "description": "Brief given to helper agents: agent-briefs/look4_BRIEF3.md",
+   "storage": "committed",
+   "path": "originals/agent-briefs/look4_BRIEF3.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/BRIEF3.md",
+   "size_bytes": 3403,
+   "sha256": "b0f0d16ec90ebfaad4fd80634d0db7dac5fa8c03f38e724d399d3a30f8498f34",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-004",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/segments.json",
+   "storage": "committed",
+   "path": "originals/compilation/segments.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/segments.json",
+   "size_bytes": 10234,
+   "sha256": "233b45b7fafe82d814a9a33b3e7d4205a2ba327f751ee745fe358a9d592b5c55",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-005",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP1/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP1/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/NOTES.md",
+   "size_bytes": 5206,
+   "sha256": "6ab7028422f7fca31e39ac58e9a8c84318d0009ae51fdd54c88beb13c797ba04",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-006",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP1/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP1/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/manifest.json",
+   "size_bytes": 6104,
+   "sha256": "125f86911291fd5b8a060ee24554f49c0bfa1ca75dfbd65c9f4da316bb8da975",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-007",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP1/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP1/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/qa.json",
+   "size_bytes": 5087,
+   "sha256": "4175a37f854e8ff11c89076446b059af59f2801ad7965f9c62a8def165d8cad3",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-008",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP1/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP1/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/review.json",
+   "size_bytes": 8042,
+   "sha256": "0f97dc217e3b624004a0a2ee03baa6060060fa17bbd4fcd449688db959a05f5b",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-009",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP1/timing.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP1/timing.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/timing.json",
+   "size_bytes": 2492,
+   "sha256": "ab82455cf13fa6b8fce44e4eb6d5474e816ac8610a3f9253e22d500368ed8145",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-010",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP2/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP2/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP2/NOTES.md",
+   "size_bytes": 4718,
+   "sha256": "7a2572579113635f4a57cae9aa9c30fe71e5633a938db72a0b84520bfe72dc79",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-011",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP2/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP2/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP2/manifest.json",
+   "size_bytes": 4521,
+   "sha256": "106cfeff74bedb3434e2a81ab24cc74fa622a5514e9b0080b8b3a31b5bb7ae19",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-012",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP2/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP2/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP2/qa.json",
+   "size_bytes": 6040,
+   "sha256": "973f70bd40244dd9d4c6394809c5b5132645ce0260f33a35fc30cf57ea675e2d",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-013",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP2/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP2/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP2/review.json",
+   "size_bytes": 3565,
+   "sha256": "14b3fa98775a4907e409725cd55ba9f400a347c35a22df30629fcc61ad19643f",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-014",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP3/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP3/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP3/NOTES.md",
+   "size_bytes": 5362,
+   "sha256": "e9514f781a33ad564ae95a0f9b908daf71ff482d6cc301b2f7abc45acf8758c5",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-015",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP3/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP3/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP3/manifest.json",
+   "size_bytes": 7345,
+   "sha256": "5b9def06a43b5bb9cdb4bd52f77f1123ce542f296c7ed0e98b778b24fcd62631",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-016",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP3/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP3/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP3/qa.json",
+   "size_bytes": 3303,
+   "sha256": "79367a01a09a1a2e7e6abdc33583f8c4f10c7d7fa8947272fc64e5a8ed12f8b7",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-017",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP3/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP3/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP3/review.json",
+   "size_bytes": 3870,
+   "sha256": "d2c07b77a1c571097efe7490b4ce61603c1fce4e85917aed00e2947a269133b3",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-018",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP4/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4/NOTES.md",
+   "size_bytes": 4709,
+   "sha256": "57736813c64a275db0094b88f3dfddf58d6587f5a483fcc058a1e6034dec20cd",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-019",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4/manifest.json",
+   "size_bytes": 3224,
+   "sha256": "350bfad07ee0500ef80a7923a6b9ae06ab827cdef44110a875f7365592cece05",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-020",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4/qa.json",
+   "size_bytes": 2936,
+   "sha256": "af5f77abfaf04a655433faf5c20a962e9a92375faefd526a94fae5849729ea5d",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-021",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4/review.json",
+   "size_bytes": 3477,
+   "sha256": "71aee5f16516e08a02ab3fc1c20a47f50648dff7e0b1a4b46ea42134405122e7",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-022",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4hq/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP4hq/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4hq/NOTES.md",
+   "size_bytes": 4449,
+   "sha256": "da9befa3f1b691d12b8dc12f16af0d8c237441353b68b0102a981fadcf7ae0c5",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-023",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4hq/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4hq/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4hq/manifest.json",
+   "size_bytes": 3472,
+   "sha256": "2c3cec4afe5a91bb714f5aca50f1a262c36c17be7b637eea83e432e7f8ee8038",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-024",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4hq/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4hq/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4hq/qa.json",
+   "size_bytes": 5512,
+   "sha256": "c1529945d55a743f203225002aa94ac651fd408b486d518eee9bb0c0fef2860c",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-025",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4hq/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4hq/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4hq/review.json",
+   "size_bytes": 4245,
+   "sha256": "583f0e093b2a049cfa23176cdf76fc6a01439faa4bf242d7495bed242535ed48",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-026",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP4hq/timing.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP4hq/timing.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP4hq/timing.json",
+   "size_bytes": 1227,
+   "sha256": "ecfd675b6e89ec188ca7a9d86d27d8fabfe4901a8d5acaafb26861365317b4b0",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-027",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP5/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5/NOTES.md",
+   "size_bytes": 3798,
+   "sha256": "4a621368edb78f25710fc5fcd2c0e8a6744c5233f858057a44bc647598602d2f",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-028",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5/manifest.json",
+   "size_bytes": 4471,
+   "sha256": "8d0f8392a707841e2e22fc535ac525d2a149f14830deaa32b287a1613f7a62b7",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-029",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5/qa.json",
+   "size_bytes": 3599,
+   "sha256": "07ca7ca15fb2d295bac309d8bd129841505cbc32c64466b3e81720cfbf801d24",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-030",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5/review.json",
+   "size_bytes": 2743,
+   "sha256": "63fec4d0aaf12faff31a953549388d579fbb4ac16be0aef7eaa672224d70bee2",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-031",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5hq/NOTES.md",
+   "storage": "committed",
+   "path": "originals/compilation/EP5hq/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5hq/NOTES.md",
+   "size_bytes": 1846,
+   "sha256": "fd0f068d9e1e990534f7db1967bb31844caf1b9c9f1764233abd74fe481d6a9c",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-032",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5hq/manifest.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5hq/manifest.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5hq/manifest.json",
+   "size_bytes": 984,
+   "sha256": "9b97d4dfa2f29efd77d90d04314ad0c435599682ceaa5e0b25747b895d0fac0a",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-033",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5hq/qa.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5hq/qa.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5hq/qa.json",
+   "size_bytes": 856,
+   "sha256": "f53b344fd633c3ffc3487e01350e2acb3e19d94122488e3afcaf9ae3026cf549",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-034",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5hq/review.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5hq/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5hq/review.json",
+   "size_bytes": 571,
+   "sha256": "046c192607f409265631f6c6bc80ad7f466e8c99db36fa409fc4579feae7d380",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-035",
+   "type": "configuration",
+   "description": "Per-episode staging record: notes, manifest, scores or timing: compilation/EP5hq/timing.json",
+   "storage": "committed",
+   "path": "originals/compilation/EP5hq/timing.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP5hq/timing.json",
+   "size_bytes": 334,
+   "sha256": "482151618db7a5ef426d9aa41e7586939a646b964c497ea87aba539ddcfbb5a0",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-036",
+   "type": "configuration",
+   "description": "Staged episode definition: episode-engine/episodes/vid_EP1.json",
+   "storage": "committed",
+   "path": "originals/episode-engine/episodes/vid_EP1.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/episodes/vid_EP1.json",
+   "size_bytes": 12278,
+   "sha256": "d4a2f69296ba05401a4bb0f25431c82406c28e953063e8a877bbf508ed2a903e",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-037",
+   "type": "configuration",
+   "description": "Staged episode definition: episode-engine/episodes/vid_EP4hq.json",
+   "storage": "committed",
+   "path": "originals/episode-engine/episodes/vid_EP4hq.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/episodes/vid_EP4hq.json",
+   "size_bytes": 5348,
+   "sha256": "a315806ecdb83170d3dfa4c233536fd5a8174907deff20080035ee3261ae9ca1",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-038",
+   "type": "configuration",
+   "description": "Staged episode definition: episode-engine/episodes/vid_EP5hq.json",
+   "storage": "committed",
+   "path": "originals/episode-engine/episodes/vid_EP5hq.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/episodes/vid_EP5hq.json",
+   "size_bytes": 1944,
+   "sha256": "915ad8b194893b21be467a1057f986986484972415d29803e26bc0d20af52f73",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-039",
+   "type": "script",
+   "description": "Episode engine v3 code (superseded look): episode-engine/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/episode-engine/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/scripts/brick_engine.py",
+   "size_bytes": 51875,
+   "sha256": "d19c64bc9c0d079f8168e4b953abdded6b221046cc61459ee8223e5fd25694b5",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-040",
+   "type": "script",
+   "description": "Episode engine v3 code (superseded look): episode-engine/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/episode-engine/scripts/director.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/scripts/director.py",
+   "size_bytes": 30771,
+   "sha256": "a26e0cc9551801797a609b082491706a02f9123432519b8772c280ce76aee583",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-041",
+   "type": "script",
+   "description": "Episode engine v3 code (superseded look): episode-engine/scripts/figure_ref.py",
+   "storage": "committed",
+   "path": "originals/episode-engine/scripts/figure_ref.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/scripts/figure_ref.py",
+   "size_bytes": 49132,
+   "sha256": "4464919c1d8304f24c9ca624aaaeb8f225a4d3ffe611be800950596e40d72ea3",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-042",
+   "type": "script",
+   "description": "Episode engine v3 code (superseded look): episode-engine/scripts/set_ep1.py",
+   "storage": "committed",
+   "path": "originals/episode-engine/scripts/set_ep1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/scripts/set_ep1.py",
+   "size_bytes": 8741,
+   "sha256": "2e2b78e39e70fc4f57e45d2524467144ed14fb7c14935cb0513cd1d25b6f7291",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-043",
+   "type": "script",
+   "description": "Episode engine v3 code (superseded look): episode-engine/scripts/set_ep4hq.py",
+   "storage": "committed",
+   "path": "originals/episode-engine/scripts/set_ep4hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/scripts/set_ep4hq.py",
+   "size_bytes": 5832,
+   "sha256": "d902890125e0dbc47f20aff6fc1f09c3466fe857eb1de2c46b81022b542c9157",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-044",
+   "type": "script",
+   "description": "Episode engine v3 code (superseded look): episode-engine/scripts/set_ep5hq.py",
+   "storage": "committed",
+   "path": "originals/episode-engine/scripts/set_ep5hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/engine_v3/scripts/set_ep5hq.py",
+   "size_bytes": 488,
+   "sha256": "d3371bee74e0508027e564d573fc85769919f14cf2cafe1f05d3ca953e695266",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-045",
+   "type": "other",
+   "description": "Handoff document: handoffs/HANDOFF_new_chat.C-drive.stale-copy.md",
+   "storage": "committed",
+   "path": "originals/handoffs/HANDOFF_new_chat.C-drive.stale-copy.md",
+   "source_location": "User's Windows PC: C:/Users/justi/OneDrive/Desktop/AI slop for claude/HANDOFF_new_chat.md",
+   "size_bytes": 15847,
+   "sha256": "f4ea4dd4f48b0d57826f0a75991344f411fa958fa6744756f5dfa30032809455",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-046",
+   "type": "other",
+   "description": "Handoff document: handoffs/HANDOFF_new_chat.D-drive.later-chats.md",
+   "storage": "committed",
+   "path": "originals/handoffs/HANDOFF_new_chat.D-drive.later-chats.md",
+   "source_location": "User's Windows PC: D:/AI slop for claude/HANDOFF_new_chat.md",
+   "size_bytes": 23490,
+   "sha256": "c2904706214c41aef900390bf509745a9c1bf3314e79c9afb091ade41e47596e",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-047",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/A/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/NOTES.md",
+   "size_bytes": 1717,
+   "sha256": "6e6023ead94d1f87c3f41146ed83f527210690e65ef412fa69e890ed0e9abb68",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-048",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/animtest.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/animtest.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/animtest.py",
+   "size_bytes": 1521,
+   "sha256": "eae0b111bbde1db96b7e0bb9303320f1cb56cb2b20c1e49c0cbf3ca00413c8d9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-049",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/big.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/big.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/big.py",
+   "size_bytes": 390,
+   "sha256": "d9e8e37acf329c07f6cc9459bb742a5f96eb29f82bf4acf72742922a5db9f001",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-050",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/charsheet.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/charsheet.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/charsheet.py",
+   "size_bytes": 2167,
+   "sha256": "2a82b446955ed720735e07fed6cf45e053b3f70d0d4e21ffc92eee31c30bacb9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-051",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/compare.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/compare.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/compare.py",
+   "size_bytes": 577,
+   "sha256": "4f2c1f508005a97693c43df8ffeafcaea430d63cdacac6e23197cdc4eec35df9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-052",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/grade_a.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/grade_a.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/grade_a.py",
+   "size_bytes": 1089,
+   "sha256": "b0a3dae94e0771cfa1c7db7f38ffb85763b94fd68e9365b172e014fe66e01ad3",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-053",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/make_tex.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/make_tex.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/make_tex.py",
+   "size_bytes": 24981,
+   "sha256": "07a88b9ebe80cc3c5cb97e91e61fcd7ac11b60ac24c9fddadd2db19af20fc41a",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-054",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/probe.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/probe.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/probe.py",
+   "size_bytes": 1217,
+   "sha256": "c314dc9fba3bbdf0dd995237bbd39b27654f34fc006a6f64e64bee9c77b2eefc",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-055",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/shots.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/shots.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/shots.py",
+   "size_bytes": 8672,
+   "sha256": "7a6dbf2b71b23cc73ef9ea462271b4f55f11a502cbee23ff8a82d3a90d131e16",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-056",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/brick_engine.py",
+   "size_bytes": 51875,
+   "sha256": "d19c64bc9c0d079f8168e4b953abdded6b221046cc61459ee8223e5fd25694b5",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-057",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/director.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/director.py",
+   "size_bytes": 30771,
+   "sha256": "a26e0cc9551801797a609b082491706a02f9123432519b8772c280ce76aee583",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-058",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/figure_ref.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/figure_ref.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/figure_ref.py",
+   "size_bytes": 51248,
+   "sha256": "c6768678f08024eb32562dd2670cc71faa2029f51ef161fd5da367418381e6e6",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-059",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/figure_sculpt.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/figure_sculpt.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/figure_sculpt.py",
+   "size_bytes": 51034,
+   "sha256": "6dc98fee67ca0cc80bb1ecfab07d29bcb2567dd9298066f9e2f79a52fcf4d494",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-060",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/props_a.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/props_a.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/props_a.py",
+   "size_bytes": 8143,
+   "sha256": "855a611ce2e1a765a505581e2307e036d5a5e446c7117f57fb7b68da6c399901",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-061",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/room.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/room.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/room.py",
+   "size_bytes": 23307,
+   "sha256": "c061082b96edb7bd540774378bec7d5a2325903c78f48a6aef6650845607c9b8",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-062",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/set_ep1.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/set_ep1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/set_ep1.py",
+   "size_bytes": 8741,
+   "sha256": "2e2b78e39e70fc4f57e45d2524467144ed14fb7c14935cb0513cd1d25b6f7291",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-063",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/set_ep4hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/set_ep4hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/set_ep4hq.py",
+   "size_bytes": 5832,
+   "sha256": "d902890125e0dbc47f20aff6fc1f09c3466fe857eb1de2c46b81022b542c9157",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-064",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/A/skill/scripts/set_ep5hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/A/skill/scripts/set_ep5hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/A/skill/scripts/set_ep5hq.py",
+   "size_bytes": 488,
+   "sha256": "d3371bee74e0508027e564d573fc85769919f14cf2cafe1f05d3ca953e695266",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-065",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/B/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/NOTES.md",
+   "size_bytes": 1410,
+   "sha256": "e458d7dd14d3576023082c4030fb08bf8f8027ba176a5d12fca0e2f97c9a4e7e",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-066",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/chars.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/chars.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/chars.py",
+   "size_bytes": 329,
+   "sha256": "8b71f489e3d334d4b35086a49d4f9219c035a8909880b2ceae58f3b5c2282b75",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-067",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/cmp.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/cmp.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/cmp.py",
+   "size_bytes": 409,
+   "sha256": "c9bffe3bed4e38fbe0c0e4094a7becd785c488cd6013e4b2e8b4d0b4912d6a3c",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-068",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/r.sh",
+   "storage": "committed",
+   "path": "originals/look-designs/B/r.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/r.sh",
+   "size_bytes": 435,
+   "sha256": "e48a0bdf343408dc5fb23db2518c82a6f695419fd2d87b90ca210942e1bb6628",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-069",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/brick_engine.py",
+   "size_bytes": 51875,
+   "sha256": "d19c64bc9c0d079f8168e4b953abdded6b221046cc61459ee8223e5fd25694b5",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-070",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/director.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/director.py",
+   "size_bytes": 30771,
+   "sha256": "a26e0cc9551801797a609b082491706a02f9123432519b8772c280ce76aee583",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-071",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/figure_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/figure_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/figure_b.py",
+   "size_bytes": 40896,
+   "sha256": "05effde9c7ad2368e824daf141756c6d9a014cca14984e9348cd4940c46da853",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-072",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/figure_ref.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/figure_ref.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/figure_ref.py",
+   "size_bytes": 51248,
+   "sha256": "c6768678f08024eb32562dd2670cc71faa2029f51ef161fd5da367418381e6e6",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-073",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/lookdev.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/lookdev.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/lookdev.py",
+   "size_bytes": 7974,
+   "sha256": "76cf88f5285ebd5ae674e952a95f92ca207a1bdbdbb75d9244f192e4892c6995",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-074",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/motion.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/motion.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/motion.py",
+   "size_bytes": 1732,
+   "sha256": "768191fbf7242a3e56b24cf2c983b44f800d7a080675426b757038c1299edf8b",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-075",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/props_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/props_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/props_b.py",
+   "size_bytes": 12069,
+   "sha256": "06780f729e90205d6adc151d2ddcb20623962c5ccfa35b341d231cd7a5bb36ef",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-076",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/room.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/room.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/room.py",
+   "size_bytes": 19261,
+   "sha256": "6ce017d62c528dbb46b0d034d328571e4e1c3b939a221c78ef2e234c7da8deb9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-077",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/set_ep1.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/set_ep1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/set_ep1.py",
+   "size_bytes": 8741,
+   "sha256": "2e2b78e39e70fc4f57e45d2524467144ed14fb7c14935cb0513cd1d25b6f7291",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-078",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/set_ep4hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/set_ep4hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/set_ep4hq.py",
+   "size_bytes": 5832,
+   "sha256": "d902890125e0dbc47f20aff6fc1f09c3466fe857eb1de2c46b81022b542c9157",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-079",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/set_ep5hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/set_ep5hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/set_ep5hq.py",
+   "size_bytes": 488,
+   "sha256": "d3371bee74e0508027e564d573fc85769919f14cf2cafe1f05d3ca953e695266",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-080",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/B/skill/scripts/texb.py",
+   "storage": "committed",
+   "path": "originals/look-designs/B/skill/scripts/texb.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/B/skill/scripts/texb.py",
+   "size_bytes": 21231,
+   "sha256": "316ca561baf985bb1e113616ddbb0f1718a6c3f076ca530af254ac8f39775780",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-081",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/D/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/NOTES.md",
+   "size_bytes": 4345,
+   "sha256": "a5d44ade59d6c616cee5a239cc924907416b9caadba3d186a6a14d201ddf7e3f",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-082",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/chars.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/chars.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/chars.py",
+   "size_bytes": 329,
+   "sha256": "8b71f489e3d334d4b35086a49d4f9219c035a8909880b2ceae58f3b5c2282b75",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-083",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/cmp.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/cmp.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/cmp.py",
+   "size_bytes": 417,
+   "sha256": "64465873f2b0cc88d2015805d140cd3b7cc6d15896b3446e676e5bac6eb83fac",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-084",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/r.sh",
+   "storage": "committed",
+   "path": "originals/look-designs/D/r.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/r.sh",
+   "size_bytes": 499,
+   "sha256": "ceb363492f8a26db71c7503d4caaf0e108dfbd2a2fd8c6be9414118f0964dfd9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-085",
+   "type": "configuration",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/review.json",
+   "storage": "committed",
+   "path": "originals/look-designs/D/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/review.json",
+   "size_bytes": 2942,
+   "sha256": "09eb0961d3757a679bb83f51ce99fcb84ef8744435a0927d24f9b32244c8ae8a",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-086",
+   "type": "configuration",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/review_r7.json",
+   "storage": "committed",
+   "path": "originals/look-designs/D/review_r7.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/w/review_r7.json",
+   "size_bytes": 1769,
+   "sha256": "f34ee8963b049a628529135c7a8ecafc1c38cf7608b9a1e83d57d7a00e69efc5",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-087",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/brick_engine.py",
+   "size_bytes": 51077,
+   "sha256": "b14602590021e15a4450e1f2a8d63f93263f0b046e13c49635d19ddb16c9ce49",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-088",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/director.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/director.py",
+   "size_bytes": 30771,
+   "sha256": "a26e0cc9551801797a609b082491706a02f9123432519b8772c280ce76aee583",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-089",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/figure_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/figure_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/figure_b.py",
+   "size_bytes": 30228,
+   "sha256": "b3577d89439f3e4d9eeb6a5b3ae14909babea35886f04a801b4f0d859a188c46",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-090",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/figure_ref.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/figure_ref.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/figure_ref.py",
+   "size_bytes": 51248,
+   "sha256": "c6768678f08024eb32562dd2670cc71faa2029f51ef161fd5da367418381e6e6",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-091",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/lookdev.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/lookdev.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/lookdev.py",
+   "size_bytes": 8803,
+   "sha256": "56f2edce940692dddce07fc35d2be16bc4244a54a0e287c817af374b672ff7cd",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-092",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/motion.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/motion.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/motion.py",
+   "size_bytes": 1732,
+   "sha256": "768191fbf7242a3e56b24cf2c983b44f800d7a080675426b757038c1299edf8b",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-093",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/newhair.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/newhair.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/newhair.py",
+   "size_bytes": 785,
+   "sha256": "52429a37059d79095453597f960ec7244ab3e312604a9c42c5c4c15884aa5593",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-094",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/props_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/props_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/props_b.py",
+   "size_bytes": 12069,
+   "sha256": "9d13a272e0a2db51c0825fe35b2ddb2c46500a11b3cb9c3e27c8e42c6342cda3",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-095",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/room.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/room.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/room.py",
+   "size_bytes": 19356,
+   "sha256": "67705fc6645d9816bdeef5ad1065eff02386b82a2f16981edec25be6503ef04f",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-096",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/sculpt.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/sculpt.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/sculpt.py",
+   "size_bytes": 17027,
+   "sha256": "48420aa7db1a6c75f6626012579eabdfcd7147b55b95463ba099bbf9b5bffed9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-097",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/set_ep1.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/set_ep1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/set_ep1.py",
+   "size_bytes": 8741,
+   "sha256": "2e2b78e39e70fc4f57e45d2524467144ed14fb7c14935cb0513cd1d25b6f7291",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-098",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/set_ep4hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/set_ep4hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/set_ep4hq.py",
+   "size_bytes": 5832,
+   "sha256": "d902890125e0dbc47f20aff6fc1f09c3466fe857eb1de2c46b81022b542c9157",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-099",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/set_ep5hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/set_ep5hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/set_ep5hq.py",
+   "size_bytes": 488,
+   "sha256": "d3371bee74e0508027e564d573fc85769919f14cf2cafe1f05d3ca953e695266",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-100",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/D/skill/scripts/texb.py",
+   "storage": "committed",
+   "path": "originals/look-designs/D/skill/scripts/texb.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/D/skill/scripts/texb.py",
+   "size_bytes": 21385,
+   "sha256": "4c995962dcf6cf5fce99d49bdbff8e7c5b3ff5d36e295e891b4b3c6e747f660b",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-101",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/E/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/NOTES.md",
+   "size_bytes": 2794,
+   "sha256": "3c573cb58474760a1de50cd16c219ea9a3830b74ba33c2ccdb359b86522d8648",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-102",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/animtest.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/animtest.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/animtest.py",
+   "size_bytes": 1523,
+   "sha256": "ee8fc8464e178309025913171add0400cb11e12f03e0600df516ef9dd9c1f76a",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-103",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/big.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/big.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/big.py",
+   "size_bytes": 390,
+   "sha256": "d9e8e37acf329c07f6cc9459bb742a5f96eb29f82bf4acf72742922a5db9f001",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-104",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/charsheet.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/charsheet.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/charsheet.py",
+   "size_bytes": 2183,
+   "sha256": "4a94f69e1feba2f8d2f539e59ac2244e324f375acc87cca1483cdc90538264a0",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-105",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/compare.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/compare.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/compare.py",
+   "size_bytes": 577,
+   "sha256": "4f2c1f508005a97693c43df8ffeafcaea430d63cdacac6e23197cdc4eec35df9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-106",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/crop1.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/crop1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/crop1.py",
+   "size_bytes": 429,
+   "sha256": "26dd6e5f77f6845385daec75aa707edc020eedf04d8e4194141ef3933d0d9330",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-107",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/grade_a.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/grade_a.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/grade_a.py",
+   "size_bytes": 1192,
+   "sha256": "8836af81497f0ac965f5f1d500d7bfda9b6478087e37066305e33ebbffbae501",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-108",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/make_tex.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/make_tex.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/make_tex.py",
+   "size_bytes": 25096,
+   "sha256": "39671f2d939d1e4f6c321e09091e6b600171e4bfb881aef93bc8f107f233676f",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-109",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/probe.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/probe.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/probe.py",
+   "size_bytes": 1217,
+   "sha256": "c314dc9fba3bbdf0dd995237bbd39b27654f34fc006a6f64e64bee9c77b2eefc",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-110",
+   "type": "configuration",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/review.json",
+   "storage": "committed",
+   "path": "originals/look-designs/E/review.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/review.json",
+   "size_bytes": 3693,
+   "sha256": "bbb3c5d8939b6f989d4b2f062bad6a543a0aa43d3d40847bcbf71e4c00c26ae9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-111",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/round.sh",
+   "storage": "committed",
+   "path": "originals/look-designs/E/round.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/round.sh",
+   "size_bytes": 433,
+   "sha256": "3cf9c09b4a5b2ed00961709934682ca3f2de2cbb7980bd107cb19ef755a2c1bb",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-112",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/shots.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/shots.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/shots.py",
+   "size_bytes": 11099,
+   "sha256": "fec79507db7392577d0ba126aec7922c88934d818930eb7ef376b2bee959af12",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-113",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/zoom.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/zoom.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/zoom.py",
+   "size_bytes": 573,
+   "sha256": "bdc945fe16c0445e31ade0d8fe4761e12300e3a254ae544877ac9b7af935896d",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-114",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/brick_engine.py",
+   "size_bytes": 51077,
+   "sha256": "b14602590021e15a4450e1f2a8d63f93263f0b046e13c49635d19ddb16c9ce49",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-115",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/director.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/director.py",
+   "size_bytes": 30771,
+   "sha256": "a26e0cc9551801797a609b082491706a02f9123432519b8772c280ce76aee583",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-116",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/figure_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/figure_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/figure_b.py",
+   "size_bytes": 40896,
+   "sha256": "05effde9c7ad2368e824daf141756c6d9a014cca14984e9348cd4940c46da853",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-117",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/figure_e.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/figure_e.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/figure_e.py",
+   "size_bytes": 13445,
+   "sha256": "22399331bc5de63cb14ee565a4b1869cf4ed4a1efaca6b2559cab914941b6939",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-118",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/figure_ref.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/figure_ref.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/figure_ref.py",
+   "size_bytes": 51248,
+   "sha256": "c6768678f08024eb32562dd2670cc71faa2029f51ef161fd5da367418381e6e6",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-119",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/figure_sculpt.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/figure_sculpt.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/figure_sculpt.py",
+   "size_bytes": 51034,
+   "sha256": "6dc98fee67ca0cc80bb1ecfab07d29bcb2567dd9298066f9e2f79a52fcf4d494",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-120",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/hairshell.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/hairshell.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/hairshell.py",
+   "size_bytes": 6899,
+   "sha256": "3e617d8af950c4fe8638d63924277d174fa5d834285ddb5747fd7e84e4adf1f7",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-121",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/newhair.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/newhair.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/newhair.py",
+   "size_bytes": 785,
+   "sha256": "52429a37059d79095453597f960ec7244ab3e312604a9c42c5c4c15884aa5593",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-122",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/props_a.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/props_a.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/props_a.py",
+   "size_bytes": 8105,
+   "sha256": "90ab3ed2a5c850e95dbb125dd54951584d0523307ee8cf4d4640f4915959ab13",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-123",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/room.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/room.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/room.py",
+   "size_bytes": 25034,
+   "sha256": "122b396c08beb8af6d5506fb5fbe36f1b01895ca67ef07b23a3c935f34598f18",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-124",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/set_ep1.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/set_ep1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/set_ep1.py",
+   "size_bytes": 8741,
+   "sha256": "2e2b78e39e70fc4f57e45d2524467144ed14fb7c14935cb0513cd1d25b6f7291",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-125",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/set_ep4hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/set_ep4hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/set_ep4hq.py",
+   "size_bytes": 5832,
+   "sha256": "d902890125e0dbc47f20aff6fc1f09c3466fe857eb1de2c46b81022b542c9157",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-126",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/set_ep5hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/set_ep5hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/set_ep5hq.py",
+   "size_bytes": 488,
+   "sha256": "d3371bee74e0508027e564d573fc85769919f14cf2cafe1f05d3ca953e695266",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-127",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/E/skill/scripts/texb.py",
+   "storage": "committed",
+   "path": "originals/look-designs/E/skill/scripts/texb.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/E/skill/scripts/texb.py",
+   "size_bytes": 21409,
+   "sha256": "7df42e7d08599bf5d42b61b3f5904c659ab97a3f680950e6cefcdc3440258c27",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-128",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/M/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/NOTES.md",
+   "size_bytes": 7268,
+   "sha256": "a294d232c8d1187716f3a7bb64b650d39941697f4a2e47e0b517c74d8e1fe97d",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-129",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/chars.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/chars.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/chars.py",
+   "size_bytes": 329,
+   "sha256": "8b71f489e3d334d4b35086a49d4f9219c035a8909880b2ceae58f3b5c2282b75",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-130",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/cmp.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/cmp.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/cmp.py",
+   "size_bytes": 417,
+   "sha256": "64465873f2b0cc88d2015805d140cd3b7cc6d15896b3446e676e5bac6eb83fac",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-131",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/mk.sh",
+   "storage": "committed",
+   "path": "originals/look-designs/M/mk.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/mk.sh",
+   "size_bytes": 831,
+   "sha256": "387304192e52c40141d9b640071f038fe552356da61153bde0b7e9365ae2ef05",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-132",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/r.sh",
+   "storage": "committed",
+   "path": "originals/look-designs/M/r.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/r.sh",
+   "size_bytes": 499,
+   "sha256": "ceb363492f8a26db71c7503d4caaf0e108dfbd2a2fd8c6be9414118f0964dfd9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-133",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/actor.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/actor.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/actor.py",
+   "size_bytes": 12025,
+   "sha256": "0dc9cd5acba05d2bce339713a100cd1a672e016fbdac85d9fe2b0cb423ba14c7",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-134",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/brick_engine.py",
+   "size_bytes": 51077,
+   "sha256": "b14602590021e15a4450e1f2a8d63f93263f0b046e13c49635d19ddb16c9ce49",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-135",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/clip.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/clip.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/clip.py",
+   "size_bytes": 7422,
+   "sha256": "577a773594a633803ca8d2a740753726e164964dc3771d65bc1839735e38231c",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-136",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/director.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/director.py",
+   "size_bytes": 30771,
+   "sha256": "a26e0cc9551801797a609b082491706a02f9123432519b8772c280ce76aee583",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-137",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/figure_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/figure_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/figure_b.py",
+   "size_bytes": 30634,
+   "sha256": "9db64daa41edbf61ae1f073b383347b9c368d81957ff3590ef49463f886606d8",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-138",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/figure_ref.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/figure_ref.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/figure_ref.py",
+   "size_bytes": 51248,
+   "sha256": "c6768678f08024eb32562dd2670cc71faa2029f51ef161fd5da367418381e6e6",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-139",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/fx.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/fx.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/fx.py",
+   "size_bytes": 5719,
+   "sha256": "e6509fdfb0f11707946d02533f3158b8c970b767b33ba1bf13f221599d39c70c",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-140",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/handmorph.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/handmorph.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/handmorph.py",
+   "size_bytes": 3096,
+   "sha256": "6bc2c454e508e4bd3436e2e4cbde0bf277172908ab3ea5090ed5831ceb64f971",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-141",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/lipsync.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/lipsync.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/lipsync.py",
+   "size_bytes": 6327,
+   "sha256": "c1218303c09223466634423596167ad8886299f10c63e72008eb012ba2c2f173",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-142",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/lookdev.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/lookdev.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/lookdev.py",
+   "size_bytes": 8522,
+   "sha256": "2f94bf609d1a098dbd3d7df8308bbe7921c41552220096bc3cc2cad8e7bf9cc8",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-143",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/motion.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/motion.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/motion.py",
+   "size_bytes": 1732,
+   "sha256": "768191fbf7242a3e56b24cf2c983b44f800d7a080675426b757038c1299edf8b",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-144",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/props_b.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/props_b.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/props_b.py",
+   "size_bytes": 12073,
+   "sha256": "d3fb209651c0d1e08c211ff148409cd0b706a588e01e38b3146bc66360aed8ea",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-145",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/room.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/room.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/room.py",
+   "size_bytes": 19274,
+   "sha256": "1f7fb92008450b5303746720e20079f527ec40a45e6e008d5d1cb74bc071d54c",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-146",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/sculpt.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/sculpt.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/sculpt.py",
+   "size_bytes": 17034,
+   "sha256": "30e8800d8d920c9643730b300dbeab426581b73705c336234eb137a74cfe63a1",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-147",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/set_ep1.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/set_ep1.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/set_ep1.py",
+   "size_bytes": 8741,
+   "sha256": "2e2b78e39e70fc4f57e45d2524467144ed14fb7c14935cb0513cd1d25b6f7291",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-148",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/set_ep4hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/set_ep4hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/set_ep4hq.py",
+   "size_bytes": 5832,
+   "sha256": "d902890125e0dbc47f20aff6fc1f09c3466fe857eb1de2c46b81022b542c9157",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-149",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/set_ep5hq.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/set_ep5hq.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/set_ep5hq.py",
+   "size_bytes": 488,
+   "sha256": "d3371bee74e0508027e564d573fc85769919f14cf2cafe1f05d3ca953e695266",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-150",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/M/skill/scripts/texb.py",
+   "storage": "committed",
+   "path": "originals/look-designs/M/skill/scripts/texb.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/M/skill/scripts/texb.py",
+   "size_bytes": 24069,
+   "sha256": "2af88faffda83dcc22268e161c45cc25a3facbe51e81ea8fdfdd30527ea2e16d",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-151",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_black/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_black/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_black/NOTES.md",
+   "size_bytes": 2533,
+   "sha256": "a4907016af2f90b998f921bdf78383854a01cefc5d25b9525e4a98cf3e8d7f22",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-152",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_black/hair.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_black/hair.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_black/hair.py",
+   "size_bytes": 20990,
+   "sha256": "7e1afdc2e96153098b1a55e87aa0a99d0cdb2f0eceecceb9084e0037352fe7cf",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-153",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_black/shot.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_black/shot.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_black/shot.py",
+   "size_bytes": 2693,
+   "sha256": "3a048ff5b72020a53676609a1af91a7725b7c22316cfaae3fc245c29b43d282c",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-154",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_black/shotE.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_black/shotE.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_black/shotE.py",
+   "size_bytes": 453,
+   "sha256": "44056062772936196af7b8858444eb94c0a9f59d0b5496fb31c0d6f69a577f9e",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-155",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_black/strip.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_black/strip.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_black/strip.py",
+   "size_bytes": 1101,
+   "sha256": "ece56bf7e6687908f2ad7626b4b74dfdd7c506030c2def8f157897b8eb41e776",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-156",
+   "type": "other",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/NOTES.md",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/NOTES.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/NOTES.md",
+   "size_bytes": 3998,
+   "sha256": "dce2dff44fb5d640f9cffba410748e77e5e538cd431ae4148c3510f641495ea9",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-157",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/hair.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/hair.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/hair.py",
+   "size_bytes": 21387,
+   "sha256": "8e6b299d7751baf83caf0c8aa98d8a79e280d5f6542b5ee78e5d38f087116c1a",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-158",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/shot.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/shot.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/shot.py",
+   "size_bytes": 1388,
+   "sha256": "adc1ac0329f3a975b2f07342366087403cec1c060c96e1055a4f2688465dd07b",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-159",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/strip.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/strip.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/strip.py",
+   "size_bytes": 850,
+   "sha256": "bd9e9ddde2bd25fed96736f8933ff418f3537b175450d134894551b7091df0ee",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-160",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/strip.sh",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/strip.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/strip.sh",
+   "size_bytes": 267,
+   "sha256": "149a7f9e45df3a4fb02ca4711e756a5e426c5b5a1d3b958a2d59eae364b460db",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-161",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/test.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/test.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/test.py",
+   "size_bytes": 2300,
+   "sha256": "b8eb3b7c193d91170cdc8eb5b55738e7079dbb0a47fbfde7a2062cb0cfb839bf",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-162",
+   "type": "script",
+   "description": "Look, hair or motion experiment: code, notes or review scores: look-designs/hair_grey/test_e.py",
+   "storage": "committed",
+   "path": "originals/look-designs/hair_grey/test_e.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/hair_grey/test_e.py",
+   "size_bytes": 1915,
+   "sha256": "d96726b88aaa96d2c0ac3faaf675c53a089fbba1faa7c86c840ba6f1a31fe38a",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-163",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/brick-sitcom-look.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/brick-sitcom-look.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/brick-sitcom-look.md",
+   "size_bytes": 1275,
+   "sha256": "0d35237816af2fe31501b189c6fa7d22d73c3dd06260ad6690ab5013cb300fc4",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-164",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/design-b-people.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/design-b-people.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/design-b-people.md",
+   "size_bytes": 977,
+   "sha256": "2d3c6e65b11045865862ee1d106eea92d4972fe4b77cb767a4788234e5d60157",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-165",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/frame-qa-loop.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/frame-qa-loop.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/frame-qa-loop.md",
+   "size_bytes": 1115,
+   "sha256": "c08eea499c1bef4cafe208e8a36d40fef660b5f496d6c77a9f5cef44c5ba0ef6",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-166",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/handoff-new-chat.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/handoff-new-chat.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/handoff-new-chat.md",
+   "size_bytes": 577,
+   "sha256": "64c5e0c5ab8b15541d37329606e3ba737e4a3be18c39bf48f342c6df6313a4b4",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-167",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/match-higgsfield-everything.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/match-higgsfield-everything.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/match-higgsfield-everything.md",
+   "size_bytes": 1188,
+   "sha256": "c7037053c1c997f6bd5216c6aa5b7aa4f1207a5272da2dfbc4c13da4c595815a",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-168",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/one-continuous-look.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/one-continuous-look.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/one-continuous-look.md",
+   "size_bytes": 922,
+   "sha256": "18b7d2f547586f94a4ac7c0b06d7511422fb3b5462d316e887cd987435265d81",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-169",
+   "type": "other",
+   "description": "Memory note on the user's preferences: memory-notes/samples-before-renders.md",
+   "storage": "committed",
+   "path": "originals/memory-notes/samples-before-renders.md",
+   "source_location": "User's Windows PC: C:/Users/justi/.claude/projects/C--Users-justi-OneDrive-Desktop-AI-slop-for-claude/memory/samples-before-renders.md",
+   "size_bytes": 793,
+   "sha256": "5c808fafe4034959a5300cfe9965d09c25ced8ef57168d209109efef35d047cc",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-170",
+   "type": "other",
+   "description": "Preview or comparison board: previews/COMBO_shots.jpg",
+   "storage": "committed",
+   "path": "originals/previews/COMBO_shots.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/COMBO_shots.jpg",
+   "size_bytes": 142125,
+   "sha256": "80ff265af4bcd5c70d96db98d3dd01b629bb4f58a3c91e82079736876eda07df",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-171",
+   "type": "other",
+   "description": "Preview or comparison board: previews/EP2_board_graded.jpg",
+   "storage": "committed",
+   "path": "originals/previews/EP2_board_graded.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/EP2_board_graded.jpg",
+   "size_bytes": 680801,
+   "sha256": "e25b47f066aea1b04774b4c13ebf67aa91e9549f86ceb7467d176f752607fe46",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-172",
+   "type": "other",
+   "description": "Preview or comparison board: previews/EP3_board_graded.jpg",
+   "storage": "committed",
+   "path": "originals/previews/EP3_board_graded.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/EP3_board_graded.jpg",
+   "size_bytes": 860492,
+   "sha256": "bcd2de6ce7fad2dce0896043572b504253b655304ecae4df3492307edcc64402",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-173",
+   "type": "other",
+   "description": "Preview or comparison board: previews/EP4_board_graded.jpg",
+   "storage": "committed",
+   "path": "originals/previews/EP4_board_graded.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/EP4_board_graded.jpg",
+   "size_bytes": 294869,
+   "sha256": "e03307c31575a12d1ecced806eb5e55b7dc70103d284f9d36fd74cbe9a8c7487",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-174",
+   "type": "other",
+   "description": "Preview or comparison board: previews/EP5_board_graded.jpg",
+   "storage": "committed",
+   "path": "originals/previews/EP5_board_graded.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/EP5_board_graded.jpg",
+   "size_bytes": 367197,
+   "sha256": "f2ce10553a69c802a763c8fef60c28b0a90742455cec0a05d9459af09b1d173a",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-175",
+   "type": "other",
+   "description": "Preview or comparison board: previews/designs_D_E_board.jpg",
+   "storage": "committed",
+   "path": "originals/previews/designs_D_E_board.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/designs_D_E_board.jpg",
+   "size_bytes": 654165,
+   "sha256": "783d3df9e7c2cf2599967bfb5f22b6ed10bb0ddb48b24b103d5a4d88d1b04f08",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-176",
+   "type": "other",
+   "description": "Preview or comparison board: previews/engine_likeness_fixes.jpg",
+   "storage": "committed",
+   "path": "originals/previews/engine_likeness_fixes.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/engine_likeness_fixes.jpg",
+   "size_bytes": 91101,
+   "sha256": "25f2f79b58f5ed9e0eb2d121129410b4ccd419925b9f82737cf590741838fc05",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-177",
+   "type": "video",
+   "description": "Motion test clip: previews/motion_test_side_by_side.mp4",
+   "storage": "committed",
+   "path": "originals/previews/motion_test_side_by_side.mp4",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/motion_test_side_by_side.mp4",
+   "size_bytes": 1227365,
+   "sha256": "685004f0651fb287196c51f182591b0bcac3b255a964a73b169bad70e996a0b8",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-178",
+   "type": "video",
+   "description": "Motion test clip: previews/motion_test_tea_pour.mp4",
+   "storage": "committed",
+   "path": "originals/previews/motion_test_tea_pour.mp4",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/motion_test_tea_pour.mp4",
+   "size_bytes": 895158,
+   "sha256": "3549e99f9e109ced2aa6538fa5feffe3afadf47d91dc6397cbe09a99d70342be",
+   "authority": [
+    "experimental"
+   ]
+  },
+  {
+   "id": "EXP-04-F-179",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_CHEF.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_CHEF.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_CHEF.jpg",
+   "size_bytes": 183852,
+   "sha256": "dce2dd323ff4342d018545b4123f7df2d8445b29027eac49725def222ae5246c",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-180",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_GIRL.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_GIRL.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_GIRL.jpg",
+   "size_bytes": 205351,
+   "sha256": "b4eb9ffbba87627a54f2a62c8d2095825da0f1f5d4d8aa12466cb82b5839cf7d",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-181",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_GRANDMA.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_GRANDMA.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_GRANDMA.jpg",
+   "size_bytes": 231712,
+   "sha256": "5135d83679c641b656da2774d7093928e32a8ebb5f80d543e110c68de519c7ef",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-182",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_GRANDPA.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_GRANDPA.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_GRANDPA.jpg",
+   "size_bytes": 244077,
+   "sha256": "c5038cf6f585a1b34d4ce14485835f40bd77e0fce28c8b4e2af789943f4d51f4",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-183",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_MOM.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_MOM.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_MOM.jpg",
+   "size_bytes": 203571,
+   "sha256": "8be7cd14ad6c1c65bf5eb3c343491d8f8ba1d3ee37d492ba3b55633ff8413704",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-184",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_MR_WU.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_MR_WU.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_MR_WU.jpg",
+   "size_bytes": 179877,
+   "sha256": "34a8a12657704c3ce359c070f58d3d9fe349eb0168b9797f70d8e1daaaea578e",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-185",
+   "type": "other",
+   "description": "Preview or comparison board: previews/refs_ROBOT.jpg",
+   "storage": "committed",
+   "path": "originals/previews/refs_ROBOT.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/sheets/final_ROBOT.jpg",
+   "size_bytes": 146420,
+   "sha256": "a4cec96c349cf4b526930f240bc7e3c91ad188e8a5a05ca3e99e0be15cc040e5",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-186",
+   "type": "other",
+   "description": "Preview or comparison board: previews/render_speed_cmp.jpg",
+   "storage": "committed",
+   "path": "originals/previews/render_speed_cmp.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/speed/cmp.jpg",
+   "size_bytes": 339481,
+   "sha256": "07ef7da4c1524d29c6379d290b442c1a26dd37c52286dafe7bfccb196edd7dee",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-187",
+   "type": "other",
+   "description": "Preview or comparison board: previews/three_designs_board.jpg",
+   "storage": "committed",
+   "path": "originals/previews/three_designs_board.jpg",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/three_designs_board.jpg",
+   "size_bytes": 915147,
+   "sha256": "f68423d4d39d6cd6579e0474006df4e5de5c1334e74d1dbfdbed80fa62069285",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-188",
+   "type": "skill",
+   "description": "brick-sitcom-studio skill file that differs from the copy in brick-sitcom-rebuild: skill/brick-sitcom-studio/SKILL.md",
+   "storage": "committed",
+   "path": "originals/skill/brick-sitcom-studio/SKILL.md",
+   "source_location": "User's Windows PC: D:/AI slop for claude/src_extract/brick-sitcom-studio/SKILL.md",
+   "size_bytes": 9948,
+   "sha256": "11c7ea0ef1e76cd1f873179d4167171dd8168d4001b424bf1a165e4a1da54313",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-189",
+   "type": "skill",
+   "description": "brick-sitcom-studio skill file that differs from the copy in brick-sitcom-rebuild: skill/brick-sitcom-studio/episodes/ep07.json",
+   "storage": "committed",
+   "path": "originals/skill/brick-sitcom-studio/episodes/ep07.json",
+   "source_location": "User's Windows PC: D:/AI slop for claude/src_extract/brick-sitcom-studio/episodes/ep07.json",
+   "size_bytes": 11949,
+   "sha256": "ec502fb83eb504265a3e2ccca92b5bc94d5e2795888c7a719f4a1e0148c6e683",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-190",
+   "type": "skill",
+   "description": "brick-sitcom-studio skill file that differs from the copy in brick-sitcom-rebuild: skill/brick-sitcom-studio/scripts/brick_engine.py",
+   "storage": "committed",
+   "path": "originals/skill/brick-sitcom-studio/scripts/brick_engine.py",
+   "source_location": "User's Windows PC: D:/AI slop for claude/src_extract/brick-sitcom-studio/scripts/brick_engine.py",
+   "size_bytes": 39976,
+   "sha256": "1c8b2e6669b47e4f7396c47f44c44490f4633df5d5a34d0409c417604840dbae",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-191",
+   "type": "skill",
+   "description": "brick-sitcom-studio skill file that differs from the copy in brick-sitcom-rebuild: skill/brick-sitcom-studio/scripts/director.py",
+   "storage": "committed",
+   "path": "originals/skill/brick-sitcom-studio/scripts/director.py",
+   "source_location": "User's Windows PC: D:/AI slop for claude/src_extract/brick-sitcom-studio/scripts/director.py",
+   "size_bytes": 24701,
+   "sha256": "69660f2728544e0aac9fba495ce14df9aa9f954efd3c0c2cfad55187e11f11d3",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-192",
+   "type": "skill",
+   "description": "brick-sitcom-studio skill file that differs from the copy in brick-sitcom-rebuild: skill/brick-sitcom-studio/scripts/voices.py",
+   "storage": "committed",
+   "path": "originals/skill/brick-sitcom-studio/scripts/voices.py",
+   "source_location": "User's Windows PC: D:/AI slop for claude/src_extract/brick-sitcom-studio/scripts/voices.py",
+   "size_bytes": 3981,
+   "sha256": "59d4c958e618d53e5b171010c7545941e2106325355c28431851b71a7a0f264d",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-193",
+   "type": "script",
+   "description": "Production tool: tools/final-render/build_plan.py",
+   "storage": "committed",
+   "path": "originals/tools/final-render/build_plan.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/build_plan.py",
+   "size_bytes": 7538,
+   "sha256": "344a66a854374989bbfa219679d1396be0a61a442b66702f1178744f8015039a",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-194",
+   "type": "configuration",
+   "description": "Production tool: tools/final-render/plan.json",
+   "storage": "committed",
+   "path": "originals/tools/final-render/plan.json",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/plan.json",
+   "size_bytes": 17419,
+   "sha256": "eb1d344442a4a5faa73010631517722ced8c30119209f183f27299216c407a69",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-195",
+   "type": "other",
+   "description": "Production tool: tools/final-render/queue.log",
+   "storage": "committed",
+   "path": "originals/tools/final-render/queue.log",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/queue.log",
+   "size_bytes": 714,
+   "sha256": "7a8ad0a88ab586846658fbe7d96c032ec929c32f38a4a98d0ac0adb6d8034907",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-196",
+   "type": "script",
+   "description": "Production tool: tools/final-render/queue.sh",
+   "storage": "committed",
+   "path": "originals/tools/final-render/queue.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/queue.sh",
+   "size_bytes": 1138,
+   "sha256": "1b6d274ac2e2f54529e027342c89e5c744bc33c043dc1fd058e6ad36ce0813d2",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-197",
+   "type": "script",
+   "description": "Production tool: tools/final-render/queue_ep2.sh",
+   "storage": "committed",
+   "path": "originals/tools/final-render/queue_ep2.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/queue_ep2.sh",
+   "size_bytes": 946,
+   "sha256": "20c69b39b8980516ea8058e4e8ebd0badb90001b1e288af7a125b1ee36eb4598",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-198",
+   "type": "other",
+   "description": "Production tool: tools/final-render/redo.txt",
+   "storage": "committed",
+   "path": "originals/tools/final-render/redo.txt",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/redo.txt",
+   "size_bytes": 18,
+   "sha256": "9739103b29db40a97b1eb03b4099102718b42fe2f69213cbc3f1e6616d9915ce",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-199",
+   "type": "script",
+   "description": "Production tool: tools/look4/board_de.py",
+   "storage": "committed",
+   "path": "originals/tools/look4/board_de.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/board_de.py",
+   "size_bytes": 775,
+   "sha256": "b97e023de7b9b3d5388c5a8755af725826e5114840c018b9042f369090191672",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-200",
+   "type": "script",
+   "description": "Production tool: tools/look4/crops.py",
+   "storage": "committed",
+   "path": "originals/tools/look4/crops.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/crops.py",
+   "size_bytes": 1404,
+   "sha256": "8702cc35fd3e6852db7e9acb1579d6f78720fc32ab98cc61bab87d31cdfdabde",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-201",
+   "type": "script",
+   "description": "Production tool: tools/look4/gpu.sh",
+   "storage": "committed",
+   "path": "originals/tools/look4/gpu.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/gpu.sh",
+   "size_bytes": 2345,
+   "sha256": "a040bb4612632bcd32b0bfdaf395a94fd3962aa4e01b4bc33815219c9aed4a38",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-202",
+   "type": "script",
+   "description": "Production tool: tools/look4/gpu_old.sh",
+   "storage": "committed",
+   "path": "originals/tools/look4/gpu_old.sh",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/gpu_old.sh",
+   "size_bytes": 511,
+   "sha256": "916e858b069b1677007035b3931a59bf22c0593da6659385220cd5543d478acb",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-203",
+   "type": "script",
+   "description": "Production tool: tools/look4/pack.py",
+   "storage": "committed",
+   "path": "originals/tools/look4/pack.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/pack.py",
+   "size_bytes": 2143,
+   "sha256": "89575aa728d7c15b54e155265165c8c92665c72fee47666e8cd7eaaa3ca748c2",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-204",
+   "type": "script",
+   "description": "Production tool: tools/reference-sheets/sheets.py",
+   "storage": "committed",
+   "path": "originals/tools/reference-sheets/sheets.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/tools/sheets.py",
+   "size_bytes": 4260,
+   "sha256": "d7a1b523ae1af91a79185d9ab76f26e7c32effbfa50695e116e451645a5ba43b",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-205",
+   "type": "script",
+   "description": "Production tool: tools/render-speed/bench.py",
+   "storage": "committed",
+   "path": "originals/tools/render-speed/bench.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/speed/bench.py",
+   "size_bytes": 1676,
+   "sha256": "c8ff64eebce77c321f517fc196b396f69dda4eda5b349494a3b0276bd36270cb",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-206",
+   "type": "script",
+   "description": "Production tool: tools/splice/overlay.py",
+   "storage": "committed",
+   "path": "originals/tools/splice/overlay.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/splice/overlay.py",
+   "size_bytes": 4076,
+   "sha256": "c1d40d59ebea3b38408578f4099b0bcdd61fd2b74f4ad0d4fdf4d987f9b66a51",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-207",
+   "type": "script",
+   "description": "Production tool: tools/splice/splice.py",
+   "storage": "committed",
+   "path": "originals/tools/splice/splice.py",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/splice/splice.py",
+   "size_bytes": 3875,
+   "sha256": "075c4ea2cf42bc36134e9e5bbc9719cca03756df52ad97c8e9a61809b88a2407",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-208",
+   "type": "other",
+   "description": "Verbatim user source text: user-source/user_messages_verbatim.md",
+   "storage": "committed",
+   "path": "originals/user-source/user_messages_verbatim.md",
+   "source_location": "User's Windows PC: extracted from the session record",
+   "size_bytes": 10374,
+   "sha256": "95b2c59e3e1acbb9d04998b68fd7c6c3e6f419fef3a2582d776cc41cd12d45ea",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-209",
+   "type": "other",
+   "description": "Verbatim user source text: user-source/viral_research_master_prompt.md",
+   "storage": "committed",
+   "path": "originals/user-source/viral_research_master_prompt.md",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/pasted_workflow.md",
+   "size_bytes": 44048,
+   "sha256": "3a6b511fa6fa93c1fee7b70cffd1c658614bc476ca402be10098e89031a73be0",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-210",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 065214 (Seedance 2.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/065214_7b1267.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/065214_7b1267.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 1060546,
+   "sha256": "c304b1ab1f561f6f3b8f2934abdbfa921a37c66a2841da4a9557b690a658f527",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-211",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 065707 (Seedance 2.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/065707_3855f2.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/065707_3855f2.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 772332,
+   "sha256": "ebdf29c4b5331d087c1869a9a3fd412c20a8099a6e1a95d00711082583f39710",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-212",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 070050 (Seedance 2.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/070050_6fd389.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/070050_6fd389.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 1189239,
+   "sha256": "fb5b7a4098691eb50db92dba8d2f7e56082e9ec5000cc8ed8c6269f04de4c2ea",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-213",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 070359 (Seedance 2.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/070359_eb1045.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/070359_eb1045.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 2105267,
+   "sha256": "81b8432906f6d9ff328b037506f2d5172a2ef74813f51109da7411c052bb219a",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-214",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 142457 (Seedance 2.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/142457_8cacf3.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/142457_8cacf3.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 3271368,
+   "sha256": "9917275f32b194d3a3543b934b5eeecd998f406b1177f321d1d57c83a6bd8708",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-215",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 142827 (Seedance 2.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/142827_e788c3.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/142827_e788c3.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 3158545,
+   "sha256": "3f6adecfbf01d305a00c7149df53b8d8c7b7c4efbdbc90176b7907f22e2e7ace",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-216",
+   "type": "motion_reference",
+   "description": "User's own Higgsfield video 142946 (Kling 4.5); look, motion and voice reference",
+   "storage": "committed",
+   "path": "originals/higgsfield-clips/142946_5fb125.mp4",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/hf/142946_5fb125.mp4 (temporary folder); also in the user's Higgsfield history",
+   "size_bytes": 5018529,
+   "sha256": "8d6a1f8c9fe750f4788ae78ac3eefaa866b934fd3d4e61cd32a1f600d204717d",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-217",
+   "type": "other",
+   "description": "Checksum listing of files not copied here because brick-sitcom-rebuild already holds them",
+   "storage": "committed",
+   "path": "originals/ALREADY_IN_BRICK_SITCOM_REBUILD.txt",
+   "source_location": "Generated for this export",
+   "size_bytes": 71797,
+   "sha256": "4214bf5256dff81ef6dda7e9ac7ece6c9c4830405583013067c1c6ddfa3d42d6",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-218",
+   "type": "character_sheet",
+   "description": "40 reference sheets, 7 voice clips, source notes for 8 characters, and lineup sheets A and B",
+   "storage": "referenced",
+   "source_location": "2manjustin/brick-sitcom-rebuild@0587ccbb, swarm/ (listing gives each path)",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Clone the repository at that commit; paths are in originals/ALREADY_IN_BRICK_SITCOM_REBUILD.txt",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-219",
+   "type": "skill",
+   "description": "Files of the brick-sitcom-studio skill and engine that are identical to the copies there",
+   "storage": "referenced",
+   "source_location": "2manjustin/brick-sitcom-rebuild@0587ccbb, swarm/ (listing gives each path)",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Clone the repository at that commit; paths are in originals/ALREADY_IN_BRICK_SITCOM_REBUILD.txt",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-220",
+   "type": "video",
+   "description": "The user's 306 s compilation, the quality reference",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/sample.mp4",
+   "size_bytes": 137054609,
+   "sha256": "a3081056e6c72faf2986408722d139f9a8fd6765fb6d4fc94a4a51acc8d949fd",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC; a backup is in original_video.zip",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-221",
+   "type": "video",
+   "description": "Backup of the compilation",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/project_backup/original_video.zip",
+   "size_bytes": 142144271,
+   "sha256": "7d58d0de059bd45b719797543d3e21dc2c7abe7562a593fcee632d15a60c003a",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-222",
+   "type": "skill",
+   "description": "Original skill zip supplied by the user",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/Downloads/brick-sitcom-studio.zip",
+   "size_bytes": 2686510,
+   "sha256": "83d8edb5c7851563d8b894b07c61e0f045b515ffa3609620ef693b6aacc00f57",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-223",
+   "type": "skill",
+   "description": "Skill v2 zip, older than the unpacked skill",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/brick-sitcom-studio-v2.zip",
+   "size_bytes": 33902651,
+   "sha256": "1736eda2188ef1d4236043695ec712f64263815eb7cf97417769fce88ef2c560",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-224",
+   "type": "other",
+   "description": "Designs B, D, E with textures and meshes",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/project_backup/look_designs_1_people_B_D_E.zip",
+   "size_bytes": 493178127,
+   "sha256": "d27827176bd0248a9324e017361af849e1ec0123fd311963402baeaa20bc86c2",
+   "authority": [
+    "experimental"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-225",
+   "type": "other",
+   "description": "Hair, motion test and full-HD target frames",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/project_backup/look_designs_2_hair_motion_target.zip",
+   "size_bytes": 674129667,
+   "sha256": "3d1b848b3aa4485fecd39e76f4b507c5ad60e96db5f9dbeb7799871d655c0d19",
+   "authority": [
+    "experimental"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-226",
+   "type": "other",
+   "description": "Episode engine with all working files",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/project_backup/episode_engine.zip",
+   "size_bytes": 498666458,
+   "sha256": "975f430b63dcb520d8bea4247198ddb482d6435c916de596c6bfa4ab9ed9f3e5",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-227",
+   "type": "other",
+   "description": "Design C and its dumplings",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/project_backup/design_C_dumplings.zip",
+   "size_bytes": 97261535,
+   "sha256": "492be15090990fc5619fb0ee805ee79ce7fb755ee27fb159b78e5434c8364515",
+   "authority": [
+    "experimental"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-228",
+   "type": "video",
+   "description": "Grind Mode draft in the rejected look",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/ep07_draft_old_look.mp4",
+   "size_bytes": 7862875,
+   "sha256": "5927e69cf5f94a5e1023114d0bf4a16ca7c845d2d5caaee5821a1badb6f3d6c0",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-229",
+   "type": "video",
+   "description": "Episode 4 preview cut, old look",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/preview_EP4.mp4",
+   "size_bytes": 17883014,
+   "sha256": "e6695c9a9a1327d40487b0bd15d75b56889c43cdb610e442db8ef46b47af2781",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-230",
+   "type": "video",
+   "description": "Episode 5 preview cut, old look",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/samples/preview_EP5.mp4",
+   "size_bytes": 25699906,
+   "sha256": "c27a66305ab41c6aa0b4af4accf8df14c74fffab3a26f593fda9339f285533e0",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from that path on the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-231",
+   "type": "other",
+   "description": "Checksum listing of Design A's texture folder",
+   "storage": "committed",
+   "path": "originals/look-designs/A/tex.sha256.txt",
+   "source_location": "Generated for this export",
+   "size_bytes": 10296,
+   "sha256": "ba6ce89050bd487b2f3652a7650ee00d2e5762f056bdf3b28fe9892a879ff22e",
+   "authority": [
+    "implemented_verified"
+   ]
+  },
+  {
+   "id": "EXP-04-F-232",
+   "type": "other",
+   "description": "Design A texture folder (safe copy; the original is in R/swarm/look4/A/tex, a temporary folder)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: D:/AI slop for claude/migration_export_04/safe-copies/design_A/tex",
+   "size_bytes": 9872253,
+   "sha256": null,
+   "authority": [
+    "experimental"
+   ],
+   "retrieval": "Copy the folder; checksums in originals/look-designs/A/tex.sha256.txt; can also be regenerated with originals/look-designs/A/make_tex.py",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-04-F-233",
+   "type": "other",
+   "description": "Prompts behind the user's Higgsfield generations",
+   "storage": "missing",
+   "source_location": "Not returned by the Higgsfield connector; look in the Higgsfield website or the user's notes",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ]
+  },
+  {
+   "id": "EXP-04-F-234",
+   "type": "audio",
+   "description": "Voice recordings without music, and any Bao-Bot voice",
+   "storage": "missing",
+   "source_location": "Never existed in this conversation",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ]
+  },
+  {
+   "id": "EXP-04-F-235",
+   "type": "character_image",
+   "description": "Views no footage shows: happy Chef, full-body Chef, Bao-Bot happy and sad eyes, clean back views",
+   "storage": "missing",
+   "source_location": "Never existed in this conversation",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ]
+  }
+ ],
+ "blockers": []
+}

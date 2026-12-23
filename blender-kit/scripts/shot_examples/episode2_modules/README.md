@@ -8,4 +8,4 @@ Unchanged copies. The original scripts looked for them in other folders.
 | `ep2_motion.py`, `contacts.py`, `mandarin.py`, `props.py`, `timing.json` | `../E2_v3/b7c/` |
 | `ep1_clips.py` | `E4/shots/kit/studio_build.py`, only for Episode 1 clips |
 
-`../E2_v3/b7c/stage3.py` is a piece of code to paste into another file, not a program.
+`../E2_v3/b7c/stage3_paste_in.txt` is a piece of code to paste into another file, not a program.

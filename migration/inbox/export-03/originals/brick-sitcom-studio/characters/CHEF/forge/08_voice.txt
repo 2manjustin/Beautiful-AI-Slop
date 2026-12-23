@@ -1,0 +1,5 @@
+Voice reference for CHEF: gruff, booming, dramatic chef voice.
+Make a clean 5-10 s clip of the character speaking with no music or background noise. Two easy sources:
+  a) Lane A's local Kokoro voice (am_fenrir, speed 1.0, pitch -150 cents): run scripts/voices.py on any episode and take one of CHEF's line files from OUT/voice/.
+  b) The approved test clip: ffmpeg -i characters/CHEF/refs/test_clip.mp4 -ss 3 -t 5 -vn -ac 1 -ar 44100 voice.wav
+Then: character_forge.py add CHEF voice voice.wav. Episode packs attach it to Seedance as an audio reference.

@@ -1,0 +1,11 @@
+{
+  "model": "nano_banana_pro",
+  "aspect_ratio": "21:9",
+  "resolution": "4k",
+  "image_references": [
+    "hero.png",
+    "turnaround.png",
+    "sheet_B.png",
+    "sheet_A.png"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+ "_": "Copy this file to machine.local.json (git-ignored) and change only what this computer needs. null = the built-in default. Relative paths start at the repository folder. Use / also on Windows. Every setting can also be given as an environment variable: STUDIO_ + the name in capitals, for example STUDIO_FFMPEG. See the settings now in use with: python studio/pipeline/lib/machine.py",
+
+ "_folders": "projects_root = where the series live. build_root = drafts and finished films. media_root = rendered pictures and other big files. voice_cache = every voice line ever made (keep it: a lost line must be made again). temp_dir = scratch files. On the user's PC put all of these on the D drive.",
+ "projects_root": null,
+ "build_root": null,
+ "media_root": null,
+ "voice_cache": null,
+ "temp_dir": null,
+
+ "_path_map": "Old settings files hold full paths from the first PC. Left = how a path starts in the file, right = where that folder is on this computer. No settings file has to be edited.",
+ "path_map": {
+  "D:/AI slop for claude": "D:/AI slop for claude"
+ },
+
+ "_programs": "ffmpeg / ffprobe: only needed when they are not on the PATH. Full path to the program.",
+ "ffmpeg": null,
+ "ffprobe": null,
+
+ "_fonts": "The approved captions use Segoe UI Semibold and Bold. Windows has them and finds them alone. On Mac or Linux give the .ttf files here, otherwise a stand-in font is used and the check says so.",
+ "font_semi": null,
+ "font_bold": null,
+
+ "_voices": "Only for making NEW voice lines. voice_studio = folder with models/. voice_python = the Python that has qwen_tts. whisper_python = the Python that has openai-whisper (word times). gpu_lock = the script that lets one graphics card job run at a time. voice_command = only when the start needs more than voice_python; the words in {} are filled in.",
+ "voice_studio": "D:/AI slop for claude/VoiceStudio",
+ "voice_python": "D:/AI slop for claude/VoiceStudio/venv/Scripts/python.exe",
+ "whisper_python": null,
+ "gpu_lock": null,
+ "voice_command": ["C:/Program Files/Git/bin/bash.exe", "-c", "source '{voice_studio}/scripts/env.sh'; GPU_TEST=1 bash '{gpu_lock}' '{voice_python}' -X utf8 '{script}' '{job}'"],
+
+ "_quality_floor": "Folder with the approved benchmark pictures (floor_F*.png, original_F*.png). Only used by finish_kit.check, not by the film commands.",
+ "quality_floor": null
+}

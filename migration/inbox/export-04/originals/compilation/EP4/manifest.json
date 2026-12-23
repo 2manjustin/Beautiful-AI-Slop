@@ -1,0 +1,150 @@
+[
+ {
+  "i": 40,
+  "start": 219.71,
+  "end": 228.59,
+  "shot": 1,
+  "subtitles": [
+   {
+    "t": [
+     220.2,
+     221.3
+    ],
+    "who": "GRANDPA",
+    "text": "Why Yale?"
+   },
+   {
+    "t": [
+     223.7,
+     228.6
+    ],
+    "who": "TEEN",
+    "text": "Because I want to build something, like my family did."
+   }
+  ],
+  "hud": [
+   {
+    "text": "CONFIDENCE +15",
+    "colour": "cyan glass panel, white text",
+    "pos": "top right (1920px: centre ~1500,204); in our layout Grandpa is left so it sits over Leo/pennant",
+    "t": [
+     226.6,
+     228.0
+    ],
+    "preview": {
+     "pos": [
+      1500,
+      204
+     ],
+     "scale": 1.3
+    }
+   }
+  ],
+  "notes": "Original: Leo left / Grandpa right side by side, teapot+cups. Rebuilt with Grandpa left / Leo right (same as the HQ seg 37-39 it cuts from, so screen positions stay continuous) on new marks ep4_gpa_seat/ep4_leo_seat. Leo speaks (act gesture)."
+ },
+ {
+  "i": 41,
+  "start": 228.59,
+  "end": 237.09,
+  "shot": 2,
+  "subtitles": [
+   {
+    "t": [
+     231.2,
+     234.0
+    ],
+    "who": "GRANDMA",
+    "text": "Question two. Why are you not eating?"
+   },
+   {
+    "t": [
+     234.2,
+     235.9
+    ],
+    "who": "GRANDPA",
+    "text": "Excellent question."
+   }
+  ],
+  "hud": [
+   {
+    "text": "RANDOM ENCOUNTER / INTERVIEWER #2: NAI NAI",
+    "colour": "cyan glass panel, cyan title + white line",
+    "pos": "upper right",
+    "t": [
+     229.7,
+     233.9
+    ],
+    "preview": {
+     "pos": [
+      1480,
+      220
+     ],
+     "scale": 1.5
+    }
+   }
+  ],
+  "notes": "Nai Nai walks in from frame left (walk 0-25% of shot) to ep4_gma_end, plate of bao on the table. Matches HQ seg 38/39 layout (Grandma left standing, Grandpa centre, Leo right)."
+ },
+ {
+  "i": 42,
+  "start": 237.09,
+  "end": 239.42,
+  "shot": 3,
+  "subtitles": [
+   {
+    "t": [
+     238.7,
+     239.4
+    ],
+    "who": "MOM?",
+    "text": "Three... two... one. (continues into seg 43)"
+   }
+  ],
+  "hud": [],
+  "notes": "Laptop insert: real screen texture 'Your application is ready' + SUBMIT (set_ep4.extra_props), keyboard deck added. No characters (original has none)."
+ },
+ {
+  "i": 43,
+  "start": 239.42,
+  "end": 246.09,
+  "shot": 4,
+  "subtitles": [
+   {
+    "t": [
+     239.4,
+     241.3
+    ],
+    "who": "MOM?",
+    "text": "Three... two... one."
+   },
+   {
+    "t": [
+     242.7,
+     245.0
+    ],
+    "who": "MOM? (speaker not on screen-identifiable)",
+    "text": "That's my boy!"
+   }
+  ],
+  "hud": [
+   {
+    "text": "APPLICATION SUBMITTED / +25% QUEST PROGRESS (+ progress bar)",
+    "colour": "cyan glass panel, cyan title",
+    "pos": "top left-centre",
+    "t": [
+     242.6,
+     246.0
+    ],
+    "preview": {
+     "pos": [
+      960,
+      190
+     ],
+     "scale": 1.75,
+     "progress": 0.48
+    }
+   }
+  ],
+  "notes": "Grandma + Mom standing flanking seated Leo, laptop back to camera, cheering. Original also has confetti from ~243.5 s (phase 2: fx confetti / overlay). Keep the top ~30% clear for the HUD. QA: engine cheer (forward-up V) for all three, cam dist 1.3; right figure verified as MOM."
+ }
+]

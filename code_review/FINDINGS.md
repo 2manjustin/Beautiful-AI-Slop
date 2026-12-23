@@ -104,7 +104,7 @@ Paths start at `blender-kit/`. "Farm" = the program that shares finals between t
 | 16 | `farm3.py` 17-23 | The Mac's job list is copied before the Mac is locked, so a test can replace it. | Traced | Give each job list its own name | Small |
 | 17 | `final3.py` 286 | A normal cut where the computer changes marks the shot as not OK. | Read | List it as "look at this", not as an error | Small |
 | 18 | `E4/shots/kit/props_day.py`, `props_desk.py` | Cannot be loaded alone, only through `props_kit`. | Measured | Move shared parts to a small own file | Small |
-| 19 | `scripts/shot_examples/E2_v3/b7c/stage3.py` | A pasted piece, not a working program. All other 194 files compile. | Measured | Rename to `.txt` | Small |
+| 19 | `scripts/shot_examples/E2_v3/b7c/stage3.py` | A pasted piece, not a working program. All other 194 files compile. | Measured | Done: renamed to `stage3_paste_in.txt` | Small |
 | 20 | `scripts/render_farm3/test_offline.py` | Did not run in a copy of only the farm's Python files. Its Mac address is masked, and the address rule would refuse the masked text. | Run: stopped at missing `workers.json`; masked text: read | Use an invented address | Small |
 | 21 | `sound_kit.py` (two different versions), `*_before_*.py`, `*_approved.py`, `film8.py`/`stills8.py` | Copies drift apart; it is unclear which one is right. | Compared | One version, the rest in a folder `old` | Medium |
 | 22 | `finish_kit.py` (82), `sound_kit.py`, `studio_build.py`, others | Errors are swallowed without a word. | Read | Print one line for each | Small |

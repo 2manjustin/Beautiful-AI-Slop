@@ -1,0 +1,31 @@
+STAGED STOPGAPS for p1_c3 / p1_c4  (built 2026-12-20; NOT yet wired into the renderer)
+==================================================================================
+These replace assets/clips/fallback/p1_c3.mp4 and p1_c4.mp4 only after review; promote by copying
+p1_c3.mp4 / p1_c4.mp4 from this folder over assets/clips/fallback/. Delete once the real AI clips arrive.
+Spec: 1280x720, 24 fps, H.264 (libx264 preset slow) CRF 14, yuv420p, no audio, +faststart.
+Every crop window is >= 640x360 source px (<= 2.0x upscale; the 832x480 clips use 640x360 or 704x396 windows).
+Crop notation below: (cx, cy, w) = window centre and width in SOURCE pixels, h = w*9/16. "a->b" = animated move.
+Contact sheets: p1_c3_contact.png / p1_c4_contact.png (green lines = centre 9:16 crop).
+
+p1_c3  (~8.50 s)   "Ten equations done, then the dinner rush hits. Bag the order, hand it off, right back to studying."
+  0.00-1.60  p1_c2b 0.00-1.60  1.0x  (380,300,640) static 2.0x   hands on keyboard / laptop, face cut at brow
+  1.60-4.40  reference 1.60-4.40 1.0x (880,440,640)->(960,440,640) pan right   pillar edge, diner peeks in, steam rises
+  4.40-6.30  p1_c2a 0.90-2.80  1.0x  (512,240,640) static 2.0x   right-side crop: backpack strap, sets bag down
+  6.30-8.36  p1_c2a 3.00-5.06  1.0x  (320,300,640)->(352,282,704) slow pull-out   opens laptop, back to studying
+
+p1_c4  (~8.33 s)   "One shift closer to New Haven... and the Friday night boss wave just walked through the door."
+  0.00-3.20  reference 6.78-9.98 1.0x (360,290,704)->(360,290,640) slow push 1.82x->2.0x   turn to camera + smile;
+             window right edge <= x712, baked quest panel (x>~736) excluded
+  3.20-4.20  p1_c2b 1.60-2.60  1.0x  (352,220,704)->(320,200,640) ease-out push   look-up, wide eyes
+  4.20-6.60  reference 5.40-6.60 0.5x slow-mo (frame-blended) (840,400,880)->(960,470,640) 0.35 s ease-out
+             whip-in + decaying camera shake (14 px)   lattice window / lantern / booth / steam (hit under the BOSS WAVE alert)
+  6.60-8.25  p1_c2b 2.95-4.60  1.0x  (320,200,640) static 2.0x   alarmed reaction
+
+Exact commands (run from the project root; FFMPEG path as resolved by scripts/common.py).
+Works as-is in PowerShell when prefixed with "& " (no $ or backticks inside the quoted filter graph) and in cmd.exe.
+
+--- p1_c3 (filter-graph duration 8.363 s) ---
+"C:\Users\justi\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin\ffmpeg.exe" -y -v error -i assets/clips/p1_c2b.mp4 -i assets/reference/clip1_reference.mp4 -i assets/clips/p1_c2a.mp4 -filter_complex "[0:v]trim=start=0.0:duration=1.6,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(832*(1280/(640))/2)':h='2*ceil(480*(1280/(640))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((380)*in_w/832-640+0\,0\,in_w-1280)':y='clip((300)*in_h/480-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v0];[1:v]trim=start=1.6:duration=2.8,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(1280*(1280/(640))/2)':h='2*ceil(720*(1280/(640))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((880+(960-(880))*min(t/2.8\,1))*in_w/1280-640+0\,0\,in_w-1280)':y='clip((440)*in_h/720-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v1];[2:v]trim=start=0.9:duration=1.9,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(832*(1280/(640))/2)':h='2*ceil(480*(1280/(640))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((512)*in_w/832-640+0\,0\,in_w-1280)':y='clip((240)*in_h/480-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v2];[2:v]trim=start=3.0:duration=2.0625,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(832*(1280/(640+(704-(640))*min(t/2.0625\,1)))/2)':h='2*ceil(480*(1280/(640+(704-(640))*min(t/2.0625\,1)))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((320+(352-(320))*min(t/2.0625\,1))*in_w/832-640+0\,0\,in_w-1280)':y='clip((300+(282-(300))*min(t/2.0625\,1))*in_h/480-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v3];[v0][v1][v2][v3]concat=n=4:v=1:a=0,fps=24[out]" -map [out] -an -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p -r 24 -movflags +faststart assets/clips/fallback_staged/p1_c3.mp4
+
+--- p1_c4 (filter-graph duration 8.250 s) ---
+"C:\Users\justi\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.1-full_build\bin\ffmpeg.exe" -y -v error -i assets/reference/clip1_reference.mp4 -i assets/clips/p1_c2b.mp4 -filter_complex "[0:v]trim=start=6.78:duration=3.2,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(1280*(1280/(704+(640-(704))*min(t/3.2\,1)))/2)':h='2*ceil(720*(1280/(704+(640-(704))*min(t/3.2\,1)))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((360)*in_w/1280-640+0\,0\,in_w-1280)':y='clip((290)*in_h/720-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v0];[1:v]trim=start=1.6:duration=1.0,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(832*(1280/(704+(640-(704))*(1-pow(1-min(t/1.0\,1)\,3))))/2)':h='2*ceil(480*(1280/(704+(640-(704))*(1-pow(1-min(t/1.0\,1)\,3))))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((352+(320-(352))*(1-pow(1-min(t/1.0\,1)\,3)))*in_w/832-640+0\,0\,in_w-1280)':y='clip((220+(200-(220))*(1-pow(1-min(t/1.0\,1)\,3)))*in_h/480-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v1];[0:v]trim=start=5.4:duration=1.2,setpts=PTS-STARTPTS,setpts=PTS/0.5,framerate=fps=24,scale=w='2*ceil(1280*(1280/(880+(640-(880))*(1-pow(1-min(t/0.35\,1)\,3))))/2)':h='2*ceil(720*(1280/(880+(640-(880))*(1-pow(1-min(t/0.35\,1)\,3))))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((840+(960-(840))*(1-pow(1-min(t/0.35\,1)\,3)))*in_w/1280-640+14*sin(2*PI*11*t)*(gte(t\,0.35)*exp(-1.6*(t-0.35)))\,0\,in_w-1280)':y='clip((400+(470-(400))*(1-pow(1-min(t/0.35\,1)\,3)))*in_h/720-360+9.799999999999999*cos(2*PI*8*t)*(gte(t\,0.35)*exp(-1.6*(t-0.35)))\,0\,in_h-720)',setsar=1,format=yuv420p[v2];[1:v]trim=start=2.95:duration=1.65,setpts=PTS-STARTPTS,fps=24,scale=w='2*ceil(832*(1280/(640))/2)':h='2*ceil(480*(1280/(640))/2)':eval=frame:flags=lanczos,crop=1280:720:x='clip((320)*in_w/832-640+0\,0\,in_w-1280)':y='clip((200)*in_h/480-360+0\,0\,in_h-720)',setsar=1,format=yuv420p[v3];[v0][v1][v2][v3]concat=n=4:v=1:a=0,fps=24[out]" -map [out] -an -c:v libx264 -preset slow -crf 14 -pix_fmt yuv420p -r 24 -movflags +faststart assets/clips/fallback_staged/p1_c4.mp4

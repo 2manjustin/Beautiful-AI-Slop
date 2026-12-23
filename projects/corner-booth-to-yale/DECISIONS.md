@@ -1,0 +1,118 @@
+# Decisions: Corner Booth to Yale
+
+What was decided, what was turned down and why. Ids point to entries in `migration/inbox/`. Exact approvals with evidence are in `projects/corner-booth-to-yale/STATE.json`; episode details are in each episode's README.
+**How sure:** *confirmed* = the user's words were found. *second-hand* = passed on by a log or another chat. *notes* = only notes or use. *Claude* = Claude's choice, not approved separately.
+
+## Current decisions
+| Decision | How sure | Evidence |
+|---|---|---|
+| Build a reusable studio, not a remake of the old 306 s video. That video is a style reference only | confirmed | EXP-02-D-001 |
+| Vertical, 1080x1920 | confirmed | EXP-02-D-003 |
+| 24 fps | user called the old 12 fps motion choppy; the number is Claude's answer | EXP-02-K-033 |
+| 35 to 45 s, after Episode 1 lost viewers at 70 s | confirmed (user's V2 brief) | EXP-02-D-011, K-020 |
+| V2 brief wins over older story rules | confirmed | EXP-02-C-010 |
+| People and faces from design B, dumplings from design C | confirmed | EXP-04-D-014, EXP-03-D-007 |
+| Design E as base, with D's jacket blue and hair white | notes | EXP-04-D-015, EXP-02-D-002 |
+| Episode 1 stills are the quality base | confirmed | EXP-02-D-006 |
+| Look "beauty", then beauty_v3, from Episode 2 on | notes. The user asked for maximum beauty and saw samples | EXP-02-D-012 |
+| Pennant and crest read YALE | confirmed | EXP-04-D-005 |
+| Whole film from our own Blender renderer, one look | confirmed | EXP-04-D-009, EXP-02-K-030 |
+| Voices locked: Leo 04, Mom strong_4, Grandpa strong_2 | confirmed | EXP-01-D-006 to D-008 |
+| Mandarin allowed in Mom's voice, captions in English | confirmed | EXP-01-D-009 |
+| Shouting: mad, own pitch, one phrase, about every second line | confirmed | EXP-02-D-020 |
+| Music style A, light mix, own sound effects | second-hand. A won because B was noise; 16 of 39 effects were heard | EXP-02-K-056, CHAT-RENDERS-05 |
+| Free local tools although the pasted briefs name ElevenLabs | user's rule; applying it to the briefs is Claude's reading | EXP-02-D-014, C-001 |
+| One settings file per episode. "3 to 5 times faster" was a goal and was never measured | confirmed as a request | EXP-02-D-013, C-012 |
+| Two computers share rendering | confirmed | EXP-02-D-004 |
+| Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
+| Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
+| Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
+| All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
+| Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
+
+### Per episode
+| Ep | Decision | How sure | Evidence |
+|---|---|---|---|
+| 2 | "The Ten-Minute Timer" replaces "Dishes" | confirmed (V2 brief) | EXP-02-D-010, EXP-01-D-016 |
+| 3 | "Geeked" version; rangoon hidden until 0:27 | confirmed | EXP-02-D-015 |
+| 3 | Line 1 ends "ruined my entire life" | confirmed | EXP-02-D-018 |
+| 3 | Cuts moved to 40.96 s so lines fit at natural speed | Claude | EXP-02-D-016 |
+| 3 | Alley: smoke puff only | confirmed for the stills | EXP-02-D-017, CHAT-RENDERS-05 |
+| 3 | Sound v4 is good enough here; later episodes must improve | confirmed | EXP-02-D-021 |
+| 3 | Cover A | confirmed | EXP-02-D-022 |
+| 3 | Film was sent, upload on hold until the fixed captions version | Claude asked for the hold; no answer seen | CHAT-VIDEO-08 |
+| 4 | Opening line about the felony | confirmed | EXP-02-D-023 |
+| 4 | 45.0 s instead of 43 s | Claude, **unanswered** | EXP-02-D-024 |
+| 4 | Which lines are shouted | proposal, **not heard** | EXP-02-S-005 |
+| 4 | Voice and sound helpers stopped by the user. Do not restart them without the user | confirmed as a stop | CHAT-VIDEO-13 |
+| 4 | Customer 2 is the big man with the phone | Claude | `projects/corner-booth-to-yale/episodes/ep04/plan.md` |
+| 5 | Jail lines stay word for word | confirmed | EXP-02-D-025 |
+| 5 | Staged as an unhinged tutor, no lip bite or flirting | Claude, keep it | EXP-02-D-025 |
+
+## Rejected: do not offer again
+| What | Why | Evidence |
+|---|---|---|
+| Windows and Kokoro voices | "they sound like robots" | EXP-02-D-007 |
+| Pitch-shifted or sped-up voices, the user's own pitched voice, Chatterbox speech as final voice | "They both sound like shit" | EXP-02-D-008, D-030 |
+| High-pitched shouting (samples S1 to S4) | "FORCED AND WHY IS HIS VOICE UP PITCJHED" | EXP-02-D-020 |
+| Hip-hop, arcade and funk mixes | The user meant the voice, not the music | EXP-02-D-019 |
+| Music B | "sounds like whitenoise" | EXP-02-K-056 |
+| Design C as a whole, design A as base | The user chose B; C scored 6 to 6.5 | EXP-03-D-007, D-008 |
+| Turning the light tree off to save time | Changes the light on faces | EXP-02-D-005 |
+| 12 fps stop-motion | Choppy | EXP-02-D-030, EXP-04-D-004 |
+| Extra lamps on the approved light | Burnt-out faces | EXP-02-D-030 |
+| Plastic-looking hair, haze bands | Dropped in the beauty tests | EXP-02-D-012 |
+| Rangoon visible before 0:27; "0.4%" sticker where it spoils an ending | Gives the ending away | EXP-02-D-030 |
+| Spending Higgsfield credits | The user ruled it out | EXP-04-D-002 |
+
+## Replaced by something newer
+| Old | Now | Evidence |
+|---|---|---|
+| Remake of the compilation, with its original audio | Reusable studio and new scripts | EXP-03-C-002, EXP-03-K-010, K-011, EXP-04-C-009 |
+| Dark-wood room, first figures, "IVY HALL" | Current figures and room | EXP-04-D-012 |
+| Leo voice 01; light accent for Mom | Leo 04; strong accent | EXP-01-D-005, D-007 |
+| "The user records the lines, never generate a voice" | Locked AI voices | EXP-02-C-010, EXP-01-C-009 |
+| "Dishes"; the tea version of Episode 3; first versions of the Episode 3 and 4 scripts | Current scripts in the episode folders | EXP-02-C-003, EXP-02-P-034 |
+| Skill `brick-sitcom-studio`: 12 fps, Kokoro, IVY HALL, 960x540 | `studio/` and the skills in this repo. **Do not install the old one** | EXP-02-C-007, EXP-04-P-003 |
+| Older character files with extra characters and grandparents | Approved stills and the project's `projects/corner-booth-to-yale/characters/` folder | EXP-02-C-006 |
+
+## Conflicts and how to handle them
+| Conflict | Handle it like this | Evidence |
+|---|---|---|
+| Leo 17 or 18 | **Open.** Do not state his age | EXP-02-C-002 |
+| Grandpa has a voice but must be silent | Silent; keep the voice in reserve | EXP-02-C-004, EXP-01-C-006 |
+| "Make him actual smoek" against the smoke puff | Puff only. It was approved an hour later | EXP-02-C-005 |
+| Older logs name other voices | Newest entry wins: voices locked on 22 Dec | EXP-02-C-008 |
+| Build codes in the plan differ from later repairs | The frames in `finals/` on the PC are what was used | EXP-02-C-011 |
+| May Claude approve shots itself after Episode 2 | **Open.** See `projects/USER_RULES.md` | EXP-03-C-004 |
+| "Geeked", "sober" and "skunk" may limit Episode 3's reach | **Open.** Words stay; remind the user before the upload | CHAT-VIDEO-10 |
+| Real names: Yale, Yelp, TikTok | **Open.** No rights check was made | EXP-04-C-010 |
+| Letters A, B, C mean two look rounds | "B's hair, C's figures" is round one. "Design B", "C's dumplings" is round two, the valid one | EXP-04-C-004 |
+| Who says "That's my boy!" | Never answered. Only matters for the old compilation | EXP-03-D-011 |
+
+All open questions with a default for the meantime: `projects/corner-booth-to-yale/STATE.json`.
+
+## Weak evidence: ask again before building on it
+From the independent reviews in `migration/audit/export-02.md` and `migration/audit/export-04.md`, and `migration/chat-recovery/current-production-updates.md` (the CHAT ids). CHAT facts were seen in chat, not checked on the PC.
+
+- **Quote not found in that conversation:** likeness first (EXP-02-K-031), "the best overall" (D-002), "3 to 5x faster" (D-013). A second source exists for each: the user's own messages in EXP-04 for the first two, their pasted directive for the third.
+- **Only "built and used" or project notes:** 24 fps (K-033), baby scene except the scream (K-040), music (K-056), caption style (K-058), D-009, D-011, D-029, W-003, W-008, S-001, S-002, S-006. Voices, length and drive D have better evidence elsewhere. The baby scene and caption details do not.
+- **"User-approved" copied from a status list:** most files in `projects/corner-booth-to-yale/PC_FILES.md`. `projects/corner-booth-to-yale/STATE.json` gives the real strength.
+- **Approval covers less than the export says** (CHAT-RENDERS-05): alley A-018 (stills, not the film), Episode 4 look A-019 (first look only), effects A-022 (16 of 39), baby K-040 (only the scream), music K-056 (A only because B was noise), captions K-058 (only English), covers W-008 (cover A, not the method), scripts and briefs P-036 and P-037 (supplied, never approved). Unclear: K-031, K-033.
+- **Scores for design C** came from its own builder, so they are not independent (CHAT-CHARACTER-03). The user's choice of B stands.
+- **Approval covers less than it seems** (EXP-04): likeness was asked for, "caps a frame at 7" is Claude's rule (K-001). Grading and redo under 8 were asked for, the steps are Claude's (W-004).
+- **EXP-02-K-051 "natural speed only"** is labelled rejected by mistake. It is a current rule, confirmed by its author (CHAT-VIDEO-14).
+
+## Added from exports 05 to 08 and the PC package
+| Point | Valid now | Evidence |
+|---|---|---|
+| First Part 1 (40 s) with online narrator | Rejected: stutter, "very lackluster", voice "very lacking" | EXP-05-D-001, D-002 |
+| Learn from Higgsfield, do not depend on it | Valid. Reason for our own studio | EXP-06-D-007, LOC-D-013 |
+| "i ahve credits now" | Replaced by the later ban on spending | EXP-06-C-005 |
+| Drafts need no quality check | Only for those free drafts. Now: 8 of 10 with an outside check | EXP-06-C-004 |
+| Wide 30 s scenes | Replaced: vertical, 35 to 45 s | EXP-06-C-006, LOC-C-008 |
+| Two different Episodes 1 and 2 | Older series used the same numbers. Always name the series | LOC-C-001 |
+| Older voices (Edge, Windows) | Never reuse | LOC-C-007 |
+| Two sets of YouTube numbers | **Open.** Different uploads; the account was not checked | LOC-C-002 |
+| Origin of the first pennant clip | **Open**, matters only for rights | EXP-05-C-007, EXP-06-C-003 |
+| Copy the 60 GB work folder | "Not now" | LOC-D-014 |

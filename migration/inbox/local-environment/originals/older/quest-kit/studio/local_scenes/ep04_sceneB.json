@@ -1,0 +1,52 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "whitfield_leo_seated",
+   "sec": 7,
+   "action": "Wide on a restaurant booth, one bright spot of warm light on the elderly man with a white mustache and tweed jacket, the rest of the room twice as dark. He leans back an inch, then forward, folds his hands on the table and says in a deep warm old man's voice: \"Why Yale?\" The light eases across to the teenage boy with messy black hair and a blue jacket, who sits up straight, swallows hard, takes a slow breath and answers in an energetic young male voice: \"Because I want to build something, like my family did.\" The camera drifts in slowly toward the boy's face."
+  },
+  {
+   "part": 1,
+   "start": "last",
+   "sec": 4,
+   "action": "Close on the teenage boy with messy black hair and a blue jacket, the camera easing back a little as the elderly man with a white mustache and tweed jacket nods slowly, his mustache twitching, and says in a deep warm old man's voice: \"Good. Now say it without shaking the table.\" The boy glances down at his trembling hands, flattens them on his knees under the table, and gives a shy, nervous smile. Soft warm light stays on the old man's kind face."
+  },
+  {
+   "part": 2,
+   "start": "nainai_whitfield_leo",
+   "sec": 5,
+   "action": "Wide on the booth. The small grandmother with gray curls, round glasses and a green cardigan leans back, then nudges the plate of dumplings toward the teenage boy with a soft plate tap on the wooden table. One bright spot lands on the dumplings, the rest twice as dark. She says in a raspy loving old woman's voice: \"Question two. Why are you not eating?\" The elderly man with a white mustache and tweed jacket raises one finger, eyebrows up, and says in a deep warm old man's voice: \"Excellent question.\""
+  },
+  {
+   "part": 2,
+   "start": "mia_table",
+   "sec": 4,
+   "action": "Wide on a table with a plate of dumplings, steam curling upward. The tiny girl with pigtails and a yellow sweater ducks down out of sight, then pops up over the table edge with a small bounce, her pigtails swinging. The light moves to her cheeky face as the camera eases closer. She narrows her eyes at the dumplings, grins and says in a bossy little girl's voice: \"Question three. Can I have his dumplings?\""
+  },
+  {
+   "part": 2,
+   "start": "leo_closeup",
+   "sec": 3,
+   "action": "Close on the worried face of the teenage boy with messy black hair and a blue jacket, one soft bright light on his face, the background twice as dark. His eyes dart sideways, his brows pinch together, then he lets out a long breath and says in an energetic young male voice: \"This interview got hard.\" His eyes slowly close."
+  },
+  {
+   "part": 3,
+   "start": "leo_laptop",
+   "sec": 3,
+   "action": "Night. Wide on the booth, blue light from the open laptop on the teenage boy with messy black hair and a blue jacket, everything else twice as dark. His finger hovers above the trackpad and trembles, and he whispers in an energetic young male voice: \"My Yale application. Three... two... one.\" His finger presses with a soft trackpad click. The camera creeps closer, arriving just after the click."
+  },
+  {
+   "part": 3,
+   "start": "last",
+   "sec": 4,
+   "action": "Half a second of silence. The mother in the red apron, who has walked up behind the teenage boy with messy black hair and a blue jacket, swings her hand back, then high-fives him with a loud clap. The light moves to her beaming face and she says in a brisk warm woman's voice: \"That's my boy!\" The boy laughs, throwing his head back, and the camera ends close on his happy face."
+  },
+  {
+   "part": 3,
+   "start": "gary_door",
+   "sec": 4,
+   "action": "The tired bald man in a tan raincoat stands alone at the restaurant door, one bright spot on him, the room twice as dark. He leans back, then pokes his head around the doorframe, one eyebrow raised and his raincoat sagging. The camera eases closer to his hopeful, weary face as he says in a flat tired man's voice: \"Did you submit my order too?\""
+  }
+ ]
+}

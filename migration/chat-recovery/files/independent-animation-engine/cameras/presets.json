@@ -1,0 +1,27 @@
+{
+  "_doc": "Named camera presets. A shot's camera may set {\"preset\": name, ...overrides}. Values derived from the Higgsfield motion analysis (references/motion-analysis/REPORT.md): median shot 2.0-4.8 s, slow eased push-ins dominate, cumulative zoom 4-10% per shot, shallow DOF, eye-level or slightly low, whip pans used as scene transitions.",
+  "moves": ["static", "push_in", "pull_out", "orbit", "track", "pan", "crane_up", "crane_down", "whip_out", "whip_in", "handheld", "ots"],
+  "presets": {
+    "establishing":        {"size": "establishing", "move": "push_in", "size_to": "wide", "height": 0.4, "lens": 28, "fstop": 5.6, "ease": "ease_in_out"},
+    "wide":                {"size": "wide", "move": "static", "lens": 32, "fstop": 4.0, "drift": 0.015},
+    "medium":              {"size": "medium", "move": "static", "lens": 40, "fstop": 2.4, "drift": 0.01},
+    "medium_close":        {"size": "medium_close", "move": "static", "lens": 50, "fstop": 2.0, "drift": 0.008},
+    "close_up":            {"size": "close", "move": "static", "lens": 65, "fstop": 1.8, "drift": 0.006},
+    "extreme_close_up":    {"size": "extreme_close", "move": "static", "lens": 85, "fstop": 1.8, "drift": 0.004},
+    "slow_push_in":        {"size": "medium", "size_to": "medium_close", "move": "push_in", "lens": 45, "fstop": 2.0, "ease": "ease_in_out"},
+    "emotional_push_in":   {"size": "medium_close", "size_to": "close", "move": "push_in", "lens": 55, "fstop": 1.8, "ease": "ease_in"},
+    "dramatic_pull_back":  {"size": "medium_close", "size_to": "wide", "move": "pull_out", "lens": 35, "fstop": 2.8, "ease": "ease_in_out"},
+    "reveal_pull_back":    {"size": "close", "size_to": "medium_wide", "move": "pull_out", "lens": 35, "fstop": 2.8, "ease": "ease_in_out", "height_to": 0.25},
+    "tracking":            {"size": "medium_wide", "move": "track", "angle": 70, "lens": 35, "fstop": 2.8},
+    "side_scroll":         {"size": "wide", "move": "track", "angle": 90, "lens": 35, "fstop": 4.0, "height": 0.0},
+    "orbit":               {"size": "medium", "move": "orbit", "orbit_deg": 30, "lens": 40, "fstop": 2.4, "ease": "ease_in_out"},
+    "over_the_shoulder":   {"size": "medium_close", "move": "ots", "lens": 45, "fstop": 2.0},
+    "low_angle_hero":      {"size": "medium", "height": "low", "move": "push_in", "size_to": "medium_close", "lens": 32, "fstop": 2.8},
+    "high_angle_vulnerable": {"size": "medium", "height": "high", "move": "static", "lens": 40, "fstop": 2.8},
+    "reaction":            {"size": "close", "move": "push_in", "size_to": "extreme_close", "lens": 65, "fstop": 1.8, "ease": "ease_out"},
+    "pov":                 {"size": "medium", "move": "handheld", "shake": 0.5, "lens": 28, "fstop": 4.0, "_note": "set subject = what is looked at; pos = viewer's eye"},
+    "first_person":        {"size": "medium", "move": "handheld", "shake": 0.8, "lens": 24, "fstop": 5.6},
+    "whip_transition_out": {"size": "medium", "move": "whip_out", "whip_frames": 7, "lens": 40, "fstop": 2.4},
+    "whip_transition_in":  {"size": "medium", "move": "whip_in", "whip_frames": 7, "lens": 40, "fstop": 2.4}
+  }
+}

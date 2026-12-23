@@ -1,0 +1,190 @@
+{
+ "_": "Episode 3, the user's 40 s version (Fix 1) word for word. Deliveries are carried over from the first version or read from the scene: Fix 1 names none. ESTIMATES, no voice made. Speed unchanged, no pause cut. 24 fps.",
+ "fit": {
+  "LEO": {
+   "seconds_per_syllable": 0.204,
+   "seconds_per_break": 0.35
+  },
+  "MOM": {
+   "seconds_per_syllable": 0.13,
+   "seconds_per_break": 0.66
+  }
+ },
+ "lines": [
+  {
+   "id": "1_leo",
+   "shot": "s1",
+   "speaker": "LEO",
+   "text": "Getting geeked to write my Yale essay just ruined my entire future.",
+   "spoken_where": "voice-over",
+   "delivery": "fast, already in panic",
+   "start": 0.0,
+   "shot_end": 2.0,
+   "next_line_start": 2.0,
+   "words": 12,
+   "syllables": 17,
+   "estimate_s": 3.47,
+   "range_s": [
+    2.88,
+    4.53
+   ],
+   "room_to_cut_s": 2.0,
+   "over_cut_s": 1.47,
+   "room_to_next_line_s": 2.0,
+   "fits_shot": false,
+   "fits_before_next_line": false,
+   "proposed_start": 0.1,
+   "proposed_end": 3.57
+  },
+  {
+   "id": "2_leo",
+   "shot": "s2-s3",
+   "speaker": "LEO",
+   "text": "Three hours, two words, brain fried. So I stepped out back for a 'creative boost.' Strictly academic.",
+   "spoken_where": "voice-over",
+   "delivery": "deadpan, then casual",
+   "start": 2.0,
+   "shot_end": 8.5,
+   "next_line_start": 8.5,
+   "words": 17,
+   "syllables": 23,
+   "estimate_s": 6.08,
+   "range_s": [
+    5.04,
+    7.93
+   ],
+   "room_to_cut_s": 6.5,
+   "over_cut_s": 0,
+   "room_to_next_line_s": 6.5,
+   "fits_shot": true,
+   "fits_before_next_line": true,
+   "proposed_start": 3.77,
+   "proposed_end": 9.85
+  },
+  {
+   "id": "3_leo",
+   "shot": "s4",
+   "speaker": "LEO",
+   "text": "I walked back into Booth Four… started hearing colors… and unlocked the greatest essay idea in human history.",
+   "spoken_where": "voice-over",
+   "delivery": "slow, mind-blown",
+   "start": 8.5,
+   "shot_end": 13.0,
+   "next_line_start": 13.0,
+   "words": 18,
+   "syllables": 30,
+   "estimate_s": 6.82,
+   "range_s": [
+    5.66,
+    8.89
+   ],
+   "room_to_cut_s": 4.5,
+   "over_cut_s": 2.32,
+   "room_to_next_line_s": 4.5,
+   "fits_shot": false,
+   "fits_before_next_line": false,
+   "proposed_start": 10.05,
+   "proposed_end": 16.87
+  },
+  {
+   "id": "4_leo",
+   "shot": "s5-s6",
+   "speaker": "LEO",
+   "text": "Twelve minutes. Six hundred fifty words. Zero backspace. Pure f—[BLEEP]—ing Shakespeare. I literally told New Haven to build my statue.",
+   "spoken_where": "voice-over",
+   "delivery": "manic, then smug",
+   "start": 13.0,
+   "shot_end": 22.0,
+   "next_line_start": 22.0,
+   "words": 20,
+   "syllables": 32,
+   "estimate_s": 7.92,
+   "range_s": [
+    6.57,
+    10.33
+   ],
+   "room_to_cut_s": 9.0,
+   "over_cut_s": 0,
+   "room_to_next_line_s": 9.0,
+   "fits_shot": true,
+   "fits_before_next_line": true,
+   "proposed_start": 17.07,
+   "proposed_end": 24.99
+  },
+  {
+   "id": "5_leo",
+   "shot": "s7",
+   "speaker": "LEO",
+   "text": "Then I woke up sober at 8 AM—and actually read what I wrote.",
+   "spoken_where": "voice-over",
+   "delivery": "groggy, normal",
+   "start": 22.0,
+   "shot_end": 27.0,
+   "next_line_start": 27.0,
+   "words": 13,
+   "syllables": 19,
+   "estimate_s": 4.22,
+   "range_s": [
+    3.5,
+    5.51
+   ],
+   "room_to_cut_s": 5.0,
+   "over_cut_s": 0,
+   "room_to_next_line_s": 5.0,
+   "fits_shot": true,
+   "fits_before_next_line": true,
+   "proposed_start": 25.19,
+   "proposed_end": 29.41
+  },
+  {
+   "id": "6_leo",
+   "shot": "s8",
+   "speaker": "LEO",
+   "text": "Why are there three paragraphs claiming I'm a Crab Rangoon deep-fried at 375 degrees?!",
+   "spoken_where": "voice-over",
+   "delivery": "horrified",
+   "start": 27.0,
+   "shot_end": 34.0,
+   "next_line_start": 34.0,
+   "words": 14,
+   "syllables": 26,
+   "estimate_s": 5.31,
+   "range_s": [
+    4.4,
+    6.93
+   ],
+   "room_to_cut_s": 7.0,
+   "over_cut_s": 0,
+   "room_to_next_line_s": 7.0,
+   "fits_shot": true,
+   "fits_before_next_line": true,
+   "proposed_start": 29.61,
+   "proposed_end": 34.92
+  },
+  {
+   "id": "7_mom",
+   "shot": "s9",
+   "speaker": "MOM",
+   "text": "You told Yale you're a fried wonton? And why does my kitchen smell like skunk? Dishes. Now.",
+   "spoken_where": "in the picture, lips needed",
+   "delivery": "flat, zero emotion",
+   "start": 34.0,
+   "shot_end": 40.0,
+   "next_line_start": 40.0,
+   "words": 17,
+   "syllables": 20,
+   "estimate_s": 4.58,
+   "range_s": [
+    3.69,
+    5.63
+   ],
+   "room_to_cut_s": 6.0,
+   "over_cut_s": 0,
+   "room_to_next_line_s": 6.0,
+   "fits_shot": true,
+   "fits_before_next_line": true,
+   "proposed_start": 35.12,
+   "proposed_end": 39.7
+  }
+ ]
+}

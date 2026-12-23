@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "export_id": "EXP-07",
+  "branch": "migration/export-07",
+  "export_directory": "migration/inbox/export-07",
+  "source": {
+    "title": "Open Skydive video creation",
+    "environment": "claude_code_local",
+    "reference": "session 3ade8639",
+    "dates": "2026-12-21"
+  },
+  "status": "exported",
+  "delivery": "git",
+  "github_access": {
+    "read": "verified",
+    "push": "verified"
+  },
+  "coverage": {
+    "reviewed": "Every user message, the whole transcript text, the scripts and README, frames of the reference clip and of the 3D clip, and both saves of the character file",
+    "gaps": [
+      "Long script edits and tool outputs are cut in the transcript; the final scripts were read instead, so some steps in between are not known in full.",
+      "The pictures Claude looked at during the chat are not in the transcript.",
+      "The clips were viewed as still frames, not in motion. No script was run again.",
+      "The user's e-mail address from the voice message was left out on purpose.",
+      "GitHub access was tested by the main chat, not by the helper that wrote this package."
+    ]
+  },
+  "assets": [
+    {
+      "id": "EXP-07-F-001",
+      "type": "other",
+      "description": "Story timeline, rig controls, commands",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/README.md",
+      "size_bytes": 4156,
+      "sha256": "8ad2238e5cec6ab4fe682add1a6c288f100761cab65191363903175e00cf94ea",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/README.md on branch migration/local-environment (LOC-F-466)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-002",
+      "type": "script",
+      "description": "Draws poster, night city and wall picture",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/assets.py",
+      "size_bytes": 2191,
+      "sha256": "e7f3137bf4609e383fae23e4139d746c0151e86c54a7a101ef3fb80583f00ac3",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/assets.py on branch migration/local-environment (LOC-F-467)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-003",
+      "type": "script",
+      "description": "Whole 3D scene: set, Leo, lights, cameras, animation",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/scene3d.py",
+      "size_bytes": 26112,
+      "sha256": "cbd9d95f1811ade694c42656952be92bce660a278fa034a439fdaf2142208f90",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/scene3d.py on branch migration/local-environment (LOC-F-475)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-004",
+      "type": "script",
+      "description": "Blender frames to vertical video with cards and titles",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/composite3d.py",
+      "size_bytes": 1811,
+      "sha256": "a17073723136631d8b89cc542d6298a28280a9429c0ee62e85421e09986ffd8c",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/composite3d.py on branch migration/local-environment (LOC-F-468)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-005",
+      "type": "other",
+      "description": "First 3D Leo, poseable (newer save)",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/leo_character.blend",
+      "size_bytes": 152024,
+      "sha256": "d6ed5b617897eb989aecefc77dc01086419b7194d82001b58735cd3f5ca08a36",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/leo_character.blend on branch migration/local-environment (LOC-F-470)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-006",
+      "type": "script",
+      "description": "2D version, quest card, vertical layout",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/render.py",
+      "size_bytes": 25261,
+      "sha256": "33168f5508dce8e64cd9890e456d5aef5b09903a9504585f3e004bd7ca42a78b",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/render.py on branch migration/local-environment (LOC-F-474)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-007",
+      "type": "script",
+      "description": "Saves Leo as his own file with preview",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/export_leo.py",
+      "size_bytes": 4423,
+      "sha256": "a1080f7905aec14ad1a21fe9c24f76f446a23f7834293208b8e0777a87f4024c",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/export_leo.py on branch migration/local-environment (LOC-F-469)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-008",
+      "type": "video",
+      "description": "Part 1, 2D, 20 s, silent",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/leos_quest_part1.mp4",
+      "size_bytes": 5816038,
+      "sha256": "2cc6e2d0c28c5c05a8f5713cf6a3ce59294b61567bed359e76ffcd29b5a1a9b5",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/leos_quest_part1.mp4 on branch migration/local-environment (LOC-F-472)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-009",
+      "type": "video",
+      "description": "Part 1, 3D, 20 s, silent",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/leos_quest_part1_3d.mp4",
+      "size_bytes": 6770412,
+      "sha256": "44fc5e68d29ff45290fe20dfb685939dca49e79e328f34d0fffddc8add63a661",
+      "authority": [
+        "implemented_verified",
+        "superseded"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/leos_quest_part1_3d.mp4 on branch migration/local-environment (LOC-F-473)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-010",
+      "type": "other",
+      "description": "Poster texture",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/tex/poster.png",
+      "size_bytes": 33813,
+      "sha256": "319dfeddb5ff1d6293b1c3bc2a1c1d29cb47967d32a96d8eca86e25b5c68f397",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/tex/poster.png on branch migration/local-environment (LOC-F-478)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-011",
+      "type": "other",
+      "description": "Night city texture",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/tex/city.png",
+      "size_bytes": 3832,
+      "sha256": "6897131cd7757c474558a82289bab243cdc09ee17fd1ec640421f1bb0b5bfad7",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/tex/city.png on branch migration/local-environment (LOC-F-477)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-012",
+      "type": "other",
+      "description": "Wall picture texture",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/tex/art.png",
+      "size_bytes": 3087,
+      "sha256": "361987978cb230ca2a49b059d284017c11d9ab779bf6249af4854267d0525c92",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "same bytes in migration/inbox/local-environment/originals/older/leos-quest/tex/art.png on branch migration/local-environment (LOC-F-476)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-013",
+      "type": "motion_reference",
+      "description": "The user's reference clip, 10 s vertical, with sound: Leo-like figure with a Yale pennant and a MAIN QUEST card",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/Downloads/original_vertical_1080x1920.mp4",
+      "size_bytes": 4078843,
+      "sha256": "4a8ece28fe76df9826995b5b09501746de4fcbfb92eba40c41bf58c145c5c1f8",
+      "authority": [
+        "user_approved"
+      ],
+      "retrieval": "copy from the user's PC. The wide version of the same clip is stored: migration/inbox/local-environment/originals/older/quest-kit/kit/yale-quest-kit/clips/ep01/shot01.mp4 (LOC-F-565)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-014",
+      "type": "other",
+      "description": "Earlier save of the character file; compared data is the same as EXP-07-F-005",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/leo_character.blend1",
+      "size_bytes": 144289,
+      "sha256": "463f4bcc4e9baa84fa020fd721d8725e6e367be317cf9392b0b4fbf2bfc4b202",
+      "authority": [
+        "superseded"
+      ],
+      "retrieval": "copy from the user's PC while the session exists; not needed",
+      "at_risk": true
+    },
+    {
+      "id": "EXP-07-F-015",
+      "type": "other",
+      "description": "Open Skydive, other people's open-source project (MIT), version of 2026-12-19, commit ccca466. Not a video tool",
+      "storage": "referenced",
+      "source_location": "https://github.com/Anil-matcha/open-skydive",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "rejected"
+      ],
+      "retrieval": "public repository; not needed",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-07-F-016",
+      "type": "other",
+      "description": "480 final 3D frames and 5 test stills (1.25 GB)",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-21-29e11d/leos-quest/frames3d and stills3d",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "superseded"
+      ],
+      "retrieval": "copy from the user's PC while the session exists, or render again with EXP-07-W-003",
+      "at_risk": true
+    },
+    {
+      "id": "EXP-07-F-017",
+      "type": "other",
+      "description": "Checksums of the frames and stills in EXP-07-F-016",
+      "storage": "committed",
+      "path": "originals/listings/leos-quest-frames.sha256",
+      "source_location": "made for this export",
+      "size_bytes": 41710,
+      "sha256": "e94a2cf27e7d2fe2d29bca710b03e5b6a27f5904f02cd0ddb188ab5ac437570b",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    }
+  ],
+  "blockers": []
+}

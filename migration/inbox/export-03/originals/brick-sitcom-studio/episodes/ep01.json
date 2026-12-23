@@ -1,0 +1,412 @@
+{
+  "id": "ep01",
+  "number": 1,
+  "title": "Pop Quiz",
+  "kicker": "MAIN QUEST · EPISODE 1",
+  "school": "IVY HALL",
+  "end_card": "TO BE CONTINUED…",
+  "shots": [
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": [
+          "GIRL",
+          "TEEN"
+        ],
+        "size": "wide",
+        "dir": 15,
+        "move": "push"
+      },
+      "cast": {
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "point",
+          "expr": "smirk"
+        },
+        "TEEN": {
+          "at": "aisle_mid",
+          "to": "family_aisle",
+          "walk": [
+            0.0,
+            0.7
+          ],
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dx": 0.0,
+          "dy": -0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "Pop quiz, Tenacious!",
+          "expr": "grin",
+          "after": "smirk"
+        }
+      ],
+      "caption": "POP QUIZ"
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "medium",
+        "angle": 20
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_aisle",
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "open",
+          "look_at": "GIRL"
+        },
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "idle",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dy": -0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Mei, I am literally carrying twenty dumplings.",
+          "after": "flat"
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "GIRL",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "eat",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "plates",
+          "at": "family_table",
+          "dx": -1.0,
+          "dy": -0.1
+        },
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dy": -0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "How many can I eat before you finish your homework?",
+          "expr": "smirk",
+          "after": "grin"
+        }
+      ]
+    },
+    {
+      "dur": 2.6,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "angle": 10
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_aisle",
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "grin"
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Easy. Zero. I'm a genius.",
+          "expr": "grin",
+          "after": "smile"
+        }
+      ]
+    },
+    {
+      "dur": 2.6,
+      "light": "day",
+      "cam": {
+        "on": "CHEF",
+        "size": "medium",
+        "move": "push",
+        "height": 0.0,
+        "aim": 0.4
+      },
+      "cast": {
+        "CHEF": {
+          "at": "window",
+          "act": "cross_arms",
+          "expr": "angry"
+        }
+      },
+      "lines": [
+        {
+          "who": "CHEF",
+          "text": "Genius? Table four is still waiting!",
+          "expr": "angry"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "day",
+      "cam": {
+        "on": [
+          "GRANDMA",
+          "GRANDPA"
+        ],
+        "size": "medium",
+        "angle": -10
+      },
+      "cast": {
+        "GRANDPA": {
+          "at": "b2_back_l",
+          "act": "talk",
+          "expr": "flat"
+        },
+        "GRANDMA": {
+          "at": "b2_back_r",
+          "act": "idle",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "teacups",
+          "at": "b2_table",
+          "dy": -0.3
+        },
+        {
+          "p": "teapot",
+          "at": "b2_table",
+          "dx": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "GRANDPA",
+          "text": "In my day, we studied and served.",
+          "expr": "flat"
+        },
+        {
+          "who": "GRANDMA",
+          "text": "Uphill. Both ways.",
+          "expr": "smirk",
+          "after": "smile"
+        }
+      ]
+    },
+    {
+      "dur": 3.6,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "medium",
+        "angle": -15,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "aisle_front",
+          "act": "idle",
+          "expr": "smile",
+          "look": -15
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "One day, I'm getting into Ivy Hall.",
+          "expr": "smile"
+        }
+      ],
+      "hud": {
+        "label": "MAIN QUEST:",
+        "text": "GET INTO IVY HALL",
+        "from": 0,
+        "pct": 5,
+        "at": 0.6,
+        "dur": 3.0
+      }
+    },
+    {
+      "dur": 3.2,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": "TEEN",
+        "size": "full",
+        "angle": 25,
+        "move": "pull"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "worried"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": [
+          "TEEN",
+          "ROBOT"
+        ],
+        "size": "medium",
+        "angle": -30
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "worried"
+        },
+        "ROBOT": {
+          "at": "aisle_mid",
+          "to": "family_aisle",
+          "walk": [
+            0.0,
+            0.6
+          ],
+          "act": "roll",
+          "expr": "flat"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "ROBOT",
+          "text": "Beep. It is two a.m. Humans require sleep.",
+          "gap": 1.0
+        },
+        {
+          "who": "TEEN",
+          "text": "One more draft, Bao.",
+          "expr": "smile",
+          "after": "worried"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "beep",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "doorway",
+      "lantern": 10,
+      "cam": {
+        "on": "MR_WU",
+        "size": "full",
+        "move": "push"
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "door_in",
+          "to": "door_inside",
+          "walk": [
+            0.15,
+            0.85
+          ],
+          "act": "slump",
+          "expr": "sad",
+          "hold": "note"
+        }
+      },
+      "sfx": [
+        {
+          "s": "door",
+          "at": 0.0
+        },
+        {
+          "s": "sting",
+          "at": 1.0,
+          "gain": 0.8
+        }
+      ],
+      "music": "night"
+    },
+    {
+      "dur": 3.0,
+      "light": "doorway",
+      "lantern": 10,
+      "cam": {
+        "on": "MR_WU",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "door_inside",
+          "act": "slump",
+          "expr": "sad"
+        }
+      },
+      "lines": [
+        {
+          "who": "MR_WU",
+          "text": "Table for one… please.",
+          "expr": "sad"
+        }
+      ]
+    }
+  ]
+}

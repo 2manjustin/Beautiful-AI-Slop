@@ -1,0 +1,171 @@
+{
+ "rubric": "likeness 0-3, set&lighting 0-2, framing 0-2, polish 0-2, story 0-1; off-model caps at 7",
+ "grader": "EP1 agent (self)",
+ "stills": {
+  "seg_01a": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 4,
+   "note": "Leo reaches the YALE pennant corner; face visible. One-arm press instead of two-hand taping.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_01a.png"
+  },
+  "seg_01b": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Leo left third, pennant + HUD space right, like the original.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_01b.png"
+  },
+  "seg_02a": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 4,
+   "note": "Leo left, pennant middle, Mom in the pass window; Mom sleeve caps pending engine likeness fix.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02a.png"
+  },
+  "seg_02b": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Mr Wu at the door with ticket, Leo with steel pot at his side.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02b.png"
+  },
+  "seg_02c": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 4,
+   "note": "Leo pours for Grandpa; pour arm crosses toward Grandpa's chest.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02c.png"
+  },
+  "seg_02d": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Hands on hips, Grandpa content; HUD sits just over Leo's hair.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02d.png"
+  },
+  "seg_02e": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Dumpling tray walk, Bao-Bot alongside, extras in booths.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02e.png"
+  },
+  "seg_03": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 2,
+   "note": "xclose grin; fstop raised so the face is sharp.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_03.png"
+  },
+  "seg_04": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 4,
+   "note": "Family booth with plates; Mei grins. Note in hand not readable.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_04.png"
+  },
+  "seg_05": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Leo with the big tray, frontal.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_05.png"
+  },
+  "seg_06": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Mei close, Chef partly visible in window above.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_06.png"
+  },
+  "seg_07": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "OTS from Mei onto Chef in the window; Chef 'angry' reads mild.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_07.png"
+  },
+  "seg_08": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 3,
+   "note": "Mei eating/grinning; same setup as seg 6.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_08.png"
+  },
+  "seg_09a": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 5,
+   "note": "Night: Leo lit by laptop (light tamed to 22 W), Mr Wu clear behind right, Bao-Bot rolling in (profile, large in foreground).",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_09a.png"
+  },
+  "seg_09b": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1,
+   "score": 8,
+   "attempts": 2,
+   "note": "Push on sad Mr Wu, lantern bokeh.",
+   "path": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_09b.png"
+  }
+ }
+}

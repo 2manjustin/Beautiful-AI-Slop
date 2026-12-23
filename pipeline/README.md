@@ -20,11 +20,11 @@ See "What is tested" below before the first real night.
 
 1. Install Python 3.13, the packages and ffmpeg as in `setup_and_render/SETUP.md`.
 2. Choose the work folder. Pictures, sound, locks and logs go there. Plan for several GB for each episode.
-   Without a choice it is `pipeline/work`. Another place: set the environment variable `VIDEO_WORK`, or write `paths.local.json`:
+   Without a choice it is the folder `work` inside `pipeline`. Another place: set the environment variable `VIDEO_WORK`, or write `paths.local.json`:
    `{"work": "E:/my videos/work", "ffmpeg": "E:/tools/ffmpeg.exe", "ffprobe": "E:/tools/ffprobe.exe"}`. Leave out what you do not need.
 3. Look at the result: `python paths.py`.
 
-Files that end in `.local.json` and the folder `pipeline/work` are never committed (`.gitignore`).
+Files that end in `.local.json` and the folder `work` are never committed (`.gitignore`).
 All programs that use the graphics card must use the same work folder, because the lock is there.
 
 ## An episode, step by step

@@ -24,7 +24,7 @@ python example_new_character.py my.blend      the same, and saves a scene you ca
 Each prints `CHECK OK` after 10 to 15 seconds. Nothing is rendered.
 
 `load_kit.py` finds the kit from its own place, so the repository can lie anywhere.
-It puts new pictures in `characters_and_sets/_work` (ignored by git). To use another folder, set `BRICK_WORK`.
+It puts new pictures in the folder `_work` beside this page (ignored by git). To use another folder, set `BRICK_WORK`.
 Without this loader the kit writes new pictures into its own folders.
 
 ## Which file does what

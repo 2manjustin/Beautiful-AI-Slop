@@ -1,0 +1,106 @@
+{
+ "scene_id": "TEST_smoke",
+ "episode_id": "TEST",
+ "environment": "restaurant",
+ "lighting": "warm_restaurant",
+ "quality": "draft",
+ "fps": 24,
+ "duration_s": 6.0,
+ "characters": [
+  {
+   "id": "CHAR_01",
+   "mark": "boothA_back_center",
+   "start_pose": "seated",
+   "expression": "neutral"
+  },
+  {
+   "id": "CHAR_03",
+   "pos": [
+    2.3,
+    -0.6
+   ],
+   "heading": 0,
+   "expression": "happy"
+  }
+ ],
+ "props": [
+  {
+   "id": "laptop",
+   "at": "tableA_top",
+   "offset": [
+    0,
+    0.22,
+    0
+   ],
+   "rot_deg": [
+    0,
+    0,
+    180
+   ]
+  },
+  {
+   "id": "tray_bao",
+   "instance": "tray",
+   "at": "tableC_top"
+  }
+ ],
+ "performance": [
+  {
+   "t": 0.0,
+   "char": "CHAR_01",
+   "motion": "type_laptop",
+   "params": {
+    "duration": 2.0
+   }
+  },
+  {
+   "t": 0.0,
+   "char": "CHAR_03",
+   "motion": "walk",
+   "params": {
+    "to": [
+     0.98,
+     1.5
+    ]
+   }
+  },
+  {
+   "t": 3.6,
+   "char": "CHAR_01",
+   "motion": "look_at",
+   "params": {
+    "target": "CHAR_03"
+   }
+  },
+  {
+   "t": 3.6,
+   "char": "CHAR_01",
+   "face": "happy"
+  },
+  {
+   "t": 4.2,
+   "char": "CHAR_03",
+   "motion": "comfort_shoulder",
+   "params": {
+    "hand": "R",
+    "duration": 1.0
+   }
+  }
+ ],
+ "shots": [
+  {
+   "id": "A",
+   "start_s": 0,
+   "end_s": 6.0,
+   "camera": {
+    "subject": "CHAR_01",
+    "size": "medium_wide",
+    "angle": -35,
+    "height": 0.1,
+    "move": "push_in",
+    "size_to": "medium",
+    "lens": 35
+   }
+  }
+ ]
+}

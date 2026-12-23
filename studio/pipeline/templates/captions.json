@@ -1,0 +1,15 @@
+{
+ "_": "The approved size and place of captions and HUD for every series. y = lower edge, w = widest line, both as parts of the picture. A series puts its own colours into projects/SERIES/captions.json, for example {\"colors\": {\"anna\": \"#FFFFFF\", \"boss\": \"#FFD84A\"}}; its values win. Captions are always English, also when another language is spoken.",
+ "size": 1.25,
+ "y": 0.776,
+ "w": 0.74,
+ "max_chars": 24,
+ "colors": {
+  "other": "#FFFFFF",
+  "yell": "#FF4F62"
+ },
+ "hud": {
+  "pos": "topright",
+  "size": 0.62
+ }
+}

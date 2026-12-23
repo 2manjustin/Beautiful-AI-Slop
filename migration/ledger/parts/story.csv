@@ -1,0 +1,34 @@
+entry_id,disposition,destination,note
+EXP-01-C-006,merged,projects/corner-booth-to-yale/DECISIONS.md,"Grandpa silent, voice in reserve; for project: done"
+EXP-01-C-008,superseded,projects/corner-booth-to-yale/DECISIONS.md,current scripts are in the episode folders
+EXP-01-D-016,canonical,projects/corner-booth-to-yale/DECISIONS.md,for project: done
+EXP-01-K-004,canonical,knowledge/story/story-rules.md,section 7
+EXP-01-K-005,canonical,knowledge/story/story-rules.md,section 7; one gag only
+EXP-01-K-008,canonical,knowledge/publishing/README.md,also projects/USER_RULES.md
+EXP-01-K-035,merged,knowledge/publishing/analytics.md,same Episode 1 figures as EXP-02-K-024
+EXP-01-P-005,historical,migration/inbox/export-01/PROMPTS.md,the two phrases in current films are in voices/takes/ep01 and ep02 approved.json; the rest belong to replaced scripts; pattern in story-rules.md section 7; unchecked by a native speaker
+EXP-02-K-010,canonical,knowledge/story/README.md,enforced by knowledge/story/check_words.py
+EXP-02-K-020,canonical,knowledge/story/story-rules.md,sections 1 and 5
+EXP-02-K-021,canonical,knowledge/story/story-rules.md,section 2
+EXP-02-K-022,canonical,knowledge/story/story-rules.md,"sections 3, 4 and 8"
+EXP-02-K-023,canonical,knowledge/story/story-rules.md,section 6
+EXP-02-K-024,canonical,knowledge/publishing/performance-log.csv,explained in analytics.md
+EXP-02-K-025,canonical,knowledge/research/README.md,limits
+EXP-02-K-026,canonical,knowledge/publishing/open-tests.md,never carried out
+EXP-02-K-068,canonical,knowledge/publishing/post-package.md,
+EXP-02-P-030,canonical,projects/corner-booth-to-yale/episodes/ep01/script.md,for project: done
+EXP-02-P-031,superseded,projects/corner-booth-to-yale/DECISIONS.md,old Dishes script stays in the inbox
+EXP-02-P-032,canonical,projects/corner-booth-to-yale/episodes/ep02/script.md,for project: done
+EXP-02-P-033,canonical,projects/corner-booth-to-yale/episodes/ep03/script.md,for project: done; also ep04
+EXP-02-P-034,superseded,projects/corner-booth-to-yale/DECISIONS.md,older versions stay in the inbox
+EXP-02-P-035,canonical,projects/corner-booth-to-yale/episodes/ep05/script.md,for project: done
+EXP-02-P-036,canonical,projects/corner-booth-to-yale/script-ideas/README.md,for project: done; single copy
+EXP-02-P-037,historical,migration/inbox/export-02/PROMPTS.md,verbatim pastes stay in the inbox; rules merged in knowledge/story and the project rules
+EXP-02-W-007,canonical,knowledge/publishing/post-package.md,with knowledge/publishing/README.md
+EXP-02-W-008,canonical,knowledge/publishing/post-package.md,"method in use, only Episode 3 cover A approved"
+EXP-03-D-011,open-question,projects/corner-booth-to-yale/DECISIONS.md,only matters for the old compilation
+EXP-04-C-010,open-question,knowledge/publishing/platform-rules.md,also Q-real-names in STATE.json
+EXP-04-D-004,historical,migration/inbox/export-04/DECISIONS.md,pictures rejected; script never judged and not in use
+EXP-04-K-012,superseded,projects/USER_RULES.md,the user writes the scripts
+EXP-04-K-070,merged,knowledge/research/README.md,prompt section; workbook probably made from it
+EXP-04-P-001,canonical,knowledge/research/viral_research_master_prompt.md,byte-exact; proposal and template

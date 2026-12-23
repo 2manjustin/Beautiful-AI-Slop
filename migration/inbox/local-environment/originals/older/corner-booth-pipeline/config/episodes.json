@@ -1,0 +1,10 @@
+{
+  "series": "Corner Booth to Yale",
+  "target_seconds": 58,
+  "episodes": [
+    { "part": 1, "manifest": "part1.json" },
+    { "part": 2, "manifest": "part2.json" },
+    { "part": 3, "manifest": "part3.json" },
+    { "part": 4, "manifest": "part4.json" }
+  ]
+}

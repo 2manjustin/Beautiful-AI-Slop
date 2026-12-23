@@ -1,0 +1,133 @@
+{
+ "id": "ep02",
+ "number": 2,
+ "title": "Flashcards & Fillings",
+ "kicker": "MAIN QUEST · EPISODE 2",
+ "school": "IVY HALL",
+ "end_card": "TO BE CONTINUED…",
+ "shots": [
+  {
+   "dur": 3.0, "light": "day",
+   "cam": {"on": ["TEEN", "GRANDPA"], "size": "wide", "dir": 10, "move": "push"},
+   "cast": {
+    "TEEN": {"at": "aisle_mid", "to": "aisle_front", "walk": [0.0, 0.7], "act": "hold", "hold": "cards", "expr": "smile"},
+    "GRANDPA": {"at": "b2_back_l", "act": "idle", "expr": "flat", "look_at": "TEEN"}
+   },
+   "props": [{"p": "teacups", "at": "b2_table", "dy": -0.3}],
+   "lines": [{"who": "TEEN", "text": "Mitochondria: powerhouse of the cell. Dumplings: powerhouse of me.", "expr": "grin", "after": "smile"}],
+   "caption": "CRAM TIME"
+  },
+  {
+   "dur": 3.2, "light": "day",
+   "cam": {"on": ["GRANDPA", "GRANDMA"], "size": "medium", "angle": -10},
+   "cast": {
+    "GRANDPA": {"at": "b2_back_l", "act": "talk", "expr": "flat"},
+    "GRANDMA": {"at": "b2_back_r", "act": "idle", "expr": "smile"}
+   },
+   "props": [{"p": "teacups", "at": "b2_table", "dy": -0.3}, {"p": "teapot", "at": "b2_table", "dx": 1.2}],
+   "lines": [
+    {"who": "GRANDPA", "text": "In my day, no flashcards. Capital of Australia?", "expr": "flat"},
+    {"who": "GRANDMA", "text": "He thought it was Kangaroo.", "expr": "smirk", "after": "smile"}
+   ]
+  },
+  {
+   "dur": 2.6, "light": "day",
+   "cam": {"on": "TEEN", "size": "close", "angle": 15},
+   "cast": {
+    "TEEN": {"at": "aisle_front", "act": "hold", "hold": "cards", "expr": "worried", "fx": ["sweat"]}
+   },
+   "lines": [{"who": "TEEN", "text": "Sydney! No— Canberra! Final answer!", "expr": "shock", "after": "grin"}]
+  },
+  {
+   "dur": 3.0, "light": "day",
+   "cam": {"on": ["GIRL", "TEEN"], "size": "medium", "dir": 20},
+   "cast": {
+    "GIRL": {"at": "family_back_c", "act": "point", "expr": "smirk"},
+    "TEEN": {"at": "family_aisle", "act": "hold", "hold": "cards", "expr": "open", "look_at": "GIRL"}
+   },
+   "props": [{"p": "plate", "at": "family_table", "dy": -0.2}],
+   "lines": [{"who": "GIRL", "text": "Pop quiz, Tenacious! Seven times eight?", "expr": "grin", "after": "smirk"}]
+  },
+  {
+   "dur": 2.6, "light": "day",
+   "cam": {"on": "TEEN", "size": "medium", "angle": 20, "ots": "GIRL"},
+   "cast": {
+    "TEEN": {"at": "family_aisle", "act": "hold", "hold": "cards", "expr": "grin", "look_at": "GIRL"},
+    "GIRL": {"at": "family_back_c", "act": "idle", "expr": "smirk"}
+   },
+   "props": [{"p": "plate", "at": "family_table", "dy": -0.2}],
+   "lines": [{"who": "TEEN", "text": "Fifty-six. Ask me something hard.", "expr": "grin", "after": "smile"}]
+  },
+  {
+   "dur": 2.8, "light": "day",
+   "cam": {"on": "GIRL", "size": "close", "move": "push"},
+   "cast": {
+    "GIRL": {"at": "family_back_c", "act": "eat", "expr": "smirk"}
+   },
+   "props": [{"p": "plates", "at": "family_table", "dx": -1.0, "dy": -0.1}, {"p": "plate", "at": "family_table", "dy": -0.3}],
+   "lines": [{"who": "GIRL", "text": "How many dumplings have I eaten today?", "expr": "smirk", "after": "grin"}]
+  },
+  {
+   "dur": 2.8, "light": "day",
+   "cam": {"on": "CHEF", "size": "medium", "move": "push", "height": 0.0, "aim": 0.4},
+   "cast": {
+    "CHEF": {"at": "window", "act": "shrug", "expr": "shock", "expr2": "angry", "expr2_at": 0.5}
+   },
+   "lines": [{"who": "CHEF", "text": "My batch! Who said Canberra?! I panicked!", "expr": "angry"}],
+   "sfx": [{"s": "sizzle", "at": 0.0, "gain": 1.2}, {"s": "thud", "at": 0.5, "gain": 0.6}]
+  },
+  {
+   "dur": 3.6, "light": "day",
+   "cam": {"on": "TEEN", "size": "medium", "angle": -15, "move": "push"},
+   "cast": {
+    "TEEN": {"at": "aisle_front", "act": "hold", "hold": "cards", "expr": "smile", "look": -15}
+   },
+   "lines": [
+    {"who": "GRANDPA", "text": "Last one. Square root of one forty-four?", "offscreen": true},
+    {"who": "TEEN", "text": "Twelve. Like table twelve's order. Nailed it.", "expr": "grin", "after": "smile"}
+   ],
+   "hud": {"label": "MAIN QUEST:", "text": "GET INTO IVY HALL", "from": 5, "pct": 15, "at": 1.8, "dur": 3.0},
+   "sfx": [{"s": "ding", "at": 2.0}]
+  },
+  {
+   "dur": 3.4, "light": "night", "lantern": 10, "music": "night",
+   "cam": {"on": ["MR_WU", "TEEN"], "size": "medium", "angle": 20},
+   "cast": {
+    "MR_WU": {"at": "lone_seat", "act": "idle", "expr": "sad", "look_at": "TEEN"},
+    "TEEN": {"at": "lone_side", "act": "hold_tray", "hold": "tray", "expr": "smile", "look_at": "MR_WU"}
+   },
+   "lines": [
+    {"who": "MR_WU", "text": "One dumpling, please.", "expr": "sad"},
+    {"who": "TEEN", "text": "Coming right up, Mr. Wu.", "expr": "smile"}
+   ]
+  },
+  {
+   "dur": 3.0, "light": "night", "lantern": 10, "music": "night",
+   "cam": {"on": "MR_WU", "size": "close", "angle": -10},
+   "cast": {
+    "MR_WU": {"at": "lone_seat", "act": "eat", "expr": "flat"}
+   },
+   "props": [{"p": "plate", "at": "lone_table", "dy": -0.2}],
+   "lines": [{"who": "MR_WU", "text": "Flashcards between orders. Ambitious.", "expr": "smile", "after": "sad"}]
+  },
+  {
+   "dur": 3.2, "light": "night", "lantern": 10, "music": "night",
+   "cam": {"on": "TEEN", "size": "full", "angle": 25},
+   "cast": {
+    "TEEN": {"at": "lone_side", "act": "think", "expr": "open"}
+   },
+   "props": [{"p": "note", "at": "lone_table", "dy": -0.1}],
+   "lines": [{"who": "TEEN", "text": "He left the receipt… and a drawing?", "expr": "open", "gap": 0.6}],
+   "sfx": [{"s": "door", "at": 0.0}]
+  },
+  {
+   "dur": 3.4, "light": "night", "lantern": 10, "music": "night",
+   "cam": {"on": "TEEN", "size": "close", "move": "push"},
+   "cast": {
+    "TEEN": {"at": "lone_side", "act": "hold", "hold": "note", "expr": "worried", "expr2": "shock", "expr2_at": 0.55}
+   },
+   "lines": [{"who": "TEEN", "text": "An owl? …that's Ivy Hall's mascot.", "expr": "worried", "after": "shock"}],
+   "sfx": [{"s": "sting", "at": 1.6, "gain": 0.9}]
+  }
+ ]
+}

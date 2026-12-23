@@ -1,0 +1,47 @@
+{
+  "id": "CHEF",
+  "display": "CHEF",
+  "role": "Grumpy perfectionist cook; secretly soft.",
+  "age": "adult (50s)",
+  "personality": "Grumpy, dramatic, perfectionist, glares through the kitchen window; secretly sentimental.",
+  "silhouette": "Tall figure topped by a puffy white chef's toque, a huge black handlebar moustache, all-white chef whites",
+  "build": {
+    "height": "1.08 to the top of the head, 1.25 with the toque",
+    "body": "Square torso in a double-breasted coat, flush square white arms, block legs",
+    "head": "Rounded-cube head with small protruding ears"
+  },
+  "head": {
+    "skin": "warm peach",
+    "skin_hex": "#F0BE94",
+    "eyes": "small black oval printed eyes with glints",
+    "brows": "very thick bushy black brows, usually furrowed",
+    "mouth": "small smile line under the moustache, rosy",
+    "nose": "small nose line",
+    "extras": "visible ears"
+  },
+  "hair": {
+    "style": "bald top hidden under the toque, short black hair tufts above both ears",
+    "color": "black",
+    "hex": "#141414",
+    "detail": "plus a big glossy black handlebar moustache with ends curling upward"
+  },
+  "outfit": [
+    {"item": "chef's toque", "color": "white", "hex": "#FAFAFA", "material": "pleated fabric", "detail": "tall band with a puffy mushroom top"},
+    {"item": "double-breasted chef coat", "color": "white", "hex": "#FAFAFA", "material": "cotton", "detail": "standing collar, two vertical rows of small white buttons"},
+    {"item": "long apron", "color": "white", "hex": "#FFFFFF", "material": "canvas", "detail": "waist band, falls to the knees"},
+    {"item": "trousers", "color": "black", "hex": "#17171A", "material": "fabric", "detail": "plain"},
+    {"item": "shoes", "color": "black", "hex": "#151515", "material": "glossy plastic", "detail": "kitchen clogs"}
+  ],
+  "hands": "peach C-shaped claw hands",
+  "accessories": ["chef's toque", "black handlebar moustache"],
+  "signature_props": ["bamboo steamer", "ladle", "wok"],
+  "expressions": {"default": "smile", "range": ["angry", "flat", "smile", "grin", "shock", "worried"]},
+  "signature_poses": ["glaring through the kitchen pass-through window", "one hand raised in a chef's flourish", "arms crossed"],
+  "never": ["toque always on", "moustache always black handlebar", "all-white uniform (never coloured)", "no beard"],
+  "voice": {"kokoro": "am_fenrir", "speed": 1.0, "cents": -150,
+            "higgsfield": "gruff, booming, dramatic chef voice"},
+  "sheet": {"file": "sheet_B.png", "position": "2nd from left"},
+  "blender": {"skin": "#F0BE94", "hair": "bald", "hair_color": "#141414", "brow": "#141414", "bushy_brows": true, "ears": true,
+              "shirt": "#FAFAFA", "double_breasted": true, "apron": true, "apron_c": "#FFFFFF",
+              "pants": "#17171A", "shoes": "#151515", "accessories": ["chef_hat", "moustache_handlebar"]}
+}

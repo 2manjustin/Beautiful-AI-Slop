@@ -151,4 +151,4 @@ All were compiled without errors. Most cannot run alone: they point to folders o
 | `captions_on_stills.py`, `verify_assembly_ep1.py` | `E2_v2/sound`, `S5/episode_v3/assembly` | captions on stills; film against its plan |
 | `crops_beside_original.py`, `six_frames_sheet.py`, `colour_patches_beside_original.py` | exports 03 and 04 | first comparison tools |
 
-These are already in `blender-kit/scripts` and are not repeated here: `studio/scripts/qa_check.py`, `studio/scripts/lib/finish_kit.py`, `beauty/flicker.py`, `beauty/board.py`, `render_farm3/final3.py`, `render_farm3/probe.py`, `render_farm3/crop.py`, and `shot_examples/episode2_modules/contacts.py`.
+These are already in `blender-kit/scripts` and are not repeated here: `blender-kit/scripts/studio/scripts/qa_check.py`, `blender-kit/scripts/studio/scripts/lib/finish_kit.py`, `beauty/flicker.py`, `beauty/board.py`, `render_farm3/final3.py`, `render_farm3/probe.py`, `render_farm3/crop.py`, and `shot_examples/episode2_modules/contacts.py`.

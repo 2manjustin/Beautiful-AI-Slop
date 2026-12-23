@@ -31,8 +31,8 @@ Sheet: `sheet_places_2.jpg`. cast_ep4.py is used by function: pass the module in
 |---|---|---|
 | 4 | `crack_at(C, 1, split)` | from the first moment of the split only the 4 strokes that start on the broken edge stay, at 55% thickness; stages before are unchanged. Camera for the split is in stage.py (15% further back) |
 | 6 | `PL.door_light(S, eye, head)` instead of `SK.light`; `door_open(S, 106)` | after `outside(S)`. At 106 degrees the leaf with the OPEN sign is out of the picture. Leo at x -7.0 |
-| 6 | `W = PL.walk_path(S)`; `A.place(leo, W["at"](u))`, `W["cam"](u)`; `PL.walk_clear(S)` | u 0..1, 20.8 units, right to left past Booth Four. Side-on until u .74, then the camera swings behind Leo so that the door shows. Call `C4.hold_out(leo, baby)` after placing. `PL.path_room(S, W)` measures the free way: 1.25 at the tightest spot (chair_e) |
-| 7 | `M = PL.arc_marks(kick_point, heading, angle=67, reach=10.4)`; `PL.arc_at(M, p)`; `M["path"](u)` | cams `arc_side` (textbook view) and `hero_arc` (low). No words or numbers |
+| 6 | `W = PL.walk_path(S)`; `A.place(leo, W["at"] (u))`, `W["cam"] (u)`; `PL.walk_clear(S)` | u 0..1, 20.8 units, right to left past Booth Four. Side-on until u .74, then the camera swings behind Leo so that the door shows. Call `C4.hold_out(leo, baby)` after placing. `PL.path_room(S, W)` measures the free way: 1.25 at the tightest spot (chair_e) |
+| 7 | `M = PL.arc_marks(kick_point, heading, angle=67, reach=10.4)`; `PL.arc_at(M, p)`; `M["path"] (u)` | cams `arc_side` (textbook view) and `hero_arc` (low). No words or numbers |
 | 8 | `G = PL.full_room(S, C4, A)`; `PL.guests_at(G, t)`; `PL.FULL["room"]` | t < 0 frozen, t = 0 first clap (clapper), everybody claps from about 2.3 s. Parents stay on their phones, the high chair is empty. Leo is not included. `only=("clapper", ...)` poses just some of them (faster when keying) |
 | 9 | `PL.police_key(P, f0, f1)` | keys the flashing on every frame |
 

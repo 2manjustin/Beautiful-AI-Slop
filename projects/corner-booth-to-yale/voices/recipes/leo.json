@@ -1,0 +1,27 @@
+{
+ "_": "How the locked Leo was made: number 4 (seed 3) of these ten, copied unchanged. Use with studio/voice/design_voice.py --spec. Number = seed + 1. The user first picked number 1 and replaced it one minute later; no reasons were given for the others.",
+ "status": "user_approved: number 4",
+ "made_with": "Qwen3-TTS-12Hz-1.7B-VoiceDesign, max_new_tokens 900",
+ "winner": {
+  "number": 4,
+  "seed": 3,
+  "file_on_pc": "VoiceStudio/takes/leo_design_3.wav",
+  "sha256": "3a5e3100334acd317b94207a71af17092977cf1ceeba0a0ff61ba5842921e175"
+ },
+ "character": "leo",
+ "language": "English",
+ "text": "Every kid has a dream school. Mine is Yale. Every kid has a study desk. Mine... is Booth Four. You cannot out-argue a Chinese mom. You just accept your fate, speedrun forty plates at Mach five, and pray Yale accepts dishwashing as a varsity sport.",
+ "descriptions": [
+  "Male, 17, American teenager, light tenor. Quick, lively comedic narration, big pitch movement, strong starts, dry falling endings.",
+  "Male, 16, slightly nasal, nerdy and fast-talking, nervous energy, self-deprecating humor, natural conversational American English.",
+  "Male, 18, relaxed and deadpan, dry sarcastic narrator, slightly low and breathy, close to the microphone.",
+  "Male, 17, bright and earnest, smiling while he talks, storyteller energy, small laughs under the words.",
+  "Male, 17, stressed and exhausted student, a little hoarse, cracking voice, comic desperation building through the speech.",
+  "Male, 17, confident sitcom lead, warm mid tenor, crisp comic timing, pauses before punchlines.",
+  "Male, 16, youthful, slightly high voice, excitable, rushing and then stopping short for the joke.",
+  "Male, 18, casual Californian teenager, loose and playful, talking to a friend on a video call.",
+  "Male, 17, Chinese American teenager from New York, quick, wry, streetwise, natural city rhythm.",
+  "Male, 17, soft-spoken but animated, thoughtful start and sharp sarcastic finish, intimate voiceover."
+ ],
+ "evidence": "EXP-01-K-032, EXP-01-P-001"
+}

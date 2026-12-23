@@ -1,0 +1,11 @@
+{
+ "_": "Example only, not a real character. Pattern: gender, age, background, vocal quality, energy, comic delivery, one behaviour detail. About 10 clearly different descriptions work best.",
+ "character": "baker",
+ "language": "English",
+ "text": "Good morning. The bread is late, the oven is on fire, and somehow this is my fault.",
+ "descriptions": [
+  "Female, 50s, warm low voice, dry humour, slow start and sharp falling endings, tired but kind.",
+  "Female, 40s, bright and quick, always a little out of breath, laughs at her own bad luck.",
+  "Female, 60s, slightly hoarse, deadpan, speaks as if nothing can surprise her."
+ ]
+}

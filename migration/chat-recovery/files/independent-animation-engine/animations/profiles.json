@@ -1,0 +1,22 @@
+{
+  "_doc": "Permanent physical-performance profiles. Values scale every motion in engine/motion.py. tempo<1 = slower (all durations divided by tempo). Angles in degrees, distances in metres. These are CREATIVE PROPOSALS refined from the Higgsfield clips (protagonist energetic + arms-up celebration in 070050; grandfather calm open-hand gestures in 070359; grandmother deliberate serving in 070359 shot 3; mother brisk, efficient in 065707). Revise with the owner and bump version.",
+  "version": "1.0.0-proposed",
+  "default": {"tempo": 1.0, "stride_deg": 22, "arm_swing_deg": 22, "step_time": 0.5, "bob": 0.012,
+              "run_stride_deg": 38, "run_arm_swing_deg": 50, "run_step_time": 0.3,
+              "posture_pitch": 0, "head_pitch": 0, "arm_rest_out": 3, "idle_amp": 1.0, "breath_period": 3.8,
+              "blink_interval": 3.2, "gesture_amp": 1.0, "gesture_beat": 0.6},
+  "characters": {
+    "CHAR_01": {"_summary": "Youthful, energetic but natural. Quick head turns, curious glances, visible hesitation (fidget) before big moments, bigger celebratory gestures; posture slumps when exhausted and straightens as confidence grows (use posture_pitch overrides per episode arc).",
+                "tempo": 1.08, "stride_deg": 24, "arm_swing_deg": 26, "step_time": 0.46, "bob": 0.016, "posture_pitch": 1,
+                "idle_amp": 1.15, "blink_interval": 2.8, "gesture_amp": 1.15, "gesture_beat": 0.5},
+    "CHAR_02": {"_summary": "Purposeful and efficient. Brisk short steps, compact arm swing, upright; hand movements are economical and task-focused; warmth shows in head tilts and small nods; stress = faster tempo + tighter gestures, exhaustion = shoulders drop (dejected/exhausted).",
+                "tempo": 1.12, "stride_deg": 20, "arm_swing_deg": 16, "step_time": 0.42, "bob": 0.01, "posture_pitch": 0,
+                "idle_amp": 0.8, "blink_interval": 3.4, "gesture_amp": 0.8, "gesture_beat": 0.55},
+    "CHAR_03": {"_summary": "Gentle, slightly slower, deliberate. Smooth unhurried arcs, slight forward attentiveness (not a stooped stereotype), expressive comforting hands, long warm holds, soft nods.",
+                "tempo": 0.8, "stride_deg": 17, "arm_swing_deg": 12, "step_time": 0.56, "bob": 0.007, "posture_pitch": 3, "head_pitch": 2,
+                "idle_amp": 0.7, "blink_interval": 3.8, "gesture_amp": 0.75, "gesture_beat": 0.85},
+    "CHAR_04": {"_summary": "Composed and deliberate. Stable upright posture, measured steps, open-palm explanatory gestures (070359), slow thoughtful nods, minimal fidgeting; emotion shows through timing (pauses) more than amplitude.",
+                "tempo": 0.85, "stride_deg": 19, "arm_swing_deg": 14, "step_time": 0.55, "bob": 0.008, "posture_pitch": -1,
+                "idle_amp": 0.6, "blink_interval": 4.0, "gesture_amp": 0.85, "gesture_beat": 0.9}
+  }
+}

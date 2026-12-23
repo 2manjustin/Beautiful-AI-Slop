@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mioothh/scene.schema.json",
+  "title": "Making It Out of the Hood - scene definition",
+  "description": "One scene = one JSON file under episodes/<EP>/scenes/. Times are seconds from scene start. Everything the renderer needs is here or in the versioned libraries it names (canon/, animations/, cameras/, lighting/, assets/). Semantic checks (canon IDs, marks, motion names, expressions, contiguous shots, speakers present) live in pipeline/validate.py.",
+  "type": "object",
+  "required": [
+    "scene_id",
+    "episode_id",
+    "duration_s",
+    "characters",
+    "shots"
+  ],
+  "properties": {
+    "scene_id": {
+      "type": "string"
+    },
+    "episode_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "reference_clip": {
+      "type": "string",
+      "description": "optional path of a clip this scene recreates (used only for comparison)"
+    },
+    "environment": {
+      "type": "string",
+      "description": "folder name under assets/environments/ (layout.json gives marks, surfaces, camera_bounds)"
+    },
+    "lighting": {
+      "type": "string",
+      "description": "key of lighting/presets.json -> lighting"
+    },
+    "lighting_target": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "quality": {
+      "enum": [
+        "draft",
+        "preview",
+        "standard",
+        "final",
+        "sheet",
+        "vertical_final"
+      ]
+    },
+    "orientation": {
+      "enum": [
+        "horizontal",
+        "vertical"
+      ]
+    },
+    "fps": {
+      "type": "integer"
+    },
+    "duration_s": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^CHAR_[0-9]{2}$"
+          },
+          "mark": {
+            "type": "string",
+            "description": "named mark in layout.json (position + heading, seat_height for seats)"
+          },
+          "pos": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "heading": {
+            "type": "number",
+            "description": "degrees; 0 faces -Y (toward the default camera side)"
+          },
+          "start_pose": {
+            "enum": [
+              "standing",
+              "seated"
+            ]
+          },
+          "expression": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "props": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "key of assets/props/props.json"
+          },
+          "at": {
+            "type": "string",
+            "description": "surface name in layout.json (e.g. tableA_top) or a mark"
+          },
+          "pos": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "offset": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "rot_deg": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        }
+      }
+    },
+    "performance": {
+      "type": "array",
+      "description": "Events. Exactly one of motion / face / mouth / gaze / attach per event.",
+      "items": {
+        "type": "object",
+        "required": [
+          "t",
+          "char"
+        ],
+        "properties": {
+          "t": {
+            "type": "number"
+          },
+          "char": {
+            "type": "string"
+          },
+          "motion": {
+            "type": "string",
+            "description": "key of animations/library.json"
+          },
+          "params": {
+            "type": "object",
+            "description": "motion parameters; string values naming a character or surface are resolved (target, other, face, to)"
+          },
+          "face": {
+            "type": "string",
+            "description": "expression name (sets upper face + matching mouth)"
+          },
+          "mouth": {
+            "type": "string",
+            "description": "'expr:<expression>' or 'viseme:<X|A..H>'"
+          },
+          "gaze": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "description": "[u, v] in -1..1"
+          },
+          "attach": {
+            "type": "string",
+            "description": "prop id; with bone (hand.R/hand.L) to grab, or release:true [+ settle_to surface|[x,y,z]] to put down"
+          },
+          "bone": {
+            "type": "string"
+          },
+          "release": {
+            "type": "boolean"
+          },
+          "settle_to": {}
+        }
+      }
+    },
+    "dialogue": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "t",
+          "char",
+          "text"
+        ],
+        "properties": {
+          "t": {
+            "type": "number"
+          },
+          "char": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "audio": {
+            "type": "string",
+            "description": "optional recorded VO wav; otherwise placeholder TTS from canon/voices.json"
+          },
+          "expression_after": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "properties": {
+        "ambience": {
+          "type": "string"
+        },
+        "ambience_level": {
+          "type": "number"
+        },
+        "music": {
+          "type": "object",
+          "properties": {
+            "mood": {
+              "type": "string"
+            },
+            "t": {
+              "type": "number"
+            },
+            "level": {
+              "type": "number"
+            },
+            "file": {
+              "type": "string"
+            }
+          }
+        },
+        "sfx": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "t"
+            ]
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Contiguous, non-overlapping, covering 0..duration_s. Camera is built AFTER the performance, so shots never change acting.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "start_s",
+          "end_s",
+          "camera"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "start_s": {
+            "type": "number"
+          },
+          "end_s": {
+            "type": "number"
+          },
+          "camera": {
+            "type": "object",
+            "required": [
+              "subject"
+            ],
+            "properties": {
+              "preset": {
+                "type": "string",
+                "description": "key of cameras/presets.json; explicit keys override it"
+              },
+              "subject": {
+                "description": "character ID, list of IDs (group framing) or [x,y,z]"
+              },
+              "size": {
+                "description": "extreme_close | close | medium_close | medium | medium_wide | wide | establishing, or visible frame height in metres"
+              },
+              "size_to": {
+                "description": "end framing, same forms as size"
+              },
+              "move": {
+                "enum": [
+                  "static",
+                  "push_in",
+                  "pull_out",
+                  "orbit",
+                  "track",
+                  "pan",
+                  "crane_up",
+                  "crane_down",
+                  "whip_out",
+                  "whip_in",
+                  "handheld",
+                  "ots"
+                ]
+              },
+              "angle": {
+                "type": "number",
+                "description": "azimuth relative to the first subject's facing: 0 = front, +90 = from their left"
+              },
+              "angle_to": {
+                "type": "number"
+              },
+              "height": {
+                "description": "eye | low | high | overhead | float metres relative to the eye line"
+              },
+              "height_to": {
+                "type": "number"
+              },
+              "lens": {
+                "type": "number"
+              },
+              "fstop": {
+                "type": "number"
+              },
+              "ease": {
+                "enum": [
+                  "linear",
+                  "ease_in",
+                  "ease_out",
+                  "ease_in_out"
+                ]
+              },
+              "move_span": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "description": "fraction of the shot during which the move happens"
+              },
+              "drift": {
+                "type": "number"
+              },
+              "shake": {
+                "type": "number"
+              },
+              "aim_offset": {
+                "description": "[x,y,z] look-at adjustment"
+              },
+              "ots_over": {
+                "description": "character whose shoulder we look over (move=ots)"
+              },
+              "orbit_deg": {
+                "description": "orbit sweep when angle_to is absent"
+              },
+              "pan_deg": {
+                "description": "pan sweep"
+              },
+              "whip_frames": {
+                "description": "whip duration in frames"
+              },
+              "pos": {
+                "description": "explicit camera position"
+              },
+              "pos_to": {
+                "description": "explicit end position"
+              }
+            }
+          }
+        }
+      }
+    },
+    "hide_set_pieces": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "object-name prefixes of set pieces pulled for this scene (wild walls), e.g. boothA_front to shoot across the table"
+    }
+  }
+}

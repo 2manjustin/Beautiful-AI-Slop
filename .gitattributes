@@ -1,2 +1,2 @@
-# Keep every file exactly as it was made, on Windows and Mac
+# Store every file exactly as it is: checksums must match on Windows, Mac and Linux.
 * -text

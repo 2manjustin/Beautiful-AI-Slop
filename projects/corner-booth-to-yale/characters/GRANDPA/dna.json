@@ -1,0 +1,49 @@
+{
+  "id": "GRANDPA",
+  "display": "GRANDPA",
+  "role": "Old-school lecturer.",
+  "age": "elderly (70s)",
+  "personality": "Proud, formal, nostalgic. Catchphrase: 'In my day...'",
+  "silhouette": "Square figure with swept-back white hair, a white moustache and a brown tweed blazer with a red bow tie",
+  "build": {
+    "height": "1.00 (same as Leo)",
+    "body": "Square blocky torso, flush square tweed arms, block legs",
+    "head": "Rounded-cube head, same size as Leo's"
+  },
+  "head": {
+    "skin": "light peach",
+    "skin_hex": "#EDBE98",
+    "eyes": "black oval printed eyes with glints",
+    "brows": "thick bushy white brows",
+    "mouth": "hidden mostly under the moustache; small smile line beneath",
+    "nose": "small nose line",
+    "extras": "printed forehead lines, crow's feet and cheek wrinkles"
+  },
+  "hair": {
+    "style": "voluminous swept-back sculpted hair with a high wavy crest and full sides over the ears",
+    "color": "white",
+    "hex": "#F0F0F0",
+    "detail": "soft grey shading in the grooves; plus a thick white chevron moustache"
+  },
+  "outfit": [
+    {"item": "notched-lapel blazer", "color": "chestnut brown", "hex": "#7A5234", "material": "herringbone tweed", "detail": "open front, notched lapels, two flap hip pockets"},
+    {"item": "dress shirt", "color": "cream", "hex": "#F2ECDD", "material": "cotton", "detail": "button placket, white cuffs showing at the wrists"},
+    {"item": "bow tie", "color": "deep red", "hex": "#A81E28", "material": "satin fabric", "detail": "neat at the collar"},
+    {"item": "belt", "color": "dark brown with a gold buckle", "hex": "#3A2416", "material": "leather", "detail": "visible below the shirt"},
+    {"item": "trousers", "color": "dark brown", "hex": "#5A3E28", "material": "wool", "detail": "front crease"},
+    {"item": "shoes", "color": "dark brown", "hex": "#2A1A10", "material": "polished plastic", "detail": "oxfords"}
+  ],
+  "hands": "peach C-shaped claw hands",
+  "accessories": ["white moustache", "red bow tie"],
+  "signature_props": ["newspaper", "his bow tie (lent to Leo in ep 5)"],
+  "expressions": {"default": "smile", "range": ["smile", "flat", "open", "frown", "grin", "worried"]},
+  "signature_poses": ["lecturing with one finger raised", "arms crossed", "seated upright in the family booth"],
+  "never": ["no glasses", "blazer always brown tweed", "bow tie always red (never a long tie)", "hair always white and full (never bald)"],
+  "voice": {"kokoro": "bm_george", "speed": 0.9, "cents": -120,
+            "higgsfield": "deep, slow, formal grandfather voice with a lecturing cadence"},
+  "sheet": {"file": "sheet_A.png", "position": "4th from left"},
+  "blender": {"skin": "#EDBE98", "hair": "side", "hair_color": "#F0F0F0", "brow": "#D8D8D8",
+              "jacket": true, "jacket_c": "#7A5234", "jacket_kind": "tweed", "inner": "#F2ECDD", "lapels": true, "shirt_cuffs": true, "shirt_buttons": true, "bushy_brows": true,
+              "bowtie": true, "bowtie_c": "#A81E28", "belt": true, "pants": "#5A3E28", "shoes": "#2A1A10",
+              "accessories": ["moustache_white"], "wrinkles": true}
+}

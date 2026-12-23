@@ -1,0 +1,8 @@
+exec(open('D:/AI slop for claude/render_work/review2/ep4v3/sh.py').read())
+print(op('c9_r1',1).size)
+for s in ('h1_r3','h3a_r1','c9_r1'): print(open(R+s+'/built.json').read()[:120])
+jumps('h1_r3',43); jumps('h3a_r1',58); jumps('c9_r1',132)
+sheet('h1r3.png',[('h1_r3',f) for f in range(1,44,2)],None,190,11)
+sheet('h3a.png',[('h3a_r1',f) for f in range(1,59,3)],None,205,10)
+sheet('c9a.png',[('c9_r1',f) for f in range(1,133,6)],None,190,11)
+sheet('c9cup.png',[('c9_r1',f) for f in range(20,68,3)],(0,380,432,640),500,4)

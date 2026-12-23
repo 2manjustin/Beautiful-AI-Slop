@@ -1,0 +1,2 @@
+D="D:/AI slop for claude"; L=C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4; PY=/c/Users/justi/AppData/Local/Programs/Python/Python313/python.exe
+EP1=1 bash $L/cpu.sh $PY -X utf8 "$D/render_work/review2/check.py" "$D/samples/ep1_clips_v2/episode1_full_v2.mp4" --out "$D/render_work/review2/v2" --overlay $L/S5/episode_v2/overlay.json --tracks $L/S5/episode_v2 --script "$D/story_research/scripts/EP1_Booth_Four.md" --voice $L/S7/v2/ep1_voices.wav --sfx $L/S7/v2/ep1_music_sfx.wav --cues $L/S7/v2/ep1_cues.json "$@"

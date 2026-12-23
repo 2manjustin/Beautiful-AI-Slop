@@ -1,0 +1,47 @@
+{
+  "total": 31.848,
+  "beats": [
+    {
+      "id": "s1_leo",
+      "speaker": "LEO",
+      "start": 0.0,
+      "duration": 5.04,
+      "end": 5.04
+    },
+    {
+      "id": "s2_mom",
+      "speaker": "MOM",
+      "start": 5.04,
+      "duration": 4.032,
+      "end": 9.072
+    },
+    {
+      "id": "s3_walk",
+      "speaker": "LEO",
+      "start": 9.072,
+      "duration": 4.776,
+      "end": 13.848
+    },
+    {
+      "id": "s4_elders",
+      "speaker": "GRANDMA",
+      "start": 13.848,
+      "duration": 5.712,
+      "end": 19.56
+    },
+    {
+      "id": "s5_wu",
+      "speaker": "MR_WU",
+      "start": 19.56,
+      "duration": 6.12,
+      "end": 25.68
+    },
+    {
+      "id": "s6_bot",
+      "speaker": "BAOBOT",
+      "start": 25.68,
+      "duration": 6.168,
+      "end": 31.848
+    }
+  ]
+}

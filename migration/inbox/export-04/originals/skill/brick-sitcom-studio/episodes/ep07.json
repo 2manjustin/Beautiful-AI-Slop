@@ -1,0 +1,587 @@
+{
+  "id": "ep07",
+  "number": 7,
+  "title": "Grind Mode",
+  "kicker": "BONUS EPISODE",
+  "school": "YALE",
+  "end_card": "ONE MORE PAGE.",
+  "shots": [
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "full",
+        "angle": 20,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "grin"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "cards",
+          "at": "family_table",
+          "dx": 0.8,
+          "dy": -0.2,
+          "rot": 10
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Work shift, three assignments, one quiz. Easy.",
+          "expr": "grin",
+          "after": "smile"
+        }
+      ],
+      "caption": "GRIND MODE",
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "dur": 3.2,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Okay, Latent. Focus session. Lock in.",
+          "expr": "smirk",
+          "after": "flat"
+        }
+      ],
+      "hud": {
+        "label": "LATENT:",
+        "text": "FOCUS SESSION 25:00",
+        "from": 0,
+        "pct": 0,
+        "at": 0.5,
+        "dur": 2.6
+      }
+    },
+    {
+      "dur": 2.6,
+      "light": "day",
+      "cam": {
+        "on": "window",
+        "size": "medium",
+        "move": "handheld"
+      },
+      "cast": {
+        "MOM": {
+          "at": "window",
+          "act": "point",
+          "expr": "open"
+        }
+      },
+      "lines": [
+        {
+          "who": "MOM",
+          "text": "LEO! Table four!",
+          "expr": "open",
+          "after": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "full",
+        "dir": 0,
+        "move": "pan_r"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "aisle_mid",
+          "to": "aisle_front",
+          "walk": [
+            0.0,
+            0.7
+          ],
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "flat"
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Locked in. To dumplings.",
+          "expr": "flat",
+          "after": "worried"
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "GIRL",
+        "size": "medium",
+        "angle": 15
+      },
+      "cast": {
+        "GIRL": {
+          "at": "b2_back_c",
+          "act": "talk",
+          "expr": "smirk"
+        },
+        "TEEN": {
+          "at": "b2_aisle",
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "worried"
+        }
+      },
+      "props": [
+        {
+          "p": "plates",
+          "at": "b2_table",
+          "dx": -0.6
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "Pop quiz, Tenacious. What page are you on?",
+          "expr": "smirk",
+          "after": "smirk"
+        }
+      ]
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "b2_aisle",
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "worried",
+          "fx": [
+            "sweat"
+          ]
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "...Page one. Spiritually, page ten.",
+          "expr": "worried",
+          "after": "flat",
+          "gap": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "medium",
+        "angle": -20,
+        "move": "orbit"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "gesture",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "teacups",
+          "at": "family_table",
+          "dx": -0.8,
+          "dy": -0.1
+        },
+        {
+          "p": "cards",
+          "at": "family_table",
+          "dx": 0.8,
+          "dy": -0.2,
+          "rot": 10
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Tea poured. Flashcards fanned. Vibes: academic.",
+          "expr": "smile",
+          "after": "grin"
+        }
+      ],
+      "caption": "LARP STUDYING"
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": [
+          "GRANDMA",
+          "TEEN"
+        ],
+        "size": "medium",
+        "dir": -30
+      },
+      "cast": {
+        "GRANDMA": {
+          "at": "family_aisle",
+          "act": "cross_arms",
+          "expr": "smirk",
+          "look": 0
+        },
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "idle",
+          "expr": "grin"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "teacups",
+          "at": "family_table",
+          "dx": -0.8,
+          "dy": -0.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "GRANDMA",
+          "text": "Vibes don't do homework, sweetheart.",
+          "expr": "smirk",
+          "after": "smile"
+        },
+        {
+          "who": "TEEN",
+          "text": "Rude. Accurate.",
+          "expr": "flat",
+          "after": "flat"
+        }
+      ]
+    },
+    {
+      "dur": 3.2,
+      "light": "night",
+      "lantern": 1,
+      "music": "night",
+      "cam": {
+        "on": "TEEN",
+        "size": "full",
+        "angle": 25,
+        "move": "pull"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "slump",
+          "expr": "sad"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Shift's over. Homework isn't.",
+          "expr": "sad",
+          "after": "sad",
+          "speed": 0.9
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": [
+          "TEEN",
+          "ROBOT"
+        ],
+        "size": "medium",
+        "angle": -30
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "worried"
+        },
+        "ROBOT": {
+          "at": "aisle_mid",
+          "to": "family_aisle",
+          "walk": [
+            0.0,
+            0.6
+          ],
+          "act": "roll",
+          "hold": "teapot",
+          "expr": "flat"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "ROBOT",
+          "text": "Beep. Tea. Your typing sounds sad.",
+          "gap": 1.0
+        }
+      ],
+      "sfx": [
+        {
+          "s": "beep",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 3.6,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": "TEEN",
+        "size": "medium",
+        "angle": 20
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "shrug",
+          "expr": "worried"
+        },
+        "ROBOT": {
+          "at": "family_aisle",
+          "act": "idle",
+          "expr": "flat",
+          "look_at": "TEEN"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "I work all day, then pretend to study all night.",
+          "expr": "worried",
+          "after": "sad",
+          "speed": 0.92
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "idle",
+          "expr": "sad"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Everyone thinks I'm Tenacious. I'm just tired.",
+          "expr": "sad",
+          "after": "sad",
+          "speed": 0.88,
+          "gap": 0.5
+        }
+      ],
+      "sfx": [
+        {
+          "s": "sting",
+          "at": 0.2,
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "doorway",
+      "lantern": 1,
+      "cam": {
+        "on": "MR_WU",
+        "size": "medium",
+        "angle": -20,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "idle",
+          "expr": "sad"
+        },
+        "MR_WU": {
+          "at": "family_side",
+          "act": "idle",
+          "expr": "sad",
+          "expr2": "smile",
+          "expr2_at": 0.4,
+          "look_at": "TEEN"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "MR_WU",
+          "text": "Pretending is what starting looks like. Keep going.",
+          "expr": "smile",
+          "speed": 0.85,
+          "gap": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "s": "door",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "dur": 3.6,
+      "light": "night",
+      "lantern": 1,
+      "music": "triumph",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "smile",
+          "expr2": "grin",
+          "expr2_at": 0.7
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Okay, Latent. One more session.",
+          "expr": "smile",
+          "after": "grin"
+        }
+      ],
+      "hud": {
+        "label": "LATENT:",
+        "text": "FOCUS SESSION 2 / 4",
+        "from": 25,
+        "pct": 50,
+        "at": 1.4,
+        "dur": 2.0
+      }
+    }
+  ]
+}

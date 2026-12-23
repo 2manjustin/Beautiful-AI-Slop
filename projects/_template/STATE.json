@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "project": "_template",
+  "title": "Blank project",
+  "active": false,
+  "updated": "2026-12-23",
+  "pause": {"paused": false},
+  "working_on": null,
+  "next_action": {
+    "episode": "ep01",
+    "stage": "script",
+    "do": "Ask the user for the series idea and the first script.",
+    "then": "Save the script word for word, fill in PROJECT.md, then design the cast and the look with samples."
+  },
+  "episodes": [
+    {
+      "id": "ep01", "title": "First episode", "status": "planned",
+      "files": {"folder": "episodes/ep01", "script": "episodes/ep01/script.md", "publishing": "episodes/ep01/publishing"},
+      "stages": {
+        "script": {"status": "not_started"},
+        "voices": {"status": "not_started"},
+        "stills": {"status": "not_started"},
+        "motion": {"status": "not_started"},
+        "finals": {"status": "not_started"},
+        "sound": {"status": "not_started"},
+        "captions": {"status": "not_started"},
+        "assembly": {"status": "not_started"},
+        "review": {"status": "not_started"},
+        "publish": {"status": "not_started"}
+      }
+    }
+  ],
+  "approvals": [],
+  "open_questions": [],
+  "files_needed": []
+}

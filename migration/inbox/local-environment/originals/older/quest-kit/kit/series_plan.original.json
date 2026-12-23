@@ -1,0 +1,221 @@
+{
+  "series_title": "MAIN QUEST: GET INTO YALE",
+  "tagline": "One kid. One family restaurant. One impossible quest.",
+  "aspect_ratio": "16:9",
+  "default_shot_seconds": 8,
+  "style": "Stylized 3D animated short film. Blocky toy-figure characters with square heads, rectangular block bodies and simple stud-like hands, glossy plastic look. Setting: a cozy family-run Chinese restaurant with glowing red paper lanterns, red leather booths, dark wood panels, round tables with white teapots. Warm cinematic lighting, shallow depth of field, smooth camera movement, 24fps. Video-game HUD panels appear as glowing cyan holographic frames floating in the air with clean white sans-serif text.",
+  "characters": {
+    "LEO": "Leo, a teenage boy toy figure with a square head, messy black hair, and a blue zip-up track jacket with white and gold trim over a white t-shirt.",
+    "MOM": "Leo's mom, a toy figure with a square head, black hair in a low bun, a red apron over a white blouse, brisk and loving.",
+    "NAINAI": "Nai Nai, Leo's grandmother, a small toy figure with a square head, short curly gray hair, round glasses and a green cardigan, warm and mischievous.",
+    "WHITFIELD": "Mr. Whitfield, an elderly regular customer toy figure with a square head, neat white hair, a white mustache, a brown tweed jacket and bow tie."
+  },
+  "episodes": [
+    {
+      "number": 1,
+      "title": "The Quest Begins",
+      "progress_start": 0,
+      "progress_end": 5,
+      "logline": "Leo hangs a Yale pennant in his family's restaurant and the game begins.",
+      "shots": [
+        {
+          "id": "shot01",
+          "generate": false,
+          "characters": ["LEO"],
+          "description": "ORIGINAL CLIP. Leo tapes a Yale pennant to the wooden pillar beside a booth. A HUD appears: MAIN QUEST: GET INTO YALE - 5% COMPLETE. He smiles, eyes closed, satisfied.",
+          "dialogue": "",
+          "hud": "MAIN QUEST: GET INTO YALE - 5% COMPLETE",
+          "prompt": ""
+        },
+        {
+          "id": "shot02",
+          "characters": ["LEO", "MOM"],
+          "description": "Mom leans through the kitchen pass-through window. Leo spins around, grabs a water pitcher. A small HUD pops up: SIDE QUEST: REFILL TABLE 6.",
+          "dialogue": "MOM: \"Leo! Table six needs water!\" LEO: \"On it!\"",
+          "hud": "SIDE QUEST: REFILL TABLE 6",
+          "prompt": "Medium shot. Mom leans through the steamy kitchen pass-through window and calls out, \"Leo! Table six needs water!\" Leo spins around from the booth with the Yale pennant behind him, says \"On it!\" and grabs a metal water pitcher. A small glowing cyan HUD notification pops up beside him reading \"SIDE QUEST: REFILL TABLE 6\". Background restaurant chatter, sizzling wok sounds."
+        },
+        {
+          "id": "shot03",
+          "characters": ["LEO"],
+          "description": "Leo weaves between tables balancing a tray of dumplings in one hand and a vocabulary flashcard in the other, muttering words.",
+          "dialogue": "LEO (muttering): \"Ubiquitous... ubiquitous... found everywhere...\"",
+          "hud": "",
+          "prompt": "Tracking shot following Leo as he weaves between round restaurant tables, balancing a tray of steaming dumplings in one hand and reading a small vocabulary flashcard in the other. He mutters to himself, \"Ubiquitous... ubiquitous... found everywhere.\" Customers at the tables glance up, amused. Busy dinner rush, warm lantern light."
+        },
+        {
+          "id": "shot04",
+          "characters": ["LEO"],
+          "description": "After closing. Chairs are up on tables. Leo sits alone in a booth under one lantern, laptop open. He cracks his knuckles. HUD: QUEST LOG UPDATED with three objectives.",
+          "dialogue": "LEO: \"Okay. Let's do this.\"",
+          "hud": "QUEST LOG: 1. ACE THE SAT  2. WRITE THE ESSAY  3. GET RECRUITED",
+          "prompt": "Late at night after closing. Chairs are stacked upside down on the tables and only one red paper lantern is lit. Leo sits alone in a red leather booth with a laptop open, the screen glow on his face. He cracks his knuckles and says quietly, \"Okay. Let's do this.\" A glowing cyan HUD panel unfolds in the air beside him reading \"QUEST LOG UPDATED\" with three lines: \"1. ACE THE SAT\", \"2. WRITE THE ESSAY\", \"3. GET RECRUITED\". Quiet hum of a refrigerator, soft music swell."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Side Quest: The SAT",
+      "progress_start": 5,
+      "progress_end": 25,
+      "logline": "Leo grinds practice tests between orders, fueled by Nai Nai's dumplings.",
+      "shots": [
+        {
+          "id": "shot01",
+          "characters": ["LEO"],
+          "description": "Leo scribbles math equations on paper napkins between orders. Napkins pile up. A customer peeks at his work, impressed.",
+          "dialogue": "",
+          "hud": "PRACTICE TEST 7 / 10",
+          "prompt": "Close-up then pull back: Leo scribbles algebra equations on paper napkins at the host stand between orders, a growing pile of covered napkins beside him. A customer waiting for takeout leans over to peek, raises his eyebrows, impressed. A small cyan HUD counter floats nearby reading \"PRACTICE TEST 7 / 10\". Restaurant ambience, pencil scratching."
+        },
+        {
+          "id": "shot02",
+          "characters": ["LEO", "NAINAI"],
+          "description": "Nai Nai slides a plate of dumplings next to his textbook. A HUD buff appears: +10 FOCUS.",
+          "dialogue": "NAI NAI: \"Brain food. Eat.\" LEO: \"Thanks, Nai Nai.\"",
+          "hud": "BUFF: +10 FOCUS",
+          "prompt": "Leo studies in a booth with a thick SAT prep book. Nai Nai shuffles over and slides a plate of steaming dumplings next to the book. She says, \"Brain food. Eat.\" Leo smiles and says, \"Thanks, Nai Nai.\" As he takes a bite, a glowing cyan video-game HUD buff icon pops above his head reading \"+10 FOCUS\" with a sparkle sound."
+        },
+        {
+          "id": "shot03",
+          "characters": ["LEO"],
+          "description": "Test day. A school gym full of blocky students at desks. Leo works fast, the wall clock ticks.",
+          "dialogue": "",
+          "hud": "TIME REMAINING: 00:04:59",
+          "prompt": "Test day in a school gymnasium filled with rows of desks and blocky toy-figure students taking an exam. Slow push-in on Leo, focused, pencil moving fast, filling in bubbles. Cut-in of the big wall clock ticking. A cyan HUD timer floats in the corner of the frame counting down from \"04:59\". Tense ticking sound, quiet room."
+        },
+        {
+          "id": "shot04",
+          "characters": ["LEO", "MOM", "NAINAI"],
+          "description": "Back at the restaurant, the family crowds behind Leo as he checks his score on his phone. He jumps. HUD: SAT CLEARED, +20%.",
+          "dialogue": "LEO: \"I did it!\" MOM: \"Of course you did!\"",
+          "hud": "SAT CLEARED  +20% QUEST PROGRESS",
+          "prompt": "In the restaurant, Mom and Nai Nai crowd behind Leo as he stares at his phone screen. A beat of silence, then Leo leaps up and shouts, \"I did it!\" Mom hugs him and says, \"Of course you did!\" Nai Nai claps. A large glowing cyan HUD banner bursts into the air reading \"SAT CLEARED\" with \"+20% QUEST PROGRESS\" below it and a triumphant level-up chime."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Boss Fight: The Essay",
+      "progress_start": 25,
+      "progress_end": 50,
+      "logline": "Writer's block becomes a boss battle, until Nai Nai tells the story of the restaurant.",
+      "shots": [
+        {
+          "id": "shot01",
+          "characters": ["LEO"],
+          "description": "A blank document with a blinking cursor. A boss health bar appears: BOSS: THE PERSONAL ESSAY. Leo slowly lowers his head onto the table.",
+          "dialogue": "LEO: \"Six hundred fifty words... about myself?\"",
+          "hud": "BOSS: THE PERSONAL ESSAY  [HP FULL]",
+          "prompt": "Over-the-shoulder shot of Leo facing a laptop with a completely blank document and a blinking cursor. A huge red-and-cyan video-game boss health bar slams into view across the top of the frame labeled \"BOSS: THE PERSONAL ESSAY\" at full health, with a dramatic bass hit. Leo says, \"Six hundred fifty words... about myself?\" and slowly lowers his forehead onto the table."
+        },
+        {
+          "id": "shot02",
+          "characters": ["LEO", "MOM"],
+          "description": "Crumpled paper balls everywhere. Mom steps over them carrying plates, sighing. The boss health bar has not moved.",
+          "dialogue": "MOM: \"Leo. The floor is not a trash can.\"",
+          "hud": "BOSS HP: 100%",
+          "prompt": "Wide shot of the restaurant booth area covered in crumpled paper balls. Leo sits in the middle of the mess, chewing a pen. Mom carefully steps over the paper balls carrying two plates and says flatly, \"Leo. The floor is not a trash can.\" The floating boss health bar above still reads full health. Comedic timing, light restaurant chatter."
+        },
+        {
+          "id": "shot03",
+          "characters": ["LEO", "NAINAI"],
+          "description": "Nai Nai sits across from Leo and shows an old photo of the restaurant's first day. Warm flashback glow.",
+          "dialogue": "NAI NAI: \"When we opened, we had four tables and one wok. And a lot of hope.\"",
+          "hud": "",
+          "prompt": "Nai Nai sits across from Leo in the booth and slides an old faded photograph across the table showing a tiny restaurant storefront with a hand-painted sign. Soft golden flashback glow. She says gently, \"When we opened, we had four tables and one wok. And a lot of hope.\" Leo looks from the photo up at her, something clicking in his eyes. Quiet, emotional piano."
+        },
+        {
+          "id": "shot04",
+          "characters": ["LEO"],
+          "description": "Leo types furiously. The boss health bar drains to zero and shatters. HUD: BOSS DEFEATED.",
+          "dialogue": "",
+          "hud": "BOSS DEFEATED  +25% QUEST PROGRESS",
+          "prompt": "Dynamic close-ups of Leo typing furiously on the laptop, words filling the screen, determination on his face. The floating boss health bar drains rapidly to zero and shatters into glowing cyan pixels. A big HUD banner appears reading \"BOSS DEFEATED\" with \"+25% QUEST PROGRESS\" below it. Epic video-game victory sound."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Party Member Recruited",
+      "progress_start": 50,
+      "progress_end": 75,
+      "logline": "The quiet regular in booth three turns out to be exactly who Leo needs.",
+      "shots": [
+        {
+          "id": "shot01",
+          "characters": ["LEO", "WHITFIELD"],
+          "description": "Mr. Whitfield, the regular, notices the Yale pennant and taps it. Leo freezes with the teapot.",
+          "dialogue": "WHITFIELD: \"Yale, eh? Class of '78.\"",
+          "hud": "",
+          "prompt": "Mr. Whitfield sits in his usual booth beside the wooden pillar with the blue Yale pennant taped to it. As Leo pours him tea, Mr. Whitfield points at the pennant with a knowing smile and says, \"Yale, eh? Class of '78.\" Leo freezes mid-pour, jaw dropping, tea overflowing the cup. Comedic beat, restaurant ambience."
+        },
+        {
+          "id": "shot02",
+          "characters": ["LEO", "WHITFIELD"],
+          "description": "HUD recruit screen: NEW PARTY MEMBER: MR. WHITFIELD, ABILITY: INTERVIEW MASTER. Whitfield gestures for Leo to sit.",
+          "dialogue": "WHITFIELD: \"Sit down, son. Let's practice.\"",
+          "hud": "NEW PARTY MEMBER: MR. WHITFIELD  ABILITY: INTERVIEW MASTER",
+          "prompt": "A glowing cyan video-game character card slides into the frame next to Mr. Whitfield reading \"NEW PARTY MEMBER: MR. WHITFIELD\" and \"ABILITY: INTERVIEW MASTER\" with a recruit chime. Mr. Whitfield gestures to the seat across from him and says, \"Sit down, son. Let's practice.\" Leo slides into the booth, nervous but excited."
+        },
+        {
+          "id": "shot03",
+          "characters": ["LEO", "WHITFIELD"],
+          "description": "Mock interview in the booth. Whitfield is serious; Leo is sweating, then relaxes and answers confidently.",
+          "dialogue": "WHITFIELD: \"Why Yale?\" LEO: \"Because I want to build something... like my family did.\"",
+          "hud": "CONFIDENCE +15",
+          "prompt": "Mock interview across the booth table. Mr. Whitfield folds his hands like a serious interviewer and asks, \"Why Yale?\" Leo is sweating at first, then takes a breath, glances at the old family photo on the wall, and answers with growing confidence, \"Because I want to build something, like my family did.\" Mr. Whitfield nods slowly, impressed. A small cyan HUD pops up reading \"CONFIDENCE +15\"."
+        },
+        {
+          "id": "shot04",
+          "characters": ["LEO", "MOM", "NAINAI"],
+          "description": "Leo hovers over the SUBMIT button, family behind him. He clicks. HUD: APPLICATION SUBMITTED.",
+          "dialogue": "LEO: \"Three... two... one.\"",
+          "hud": "APPLICATION SUBMITTED  +25% QUEST PROGRESS",
+          "prompt": "Close-up of Leo's finger hovering over a laptop trackpad, the screen showing a large \"SUBMIT\" button. Mom and Nai Nai lean in over his shoulders. Leo whispers, \"Three... two... one,\" and clicks. A glowing cyan HUD banner reads \"APPLICATION SUBMITTED\" with \"+25% QUEST PROGRESS\". Mom and Nai Nai cheer quietly and hug him."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Decision Day",
+      "progress_start": 75,
+      "progress_end": 100,
+      "logline": "The whole restaurant holds its breath.",
+      "shots": [
+        {
+          "id": "shot01",
+          "characters": ["LEO", "MOM", "NAINAI", "WHITFIELD"],
+          "description": "The entire restaurant, staff, regulars, Mom, Nai Nai and Mr. Whitfield, crowds around Leo's laptop in a booth. Total silence.",
+          "dialogue": "NAI NAI (whispering): \"Nobody breathe.\"",
+          "hud": "FINAL STAGE",
+          "prompt": "Wide shot: the entire restaurant has gathered around one red leather booth where Leo sits with his laptop. Mom, Nai Nai, Mr. Whitfield, the cooks in white aprons and several customers all lean in silently. The red lanterns sway gently. Nai Nai whispers, \"Nobody breathe.\" A small cyan HUD label floats above reading \"FINAL STAGE\". Total silence except a ticking clock."
+        },
+        {
+          "id": "shot02",
+          "characters": ["LEO"],
+          "description": "Extreme close-up of Leo's face lit by the screen. He clicks and closes his eyes.",
+          "dialogue": "",
+          "hud": "",
+          "prompt": "Extreme close-up on Leo's face lit by the blue glow of the laptop screen, reflected light in his eyes. He swallows hard, clicks, then squeezes his eyes shut. Slow push-in. Heartbeat sound effect, then complete silence."
+        },
+        {
+          "id": "shot03",
+          "characters": ["LEO", "MOM", "NAINAI", "WHITFIELD"],
+          "description": "Leo opens his eyes, breaks into a huge grin. The restaurant erupts. Mom hugs him; Nai Nai throws napkins like confetti.",
+          "dialogue": "LEO: \"I GOT IN!\"",
+          "hud": "",
+          "prompt": "Leo opens his eyes, stares at the screen, and his face breaks into an enormous grin. He jumps up and shouts, \"I got in!\" The whole restaurant erupts in cheers. Mom wraps him in a huge hug, Nai Nai throws a handful of paper napkins into the air like confetti, Mr. Whitfield raises his teacup in a toast, the cooks bang pots. Joyful chaos, warm lantern light."
+        },
+        {
+          "id": "shot04",
+          "characters": ["LEO"],
+          "description": "Later that night. Leo straightens the pennant. HUD: MAIN QUEST COMPLETE - 100%. It glitches: NEW QUEST UNLOCKED: SURVIVE FRESHMAN YEAR.",
+          "dialogue": "LEO: \"...Oh no.\"",
+          "hud": "MAIN QUEST COMPLETE - 100%  >>  NEW QUEST UNLOCKED: SURVIVE FRESHMAN YEAR",
+          "prompt": "Late that night in the empty restaurant, Leo re-tapes the blue Yale pennant on the wooden pillar so it hangs perfectly straight, exactly like the first time. A glowing cyan HUD panel appears reading \"MAIN QUEST COMPLETE - 100%\" with a full progress bar. Leo smiles, eyes closed. Then the panel glitches and changes to \"NEW QUEST UNLOCKED: SURVIVE FRESHMAN YEAR\". Leo opens one eye, reads it, and says, \"...Oh no.\" Playful music sting."
+        }
+      ]
+    }
+  ]
+}

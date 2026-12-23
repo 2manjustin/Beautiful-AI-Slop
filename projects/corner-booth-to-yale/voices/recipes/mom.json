@@ -1,0 +1,25 @@
+{
+ "_": "How the locked Mom was made: route S of studio/voice/accent_voice.py, then +3.3 dB volume and nothing else. The base clip exists only on the user's PC, so this cannot be run again from the repository alone. The locked clip is what counts.",
+ "status": "user_approved: route S",
+ "steps": [
+  "old character clip voice_check/MOM.mp3 (origin not verified) cloned, seed 2 -> mom_clone_2 = sample mom_cloned_3 (user: \"its perfect jsut add a litle accent\")",
+  "that voice speaks native_sentence, language Chinese, seed 0 -> mom_zhref",
+  "mom_zhref reads text, language Chinese, seed 5 -> mom_S0",
+  "+3.3 dB -> locked clip, sample mom_strong_4"
+ ],
+ "base_clip": "D:/AI slop for claude/VoiceStudio/voices/unused/mom_no_accent/voice.wav",
+ "base_sha256": "15f15d085dab5af0b59be7e13f5f05a12315ff105248c0c3ae10ab2fb0e18ef1",
+ "before_gain_sha256": "51475409f05b583c47882eaa2b8a31572637736e2e06debddd85c80b7fca3a72",
+ "base_text": "Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, when are you doing the dishes? And suddenly I'm the villain.",
+ "character": "mom",
+ "accent_language": "Chinese",
+ "native_sentence": "你什么时候洗碗？我一天工作十二个小时，就问你一件小事。",
+ "text": "Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, when are you doing the dishes? And suddenly I'm the villain.",
+ "accent_description": "Female, late 40s, Chinese immigrant mother speaking English as a second language with a strong, thick Mandarin Chinese accent: Mandarin vowels and rhythm, clipped syllables, softened final consonants, tonal pitch. Sharp, rapid-fire, mock-offended, building a guilt trip. Every word understandable. Real person, not a caricature.",
+ "rejected": {
+  "light accent": "too weak: \"the accent should bne strongert please\"",
+  "designed from scratch": "Female, late 40s, Chinese American restaurant owner with a light Chinese accent. Sharp, rapid-fire, mock-offended, pitch rising as she builds a guilt trip. Expressive comedic acting, natural speech.",
+  "route T for Mom": "made, not chosen"
+ },
+ "evidence": "EXP-01-K-032, EXP-01-P-004, EXP-02-P-010"
+}

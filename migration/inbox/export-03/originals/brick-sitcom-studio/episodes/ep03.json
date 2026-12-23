@@ -1,0 +1,464 @@
+{
+  "id": "ep03",
+  "number": 3,
+  "title": "The Essay",
+  "kicker": "MAIN QUEST · EPISODE 3",
+  "school": "IVY HALL",
+  "end_card": "TO BE CONTINUED…",
+  "shots": [
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": [
+          "TEEN",
+          "GIRL"
+        ],
+        "size": "wide",
+        "dir": -15,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "slump",
+          "expr": "worried"
+        },
+        "GIRL": {
+          "at": "family_back_r",
+          "act": "point",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dx": 0.9,
+          "dy": -0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "Pop quiz, Tenacious! What's your story?",
+          "expr": "grin",
+          "after": "smirk"
+        }
+      ],
+      "caption": "WRITER'S BLOCK"
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "angle": 10
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "facepalm",
+          "expr": "worried",
+          "fx": [
+            "sweat"
+          ]
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "My story? A blinking cursor. For three hours.",
+          "expr": "worried",
+          "after": "flat"
+        }
+      ]
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "GIRL",
+        "size": "close",
+        "angle": -15,
+        "move": "push"
+      },
+      "cast": {
+        "GIRL": {
+          "at": "family_back_r",
+          "act": "eat",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dx": 0.9,
+          "dy": -0.2
+        },
+        {
+          "p": "plates",
+          "at": "family_table",
+          "dx": 1.4,
+          "dy": 0.0
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "Riveting. I can't wait for the sequel.",
+          "expr": "smirk",
+          "after": "grin"
+        }
+      ]
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "MOM",
+        "size": "medium",
+        "move": "push",
+        "height": 0.0,
+        "aim": 0.4
+      },
+      "cast": {
+        "MOM": {
+          "at": "window",
+          "act": "point",
+          "expr": "smile"
+        }
+      },
+      "lines": [
+        {
+          "who": "MOM",
+          "text": "LEO! Write what you know. You know dumplings!",
+          "expr": "open",
+          "after": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.1
+        },
+        {
+          "s": "sizzle",
+          "at": 0.2,
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "day",
+      "cam": {
+        "on": [
+          "GRANDPA",
+          "GRANDMA"
+        ],
+        "size": "medium",
+        "angle": -10
+      },
+      "cast": {
+        "GRANDPA": {
+          "at": "b2_back_l",
+          "act": "talk",
+          "expr": "flat"
+        },
+        "GRANDMA": {
+          "at": "b2_back_r",
+          "act": "idle",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "teacups",
+          "at": "b2_table",
+          "dy": -0.3
+        },
+        {
+          "p": "teapot",
+          "at": "b2_table",
+          "dx": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "GRANDPA",
+          "text": "In my day, essays were carved in stone.",
+          "expr": "flat"
+        },
+        {
+          "who": "GRANDMA",
+          "text": "And still rejected.",
+          "expr": "smirk",
+          "after": "smile"
+        }
+      ]
+    },
+    {
+      "dur": 3.6,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "medium",
+        "angle": 15,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "grin"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Dumplings. Family. This place. That's my story!",
+          "expr": "grin",
+          "after": "grin"
+        }
+      ],
+      "hud": {
+        "label": "MAIN QUEST:",
+        "text": "GET INTO IVY HALL",
+        "from": 15,
+        "pct": 30,
+        "at": 0.6,
+        "dur": 3.0
+      },
+      "sfx": [
+        {
+          "s": "chime",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "dur": 2.8,
+      "light": "night",
+      "lantern": 1,
+      "music": "night",
+      "cam": {
+        "on": "TEEN",
+        "size": "full",
+        "angle": 25,
+        "move": "pull"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "caption": "2:00 A.M."
+    },
+    {
+      "dur": 3.6,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": [
+          "TEEN",
+          "ROBOT"
+        ],
+        "size": "medium",
+        "angle": -30
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "type",
+          "expr": "smile"
+        },
+        "ROBOT": {
+          "at": "aisle_mid",
+          "to": "family_aisle",
+          "walk": [
+            0.0,
+            0.5
+          ],
+          "act": "hold",
+          "hold": "teapot",
+          "expr": "flat"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "teacups",
+          "at": "family_table",
+          "dx": -0.9,
+          "dy": -0.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "ROBOT",
+          "text": "Beep. Tea. Your typing suggests… inspiration.",
+          "gap": 0.8
+        },
+        {
+          "who": "TEEN",
+          "text": "Thanks, Bao. Listen to this.",
+          "expr": "grin",
+          "after": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "beep",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "dur": 3.2,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "angle": -10,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "talk",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "\"Every dumpling is folded by someone who loves you.\"",
+          "expr": "smile",
+          "after": "smile"
+        }
+      ]
+    },
+    {
+      "dur": 3.2,
+      "light": "night",
+      "lantern": 10,
+      "cam": {
+        "on": "MR_WU",
+        "size": "medium",
+        "angle": 20
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "lone_seat",
+          "act": "idle",
+          "expr": "sad",
+          "look": -25
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "lone_table",
+          "dy": -0.1
+        },
+        {
+          "p": "teacups",
+          "at": "lone_table",
+          "dx": 0.5,
+          "dy": -0.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "\"And someone always saves you a seat.\"",
+          "offscreen": true
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 10,
+      "music": "night",
+      "cam": {
+        "on": "MR_WU",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "lone_seat",
+          "act": "idle",
+          "expr": "sad",
+          "expr2": "smile",
+          "expr2_at": 0.45,
+          "look": -15
+        }
+      },
+      "props": [
+        {
+          "p": "plate",
+          "at": "lone_table",
+          "dy": -0.1
+        }
+      ],
+      "sfx": [
+        {
+          "s": "sting",
+          "at": 1.3,
+          "gain": 0.8
+        }
+      ]
+    }
+  ]
+}
