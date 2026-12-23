@@ -20,10 +20,10 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 | EXP-10 | Not assigned | pending | INCOMPLETE |
 | LOC | Local computer | pending | INCOMPLETE |
 
-Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and the later reviews of [export 02](audit/export-02.md) and [export 04](audit/export-04.md)
+Evidence: [audit/verification-2026-12-23.md](audit/verification-2026-12-23.md), and the later reviews of [export 02](audit/export-02.md) and [export 04](audit/export-04.md). PC findings: [audit/pc-check-2026-12-23.md](audit/pc-check-2026-12-23.md)
 
 **Before consolidation**
 
-1. The Blender work folder (about 54 GB) has to leave the Windows temporary folder.
+1. The Blender work folder (60.6 GB) has to leave the Windows temporary folder.
 2. The local-environment export has to be made.
 3. The user decides which other conversations count, and what happens to pull requests 1 and 2.

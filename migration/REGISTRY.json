@@ -166,11 +166,12 @@
       "directory": "migration/inbox/local-environment",
       "status": "pending",
       "commit": null,
-      "asset_availability": "not inventoried; see audit/verification-2026-12-23.md",
-      "verification": "branch reserved, no commits; the local audit has not been done",
+      "asset_availability": "partly inventoried by a read-only PC check, see audit/pc-check-2026-12-23.md; the Blender work folder (60.6 GB, Windows temporary folder) is AT RISK and mostly has no backup that was found",
+      "verification": "branch reserved, no commits. A read-only PC check covered git, skills, asset folders and at-risk files; it is not an export",
       "blockers": [
         "No local-environment export exists",
-        "Not inventoried by anyone: Desktop/AI SLOP TIME, video files in Downloads, D:/CornerBoothAI, mac_render_test, the MacBook's brick_render folder"
+        "Video work in no export: leos-quest and the 2026-12-20 scratch workspaces, Desktop/AI SLOP TIME, video files in Downloads, D:/CornerBoothAI, mac_render_test, the MacBook's brick_render folder",
+        "The user has not decided which of these belong in the export"
       ],
       "consolidation": "not_started",
       "classification": "INCOMPLETE",
