@@ -1,0 +1,236 @@
+[
+ {
+  "i": 11,
+  "start": 77.67,
+  "end": 85.5,
+  "shot": 1,
+  "set": "restaurant",
+  "subtitles": [
+   {
+    "who": "TEEN",
+    "text": "Carry the two... x equals six.",
+    "start": 78.1,
+    "end": 80.9
+   },
+   {
+    "who": "CHEF (off)",
+    "text": "Order up!",
+    "start": 83.6,
+    "end": 85.0
+   }
+  ],
+  "hud": {
+   "text": "PRACTICE TEST 7/10 (progress bar ~70%)",
+   "colour": "cyan/blue glow",
+   "pos": "top-left",
+   "approx": [
+    81.0,
+    85.5
+   ]
+  },
+  "notes": "Leo at family booth with worksheets; original adult in purple sweater recast as MOM (not in the HQ cast). Original has 2 cuts (closer Leo at 77.7-79.5)."
+ },
+ {
+  "i": 12,
+  "start": 85.5,
+  "end": 93.5,
+  "shot": 2,
+  "set": "restaurant",
+  "subtitles": [
+   {
+    "who": "MOM",
+    "text": "Pop quiz! Ubiquitous.",
+    "start": 86.1,
+    "end": 88.0
+   },
+   {
+    "who": "TEEN",
+    "text": "Found everywhere! Like your opinions.",
+    "start": 88.1,
+    "end": 91.0
+   },
+   {
+    "who": "MOM",
+    "text": "Correct. Table nine!",
+    "start": 91.1,
+    "end": 93.4
+   }
+  ],
+  "hud": {
+   "text": "COMBO x3 / VOCAB STREAK! (yellow bar)",
+   "colour": "yellow on dark slate",
+   "pos": "top-right",
+   "approx": [
+    89.0,
+    93.5
+   ]
+  },
+  "notes": "Mom holds UBIQUITOUS card, Leo holds dumpling tray; original has a seated customer in b2 (omitted)."
+ },
+ {
+  "i": 13,
+  "start": 93.5,
+  "end": 102.0,
+  "shot": 3,
+  "set": "restaurant",
+  "subtitles": [
+   {
+    "who": "GRANDMA",
+    "text": "Brain food. Eat.",
+    "start": 96.1,
+    "end": 97.5
+   },
+   {
+    "who": "TEEN",
+    "text": "Thanks, Nai Nai.",
+    "start": 97.6,
+    "end": 99.5
+   }
+  ],
+  "hud": null,
+  "notes": "Nai Nai beside booth, Leo seated with SAT book, dumplings, teapot."
+ },
+ {
+  "i": 14,
+  "start": 102.0,
+  "end": 111.0,
+  "shot": 4,
+  "set": "restaurant",
+  "subtitles": [
+   {
+    "who": "MOM",
+    "text": "Twenty percent tip. Go!",
+    "start": 102.6,
+    "end": 105.0
+   },
+   {
+    "who": "TEEN",
+    "text": "Nine seventy-two!",
+    "start": 106.1,
+    "end": 107.5
+   },
+   {
+    "who": "MOM",
+    "text": "Correct. Now carry the plates.",
+    "start": 107.6,
+    "end": 110.5
+   }
+  ],
+  "hud": {
+   "text": "MENTAL MATH / COMBO x3",
+   "colour": "yellow on dark slate",
+   "pos": "top-centre",
+   "approx": [
+    108.0,
+    111.0
+   ]
+  },
+  "notes": "Leo holds plate stack, Mom holds $48.60 receipt."
+ },
+ {
+  "i": 15,
+  "start": 111.0,
+  "end": 114.75,
+  "shot": 5,
+  "set": "classroom",
+  "subtitles": [],
+  "hud": {
+   "text": "TIME REMAINING 00:04:59 -> 00:04:57 (counts down)",
+   "colour": "orange glow on dark",
+   "pos": "top-right",
+   "approx": [
+    111.0,
+    114.75
+   ]
+  },
+  "notes": "Exam hall (classroom set, EP2_SET=classroom run), 26 extra students, clock on back wall."
+ },
+ {
+  "i": 16,
+  "start": 114.75,
+  "end": 116.12,
+  "shot": 6,
+  "set": "classroom",
+  "subtitles": [],
+  "hud": {
+   "text": "TIME REMAINING 00:04:55",
+   "colour": "orange glow",
+   "pos": "top-right",
+   "approx": [
+    114.75,
+    116.12
+   ]
+  },
+  "notes": "Wall clock insert."
+ },
+ {
+  "i": 17,
+  "start": 116.12,
+  "end": 119.0,
+  "shot": 7,
+  "set": "classroom",
+  "subtitles": [],
+  "hud": {
+   "text": "TIME REMAINING 00:04:54 -> 00:04:52",
+   "colour": "orange glow",
+   "pos": "top-right",
+   "approx": [
+    116.12,
+    119.0
+   ]
+  },
+  "notes": "Leo sweating over the test; ref figure has no sweat decal."
+ },
+ {
+  "i": 18,
+  "start": 119.0,
+  "end": 124.08,
+  "shot": [
+   8,
+   9
+  ],
+  "set": "restaurant",
+  "subtitles": [
+   {
+    "who": "TEEN",
+    "text": "I did it!",
+    "start": 121.6,
+    "end": 123.2
+   },
+   {
+    "who": "MOM",
+    "text": "Of course you did!",
+    "start": 123.6,
+    "end": 125.5
+   }
+  ],
+  "hud": null,
+  "notes": "Split at the 121.7 s cut: shot 8 = phone reveal (119.0-121.7), shot 9 = cheer (121.7-124.08).",
+  "cut": 121.7
+ },
+ {
+  "i": 19,
+  "start": 124.08,
+  "end": 127.5,
+  "shot": 10,
+  "set": "restaurant",
+  "subtitles": [
+   {
+    "who": "MOM",
+    "text": "Of course you did!",
+    "start": 123.6,
+    "end": 125.5
+   }
+  ],
+  "hud": {
+   "text": "SAT CLEARED / +20% QUEST PROGRESS",
+   "colour": "gold on dark slate",
+   "pos": "top-centre",
+   "approx": [
+    124.08,
+    127.5
+   ]
+  },
+  "notes": "Cheer + confetti, Mom says line."
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "seg": "34",
+  "round": 4,
+  "scores": {
+   "likeness": 2,
+   "set_light": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 7,
+  "total_excl_engine": 9,
+  "issues": "Unchanged from round 3. Off-model cap (Grandpa hair). Per-shot: teapot handle floats free near Leo's chin and his hand cradles the body from below; no tea stream (reported as engine limits).",
+  "engine_issues": "Grandpa hair (new engine sculpt) is off-model vs GRANDPA ref: reads warm grey-beige/tan instead of bright white, and the evenly spaced parallel combed grooves make it look like a ridged cap/'brain' rather than the ref's soft swept-back white pompadour with side wings."
+ },
+ {
+  "seg": "35",
+  "round": 4,
+  "scores": {
+   "likeness": 2.5,
+   "set_light": 2,
+   "framing": 1.5,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 8.5,
+  "total_excl_engine": 8.5,
+  "issues": "PASS. Face now sharp and pushed in; smirk matches ref/original. Remaining: hair still glossy/blobby with streaky highlights and its top is just cropped; no hands/cup foreground like the original.",
+  "engine_issues": ""
+ },
+ {
+  "seg": "36",
+  "round": 4,
+  "scores": {
+   "likeness": 2.5,
+   "set_light": 2,
+   "framing": 1.5,
+   "polish": 1.5,
+   "story": 0.5
+  },
+  "total": 8,
+  "total_excl_engine": 8,
+  "issues": "PASS (borderline). Sharp now; mouth frown slightly stronger, but brows are still near-flat instead of the original's raised/knitted worried arch, so worry reads mild. Same hair gloss and no hands/cup foreground.",
+  "engine_issues": ""
+ },
+ {
+  "seg": "37",
+  "round": 4,
+  "scores": {
+   "likeness": 2,
+   "set_light": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 7,
+  "total_excl_engine": 9,
+  "issues": "Unchanged from round 3. Off-model cap (Grandpa hair). HUD clear of YALE crest. Per-shot: Grandpa's reach is a stiff straight arm with a closed block hand (not an open 'sit down' palm); teapot grip/no stream as 34.",
+  "engine_issues": "Grandpa hair (new engine sculpt) is off-model vs GRANDPA ref: reads warm grey-beige/tan instead of bright white, and the evenly spaced parallel combed grooves make it look like a ridged cap/'brain' rather than the ref's soft swept-back white pompadour with side wings."
+ },
+ {
+  "seg": "38",
+  "round": 4,
+  "scores": {
+   "likeness": 1.5,
+   "set_light": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 7,
+  "total_excl_engine": 9,
+  "issues": "Off-model cap (hair). Improved: Nai Nai elbows out, hands at hips now reads as hands-on-hips; six bao, Grandpa centre, Leo right and smiling. Remaining per-shot: Nai Nai's mouth is still a small red 'o' (shocked) instead of the stern/neutral original; Leo's lower body is still an ambiguous blue block below the table edge.",
+  "engine_issues": "Grandpa hair (new engine sculpt) is off-model vs GRANDPA ref: reads warm grey-beige/tan instead of bright white, and the evenly spaced parallel combed grooves make it look like a ridged cap/'brain' rather than the ref's soft swept-back white pompadour with side wings. | Nai Nai new curls sit as a puff on top; the square head's upper corners/temples poke out bare at the sides, whereas the ref's curls frame the face down to the jaw. Curl texture is fine, colour OK (light grey)."
+ },
+ {
+  "seg": "39",
+  "round": 4,
+  "scores": {
+   "likeness": 2,
+   "set_light": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 7,
+  "total_excl_engine": 9,
+  "issues": "Off-model cap (hair). Improved: wider, both of Leo's raised hands now in frame; all happy; PARTY BOND HUD clear of faces. Minor: Leo's gold cuff stripe sits mid-forearm rather than at the wrist.",
+  "engine_issues": "Grandpa hair (new engine sculpt) is off-model vs GRANDPA ref: reads warm grey-beige/tan instead of bright white, and the evenly spaced parallel combed grooves make it look like a ridged cap/'brain' rather than the ref's soft swept-back white pompadour with side wings. | Nai Nai new curls sit as a puff on top; the square head's upper corners/temples poke out bare at the sides, whereas the ref's curls frame the face down to the jaw. Curl texture is fine, colour OK (light grey)."
+ }
+]

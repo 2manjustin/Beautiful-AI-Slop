@@ -1,0 +1,69 @@
+[
+ {
+  "seg": 40,
+  "blind_score": 7,
+  "author_score": 8.5,
+  "final_score": 8,
+  "issues": [
+   "GRANDPA hair renders as a flat white 'beret' cap with side tufts; ref hero.png and HQ seg 34-39 show a swept-up side-parted quiff (off-model -> capped at 7 by the QA UPDATE likeness rule)",
+   "blurred white teapot blob in the centre foreground (out of the focus plane, unreadable)",
+   "YALE pennant crest is a plain white ring (HQ has the shield crest) - engine pennant texture",
+   "after hair re-sculpt: silhouette now matches hero.png (tall swept-back volume, sides over the ears); remaining gap = smooth dome without the ref's strand grooves and the sweep to his right (visible only in close-ups)"
+  ],
+  "fixes": [
+   "teapot moved back onto the focus plane (dx -0.5, dy 1.0, rot -30) and cups dy 0.9; camera aim_dz -0.15 -> -0.38 so the table and teapot read",
+   "Grandpa look 12 -> 22 (toward speaking Leo): hair silhouette is symmetric, no side lump",
+   "re-rendered with the new engine shoulder caps",
+   "HUD CONFIDENCE +15 previewed on compare at (1500,204) scale 1.3",
+   "re-rendered with the engine's new GRANDPA pompadour (figure_hq 'side'); head turn back to look 12 (hair now symmetric, no lump). Teapot/camera fixes kept."
+  ],
+  "score_before_hair_fix": 7
+ },
+ {
+  "seg": 41,
+  "blind_score": 7,
+  "author_score": 8,
+  "final_score": 8,
+  "issues": [
+   "GRANDPA hair lopsided: bigger tuft on his left (screen right); confirmed. Turning him toward Grandma (look -10) makes it much worse (large lump)",
+   "same flat-cap hair sculpt as seg 40 (off-model, cap 7)",
+   "after hair re-sculpt: silhouette now matches hero.png (tall swept-back volume, sides over the ears); remaining gap = smooth dome without the ref's strand grooves and the sweep to his right (visible only in close-ups)"
+  ],
+  "fixes": [
+   "Grandpa look 14 -> 24: tufts now balanced left/right (zoom compare in review/zc3.png)",
+   "re-rendered with shoulder caps",
+   "HUD RANDOM ENCOUNTER previewed at (1480,220) scale 1.5",
+   "re-rendered with the new GRANDPA pompadour; head turn back to look 14 (no lump either way)."
+  ],
+  "score_before_hair_fix": 7
+ },
+ {
+  "seg": 42,
+  "blind_score": 8.5,
+  "author_score": 9,
+  "final_score": 8.5,
+  "issues": [
+   "screen slightly warm/over-bright at the top edge; otherwise clean, readable insert"
+  ],
+  "fixes": [
+   "none needed (no figures, not affected by engine changes)"
+  ]
+ },
+ {
+  "seg": 43,
+  "blind_score": 5.5,
+  "author_score": 8,
+  "final_score": 8,
+  "issues": [
+   "(author still) Leo's and Mom's raised cheer arms detached/floating beside the heads, huge slab arms, Mom's right hand cropped at the frame edge, Grandma's hand cropped at left edge",
+   "right-hand figure checked: MOM is correct (original shows white shirt + red apron + black hair = MOM ref; CHEF is white apron/hat/moustache)",
+   "remaining: Leo's raised hands partly overlap Grandma's/Mom's hands; Mom's ref hair is side-swept with a bun, ours reads as a bob"
+  ],
+  "fixes": [
+   "re-rendered with the new engine cheer (forward-up V, attached at the shoulders) for all three (Grandma clap -> cheer)",
+   "camera dist 1.16 -> 1.3 so no hand is cropped",
+   "attempts in review/s43_a1..a7 (a1-a6 were a set-side arm override experiment, superseded by the engine cheer and removed from set_ep4.py)",
+   "HUD APPLICATION SUBMITTED + progress 0.48 previewed at (960,190) scale 1.75"
+  ]
+ }
+]

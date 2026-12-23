@@ -1,0 +1,83 @@
+[
+ {
+  "seg": 45,
+  "blind_score": 6,
+  "author_score": 9,
+  "final_score": 8,
+  "issues": [
+   "Mom's hands-on-hips elbow cut at right edge = big blurred block",
+   "Leo's 'write' arm reaches the laptop, wiping not obvious",
+   "speaker check: Mom says the line, Mom on the right as in the original - OK"
+  ],
+  "fixes": [
+   "cam dist 1.2, height 1.6 (Mom fully in frame, table top visible)",
+   "laptop moved back-right, teapot front",
+   "tried act 'carry' (arm block toward camera, rejected) and props further back (hidden, rejected)"
+  ],
+  "remaining": "wipe reads only in motion (phase 2: animate the hand over the table)"
+ },
+ {
+  "seg": 46,
+  "blind_score": 6,
+  "author_score": 8.5,
+  "final_score": 8.5,
+  "issues": [
+   "flat lineup, Leo tiny, Mei cut off",
+   "Chef toque renders as broken flat shards + black side-hair block (off-model, caps likeness)",
+   "Mr. Wu invisible at frame edge"
+  ],
+  "fixes": [
+   "camera now on TEEN (medium, dist 1.7, height 1.1, f0.3): Leo + laptop centred",
+   "crowd marks pulled in to a tight ring (Nai Nai/Mom at table ends, Mei/Grandpa outside)",
+   "Chef and Mr. Wu dropped (Chef off-model, Wu out of frame)",
+   "TEEN look 0 so he faces the laptop",
+   "re-rendered after Grandpa pompadour engine update"
+  ],
+  "remaining": "original has 2 chefs; restore Chef once the toque is fixed in figure_ref"
+ },
+ {
+  "seg": 47,
+  "blind_score": 7,
+  "author_score": 9,
+  "final_score": 9,
+  "issues": [
+   "no sweat (anxiety cue)",
+   "no laptop glow on face",
+   "slightly soft focus"
+  ],
+  "fixes": [
+   "set_ep5 'sweat' dressing: two small blue drops at Leo's temples",
+   "set_ep5 'face_light': cool point light at the laptop screen",
+   "fstop 0.4"
+  ],
+  "remaining": "drops are world-space: in phase 2 parent them to Leo's head (they will not follow head bob)"
+ },
+ {
+  "seg": 49,
+  "blind_score": 8,
+  "author_score": 9.5,
+  "final_score": 8.5,
+  "issues": [
+   "teapot a cut-off blurred white blob in the lower-left foreground",
+   "Nai Nai hair whiter than ref silver-grey (engine)"
+  ],
+  "fixes": [
+   "teapot moved onto the table beside Leo (dx -1.75, dy 0.35)"
+  ],
+  "remaining": "Nai Nai hair tone is engine-side"
+ },
+ {
+  "seg": 50,
+  "blind_score": 7,
+  "author_score": 9,
+  "final_score": 8.5,
+  "issues": [
+   "eyes-open smile instead of eyes-closed content smile (no closed-eye expr in engine)",
+   "HUD region (right, mid-lower) checked: clear of Leo, overlaps only the pennant tip like the original"
+  ],
+  "fixes": [
+   "re-rendered with current engine (shoulder caps); HUD composited on the board"
+  ],
+  "remaining": "point (0-2 s) and worried 'Oh no' (7.2 s) beats come in phase 2"
+ }
+]

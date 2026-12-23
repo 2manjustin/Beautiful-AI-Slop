@@ -1,0 +1,152 @@
+{
+ "reviewer": "independent QA",
+ "rubric": "QA.md (likeness 3, set 2, framing 2, polish 2, story 1; off-model caps at 7)",
+ "segments": [
+  {
+   "seg": 21,
+   "blind_score": 9,
+   "author_score": 9,
+   "final_score": 9,
+   "issues": [],
+   "fixes": [
+    "re-rendered on current engine (BRICK_SAMPLES=48)"
+   ]
+  },
+  {
+   "seg": 22,
+   "blind_score": 7,
+   "author_score": 9,
+   "final_score": 8,
+   "issues": [
+    "close size + macro DOF: Leo's arms and the laptop were big blurred blocks in the lower frame",
+    "boss bar would sit on his hair"
+   ],
+   "fixes": [
+    "medium size, fstop 0.35, dist 1.0, angle 14; laptop dx -0.35 rot 172 so it reads crisp",
+    "aim 0.25 to leave headroom for the wide boss bar"
+   ]
+  },
+  {
+   "seg": 23,
+   "blind_score": 6,
+   "author_score": 8,
+   "final_score": 8,
+   "issues": [
+    "wide shot with tiny figures, unlike the HQ two-shots",
+    "Mom's hold_tray forearms oversized",
+    "floor papers mostly out of frame after reframing"
+   ],
+   "fixes": [
+    "medium two-shot dist 1.1, lens 30, aim 1.15, height 1.1, fstop 0.45 (9 attempts incl. HUD-fit passes; carry act tried and rejected because the tray floated)",
+    "floor paper balls moved to x -6.6..-0.9, y 1.5..3.3 (the floor band this camera sees)",
+    "remaining: Mom's forearms still chunky and the tray floats a little between her hands (engine hold_tray pose)"
+   ]
+  },
+  {
+   "seg": 24,
+   "blind_score": 6,
+   "author_score": 8,
+   "final_score": 9,
+   "issues": [
+    "Chef half hidden behind the kitchen window frame at the left edge",
+    "Chef's side hair = black slabs (off-model vs sheet)"
+   ],
+   "fixes": [
+    "ep3_window mark moved to x 3.6, z 0.85 so his chest clears the counter; camera dir -5, dist 1.0, aim_dz 0.15, fstop 0.3",
+    "Chef side tufts and back hair are now rounded flattened spheres (set_ep3._fix_chef)"
+   ]
+  },
+  {
+   "seg": 25,
+   "blind_score": 8,
+   "author_score": 9,
+   "final_score": 8,
+   "issues": [
+    "Leo's shoulders/arms dominate the frame; teapot only as soft bokeh"
+   ],
+   "fixes": [
+    "re-rendered on current engine"
+   ]
+  },
+  {
+   "seg": 26,
+   "blind_score": 9,
+   "author_score": 9,
+   "final_score": 9,
+   "issues": [],
+   "fixes": [
+    "re-rendered on current engine"
+   ]
+  },
+  {
+   "seg": 27,
+   "blind_score": 8,
+   "author_score": 9,
+   "final_score": 8,
+   "issues": [
+    "Grandma cut at the right edge; Leo's arm blocks large"
+   ],
+   "fixes": [
+    "re-rendered on current engine"
+   ]
+  },
+  {
+   "seg": 28,
+   "blind_score": 7,
+   "author_score": 9,
+   "final_score": 9,
+   "issues": [
+    "Grandpa hair predated the pompadour fix",
+    "Grandma's waving fist sat against Grandpa's chest (the pair overlapped)"
+   ],
+   "fixes": [
+    "re-rendered with the new Grandpa hair",
+    "ep3_fb_host moved to (-2.1,-6.6, rot 15) to separate the pair"
+   ]
+  },
+  {
+   "seg": 29,
+   "blind_score": 7,
+   "author_score": 9,
+   "final_score": 9,
+   "issues": [
+    "same blurred foreground arm/laptop blocks as 22"
+   ],
+   "fixes": [
+    "medium, fstop 0.35, dist 0.95, aim 0.25; laptop and propped photo now read"
+   ]
+  },
+  {
+   "seg": 30,
+   "blind_score": 9,
+   "author_score": 9,
+   "final_score": 9,
+   "issues": [],
+   "fixes": [
+    "re-rendered on current engine (BRICK_SAMPLES=48)"
+   ]
+  },
+  {
+   "seg": 31,
+   "blind_score": 8,
+   "author_score": 9,
+   "final_score": 8,
+   "issues": [
+    "arms chunky, foreground plate/photo soft"
+   ],
+   "fixes": [
+    "re-rendered on current engine"
+   ]
+  },
+  {
+   "seg": 32,
+   "blind_score": 9,
+   "author_score": 9,
+   "final_score": 9,
+   "issues": [],
+   "fixes": [
+    "cheer checked: the forward-up V is attached at the shoulders; re-rendered on current engine"
+   ]
+  }
+ ]
+}

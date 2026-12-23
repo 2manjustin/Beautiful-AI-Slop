@@ -1,0 +1,17 @@
+[
+ {"seg": 40, "attempt": 1, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 1, "story": 1}, "total": 7, "fixes": "heads overlapping (back_l/back_c too close for these figures), Leo/Grandpa hair blob in 3/4"},
+ {"seg": 40, "attempt": 2, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 1, "story": 1}, "total": 7, "fixes": "Leo turned away (speaker face unreadable) -> face both near-front"},
+ {"seg": 40, "attempt": 3, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 8, "fixes": "Leo's arm clipped into Grandpa, blurred teapot blob centre-foreground -> wider custom seats, props moved back"},
+ {"seg": 40, "attempt": 4, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1.5, "story": 1}, "total": 8.5, "fixes": "final"},
+ {"seg": 41, "attempt": 1, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 1, "story": 1}, "total": 7, "fixes": "too tight, Grandpa hair blob, Leo cut at right"},
+ {"seg": 41, "attempt": 2, "scores": {"likeness": 2, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 7.5, "fixes": "Grandpa hair side-blob visible (look -15) -> look toward Grandma"},
+ {"seg": 41, "attempt": 3, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 1, "story": 1}, "total": 7, "fixes": "dir -14 put speaker Grandma out of focus in foreground -> back to angle -6"},
+ {"seg": 41, "attempt": 4, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 8, "fixes": "final after wider seats; Grandpa hair asymmetry remains (engine)"},
+ {"seg": 42, "attempt": 1, "scores": {"likeness": 1, "set": 1.5, "framing": 1, "polish": 0.5, "story": 1}, "total": 5, "fixes": "screen blown out, text unreadable, DOF too shallow"},
+ {"seg": 42, "attempt": 2, "scores": {"likeness": 1.5, "set": 1.5, "framing": 1.5, "polish": 1, "story": 1}, "total": 6.5, "fixes": "thin grey text, bare slab base"},
+ {"seg": 42, "attempt": 3, "scores": {"likeness": 2.5, "set": 2, "framing": 2, "polish": 1.5, "story": 1}, "total": 9, "fixes": "bold dark text, emission 0.16, keyboard + trackpad (likeness = prop matches original screen)"},
+ {"seg": 43, "attempt": 1, "scores": {"likeness": 2, "set": 1.5, "framing": 0.5, "polish": 0.5, "story": 1}, "total": 5.5, "fixes": "crowded, Mom huge/cut, cheer arms over faces"},
+ {"seg": 43, "attempt": 2, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 1, "story": 1}, "total": 7, "fixes": "off-centre camera made Mom huge -> dir 0; Mom clap arms filled foreground"},
+ {"seg": 43, "attempt": 3, "scores": {"likeness": 2, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 7.5, "fixes": "too wide (legs, table leg), Grandma's raised hands cover her hair"},
+ {"seg": 43, "attempt": 4, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 8, "fixes": "final: tighter, Grandma clap; raised arms still blocky, edge hands cropped"}
+]

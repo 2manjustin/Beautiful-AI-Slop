@@ -1,0 +1,187 @@
+[
+ {
+  "i": 34,
+  "start": 192.67,
+  "end": 201.46,
+  "shots": [
+   {
+    "shot": 1,
+    "still": "stills/seg_34.png",
+    "start": 192.67,
+    "end": 201.46
+   }
+  ],
+  "subtitles": [
+   {
+    "t": [
+     198.59,
+     201.42
+    ],
+    "who": "GRANDPA",
+    "text": "Yale, eh? Class of '78."
+   }
+  ],
+  "hud": [],
+  "notes": "Orig: Mr. Whitfield (GRANDPA) seated left, Leo standing right pouring from a big white teapot. Ours: same two-shot on ep4_gpa_seat + ep4hq_leo_stand; Leo holds the rebuilt teapot (lid, knob, handle, x1.6, tilted 30 deg) and pours a tea stream into the cup."
+ },
+ {
+  "i": 35,
+  "start": 201.46,
+  "end": 201.96,
+  "shots": [
+   {
+    "shot": 2,
+    "still": "stills/seg_35.png",
+    "start": 201.46,
+    "end": 201.96
+   }
+  ],
+  "subtitles": [],
+  "hud": [],
+  "notes": "0.5 s xclose Leo smirk (teapot dropped from frame so no foreground blob; face fill light)."
+ },
+ {
+  "i": 36,
+  "start": 201.96,
+  "end": 202.79,
+  "shots": [
+   {
+    "shot": 3,
+    "still": "stills/seg_36.png",
+    "start": 201.96,
+    "end": 202.79
+   }
+  ],
+  "subtitles": [],
+  "hud": [],
+  "notes": "0.83 s xclose Leo worried, same camera as 35."
+ },
+ {
+  "i": 37,
+  "start": 202.79,
+  "end": 209.67,
+  "shots": [
+   {
+    "shot": 4,
+    "still": "stills/seg_37.png",
+    "start": 202.79,
+    "end": 209.67
+   }
+  ],
+  "subtitles": [
+   {
+    "t": [
+     205.25,
+     208.0
+    ],
+    "who": "GRANDPA",
+    "text": "Sit down, son. Let's practice."
+   }
+  ],
+  "hud": [
+   {
+    "text": "NEW PARTY MEMBER",
+    "sub": "MR. WHITFIELD · ABILITY: INTERVIEW MASTER",
+    "colour": "cyan",
+    "pos": [
+     810,
+     148
+    ],
+    "t": [
+     203.2,
+     206.25
+    ],
+    "progress": null
+   }
+  ],
+  "notes": "Same two-shot as 34, Leo pouring, worried; Grandpa points open-handed toward the seat (sit-down gesture). Pennant shifted +0.38 so the HUD clears the YALE crest."
+ },
+ {
+  "i": 38,
+  "start": 209.67,
+  "end": 217.75,
+  "shots": [
+   {
+    "shot": 5,
+    "still": "stills/seg_38.png",
+    "start": 209.67,
+    "end": 217.75
+   }
+  ],
+  "subtitles": [
+   {
+    "t": [
+     211.75,
+     214.67
+    ],
+    "who": "GRANDMA",
+    "text": "Coaching fee. Six dumplings."
+   },
+   {
+    "t": [
+     215.17,
+     217.75
+    ],
+    "who": "GRANDPA",
+    "text": "Madam, I'd have done it for three."
+   }
+  ],
+  "hud": [
+   {
+    "text": "PARTY BOND +10",
+    "sub": "",
+    "colour": "cyan",
+    "pos": [
+     960,
+     146
+    ],
+    "t": [
+     217.2,
+     219.45
+    ],
+    "progress": 1.0
+   }
+  ],
+  "notes": "Nai Nai left, hand-on-hip, beside a large plate of six pleated bao; Grandpa centre; Leo seated right (ep4hq_leo_seat2). Continuous with EP4 seg 40/41 layout."
+ },
+ {
+  "i": 39,
+  "start": 217.75,
+  "end": 219.71,
+  "shots": [
+   {
+    "shot": 6,
+    "still": "stills/seg_39.png",
+    "start": 217.75,
+    "end": 219.71
+   }
+  ],
+  "subtitles": [
+   {
+    "t": [
+     218.84,
+     219.67
+    ],
+    "who": "TEEN",
+    "text": "Deal!"
+   }
+  ],
+  "hud": [
+   {
+    "text": "PARTY BOND +10",
+    "sub": "",
+    "colour": "cyan",
+    "pos": [
+     960,
+     146
+    ],
+    "t": [
+     217.2,
+     219.45
+    ],
+    "progress": 1.0
+   }
+  ],
+  "notes": "Same three-shot; Leo raises arm (cheer), all grin. HUD PARTY BOND +10 (starts 0.55 s before the cut, in seg 38)."
+ }
+]
