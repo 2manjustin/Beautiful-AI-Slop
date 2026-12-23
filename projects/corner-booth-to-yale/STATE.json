@@ -181,7 +181,7 @@
     {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
     {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
     {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "Grandpa for now, Claude's pick, easy to swap. Do not design a Dad unasked."},
-    {"id": "Q-ep05-ending", "episode": "ep05", "question": "Add a 4-second cliffhanger with one new line to the finished Episode 5, or upload it as it is?", "until_answered": "Keep version 2 unchanged."},
+    {"id": "Q-ep05-ending", "episode": "ep05", "question": "The user asked on 2026-12-23 to put Episode 5 into the 50-second template. Which words: all new lines, only a new last line, or the finished film as it is?", "until_answered": "Keep version 2 unchanged."},
     {"id": "Q-ep07-08", "episode": "ep07", "question": "Titles for Episode 7 (parallel parking) and Episode 8 (spicy wings), and what should Devon look like?", "until_answered": "Both are planned after Episode 6. Do not build them."},
     {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
