@@ -12,7 +12,7 @@
   "working_on": {"episode": "ep05", "stage": "motion", "step": "Episode 5 on the Windows PC, through a Remote Control session", "started": "2026-12-23", "how_to_check": "Look on drive D for new Episode 5 frames, and in the progress file beside the Episode 4 work"},
   "next_action": {
     "episode": "ep04",
-    "stage": "review",
+    "stage": "voices",
     "do": "Episode 4: the user watches version 2 with sound, decides on the voices and picks cover A, B or C.",
     "then": "Episode 5: finish the shots, at most 45.0 s. Then finish Episode 3 (caption frames, phone copy)."
   },
@@ -88,8 +88,8 @@
         "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
         "voices": {"status": "in_progress", "note": "Takes picked by measuring, heard by nobody. Reported from the PC, 2026-12-23 10:00 UTC."},
         "stills": {"status": "in_progress", "note": "Cellmate, officer and handcuffs scored 8 or more. Several poses scored 5 to 7 and are redone. Places built; shot list has 22 shots, 44.75 s. The user has seen none of it."},
-        "motion": {"status": "in_progress", "note": "Mugshot opening final, 8 in all parts. Police car, cell entry, interrogation being repaired. Cellmate scene, lobby and ending being built. Planned at 45.0 s."},
-        "finals": {"status": "not_started"},
+        "motion": {"status": "in_progress", "note": "14 of 22 shots passed with 8 in every part: opening, jail cell, interrogation. 8 shots in repair (lobby and ending). Rough cut 45.0 s. Reported from the PC, 2026-12-23 about 15:50 UTC."},
+        "finals": {"status": "in_progress", "note": "450 of 1,080 frames finished, 278 more cleared."},
         "sound": {"status": "not_started"},
         "captions": {"status": "not_started"},
         "assembly": {"status": "not_started"},

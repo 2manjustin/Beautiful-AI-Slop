@@ -18,7 +18,7 @@
 Reported from the PC on 2026-12-23: all 23 shots final, 1,080 frames, film built (45.0 s). Automatic check: 0 faults, 1 warning (one cut in the first 3 seconds, the rule asks for two).
 Independent review: 8 or more in every part for all shots from c3a on. h1 to h3c passed on 22 Dec, and that log has no scores. The user has not seen or heard it.
 
-**Whole-film review:** version 1 got 7 of 10. Version 2 got 8 in every area (story, pictures, movement, captions, sound measured). The reviewer did not build it but knew the old scores. Fixed in a separate copy: kick quieter than the door kick, no sharp first clap, one caption a frame too long. Left as small: the book cover differs between shots, Grandpa's hand and cuff in c9.
+**Whole-film review:** version 1 got 7 of 10. Version 2 got 8 in every area (story, pictures, movement, captions, sound measured). The reviewer did not build it but knew the old scores. A copy, `ep4_full_film_v3_small_touches.mp4`, fixes the quiet launch kick, the quiet flight and one late caption; it passed the automatic checks and was not scored. The applause still has no sharp first clap. Left as small: the book cover differs between shots, Grandpa's hand and cuff in c9.
 
 On the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: `ep4_full_film_v2.mp4`, its phone copy (16 MB), version 1, and the voice picks with the other takes.
 
