@@ -1,6 +1,6 @@
 # Episode 5: County Booth Four
 
-**Script final (user, 2026-12-23), places and figures being built since 2026-12-23. Progress: `STATE.json`.** 42.0 s.
+**Script final (user, 2026-12-23), film version 2 built and reviewed at 8 on 2026-12-23.** 45.0 s. The user has not watched or heard it.
 
 | File | What |
 |---|---|
@@ -11,9 +11,11 @@ The user's pasted original is `migration/inbox/export-02/originals/scripts_and_r
 **Decided by the user:** the jail lines stay word for word ("No keep it the way it is cuz leo is 18", EXP-02-D-025).
 **Decided by Claude:** the staging. Leo is an unhinged tutor with flashcards; the lip bite in the pasted draft is left out. Keep it that way.
 
+On the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: `ep5_full_film_v2.mp4` and its phone copy.
+
 ## Before production
 1. Done: the user says the script is final (2026-12-23).
 2. Done: "Good shit" gets a bleep (2026-12-23).
-3. Ask who stands behind Mom: the script says "Dad/Grandpa". There is no approved Dad figure for the family.
-4. Build new places: cell, interrogation room, police lobby, police car. New figures: cellmate, police officer. Both also need voices.
-5. It continues straight from the end of Episode 4, so finish that first.
+3. Open: Dad or Grandpa behind Mom. Grandpa was built, as Claude's pick.
+4. Done: cell, interrogation room, lobby, police car, cellmate, officer.
+5. It continues straight from the end of Episode 4.
