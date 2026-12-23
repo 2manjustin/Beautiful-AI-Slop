@@ -15,15 +15,10 @@
 **Not approved:** any voice; the second look, which got no answer.
 
 ## Shots
-Reported from the PC on 2026-12-23, 12:20 UTC: 21 of 23 shots final, 936 of 1,080 frames.
+Reported from the PC on 2026-12-23: all 23 shots final, 1,080 frames, film built (45.0 s). Automatic check: 0 faults, 1 warning (one cut in the first 3 seconds, the rule asks for two).
+Independent review: 8 or more in every part for all shots from c3a on. h1 to h3c passed on 22 Dec, and that log has no scores. The review of the whole film is still running, and the user has not seen or heard it.
 
-| State | Shots |
-|---|---|
-| Final, passed on 22 Dec, that log has no scores | h1, h2, h3a, h3b, h3c |
-| Final, independent review 8 or more in all parts | c4b, c4c, c4d, c5a, c5b, c6a, c6b, c6c, c7a to c7e, c8a, c8c, c9 |
-| Scored under 8, third versions being tested | c3a, c3b |
-
-For the user to review, on the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: whole-episode preview, voice picks with the other takes, Episode 5 places and figures.
+On the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: `ep4_full_film.mp4`, the phone copy (16 MB), and the voice picks with the other takes.
 
 **Voice picks: measured, heard by nobody.** All other takes are kept on the PC for the user.
 
@@ -48,11 +43,9 @@ Speed that night: PC 7 to 9 s a frame, Mac 11 to 13 s for most shots; h3b 20 to 
 **Checked in the cloud on 2026-12-23:** the settings file has 0 faults (23 shots, 45.00 s) and a silent preview with grey cards builds. Twelve raw h3b frames (34 to 41 and 43 to 46) and its packed scene are in the GitHub release `macbook-brick-render-2026-12-23`, shot code b2c490906c. No other Episode 4 shot was found there.
 
 ## What remains
-1. Let the user hear the voice picks and the alternates above. The sound must be better than Episode 3's (EXP-02-D-021).
-2. Customer voices are new and need the user's ear.
-3. Fix frame counts from the real takes. 45.0 s is the hard limit: extra time comes from shots without speech.
-4. Finish and review the open shots, then finals, captions, assembly, whole-film review.
-5. Cover and subtitles do not exist yet, only an older cover without an answer. Title and caption: draft in `publishing/`.
+1. Whole-film review by someone who did not build it.
+2. The user watches it with sound and decides on the voices. The customer voices are new. The sound must be better than Episode 3's (EXP-02-D-021).
+3. Cover: three variants, the user chooses. Title and caption: draft in `publishing/`. Subtitles: copy the SRT of the final build there.
 
 **Story limits:** before 0:18 nothing hints at the kick or the sun except the word "felony". The baby stays a hard toy. See `projects/corner-booth-to-yale/rules/STORY_RULES.md`.
 **Questions for the user:** baby shaking strength, second look, real app names in the lines. All in `projects/corner-booth-to-yale/STATE.json`.

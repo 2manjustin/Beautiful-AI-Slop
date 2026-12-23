@@ -9,12 +9,12 @@
     "resume_word": "continue",
     "evidence": "Paused by the user on 2026-12-23 (EXP-02-D-028). Resumed 2026-12-23, 07:57 UTC: \"Alright lets just run it sart rendering episode 4 and 5 for me now\". Voice work included (\"Yea those are all fine\", same day)"
   },
-  "working_on": {"episode": "ep04", "stage": "finals", "step": "Episode 4 on the Windows PC, through a Remote Control session", "started": "2026-12-23", "how_to_check": "Look in render_work/swarm/look4/E4_v3/finals on drive D for new frames"},
+  "working_on": {"episode": "ep05", "stage": "motion", "step": "Episode 5 on the Windows PC, through a Remote Control session", "started": "2026-12-23", "how_to_check": "Look on drive D for new Episode 5 frames, and in the progress file beside the Episode 4 work"},
   "next_action": {
     "episode": "ep04",
-    "stage": "finals",
-    "do": "Episode 4 on the PC: check what is running, take stock of finished frames and Leo takes, finish shots without speech, send the user one Leo line to hear.",
-    "then": "Episode 5: build the new places and figures and show samples. Then finish Episode 3 (caption frames, phone copy)."
+    "stage": "review",
+    "do": "Episode 4: whole-film review, then the user watches it with sound and decides on the voices.",
+    "then": "Episode 5: finish the shots, at most 45.0 s. Then finish Episode 3 (caption frames, phone copy)."
   },
   "episodes": [
     {
@@ -70,15 +70,15 @@
       "files": {"folder": "episodes/ep04", "script": "episodes/ep04/script.md", "plan": "episodes/ep04/plan.md", "config": "episodes/ep04/config.json", "publishing": "episodes/ep04/publishing"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep04-script"},
-        "voices": {"status": "in_progress", "note": "All 10 lines picked by measuring, heard by nobody. Picks and alternates: episodes/ep04/README.md."},
-        "stills": {"status": "in_progress", "note": "Look and reference pictures approved (A-ep04-look, A-ep04-board). Speaking shots still being built."},
-        "motion": {"status": "in_progress", "note": "Open: c3a and c3b, third versions being tested. Reported from the PC, 2026-12-23 12:20 UTC."},
-        "finals": {"status": "in_progress", "note": "21 of 23 shots, 936 of 1,080 frames. Open: c3a, c3b. Reported from the PC, 2026-12-23 12:20 UTC."},
-        "sound": {"status": "in_progress", "note": "Effects approved (A-effects). First full mix being made. It must be better than Episode 3's."},
-        "captions": {"status": "not_started"},
-        "assembly": {"status": "not_started"},
-        "review": {"status": "not_started"},
-        "publish": {"status": "not_started"}
+        "voices": {"status": "in_progress", "note": "All 10 lines picked by measuring. The user has not heard them. Picks and alternates: episodes/ep04/README.md."},
+        "stills": {"status": "done"},
+        "motion": {"status": "done"},
+        "finals": {"status": "done", "note": "23 shots, 1,080 frames. Reported from the PC, 2026-12-23."},
+        "sound": {"status": "in_progress", "note": "Full mix built and measured. The user has not heard it. It must be better than Episode 3's."},
+        "captions": {"status": "done"},
+        "assembly": {"status": "done", "note": "45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
+        "review": {"status": "in_progress", "note": "Single shots passed. Whole-film review running."},
+        "publish": {"status": "in_progress", "note": "Title and caption drafted. No cover yet. The user uploads."}
       }
     },
     {
@@ -88,7 +88,7 @@
         "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
         "voices": {"status": "in_progress", "note": "Takes picked by measuring, heard by nobody. Reported from the PC, 2026-12-23 10:00 UTC."},
         "stills": {"status": "in_progress", "note": "Cellmate, officer and handcuffs scored 8 or more. Several poses scored 5 to 7 and are redone. Places built; shot list has 22 shots, 44.75 s. The user has seen none of it."},
-        "motion": {"status": "not_started"},
+        "motion": {"status": "in_progress", "note": "Mugshot opening final, 8 in all parts. Police car, cell entry, interrogation being repaired. Cellmate scene, lobby and ending being built. The plan is 45.5 s and must come down to 45.0 s."},
         "finals": {"status": "not_started"},
         "sound": {"status": "not_started"},
         "captions": {"status": "not_started"},
