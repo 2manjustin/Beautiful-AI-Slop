@@ -42,12 +42,14 @@ easily, so look at seconds too.
 | Video | Known |
 |---|---|
 | Episode 1, 70 s, YouTube Shorts, after about 1.5 h | 462 views, 144 engaged, 5 likes, 27.96% stayed, 29.38% average viewed, about 20 s |
-| Episode 2 | The user uploaded it. **No numbers here yet** |
+| Episodes 1 and 2, Instagram, under 1 day old | 23.3 s of 70 s (33%) against 21.8 s of 43 s (51%). The shorter film raised the share, not the seconds watched. Shares: 19 against 2 |
+| Episodes 1 and 2, TikTok, under 200 views each | 14.9 s (21%) against 8.8 s (21%) |
+| Slow spots timed on the films | Episode 1: first cut at 6.8 s. Episode 2: no speech from 0:23 to 0:38. Probable causes, no retention curve seen yet |
 
 Very early and one video only, so it is a starting point, not proof. The user's brief also says "about 500 views across
 platforms". That has no split by app or time, so it is not in the log. The analytics tool advised starting in the
 middle of the action and shorter episodes (45 to 55 s). The user chose 35 to 45 s.
-**Whether the new format works better is unknown until Episode 2 has numbers.**
+**The new format holds a larger share on Instagram, but not more seconds, in these early numbers.**
 
 ## Compare fairly
 
