@@ -1,0 +1,303 @@
+{
+ "episode": "vid_EP1",
+ "source": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/ref2/sample.mp4",
+ "span": [
+  3.04,
+  71.12
+ ],
+ "fps": 24,
+ "segments": [
+  {
+   "i": 1,
+   "start": 3.04,
+   "end": 13.04,
+   "shots": [
+    {
+     "shot": 1,
+     "name": "seg_01a",
+     "start": 3.04,
+     "end": 9.54,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_01a.png"
+    },
+    {
+     "shot": 2,
+     "name": "seg_01b",
+     "start": 9.54,
+     "end": 13.04,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_01b.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "MAIN QUEST:",
+     "sub": "GET INTO YALE - 5% COMPLETE",
+     "colour": "cyan",
+     "pos": [
+      1450,
+      420
+     ],
+     "progress": 0.05,
+     "scale": 1.5,
+     "width": 660,
+     "time": [
+      9.67,
+      13.04
+     ]
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 13.04,
+   "end": 42.29,
+   "shots": [
+    {
+     "shot": 3,
+     "name": "seg_02a",
+     "start": 13.04,
+     "end": 17.92,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02a.png"
+    },
+    {
+     "shot": 4,
+     "name": "seg_02b",
+     "start": 17.92,
+     "end": 23.0,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02b.png"
+    },
+    {
+     "shot": 5,
+     "name": "seg_02c",
+     "start": 23.0,
+     "end": 28.6,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02c.png"
+    },
+    {
+     "shot": 6,
+     "name": "seg_02d",
+     "start": 28.6,
+     "end": 32.9,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02d.png"
+    },
+    {
+     "shot": 7,
+     "name": "seg_02e",
+     "start": 32.9,
+     "end": 42.29,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_02e.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "SIDE QUEST",
+     "sub": "REFILL TABLE 6",
+     "colour": "cyan",
+     "pos": [
+      960,
+      148
+     ],
+     "progress": null,
+     "scale": 1.4,
+     "width": 680,
+     "time": [
+      19.46,
+      22.46
+     ]
+    },
+    {
+     "title": "SIDE QUEST COMPLETE",
+     "sub": "+5 XP",
+     "colour": "cyan",
+     "pos": [
+      960,
+      150
+     ],
+     "progress": null,
+     "scale": 1.4,
+     "width": 680,
+     "time": [
+      29.43,
+      32.47
+     ]
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 42.29,
+   "end": 43.08,
+   "shots": [
+    {
+     "shot": 8,
+     "name": "seg_03",
+     "start": 42.29,
+     "end": 43.08,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_03.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": []
+  },
+  {
+   "i": 4,
+   "start": 43.08,
+   "end": 46.0,
+   "shots": [
+    {
+     "shot": 9,
+     "name": "seg_04",
+     "start": 43.08,
+     "end": 46.0,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_04.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": []
+  },
+  {
+   "i": 5,
+   "start": 46.0,
+   "end": 48.58,
+   "shots": [
+    {
+     "shot": 10,
+     "name": "seg_05",
+     "start": 46.0,
+     "end": 48.58,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_05.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": []
+  },
+  {
+   "i": 6,
+   "start": 48.58,
+   "end": 51.17,
+   "shots": [
+    {
+     "shot": 11,
+     "name": "seg_06",
+     "start": 48.58,
+     "end": 51.17,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_06.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": []
+  },
+  {
+   "i": 7,
+   "start": 51.17,
+   "end": 55.96,
+   "shots": [
+    {
+     "shot": 12,
+     "name": "seg_07",
+     "start": 51.17,
+     "end": 55.96,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_07.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "VOCAB COMBO x3",
+     "sub": "+5 MULTITASKING",
+     "colour": "cyan",
+     "pos": [
+      960,
+      150
+     ],
+     "progress": null,
+     "scale": 1.4,
+     "width": 680,
+     "time": [
+      55.38,
+      58.51
+     ]
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 55.96,
+   "end": 59.29,
+   "shots": [
+    {
+     "shot": 13,
+     "name": "seg_08",
+     "start": 55.96,
+     "end": 59.29,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_08.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "VOCAB COMBO x3",
+     "sub": "+5 MULTITASKING",
+     "colour": "cyan",
+     "pos": [
+      960,
+      150
+     ],
+     "progress": null,
+     "scale": 1.4,
+     "width": 680,
+     "time": [
+      55.38,
+      58.51
+     ]
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 59.29,
+   "end": 71.12,
+   "shots": [
+    {
+     "shot": 14,
+     "name": "seg_09a",
+     "start": 59.29,
+     "end": 66.0,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_09a.png"
+    },
+    {
+     "shot": 15,
+     "name": "seg_09b",
+     "start": 66.0,
+     "end": 71.12,
+     "still": "C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/EP1/stills/seg_09b.png"
+    }
+   ],
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "QUEST LOG",
+     "sub": "",
+     "lines": [
+      "1. ACE THE SAT",
+      "2. WRITE THE ESSAY",
+      "3. GET RECRUITED"
+     ],
+     "colour": "cyan",
+     "pos": [
+      960,
+      165
+     ],
+     "progress": null,
+     "scale": 1.4,
+     "width": 680,
+     "time": [
+      67.5,
+      70.54
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+[
+ {
+  "i": 48,
+  "start": 276.69,
+  "end": 284.77,
+  "shots": [
+   {
+    "shot": 1,
+    "still": "stills/seg_48a.png",
+    "start": 276.69,
+    "end": 280.69
+   },
+   {
+    "shot": 2,
+    "still": "stills/seg_48b.png",
+    "start": 280.69,
+    "end": 284.77
+   }
+  ],
+  "subtitles": [
+   {
+    "t": [
+     280.69,
+     282.36
+    ],
+    "who": "TEEN",
+    "text": "I got in!"
+   }
+  ],
+  "hud": [
+   {
+    "text": "ACCEPTED",
+    "sub": "WELCOME TO YALE",
+    "colour": "gold",
+    "pos": [
+     960,
+     140
+    ],
+    "t": [
+     282.1,
+     284.5
+    ],
+    "progress": null
+   }
+  ],
+  "notes": "Orig: close Leo at laptop, worried -> smile. Ours: medium-close at family_back_c (same booth/福/GRAND OPENING wall as seg 47), laptop, worried -> grin at 0.6 s. Orig pulls back to group: Mom left clapping, Leo cheering centre, Nai Nai + Grandpa right, confetti. Ours: same group on ep5hq marks, fx confetti, YALE pennant behind."
+ }
+]

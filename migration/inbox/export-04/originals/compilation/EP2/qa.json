@@ -1,0 +1,353 @@
+[
+ {
+  "seg": 11,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "Mom's head cut at frame edge, too close; moved Mom to mark ep2_mom_side further back, cam dist 1.25"
+ },
+ {
+  "seg": 11,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "pass"
+ },
+ {
+  "seg": 12,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 6,
+  "fixes": "figures 1.8 apart -> arms/props intersect; auto head-turn showed back of Mom's head; spread to 2.6, look:0"
+ },
+ {
+  "seg": 12,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "held card arm points into lens; cam dir -22"
+ },
+ {
+  "seg": 12,
+  "attempt": 3,
+  "scores": {
+   "likeness": 3,
+   "set": 1,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "b2 bench cluttering foreground; pair moved to y=-1.2 in the aisle"
+ },
+ {
+  "seg": 12,
+  "attempt": 4,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 0.5
+  },
+  "total": 8.5,
+  "fixes": "pass (card text small/soft at f-stop) "
+ },
+ {
+  "seg": 13,
+  "attempt": 1,
+  "scores": {
+   "likeness": 1,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 6,
+  "fixes": "Nai Nai side-on: hair covers face; turned her to rot 28, cam dir 12"
+ },
+ {
+  "seg": 13,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "pass (her hair reads whiter/foamier than the grey curls on the sheet - shared engine)"
+ },
+ {
+  "seg": 14,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 6,
+  "fixes": "same spacing/head-turn issue as 12"
+ },
+ {
+  "seg": 14,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "hold arms stick straight at the lens; cam dir 22"
+ },
+ {
+  "seg": 14,
+  "attempt": 3,
+  "scores": {
+   "likeness": 3,
+   "set": 1,
+   "framing": 2,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "booth bench between them; pair moved into aisle"
+ },
+ {
+  "seg": 14,
+  "attempt": 4,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 0
+  },
+  "total": 6,
+  "fixes": "cam dir 34: off-centre, Mom's arm hides receipt - worse; reverted"
+ },
+ {
+  "seg": 14,
+  "attempt": 5,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "re-rendered the attempt-3 view (dir 22, aisle). Best = 7. Blocked by engine 'hold' pose: both arms rigid straight forward, plates/receipt float at the hands, no wrist/elbow"
+ },
+ {
+  "seg": 15,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 1,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 6,
+  "fixes": "front-row chair back hid Leo; over-exposed"
+ },
+ {
+  "seg": 15,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "pass"
+ },
+ {
+  "seg": 16,
+  "attempt": 1,
+  "scores": {
+   "likeness": 1,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "rim blew out to gold"
+ },
+ {
+  "seg": 16,
+  "attempt": 2,
+  "scores": {
+   "likeness": 1,
+   "set": 2,
+   "framing": 2,
+   "polish": 2,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "pass (no characters: likeness pts given for matching original clock design)"
+ },
+ {
+  "seg": 17,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 1,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 6,
+  "fixes": "too tight & blurred"
+ },
+ {
+  "seg": 17,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "close too dark; medium dir -10 lower aim"
+ },
+ {
+  "seg": 17,
+  "attempt": 3,
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 0
+  },
+  "total": 8,
+  "fixes": "pass (no sweat drop: ref figures lack the sweat decal)"
+ },
+ {
+  "seg": 18,
+  "attempt": 1,
+  "scores": {
+   "likeness": 1,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 5,
+  "fixes": "cheer arms through neighbours' heads; Nai Nai hair over face"
+ },
+ {
+  "seg": 18,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 0
+  },
+  "total": 5,
+  "fixes": "still overlapping"
+ },
+ {
+  "seg": 18,
+  "attempt": 3,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "spacing 3.4; side clap hands floated near Leo"
+ },
+ {
+  "seg": 18,
+  "attempt": 4,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "pass (Mom/Nai Nai idle+grin)"
+ },
+ {
+  "seg": 19,
+  "attempt": 1,
+  "scores": {
+   "likeness": 1,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 5,
+  "fixes": "same as 18"
+ },
+ {
+  "seg": 19,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 0,
+   "story": 1
+  },
+  "total": 6,
+  "fixes": "Leo head turned away to speaker"
+ },
+ {
+  "seg": 19,
+  "attempt": 3,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "pass (Leo look:0)"
+ }
+]

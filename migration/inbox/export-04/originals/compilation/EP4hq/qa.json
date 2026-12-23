@@ -1,0 +1,275 @@
+[
+ {
+  "seg": 34,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "Grandma cross_arms splayed (seg38); Leo teapot arm pointed at lens = huge blurred blob"
+ },
+ {
+  "seg": 34,
+  "attempt": 3,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "rot -60 still threw arm toward camera"
+ },
+ {
+  "seg": 34,
+  "attempt": 5,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 1.5,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "rot -82 look 46 fixed arm direction; teapot a tiny white ball"
+ },
+ {
+  "seg": 34,
+  "attempt": 7,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 1.5,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "teapot x1.6 + fstop 0.5: still a soft white blob, unreadable"
+ },
+ {
+  "seg": 34,
+  "attempt": 9,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "teapot spout turned toward cups (rz -90): reads as a teapot now. Grandpa hair cap = engine limit (same as approved EP4)"
+ },
+ {
+  "seg": 35,
+  "attempt": 5,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "hand/teapot blob in lower frame; face dim"
+ },
+ {
+  "seg": 35,
+  "attempt": 10,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "dropped teapot from the close-up, added face fill light; clean xclose with lantern bokeh"
+ },
+ {
+  "seg": 36,
+  "attempt": 10,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "same camera as 35, worried face reads"
+ },
+ {
+  "seg": 37,
+  "attempt": 9,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "same setup as 34, Leo worried"
+ },
+ {
+  "seg": 38,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "Grandma hands-on-hips splayed arms -> talk/idle"
+ },
+ {
+  "seg": 38,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "three-shot continuous with EP4 seg40/41; bao plate"
+ },
+ {
+  "seg": 39,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 7,
+  "fixes": "Leo cheer arm over Grandpa hair"
+ },
+ {
+  "seg": 39,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "Leo moved to x -3.15: arms clear"
+ },
+ {
+  "seg": 34,
+  "attempt": 15,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 0.5
+  },
+  "total": 8,
+  "fixes": "blind review 7 (teapot ball + arm slab): dropped held pose, Leo stands 3/4 beside table, teapot rebuilt (lid/knob/handle/raised body) on table spout->cups. Pour action now implied, not shown"
+ },
+ {
+  "seg": 37,
+  "attempt": 15,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 0.5
+  },
+  "total": 8,
+  "fixes": "blind review 7 (teapot ball + arm slab): dropped held pose, Leo stands 3/4 beside table, teapot rebuilt (lid/knob/handle/raised body) on table spout->cups. Pour action now implied, not shown"
+ },
+ {
+  "seg": 34,
+  "attempt": "r2",
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 8.5,
+  "fixes": "coordinator round: Leo holds the teapot again (lk2 slim arm + elbow), pot tilted 55, spout into the cup; Grandpa hands on table (carry). Engine Grandpa hair now tan/ridged (lk2) - reported, not fixable per shot"
+ },
+ {
+  "seg": 35,
+  "attempt": "r2",
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9.5,
+  "fixes": "fstop 0.45 + dist 1.15: face sharp"
+ },
+ {
+  "seg": 36,
+  "attempt": "r2",
+  "scores": {
+   "likeness": 3,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9.5,
+  "fixes": "expr sad for a clearer worry; sharper focus"
+ },
+ {
+  "seg": 37,
+  "attempt": "r2",
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 8.5,
+  "fixes": "Leo pouring; Grandpa reaches toward Leo (point, rot 45); pennant +0.38 and HUD pos (810,148) so HUD clears crest and hair. 'gesture' tried: arm drops under table, rejected"
+ },
+ {
+  "seg": 38,
+  "attempt": "r2",
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 8.5,
+  "fixes": "6 pleated bao 3+3 on large plate; Nai Nai hands-on-hips via frame_change_post arm/elbow override [55->72 splay, 105 elbow]; Leo smile; dist 1.3"
+ },
+ {
+  "seg": 39,
+  "attempt": "r2",
+  "scores": {
+   "likeness": 2,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 8.5,
+  "fixes": "dist 1.3 so Leo's raised hands stay in frame; akimbo Nai Nai"
+ }
+]

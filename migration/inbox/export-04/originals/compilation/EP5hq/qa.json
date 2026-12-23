@@ -1,0 +1,41 @@
+[
+ {
+  "seg": 48,
+  "attempt": 1,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 1,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "48a: too tight (head cut by frame top, laptop missing); 48b: Grandpa out of frame, Mom arm huge in foreground"
+ },
+ {
+  "seg": 48,
+  "attempt": 2,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 1.5,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "48a medium framing shows laptop; 48b all four in, Mom still crowds left edge"
+ },
+ {
+  "seg": 48,
+  "attempt": 3,
+  "scores": {
+   "likeness": 2.5,
+   "set": 2,
+   "framing": 2,
+   "polish": 1.5,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "Mom moved left (-8.1): 48a laptop+worried face with \u798f/GRAND OPENING wall like seg47; 48b group cheer with confetti + YALE pennant"
+ }
+]
