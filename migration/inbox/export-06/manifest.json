@@ -1,0 +1,522 @@
+{
+ "schema_version": 1,
+ "export_id": "EXP-06",
+ "branch": "migration/export-06",
+ "export_directory": "migration/inbox/export-06",
+ "source": {
+  "title": "Video tutorial with Higgsfield connector",
+  "environment": "claude_code_local",
+  "reference": "session 751a10c1",
+  "dates": "2026-12-20 to 2026-12-21"
+ },
+ "status": "exported",
+ "delivery": "git",
+ "github_access": {
+  "read": "verified",
+  "push": "verified"
+ },
+ "coverage": {
+  "reviewed": "Every user message, the whole filtered transcript, the exact prompts from the full session record, and the workspace text files; all 542 workspace files compared by SHA-256 with the local-environment export and exports 01 to 04",
+  "gaps": [
+   "The user's original 10 s clip has no recorded prompt or model.",
+   "Voices were never judged by ear in this chat, so nothing here says which voices sounded good.",
+   "The user never commented on the look of the finished Higgsfield clips beyond choosing them as references.",
+   "Tool outputs over about 1,000 characters were read shortened; exact prompts were taken from the full session record.",
+   "The local LTX-2.3 route was never run; its settings are untested.",
+   "Large videos were not opened end to end; the season was sampled as stills.",
+   "The full-size main cast picture was matched with sheet_A.png by eye, not by hash."
+  ]
+ },
+ "assets": [
+  {
+   "id": "EXP-06-F-001",
+   "type": "other",
+   "description": "The user's messages, verbatim",
+   "storage": "committed",
+   "path": "originals/user_messages_verbatim.md",
+   "source_location": "User's Windows PC: session record 751a10c1",
+   "size_bytes": 5567,
+   "sha256": "2cedf57650274c0fa01f1c2a6cdfa4653c42b3479c12f535fe2f22b6456e93a9",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-002",
+   "type": "other",
+   "description": "SHA-256 of all 542 workspace files and where a copy exists",
+   "storage": "committed",
+   "path": "originals/workspace_files_sha256.tsv",
+   "source_location": "Generated for this export",
+   "size_bytes": 72368,
+   "sha256": "ee30221fde5e57bde8395e29670fc7c0633f6ec74100ebe39421715e2e47eaff",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-003",
+   "type": "script",
+   "description": "Resumable model downloader with checksum check, for the untested LTX-2.3 route",
+   "storage": "committed",
+   "path": "originals/fastget.py",
+   "source_location": "User's Windows PC: C:/Users/justi/ComfyUI-Local/fastget.py",
+   "size_bytes": 3534,
+   "sha256": "e36caaa77319c7ef6e0aab0ba6457a7c5253db7de0a6b76f74e995a46a0a4c62",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-004",
+   "type": "video",
+   "description": "Contact sheet of the HyperFrames scene, Ep 2 scene A",
+   "storage": "committed",
+   "path": "originals/hyperframes_ep02_sceneA_sheet.jpg",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/out/hf_sheet.jpg",
+   "size_bytes": 157230,
+   "sha256": "47e22fe17e68ef801c0d8a4ee4f770227b61c48bb759341c5f1c73dc5e8ab998",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-005",
+   "type": "motion_reference",
+   "description": "Higgsfield clip 065707, Ep 1 shot 2",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/ai_drafts/ep01_shot02.mp4",
+   "size_bytes": 772332,
+   "sha256": "ebdf29c4b5331d087c1869a9a3fd412c20a8099a6e1a95d00711082583f39710",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 04, originals/higgsfield-clips/065707_3855f2.mp4 (EXP-04-F-211)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-006",
+   "type": "motion_reference",
+   "description": "Higgsfield clip 070050, \"I got in!\"",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/ai_drafts/ep05_shot03.mp4",
+   "size_bytes": 1189239,
+   "sha256": "fb5b7a4098691eb50db92dba8d2f7e56082e9ec5000cc8ed8c6269f04de4c2ea",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 04, originals/higgsfield-clips/070050_6fd389.mp4 (EXP-04-F-212)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-007",
+   "type": "motion_reference",
+   "description": "Higgsfield clip 070359, Whitfield and dumplings",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/ai_drafts/ep04_sceneA.mp4",
+   "size_bytes": 2105267,
+   "sha256": "81b8432906f6d9ff328b037506f2d5172a2ef74813f51109da7411c052bb219a",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 04, originals/higgsfield-clips/070359_eb1045.mp4 (EXP-04-F-213)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-008",
+   "type": "motion_reference",
+   "description": "Higgsfield clip 142457, Ep 1 scene A",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/ai_drafts/ep01_sceneA.mp4",
+   "size_bytes": 3271368,
+   "sha256": "9917275f32b194d3a3543b934b5eeecd998f406b1177f321d1d57c83a6bd8708",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 04, originals/higgsfield-clips/142457_8cacf3.mp4 (EXP-04-F-214)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-009",
+   "type": "motion_reference",
+   "description": "Higgsfield clip 142827, Ep 1 scene B",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/ai_drafts/ep01_sceneB.mp4",
+   "size_bytes": 3158545,
+   "sha256": "3f6adecfbf01d305a00c7149df53b8d8c7b7c4efbdbc90176b7907f22e2e7ace",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 04, originals/higgsfield-clips/142827_e788c3.mp4 (EXP-04-F-215)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-010",
+   "type": "motion_reference",
+   "description": "Higgsfield clip 142946, Ep 1 scene B by Kling",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/refs/style_examples/ep01_sceneB_kling.mp4",
+   "size_bytes": 5018529,
+   "sha256": "8d6a1f8c9fe750f4788ae78ac3eefaa866b934fd3d4e61cd32a1f600d204717d",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 04, originals/higgsfield-clips/142946_5fb125.mp4 (EXP-04-F-216)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-011",
+   "type": "character_sheet",
+   "description": "Funny cast line-up (Gary, Chef Bao, Servo, Mia)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/refs/cast_funny.png",
+   "size_bytes": 1307499,
+   "sha256": "1ce5d1bcf1f310796b0906f5527d25804c276e6ad504fe06405fa6216787952b",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Export 03, originals/brick-sitcom-studio/assets/sheet_B.png (EXP-03-F-003)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-012",
+   "type": "character_sheet",
+   "description": "Main cast line-up, small preview; full size is EXP-03 sheet_A.png",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/refs/cast.png",
+   "size_bytes": 154251,
+   "sha256": "b78435aaecf720c22edc3ce93701be79cf23ab11ee06125b0efc6601a78864b2",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/refs/cast.png (LOC-F-490)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-013",
+   "type": "character_image",
+   "description": "Clean Leo picture used as first reference",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/refs/leo_clean.png",
+   "size_bytes": 854875,
+   "sha256": "57741919ba707aff9c9929276f7346ec05f6ce1972566dfa0092da21b1c67b05",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/refs/leo_clean.png (LOC-F-491)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-014",
+   "type": "character_image",
+   "description": "Old Leo picture WITH quest panel; do not use as a reference",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/refs/leo_reference.png",
+   "size_bytes": 1241236,
+   "sha256": "e0597be0807795e1607ee76f01eb9b688c2f67bbb2eb54143f072a6262b298c6",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/refs/leo_reference.png (LOC-F-492)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-015",
+   "type": "video",
+   "description": "The user's original 10 s pennant clip",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/clips/ep01/shot01.mp4",
+   "size_bytes": 4054240,
+   "sha256": "68bbae8cdc373083a9c9a1a8ec9ddfb9249881c09d3c122d64e81bea2ab7a8e8",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/clips/ep01/shot01.mp4 (LOC-F-565)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-016",
+   "type": "other",
+   "description": "Series script, 6 episodes",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/SERIES_SCRIPT.md",
+   "size_bytes": 56693,
+   "sha256": "7ad77935661e2719a9026b06153e8d2d53bfcfd8e283fe1ebced774f021e2fd1",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/SERIES_SCRIPT.md (LOC-F-485)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-017",
+   "type": "other",
+   "description": "Long talking script, 12 scenes",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/LONG_SCRIPT.md",
+   "size_bytes": 11937,
+   "sha256": "f3064756d7517607bfd005c3526295fcd118995803c8a9c79da2961cb090a271",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/LONG_SCRIPT.md (LOC-F-484)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-018",
+   "type": "configuration",
+   "description": "Series plan, source of truth",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/series_plan.json",
+   "size_bytes": 32561,
+   "sha256": "c32b51b68e2cbac7607e22e0fcf8d43a5216c9f2230df40d5ef76d4b0c20b643",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/series_plan.json (LOC-F-488)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-019",
+   "type": "configuration",
+   "description": "The user's plan as it arrived",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/series_plan.original.json",
+   "size_bytes": 16546,
+   "sha256": "f71786ef46fd225fd09fb81f1ac586ce63e3b23c2233d7e5d18682375d9c9088",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/series_plan.original.json (LOC-F-480)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-020",
+   "type": "other",
+   "description": "How Higgsfield does it, notes",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/HOW_HIGGSFIELD_DOES_IT.md",
+   "size_bytes": 3492,
+   "sha256": "1cad004f92b7d7a05519ba2fd11750715e2bd31a2717775f56a13113d1cd53f5",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/HOW_HIGGSFIELD_DOES_IT.md (LOC-F-483)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-021",
+   "type": "script",
+   "description": "Directing rules filled in per scene",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/directing.py",
+   "size_bytes": 2473,
+   "sha256": "adc4cae686304b3522b6fa1cca5b2a8bd549a9de1f3303daabe6377425e5f8e7",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/directing.py (LOC-F-574)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-022",
+   "type": "script",
+   "description": "All scene texts",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/scenes_full.py",
+   "size_bytes": 9653,
+   "sha256": "c12adb5a8db8dc5bc5a8ed7e56ce298ea9229570ae064d864bb309ceb1db71b8",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/scenes_full.py (LOC-F-625)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-023",
+   "type": "other",
+   "description": "Rules for shots that start from one picture",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/local_scenes/SPEC.md",
+   "size_bytes": 3422,
+   "sha256": "40ff0fb8da7cc21ef6a8fd1f5ebfdea5dbc93b586946a570bd4dde339d8b3d07",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/local_scenes/SPEC.md (LOC-F-628)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-024",
+   "type": "script",
+   "description": "Scene checker",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/check_scene.py",
+   "size_bytes": 1964,
+   "sha256": "ff3721c75f76c379bf80252d2ed8d4ef019e63efabb1a5178d1ac13ffcee725b",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/check_scene.py (LOC-F-573)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-025",
+   "type": "script",
+   "description": "Panels, captions and music over a clip",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/ai_install.py",
+   "size_bytes": 3347,
+   "sha256": "19f59afc811f8868e6a7fca6d1f8604e2260b429a6047a49a44338e7502b72da",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/ai_install.py (LOC-F-569)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-026",
+   "type": "script",
+   "description": "Voices, formula-made effects and music",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/finish.py",
+   "size_bytes": 7661,
+   "sha256": "58fc4dc421562e2de54ef98195b62976eb72a75790d68c6c0e5e08ac20a5097d",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/finish.py (LOC-F-618)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-027",
+   "type": "script",
+   "description": "three.js engine",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/engine.js",
+   "size_bytes": 27217,
+   "sha256": "1c24fcfdff7ec06174eae2749f05195bd9dc7797f3c50287e6adc49ff3589f10",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/engine.js (LOC-F-575)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-028",
+   "type": "script",
+   "description": "HyperFrames scene, Ep 2 scene A",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/hyperframes/ep02_sceneA/scene.js",
+   "size_bytes": 11074,
+   "sha256": "b655af0f8ade332bbc04de57d2fa18adc3714132161fe43ed196db09f9dc3a4d",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/hyperframes/ep02_sceneA/scene.js (LOC-F-647)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-029",
+   "type": "script",
+   "description": "Local LTX-2.3 maker, never used for a clip",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/studio/local_studio.py",
+   "size_bytes": 14870,
+   "sha256": "a30048c6bd6df7a52c4b25add3ea6bdabe885f75a90f35e0967d3b09dbe18efe",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/studio/local_studio.py (LOC-F-619)",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-030",
+   "type": "character_image",
+   "description": "Folder of 17 clean start pictures",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/refs/keyframes/",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/; hashes in originals/workspace_files_sha256.tsv",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-031",
+   "type": "other",
+   "description": "Folder of 50 prompt files plus scenes.json",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/prompts/",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Local-environment package, originals/older/quest-kit/kit/yale-quest-kit/prompts/; hashes in originals/workspace_files_sha256.tsv",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-032",
+   "type": "video",
+   "description": "The 306 s compilation, wide",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/episodes/FULL_SEASON_1080p.mp4",
+   "size_bytes": 137054609,
+   "sha256": "a3081056e6c72faf2986408722d139f9a8fd6765fb6d4fc94a4a51acc8d949fd",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "EXP-04-F-220; backup in EXP-04-F-221",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-06-F-033",
+   "type": "video",
+   "description": "HyperFrames scene, Ep 2 scene A, 34.5 s, silent",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/hf_drafts/ep02_sceneA.mp4",
+   "size_bytes": 32843100,
+   "sha256": "2eb0335fb36a1f0fe9115d6644e5707f2b4fafe82fc15e9070abce010fdf2a94",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Copy from that path on the user's PC while the session still exists",
+   "at_risk": true
+  },
+  {
+   "id": "EXP-06-F-034",
+   "type": "video",
+   "description": "Episodes 1 to 5, wide and vertical, and the vertical season (hash is for Ep 1 vertical)",
+   "storage": "referenced",
+   "source_location": "User's Windows PC: C:/Users/justi/AppData/Local/Claude-Data/claude_pzs8sxrjxfjjc/scratch-workspaces/ae5e90d0-538a-4774-956d-5da1fb3501d9/0cc625bb-209f-46ea-9e90-a3b67dae5a42/scratch-2026-12-20-d793d7/kit/yale-quest-kit/episodes/",
+   "size_bytes": 22636566,
+   "sha256": "8599253ae5e0f893add5a4c6be22bd01fc8236adaef94d22c16876449d6820ac",
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Copy from that path on the user's PC while the session still exists; other hashes in originals/workspace_files_sha256.tsv",
+   "at_risk": true
+  },
+  {
+   "id": "EXP-06-F-035",
+   "type": "other",
+   "description": "Prompt and model of the user's original pennant clip",
+   "storage": "missing",
+   "source_location": "Made before this chat; ask the user or look in their Veo, Flow or Higgsfield history",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ],
+   "at_risk": false
+  }
+ ],
+ "blockers": []
+}
