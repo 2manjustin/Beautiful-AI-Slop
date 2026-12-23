@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep04",
     "stage": "review",
-    "do": "Episode 4: build version 2, score the whole film again, then the user watches it with sound and decides on the voices.",
+    "do": "Episode 4: the user watches version 2 with sound, decides on the voices and picks cover A, B or C.",
     "then": "Episode 5: finish the shots, at most 45.0 s. Then finish Episode 3 (caption frames, phone copy)."
   },
   "episodes": [
@@ -77,7 +77,7 @@
         "sound": {"status": "in_progress", "note": "Full mix built and measured. The user has not heard it. It must be better than Episode 3's."},
         "captions": {"status": "done"},
         "assembly": {"status": "done", "note": "45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
-        "review": {"status": "in_progress", "note": "Version 1 as a whole: 7 of 10. Faults are being fixed, then version 2 is scored again."},
+        "review": {"status": "done", "note": "Version 2 as a whole: 8 in every area; the reviewer knew the old scores. The user has not watched it."},
         "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A, B and C wait for the user's choice. The user uploads."}
       }
     },
