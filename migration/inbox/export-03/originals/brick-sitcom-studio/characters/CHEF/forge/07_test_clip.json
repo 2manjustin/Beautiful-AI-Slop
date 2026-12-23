@@ -1,0 +1,17 @@
+{
+  "model": "seedance_2_5",
+  "mode": "omni_reference",
+  "duration": 8,
+  "aspect_ratio": "16:9",
+  "resolution": "480p (draft; finalize only if it passes)",
+  "generate_audio": true,
+  "image_references": [
+    "turnaround.png",
+    "expressions.png",
+    "hero.png",
+    "details.png"
+  ],
+  "audio_references": [
+    "voice.wav"
+  ]
+}

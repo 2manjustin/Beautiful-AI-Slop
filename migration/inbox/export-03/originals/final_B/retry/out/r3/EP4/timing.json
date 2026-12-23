@@ -1,0 +1,12 @@
+{"fps": 24, "shots": [
+ {"dur": 8.88, "lines": [
+   {"who": "GRANDPA", "text": "Why Yale?", "start": 0.45, "end": 1.6, "expr": "flat", "after": "smile"},
+   {"who": "TEEN", "text": "Because I want to build something, like my family did.", "start": 3.95, "end": 8.85, "expr": "flat", "after": "smile"}]},
+ {"dur": 8.5, "lines": [
+   {"who": "GRANDMA", "text": "Question two. Why are you not eating?", "start": 2.55, "end": 5.4, "expr": "smile", "after": "smile"},
+   {"who": "GRANDPA", "text": "Excellent question.", "start": 5.5, "end": 7.2, "expr": "grin", "after": "smile"}]},
+ {"dur": 2.33, "lines": []},
+ {"dur": 6.67, "lines": [
+   {"who": "MOM", "text": "Three... two... one.", "start": 0.0, "end": 1.9, "expr": "smile", "after": "grin"},
+   {"who": "MOM", "text": "That's my boy!", "start": 3.2, "end": 5.3, "expr": "grin", "after": "grin"}]}
+]}

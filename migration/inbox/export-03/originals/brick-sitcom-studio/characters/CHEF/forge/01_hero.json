@@ -1,0 +1,8 @@
+{
+  "model": "nano_banana_pro",
+  "aspect_ratio": "3:4",
+  "resolution": "2k",
+  "image_references": [
+    "sheet_B.png"
+  ]
+}

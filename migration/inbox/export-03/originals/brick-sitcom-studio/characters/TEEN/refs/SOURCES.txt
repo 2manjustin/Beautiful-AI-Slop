@@ -1,0 +1,10 @@
+LEO (TEEN) reference sheets, assembled from existing approved assets only (no new generations, no credits):
+hero.png         crop of LEO from assets/sheet_A.png (the approved lineup sheet)
+turnaround.png   front (sheet_A) + 3/4, 3/4, side and back views cut from the Season 1 Higgsfield videos
+                 (Seedance 2.5, 2026-12-20). The back view is motion-blurred; replace it with a cleaner one when available.
+expressions.png  9 close-ups from the same videos: smile, grin, talk, flat, worried, eyes-closed smile, big grin,
+                 surprised (night light), sly smile (night light)
+actions.png      tray + order slip, cheering, at the table, laughing with a hand on the hip
+details.png      hair sculpt, printed face, chest pockets + zipper, gold-white-gold hem/cuff bands, sneakers, C-claw hand
+Real-world logos (laptop logo, school pennant) were cropped out on purpose.
+voice.wav        speaker matched to who is on camera talking: 142457 26.9-30.0s only (the Kling 142946 lines were dropped: the voice sounded too different). Denoised and loudness-matched; background music is reduced, not removed. Not transcribed or checked by ear.

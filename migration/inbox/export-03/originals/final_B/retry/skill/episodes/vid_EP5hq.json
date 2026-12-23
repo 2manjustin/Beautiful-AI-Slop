@@ -1,0 +1,123 @@
+{
+ "id": "vid_EP5hq",
+ "number": 5,
+ "title": "Decision Day",
+ "kicker": "MAIN QUEST · EPISODE 5",
+ "school": "YALE",
+ "set_module": "set_ep5hq",
+ "samples": 24,
+ "shots": [
+  {
+   "seg": 48,
+   "part": "a",
+   "dur": 4.0,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "dist": 0.9,
+    "height": 0.85,
+    "aim_dz": -0.35,
+    "fstop": 0.3
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "worried",
+     "expr2": "grin",
+     "expr2_at": 0.6,
+     "look": 0
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    }
+   ],
+   "ep5": {
+    "hide_lanterns": [
+     1
+    ],
+    "face_light": [
+     -5.0,
+     3.9,
+     2.75,
+     25
+    ]
+   },
+   "lines": []
+  },
+  {
+   "seg": 48,
+   "part": "b",
+   "dur": 4.08,
+   "light": "day",
+   "cam": {
+    "on": [
+     "MOM",
+     "TEEN",
+     "GRANDMA",
+     "GRANDPA"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "dist": 1.0,
+    "height": 0.9,
+    "aim_dz": 0.1
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "cheer",
+     "expr": "grin",
+     "look": 0
+    },
+    "MOM": {
+     "at": "ep5hq_mom_l",
+     "act": "clap",
+     "expr": "grin",
+     "look": 10
+    },
+    "GRANDMA": {
+     "at": "ep5hq_gma_r",
+     "act": "clap",
+     "expr": "grin",
+     "look": -10
+    },
+    "GRANDPA": {
+     "at": "ep5hq_gpa_r",
+     "act": "idle",
+     "expr": "grin",
+     "look": -12
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    }
+   ],
+   "fx": "confetti",
+   "ep5": {
+    "hide_prefix": [
+     "b3_",
+     "b4_"
+    ]
+   },
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "I got in!",
+     "expr": "grin",
+     "after": "grin"
+    }
+   ]
+  }
+ ]
+}

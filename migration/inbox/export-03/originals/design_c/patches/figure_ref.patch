@@ -1,0 +1,221 @@
+--- a/figure_ref.py
++++ b/figure_ref.py
+@@ -108,6 +108,36 @@
+     return m
+ 
+ 
++def _claw(name, w, d, h, style, material, parent, loc):
++    """Open brick hand, extruded along Y, opening away from the wrist (-Z). Top edge at z=0."""
++    pts = []
++    def arc(cx, cz, r, a0, a1, k):
++        for q in range(k + 1):
++            a = math.radians(a0 + (a1 - a0) * q / k); pts.append((cx + r * math.cos(a), cz + r * math.sin(a)))
++    if style == "round":
++        ro = w * 0.56; ri = ro * 0.50; cz = -h * 0.52; g = 38
++        arc(0, cz, ro, -90 + g, 270 - g, 28)
++        arc(0, cz, ri, 270 - g * 1.15, -90 + g * 1.15, 20)
++    else:
++        c = w * 0.19; n0 = w * 0.16; top = -h * 0.46
++        arc(w / 2 - c, -c, c, 0, 90, 4); arc(-w / 2 + c, -c, c, 90, 180, 4)
++        arc(-w / 2 + c, -h + c, c, 180, 270, 4); arc(-n0 - c * 0.6, -h + c * 0.6, c * 0.6, 270, 360, 3)
++        arc(0, top - n0, n0, 180, 0, 8)
++        arc(n0 + c * 0.6, -h + c * 0.6, c * 0.6, 180, 270, 3); arc(w / 2 - c, -h + c, c, 270, 360, 4)
++    me = bpy.data.meshes.new(name); m = len(pts)
++    v = [(x, -d / 2, z) for x, z in pts] + [(x, d / 2, z) for x, z in pts]
++    f = [tuple(range(m)), tuple(range(2 * m - 1, m - 1, -1))] + [(q, q + m, (q + 1) % m + m, (q + 1) % m) for q in range(m)]
++    me.from_pydata(v, [], f)
++    bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
++    o = bpy.data.objects.new(name, me); o.location = loc; o.data.materials.append(material); _link(o, parent)
++    b = o.modifiers.new("bev", "BEVEL"); b.width = w * 0.13; b.segments = 5; b.limit_method = "ANGLE"; b.angle_limit = math.radians(50)
++    for pl in me.polygons: pl.use_smooth = True
++    o.modifiers.new("wn", "WEIGHTED_NORMAL")
++    if style == "round":   # wrist stub joining the claw to the sleeve
++        cyl(f"{name}_wrist", w * 0.32, 0.1, (loc[0], loc[1], loc[2] - 0.01), material, parent, seg=24)
++    return o
++
++
+ class Figure:
+     def __init__(self, name, spec=None):
+         self.name = name; self.S = S = SPECS[name]
+@@ -218,7 +248,7 @@
+         skin_c = self.col("skin")
+         sleeve_c = hexc(st["sleeve"]) if st.get("sleeve") else self.col("armR", self.col("torso"))
+         sleeve_m = tmat(f"{n}_sleeveA", sleeve_c, st.get("kind", "fabric"))
+-        if st.get("tweed"):   # lk3: the sheet's own herringbone tweed, cut from the sleeve and box-projected on the arm parts
++        if st.get("tweed_box"):   # lk3: the sheet's own herringbone tweed, cut from the sleeve and box-projected on the arm parts
+             sleeve_m = self._sheet_tweed_mat(st["tweed_box"])
+         skin_m = tmat(f"{n}_skinA", skin_c, "skin")
+         frac = st.get("frac", 1.0)
+@@ -228,7 +258,7 @@
+             if S.get("arm_tex") == "mirror" and side != S.get("mirror_from", "R"):
+                 o_t = S[f"arm{S['mirror_from']}"]
+                 tcx_, ty_, bcx, by_, w = 2 * S["cx"] - o_t[0], o_t[1], 2 * S["cx"] - o_t[2], o_t[3], o_t[4]
+-            aw = w * K * st.get("w", 0.88); ad = min(Dt * 0.92, w * K * st.get("d", 0.86))
++            aw = w * K * st.get("w", 1.0); ad = min(Dt * 0.92, w * K * st.get("d", 0.98))
+             inward = (w * K - aw) / 2 * (1 if X(tcx_) < X(tcx) else -1)   # keep the slimmer arm flush with the torso
+             dx, dz = (bcx - tcx_) * K, -(by_ - ty_) * K
+             Lr = math.hypot(dx, dz); theta = -math.asin(max(-1, min(1, dx / Lr))) * st.get("splay", 0.6)
+@@ -255,7 +285,11 @@
+                 rbox(f"{n}_fore{side}", (aw * fw, ad * fw, -zs_e + 0.02), (0, 0, zs_e / 2), sleeve_m, elb, 0.05, seg=3)
+             else:
+                 rbox(f"{n}_fore{side}", (aw * fw, ad * fw, ze - zw + 0.02), (0, 0, (zw - ze) / 2), fore_m, elb, 0.03, seg=3)
+-            if st.get("cuff"):   # ONE cuff band just above the wrist
++            if st.get("cuff3"):   # gold / white / gold trim like the sheet's jacket cuff
++                gm = tmat(f"{n}_cuffA", hexc(st["cuff"]), "fabric"); wm = tmat(f"{n}_cuffW", hexc("#EFEAE0"), "fabric")
++                for zz, hh_, mm, ww in ((0.17, 0.045, gm, 1.05), (0.125, 0.05, wm, 1.045), (0.08, 0.045, gm, 1.05)):
++                    rbox(f"{n}_cuff{side}{zz}", (aw * fw * ww, ad * fw * ww, hh_), (0, 0, zw - ze + zz), mm, elb, 0.012, seg=2)
++            elif st.get("cuff"):   # ONE cuff band just above the wrist
+                 cm = tmat(f"{n}_cuffA", hexc(st["cuff"]), "plastic")
+                 rbox(f"{n}_cuff{side}", (aw * fw * 1.05, ad * fw * 1.05, st.get("cuff_h", 0.06)), (0, 0, zw - ze + st.get("cuff_z", 0.13)), cm, elb, 0.02, seg=2)
+             hx0, hx1, hy0, hy1 = S[f"hand{side}"]
+@@ -268,12 +302,9 @@
+             hw, hh = (hx1 - hx0) * K, (hy1 - hy0) * K
+             hz = (Z(hy0) - Z(by_))
+             hscale = st.get("hand", 0.72)
+-            hb = self.part(f"{n}_handm{side}", (hw * 0.9 * hscale, ad * 0.72, hh * hscale), ((X(hcx) - X(bcx)) * 0.6, 0, hz * hscale - hh * hscale / 2), hand,
+-                           skin_c, 0.4, 0.08, seg=4, tex=False)
+-            cut = rbox(f"{n}_handcut{side}", (hw * 1.3, ad * 0.5, hh * 0.3 * hscale), ((X(hcx) - X(bcx)) * 0.6, -ad * 0.36, (hz - hh * 0.55) * hscale), self.mat, hand, 0)
+-            cut.hide_render = True; cut.display_type = "WIRE"
+-            bo = hb.modifiers.new("slot", "BOOLEAN"); bo.object = cut; bo.operation = "DIFFERENCE"
+-            hb.modifiers.move(len(hb.modifiers) - 1, 0)
++            # open C-hand like the reference sheets: square block with a U notch (TEEN/MOM/GRANDPA) or a round claw (GRANDMA)
++            cw_ = aw * fw * st.get("hand_w", 1.0); cd_ = ad * 0.8
++            _claw(f"{n}_handm{side}", cw_, cd_, cw_ * st.get("hand_h", 0.86), st.get("claw", "square"), skin_m, hand, (0, 0.04, 0.03))
+             self.arms[side] = piv; self.props[f"hand{side}"] = hand; self.elbows[side] = elb
+         # head (origin = torso top centre)
+         hx0, hx1, hy0, hy1 = S["head"]
+@@ -286,8 +317,6 @@
+         cyl(f"{n}_neck", hw * 0.28, max(0.06, neck_z + 0.06), (self.head_x, 0, max(0.03, neck_z / 2)), E.mat(f"{n}_neckm", skin, rough=0.4, coat=0.2), self.head, seg=24)
+         hc_z = (Z(hy0) + Z(hy1)) / 2 - Z(ty0)
+         hm_ = self.part(f"{n}_headm", (hw, Dh, hh), (self.head_x, 0, hc_z), self.head, skin, 0.4, min(hw, hh) * 0.16, seg=5)
+-        if self.skin_tint:
+-            hm_["tintc"] = self.skin_tint
+         self.head_z = (Z(hy0) + Z(hy1)) / 2
+         self.face = empty(f"{n}_face", (self.head_x, -Dh / 2, hc_z), self.head)
+         self._hair()
+@@ -300,6 +329,18 @@
+         hx0, hx1, hy0, hy1 = S["head"]
+         cx = self.X((fx0 + fx1) / 2) - self.X((hx0 + hx1) / 2)
+         cz = self.Z((fy0 + fy1) / 2) - (self.Z(hy0) + self.Z(hy1)) / 2
++        if n in ("GRANDMA", "GRANDPA"):   # soft forehead wrinkles
++            wm_ = tmat(f"{n}_wr", hexc("#D79A72"), "print")
++            for q, (ww, zz) in enumerate(((0.21, 0.0), (0.17, 0.055))):
++                arc_ribbon(f"{n}_wr{q}", ww * 2.4, 67, 113, 0.012, wm_, self.face, (cx, -0.006, cz + h * (0.52 if n == "GRANDPA" else 0.50) + zz - ww * 2.4))
++        if n in ("GIRL", "TEEN"):   # clean modelled brows (the printed ones carry scraps of painted hair)
++            ink = tmat("brow_ink", hexc("#1A1512"), "print"); k_ = w / {"GIRL": 496.0, "TEEN": 480.0}[n]; W_ = w / k_
++            self.browobj = []
++            for sx, bx, by in ((-1, 45, 21), (1, 204, 21)) if n == "TEEN" else ((-1, 158, 50), (1, 354, 50)):
++                if n == "TEEN": o_ = rbox(f"{n}_brow{sx}", (84 * k_, 0.012, 17 * k_), (cx + (bx - W_ / 2) * k_, -0.006, cz + h / 2 - by * k_), ink, self.face, 0.005, rot=(0, math.radians(-4 * sx), 0))
++                else: o_ = arc_ribbon(f"{n}_brow{sx}", 0.17, 58, 122, 0.03, ink, self.face, (cx + (bx - W_ / 2) * k_, -0.006, cz + h / 2 - by * k_ - 0.17))
++        if n == "GRANDMA":
++            self._glasses(cx, cz, w)
+         me = bpy.data.meshes.new(f"{n}_decal")
+         me.from_pydata([(-w / 2, 0, -h / 2), (w / 2, 0, -h / 2), (w / 2, 0, h / 2), (-w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+         uv = me.uv_layers.new(name="UV")
+@@ -310,7 +351,9 @@
+                 p = os.path.join(self.texdir, f"face_{e}{'_talk' if talk else ''}.png")
+                 o = bpy.data.objects.new(f"{n}_face_{e}{'_t' if talk else ''}", me)
+                 dm = decal_material(f"{n}_fm_{e}{talk}", p)
+-                if n in self.DECAL_CLIP:   # lk2: drop a painted hair strand baked into the face decal (x0,x1,y0,y1 px from top-left)
++                if n in ("GRANDMA", "TEEN", "GIRL", "MOM"):
++                    self._mirror_brow(dm)
++                elif n in self.DECAL_CLIP:   # lk2: drop a painted hair strand baked into the face decal (x0,x1,y0,y1 px from top-left)
+                     self._clip_decal(dm, self.DECAL_CLIP[n])
+                 o.data = me.copy(); o.data.materials.append(dm)
+                 o.location = (cx, -0.004, cz); _link(o, self.face)
+@@ -319,16 +362,16 @@
+                 self.faces[(e, talk)] = [o]
+ 
+     # lk2 arm styles (sleeve colour sampled from the sheet, sRGB hex). frac = sleeve length (1 = long sleeve).
+-    ARMS = {"TEEN": dict(sleeve="#2C63AC", kind="denim", cuff="#C9A04A"),
+-            "MOM": dict(sleeve="#E9E3D8", kind="fabric", frac=0.40, w=0.8, d=0.8, hand=0.68),
+-            "GRANDMA": dict(sleeve="#3F6B3C", kind="knit", skinfix=True),
++    ARMS = {"TEEN": dict(sleeve="#2C63AC", kind="denim", cuff="#C08A2E", cuff3=True),
++            "MOM": dict(sleeve="#E9E3D8", kind="fabric", frac=0.40, w=1.0, d=0.96),
++            "GRANDMA": dict(sleeve="#3F6B3C", kind="knit", skinfix=True, tweed_box=(720, 744, 425, 492), claw="round", w=1.0, hand_h=1.0),
+             "GRANDPA": dict(sleeve="#7A5A3F", kind="tweed", tweed="#563C28", tweed_box=(1232, 1288, 330, 398),
+                             cuff="#EEE8DA", cuff_z=0.045, cuff_h=0.075),   # lk3: cream shirt cuff at the wrist (sheet)
+             "GIRL": dict(sleeve="#D6A943", kind="knit"),
+             "MR_WU": dict(sleeve="#A98A5E", kind="fabric"),
+             "CHEF": dict(sleeve="#DCD7CE", kind="fabric")}
+ 
+-    CLEAN_HAIR = {"GRANDPA", "GRANDMA"}
++    CLEAN_HAIR = {"GRANDPA", "GRANDMA", "MOM", "TEEN", "GIRL"}
+ 
+     def _clean_painted_hair(self):
+         """lk2: the sheet's painted hair (grey/white) inside the head box is projected onto the head under the sculpted
+@@ -350,6 +393,9 @@
+         grey = (sub.max(-1) - sub.min(-1) < 0.09) & (sub.max(-1) > 0.25)
+         mask[r0:r1, c0:c1] = grey | hm[r0:r1, c0:c1]
+         mask[row_(fy0 - 2):r1, c0:c1] |= True   # forehead band above the printed face = hair/fringe on the sheet
++        if self.name in ("TEEN", "MOM", "GIRL"):   # retry: old painted black hair/fringe on the head box
++            mask[r0:r1, c0:c1] |= sub.max(-1) < 0.62
++            mask[row_(fy0 + 14):r1, c0:c1] = True
+         if self.name in self.CORNER_CLEAN:   # lk3: painted cream curl highlights at the face's upper corners (under the perm)
+             fx_, fy_ = self.CORNER_CLEAN[self.name]
+             cw_ = (hx1 - hx0) * fx_; rr = row_(fy0 + (fy1 - fy0) * fy_)
+@@ -373,6 +419,11 @@
+         # keep the printed face area itself (eyes/brows/moustache live on the decal, but keep skin shading)
+         # (inside the printed-face rect only grey/white pixels go: brows, moustache and glasses live on the face decals)
+         px[..., 3][mask] = 0.0
++        px[row_(hy1 - 1):r1, c0:c1, 3] = 0.0   # design C: one clean peach skin tone on the whole head
++        if False:   # retry: whole forehead + brow band = clean skin (stray painted curl); brows live on the decal
++            r_ = row_(fy0 + 32); f_ = max(1, int(8 * sc))
++            px[r_:r1, c0:c1, 3] = 0.0
++            px[r_ - f_:r_, c0:c1, 3] *= np.linspace(1, 0, f_)[:, None]
+         img = bpy.data.images.new(f"{self.name}_body_clean", W, H, alpha=True)
+         img.colorspace_settings.name = src.colorspace_settings.name
+         img.pixels.foreach_set(px.ravel()); img.pack()
+@@ -420,6 +471,31 @@
+ 
+     DECAL_CLIP = {"GRANDMA": (0, 468, 0, 104)}   # lk3: the whole band above the glasses (painted curls both sides)
+ 
++    def _mirror_brow(self, m):
++        """retry: only her left-hand-side-of-frame brow was lost under a painted curl -> mirror the intact one."""
++        img = next(nd for nd in m.node_tree.nodes if nd.type == "TEX_IMAGE").image
++        if img.get("brow_ok"): return
++        W, H = img.size; px = np.empty(W * H * 4, np.float32); img.pixels.foreach_get(px); px = px.reshape(H, W, 4)
++        def clear(x0, x1, y0, y1): px[H - y1:H - y0, x0:x1, 3] = 0.0
++        def mirror(cx_, y1):   # right-hand brow -> left
++            for x in range(0, int(cx_)):
++                q = int(2 * cx_ - x)
++                px[H - y1:H, x] = px[H - y1:H, q] if q < W else 0.0
++        if self.name == "GRANDMA": mirror(W / 2, 104)
++        elif self.name == "MOM": mirror(222, 50)
++        elif self.name == "TEEN": clear(0, W, 0, 64)
++        else: clear(0, W, 0, 74)
++        img.pixels.foreach_set(px.ravel()); img.pack(); img["brow_ok"] = 1
++
++    def _glasses(self, cx, cz, w):
++        """retry: real round wire glasses exactly over the (broken) printed rims."""
++        k = w / 468.0; m = tmat(f"{self.name}_wire", hexc("#A5A29B"), "plastic"); y = -0.045
++        for sx, x in ((-1, 140), (1, 325)):
++            X_ = cx + (x - 234) * k; Z_ = cz + (220 - 192) * k
++            torus_arc(f"{self.name}_rim{sx}", 63 * k, 0.017, 360, m, self.face, (X_, y, Z_), rot=(math.radians(90), 0, 0), nu=48, nv=10)
++            cyl(f"{self.name}_temple{sx}", 0.015, 0.34, (X_ + sx * (63 * k + 0.0), y + 0.17, Z_ + 0.02), m, self.face, rot=(math.radians(90), 0, 0), seg=12)
++        cyl(f"{self.name}_bridge", 0.016, 62 * k, (cx + (232.5 - 234) * k, y, cz + (220 - 178) * k), m, self.face, rot=(0, math.radians(90), 0), seg=12)
++
+     def _clip_decal(self, m, box):
+         node = next(nd for nd in m.node_tree.nodes if nd.type == "TEX_IMAGE")
+         img = node.image
+@@ -431,7 +507,7 @@
+         px[H - y1:H - y0, x0:x1, 3] = 0.0
+         img.pixels.foreach_set(px.ravel()); img.pack(); img["lk2_clipped"] = 1
+ 
+-    SKINFIX = {"GRANDMA": "#E6C29E"}
++    SKINFIX = {k: "#F3BC94" for k in ("GRANDMA", "GRANDPA", "TEEN", "MOM", "GIRL", "MR_WU", "CHEF")}
+ 
+     SCULPT = {"TEEN": "swoop", "MOM": "bun", "GRANDMA": "curly", "GRANDPA": "side", "GIRL": "pigtails"}
+ 
+@@ -458,8 +534,9 @@
+             for nd in hm.node_tree.nodes:
+                 if nd.type == "BUMP":
+                     nd.inputs["Strength"].default_value = 0.12
+-        if n in ("GRANDPA", "GRANDMA"):   # lk2: rebuilt sculpts (combed swept-back strands / soft white-grey perm)
+-            return self._hair_lk2(hp, n)
++        if n in ("GRANDPA", "GRANDMA", "MOM", "TEEN", "GIRL"):   # lk2: rebuilt sculpts (combed swept-back strands / soft white-grey perm)
++            import hair_locks as HL   # retry: thick swept locks
++            return {"GRANDPA": HL.grandpa, "GRANDMA": HL.grandma, "MOM": HL.mom, "TEEN": HL.teen, "GIRL": HL.girl}[n](n, hp)
+         HA.Figure._hair(shim, style, hm, 1.0)
+ 
+     def _hair_mat_lk2(self, n, base, groove, rough, coat, scale, strength, direction="X", wave="BANDS", disp=0.0, sweep=None, ao=0.0):

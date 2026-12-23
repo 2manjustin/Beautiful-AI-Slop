@@ -1,0 +1,544 @@
+{
+ "id": "vid_EP3",
+ "number": 3,
+ "title": "Boss Fight: The Essay",
+ "kicker": "MAIN QUEST · EPISODE 3",
+ "school": "YALE",
+ "set_module": "set_ep3",
+ "shots": [
+  {
+   "seg": 21,
+   "dur": 2.92,
+   "light": "day",
+   "cam": {
+    "on": "ep3_desk",
+    "size": "close",
+    "dir": 180,
+    "dist": 0.32,
+    "height": 0.9,
+    "aim_dz": -3.4,
+    "lens": 45,
+    "move": "push",
+    "fstop": 2.0
+   },
+   "cast": {},
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.2,
+     "rot": 180
+    }
+   ],
+   "ep3": {
+    "screen": "blank"
+   },
+   "lines": []
+  },
+  {
+   "seg": 22,
+   "dur": 5.87,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "angle": 14,
+    "dist": 1.0,
+    "aim": 0.25,
+    "move": "push",
+    "fstop": 0.35
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "worried",
+     "expr2": "sad",
+     "expr2_at": 0.7,
+     "fx": [
+      "sweat"
+     ]
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dx": -0.35,
+     "dy": 0.25,
+     "rot": 172
+    }
+   ],
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "Six hundred fifty words... about myself?",
+     "expr": "worried",
+     "after": "sad"
+    }
+   ]
+  },
+  {
+   "seg": 23,
+   "dur": 8.0,
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "MOM"
+    ],
+    "size": "medium",
+    "dir": -4,
+    "dist": 1.1,
+    "aim": 1.15,
+    "height": 1.1,
+    "move": "static",
+    "fstop": 0.45,
+    "lens": 30,
+    "frame_end": true
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "worried",
+     "fx": [
+      "sweat"
+     ]
+    },
+    "MOM": {
+     "at": "aisle_mid",
+     "to": "family_aisle",
+     "walk": [
+      0.0,
+      0.35
+     ],
+     "rot2": -35,
+     "act": "hold_tray",
+     "hold": "tray",
+     "expr": "frown"
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "paper"
+    ]
+   },
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Leo. The floor is not a trash can.",
+     "expr": "angry",
+     "after": "frown"
+    }
+   ]
+  },
+  {
+   "seg": 24,
+   "dur": 8.0,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "dir": -5,
+    "dist": 1.0,
+    "aim_dz": 0.15,
+    "move": "static",
+    "lens": 38,
+    "fstop": 0.3
+   },
+   "cast": {
+    "CHEF": {
+     "at": "ep3_window",
+     "act": "hold",
+     "hold": "note",
+     "expr": "frown"
+    },
+    "TEEN": {
+     "at": "ep3_kitchen_r",
+     "act": "talk",
+     "expr": "smirk"
+    }
+   },
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "My name is Leo. I was born at a very young age.",
+     "expr": "grin",
+     "after": "worried"
+    },
+    {
+     "who": "CHEF",
+     "text": "I have read better soup labels.",
+     "expr": "flat",
+     "after": "frown"
+    }
+   ],
+   "ep3": {
+    "kitchen": 250
+   }
+  },
+  {
+   "seg": 25,
+   "dur": 3.13,
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "GRANDMA"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "move": "static"
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_l",
+     "act": "idle",
+     "expr": "flat",
+     "look": -22
+    },
+    "GRANDMA": {
+     "at": "family_back_r",
+     "act": "talk",
+     "expr": "smile",
+     "look": 0
+    }
+   },
+   "props": [
+    {
+     "p": "teapot",
+     "at": "family_table",
+     "dx": -1.7,
+     "dy": -0.1
+    },
+    {
+     "p": "teacups",
+     "at": "family_table",
+     "dx": -0.9,
+     "dy": -0.5
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "photo"
+    ]
+   },
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "When we opened, we had four tables and one wok. And a lot of hope.",
+     "expr": "smile",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "seg": 26,
+   "dur": 2.0,
+   "light": "day",
+   "cam": {
+    "on": "ep3_photo",
+    "size": "close",
+    "dir": 8,
+    "dist": 0.4,
+    "height": 3.0,
+    "aim_dz": -3.85,
+    "lens": 50,
+    "move": "push"
+   },
+   "cast": {},
+   "props": [
+    {
+     "p": "teacups",
+     "at": "family_table",
+     "dx": -1.0,
+     "dy": -0.6
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "photo"
+    ]
+   },
+   "lines": []
+  },
+  {
+   "seg": 27,
+   "dur": 3.87,
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "GRANDMA"
+    ],
+    "size": "medium",
+    "dir": -6,
+    "dist": 0.85,
+    "move": "push"
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_l",
+     "act": "idle",
+     "expr": "flat",
+     "expr2": "smile",
+     "expr2_at": 0.45,
+     "look": -22
+    },
+    "GRANDMA": {
+     "at": "family_back_r",
+     "act": "idle",
+     "expr": "grin",
+     "look": 0
+    }
+   },
+   "props": [
+    {
+     "p": "teapot",
+     "at": "family_table",
+     "dx": -1.7,
+     "dy": -0.1
+    },
+    {
+     "p": "teacups",
+     "at": "family_table",
+     "dx": -0.9,
+     "dy": -0.5
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "photo"
+    ]
+   },
+   "lines": []
+  },
+  {
+   "seg": 28,
+   "dur": 9.0,
+   "light": "day",
+   "cam": {
+    "on": [
+     "GRANDMA",
+     "GRANDPA"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "move": "static",
+    "aim_dz": 0.6,
+    "frame_end": true
+   },
+   "cast": {
+    "GRANDMA": {
+     "at": "ep3_fb_host",
+     "act": "wave",
+     "expr": "grin",
+     "look": 0
+    },
+    "GRANDPA": {
+     "at": "ep3_fb_door",
+     "to": "ep3_fb_cust",
+     "walk": [
+      0.0,
+      0.3
+     ],
+     "act": "idle",
+     "expr": "smile",
+     "look": 0
+    }
+   },
+   "ep3": {
+    "dress": [
+     "banner"
+    ]
+   },
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "Welcome! You are our very first customer!",
+     "expr": "grin",
+     "after": "smile"
+    },
+    {
+     "who": "GRANDPA",
+     "text": "Then I'll have everything.",
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "seg": 29,
+   "dur": 2.54,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "angle": -10,
+    "dist": 0.95,
+    "aim": 0.25,
+    "move": "push",
+    "fstop": 0.35
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "angry"
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": -1.4,
+     "dy": -0.2
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "photo_up"
+    ]
+   },
+   "lines": []
+  },
+  {
+   "seg": 30,
+   "dur": 1.8,
+   "light": "day",
+   "cam": {
+    "on": "ep3_desk",
+    "size": "close",
+    "dir": 180,
+    "dist": 0.32,
+    "height": 0.9,
+    "aim_dz": -3.4,
+    "lens": 45,
+    "move": "static",
+    "fstop": 2.0
+   },
+   "cast": {},
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.2,
+     "rot": 180
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": -1.1,
+     "dy": -0.4
+    }
+   ],
+   "ep3": {
+    "screen": "typed",
+    "dress": [
+     "photo"
+    ]
+   },
+   "lines": []
+  },
+  {
+   "seg": 31,
+   "dur": 1.0,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "angle": 12,
+    "move": "static"
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "angry"
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": -1.4,
+     "dy": -0.2
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "photo_up"
+    ]
+   },
+   "lines": []
+  },
+  {
+   "seg": 32,
+   "dur": 3.66,
+   "light": "day",
+   "music": "triumph",
+   "fx": "confetti",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "angle": 0,
+    "move": "push"
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "cheer",
+     "expr": "grin"
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": -1.4,
+     "dy": -0.2
+    }
+   ],
+   "ep3": {
+    "dress": [
+     "photo_up"
+    ]
+   },
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "Four tables. One wok. Done!",
+     "expr": "grin",
+     "after": "grin"
+    }
+   ]
+  }
+ ]
+}

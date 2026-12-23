@@ -1,0 +1,230 @@
+{
+ "id": "vid_EP4",
+ "number": 4,
+ "title": "Party Member Recruited",
+ "kicker": "MAIN QUEST \u00c2\u00b7 EPISODE 4",
+ "school": "YALE",
+ "set_module": "set_ep4",
+ "samples": 24,
+ "shots": [
+  {
+   "dur": 8.88,
+   "light": "day",
+   "cam": {
+    "on": [
+     "GRANDPA",
+     "TEEN"
+    ],
+    "size": "medium",
+    "dist": 1.0,
+    "angle": 4,
+    "aim_dz": -0.38
+   },
+   "cast": {
+    "GRANDPA": {
+     "at": "ep4_gpa_seat",
+     "rot": 6,
+     "act": "idle",
+     "expr": "smile",
+     "look": 12
+    },
+    "TEEN": {
+     "at": "ep4_leo_seat",
+     "rot": -6,
+     "act": "gesture",
+     "expr": "flat",
+     "look": -8
+    }
+   },
+   "props": [
+    {
+     "p": "teapot",
+     "at": "family_table",
+     "dx": -0.5,
+     "dy": 1.0,
+     "rot": -30
+    },
+    {
+     "p": "teacups",
+     "at": "family_table",
+     "dx": 0.9,
+     "dy": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "GRANDPA",
+     "text": "Why Yale?",
+     "expr": "flat",
+     "after": "smile"
+    },
+    {
+     "who": "TEEN",
+     "text": "Because I want to build something, like my family did.",
+     "expr": "flat",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "dur": 8.5,
+   "light": "day",
+   "cam": {
+    "on": [
+     "GRANDMA",
+     "GRANDPA",
+     "TEEN"
+    ],
+    "size": "medium",
+    "dist": 1.2,
+    "angle": -6,
+    "aim_dz": -0.2
+   },
+   "cast": {
+    "GRANDMA": {
+     "at": "ep4_gma_off",
+     "to": "ep4_gma_end",
+     "walk": [
+      0.0,
+      0.25
+     ],
+     "act": "talk",
+     "expr": "smile",
+     "rot2": 30
+    },
+    "GRANDPA": {
+     "at": "ep4_gpa_seat",
+     "rot": 0,
+     "act": "idle",
+     "expr": "smile",
+     "look": 14
+    },
+    "TEEN": {
+     "at": "ep4_leo_seat",
+     "rot": -5,
+     "act": "idle",
+     "expr": "open",
+     "look": -15
+    }
+   },
+   "props": [
+    {
+     "p": "teapot",
+     "at": "family_table",
+     "dx": 0.4,
+     "dy": 0.45
+    },
+    {
+     "p": "teacups",
+     "at": "family_table",
+     "dx": 1.1,
+     "dy": 0.5
+    },
+    {
+     "p": "plate",
+     "at": "family_table",
+     "dx": -1.3,
+     "dy": -0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "Question two. Why are you not eating?",
+     "expr": "smile",
+     "after": "smile"
+    },
+    {
+     "who": "GRANDPA",
+     "text": "Excellent question.",
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "dur": 2.33,
+   "light": "day",
+   "cam": {
+    "on": "family_table",
+    "size": "xclose",
+    "dir": -28,
+    "dist": 0.55,
+    "height": 1.7,
+    "aim_dz": -3.5,
+    "lens": 60,
+    "fstop": 0.6
+   },
+   "cast": {},
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dx": 0.0,
+     "dy": -0.1,
+     "rot": -12
+    }
+   ],
+   "lines": []
+  },
+  {
+   "dur": 6.67,
+   "light": "day",
+   "cam": {
+    "on": [
+     "GRANDMA",
+     "TEEN",
+     "MOM"
+    ],
+    "size": "medium",
+    "dist": 1.3,
+    "dir": 0,
+    "height": 0.9,
+    "aim_dz": -0.05
+   },
+   "cast": {
+    "GRANDMA": {
+     "at": "ep4_gma_back",
+     "act": "cheer",
+     "expr": "grin",
+     "look": 8
+    },
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "cheer",
+     "expr": "grin",
+     "look": 0
+    },
+    "MOM": {
+     "at": "ep4_mom_back",
+     "act": "cheer",
+     "expr": "grin",
+     "look": -8
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.2,
+     "rot": 180
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Three... two... one.",
+     "expr": "smile",
+     "after": "grin"
+    },
+    {
+     "who": "MOM",
+     "text": "That's my boy!",
+     "expr": "grin",
+     "after": "grin"
+    }
+   ]
+  }
+ ],
+ "ep4_screen_emit": 0.16
+}

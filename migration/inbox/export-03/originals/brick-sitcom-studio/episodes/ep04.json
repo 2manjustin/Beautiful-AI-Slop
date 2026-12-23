@@ -1,0 +1,605 @@
+{
+  "id": "ep04",
+  "number": 4,
+  "title": "Dumpling Rush",
+  "kicker": "MAIN QUEST · EPISODE 4",
+  "school": "IVY HALL",
+  "end_card": "TO BE CONTINUED…",
+  "shots": [
+    {
+      "dur": 3.2,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "wide",
+        "dir": 15,
+        "move": "push"
+      },
+      "cast": {
+        "MOM": {
+          "at": "window",
+          "act": "point",
+          "expr": "open"
+        },
+        "TEEN": {
+          "at": "aisle_kitchen",
+          "to": "aisle_front",
+          "walk": [
+            0.1,
+            0.85
+          ],
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "worried",
+          "fx": [
+            "sweat"
+          ]
+        }
+      },
+      "lines": [
+        {
+          "who": "MOM",
+          "text": "LEO! A bus tour! Sixty dumplings, NOW!",
+          "expr": "open",
+          "after": "grin"
+        }
+      ],
+      "caption": "BUS TOUR!",
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.1
+        },
+        {
+          "s": "clink",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "dur": 2.8,
+      "light": "day",
+      "cam": {
+        "on": "CHEF",
+        "size": "medium",
+        "height": 0.0,
+        "aim": 0.4,
+        "move": "handheld"
+      },
+      "cast": {
+        "CHEF": {
+          "at": "window",
+          "act": "facepalm",
+          "expr": "shock",
+          "fx": [
+            "sweat"
+          ]
+        }
+      },
+      "lines": [
+        {
+          "who": "CHEF",
+          "text": "Sixty?! I have two hands and ONE moustache!",
+          "expr": "shock",
+          "after": "worried"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "sizzle",
+          "at": 0.0
+        },
+        {
+          "s": "ding",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "ROBOT",
+        "size": "medium",
+        "angle": 15,
+        "move": "handheld"
+      },
+      "cast": {
+        "ROBOT": {
+          "at": "aisle_mid",
+          "act": "shake",
+          "expr": "shock",
+          "hold": "tray"
+        }
+      },
+      "lines": [
+        {
+          "who": "ROBOT",
+          "text": "Beep. Beep. Error. I am a toaster now.",
+          "expr": "shock",
+          "gap": 0.5
+        }
+      ],
+      "sfx": [
+        {
+          "s": "beep",
+          "at": 0.1
+        },
+        {
+          "s": "beep",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "dur": 2.6,
+      "light": "day",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "angle": -10
+      },
+      "cast": {
+        "TEEN": {
+          "at": "aisle_front",
+          "act": "facepalm",
+          "expr": "flat",
+          "look": 20
+        }
+      },
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Great. Our waiter is now a kitchen appliance.",
+          "expr": "flat",
+          "after": "worried"
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "day",
+      "cam": {
+        "on": [
+          "GRANDPA",
+          "GRANDMA"
+        ],
+        "size": "medium",
+        "angle": -10
+      },
+      "cast": {
+        "GRANDPA": {
+          "at": "b2_back_l",
+          "act": "gesture",
+          "expr": "smirk"
+        },
+        "GRANDMA": {
+          "at": "b2_back_r",
+          "act": "hold",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "steamer",
+          "at": "b2_table",
+          "dx": 0.0,
+          "dy": -0.2
+        },
+        {
+          "p": "plate",
+          "at": "b2_table",
+          "dx": -1.1,
+          "dy": -0.3
+        },
+        {
+          "p": "plate",
+          "at": "b2_table",
+          "dx": 1.1,
+          "dy": -0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "GRANDPA",
+          "text": "In my day, we folded dumplings blindfolded!",
+          "expr": "grin"
+        },
+        {
+          "who": "GRANDMA",
+          "text": "You folded one. In 1962.",
+          "expr": "smirk",
+          "after": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "clink",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "dur": 3.2,
+      "light": "day",
+      "cam": {
+        "on": [
+          "TEEN",
+          "GRANDMA"
+        ],
+        "size": "full",
+        "angle": 25,
+        "move": "pan_r"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "aisle_kitchen",
+          "to": "b2_aisle",
+          "walk": [
+            0.0,
+            0.6
+          ],
+          "act": "hold_tray",
+          "hold": "tray",
+          "expr": "grin"
+        },
+        "GRANDPA": {
+          "at": "b2_back_l",
+          "act": "clap",
+          "expr": "grin"
+        },
+        "GRANDMA": {
+          "at": "b2_back_r",
+          "act": "hold",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "steamer",
+          "at": "b2_table",
+          "dy": -0.2
+        },
+        {
+          "p": "plates",
+          "at": "b2_table",
+          "dx": 1.2,
+          "dy": 0.0
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Fold, pinch, steam! Assembly line, people!",
+          "expr": "grin",
+          "after": "smile",
+          "gap": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "s": "ding",
+          "at": 0.2
+        },
+        {
+          "s": "clink",
+          "at": 1.2
+        },
+        {
+          "s": "clink",
+          "at": 2.2
+        }
+      ]
+    },
+    {
+      "dur": 3.0,
+      "light": "day",
+      "cam": {
+        "on": "GIRL",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "GIRL": {
+          "at": "family_back_c",
+          "act": "eat",
+          "expr": "smirk"
+        }
+      },
+      "props": [
+        {
+          "p": "plates",
+          "at": "family_table",
+          "dx": -1.0,
+          "dy": -0.1
+        },
+        {
+          "p": "plate",
+          "at": "family_table",
+          "dy": -0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "GIRL",
+          "text": "Quality control. Somebody has to do it, Tenacious.",
+          "expr": "smirk",
+          "after": "grin"
+        }
+      ],
+      "sfx": [
+        {
+          "s": "clink",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "dur": 3.6,
+      "light": "day",
+      "music": "triumph",
+      "cam": {
+        "on": [
+          "GRANDPA",
+          "TEEN",
+          "GRANDMA"
+        ],
+        "size": "full",
+        "angle": -15,
+        "move": "pull"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "b2_aisle",
+          "act": "cheer",
+          "expr": "grin"
+        },
+        "GRANDPA": {
+          "at": "b2_back_l",
+          "act": "cheer",
+          "expr": "grin"
+        },
+        "GRANDMA": {
+          "at": "b2_back_r",
+          "act": "cheer",
+          "expr": "smile"
+        }
+      },
+      "props": [
+        {
+          "p": "plates",
+          "at": "b2_table",
+          "dx": -1.0,
+          "dy": 0.0
+        },
+        {
+          "p": "plates",
+          "at": "b2_table",
+          "dx": 1.0,
+          "dy": 0.0
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "Sixty dumplings. Zero hungry tourists. We did it!",
+          "expr": "grin"
+        }
+      ],
+      "caption": "RUSH CONQUERED",
+      "hud": {
+        "label": "MAIN QUEST:",
+        "text": "GET INTO IVY HALL",
+        "from": 30,
+        "pct": 50,
+        "at": 0.5,
+        "dur": 3.0
+      },
+      "sfx": [
+        {
+          "s": "chime",
+          "at": 0.3
+        }
+      ],
+      "fx": "confetti"
+    },
+    {
+      "dur": 3.2,
+      "light": "night",
+      "lantern": 1,
+      "music": "night",
+      "cam": {
+        "on": "TEEN",
+        "size": "full",
+        "angle": 25,
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "sleep",
+          "expr": "flat"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "sfx": [
+        {
+          "s": "snore",
+          "at": 0.4
+        },
+        {
+          "s": "snore",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": [
+          "MR_WU",
+          "TEEN"
+        ],
+        "size": "medium",
+        "dir": -40
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "sleep",
+          "expr": "flat"
+        },
+        "MR_WU": {
+          "at": "aisle_mid",
+          "to": "family_side",
+          "walk": [
+            0.0,
+            0.6
+          ],
+          "act": "walk",
+          "expr": "sad",
+          "expr2": "smile",
+          "expr2_at": 0.75,
+          "look_at": "TEEN"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        }
+      ],
+      "sfx": [
+        {
+          "s": "snore",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 3.2,
+      "light": "night",
+      "lantern": 1,
+      "cam": {
+        "on": "MR_WU",
+        "size": "medium",
+        "angle": -20
+      },
+      "cast": {
+        "MR_WU": {
+          "at": "family_side",
+          "to": "aisle_mid",
+          "walk": [
+            0.55,
+            1.0
+          ],
+          "act": "bow",
+          "expr": "smile",
+          "look_at": "TEEN"
+        },
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "sleep",
+          "expr": "flat"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "jacket",
+          "at": "family_table",
+          "dx": 0.9,
+          "dy": 0.35
+        },
+        {
+          "p": "note",
+          "at": "family_table",
+          "dx": -0.5,
+          "dy": -0.25,
+          "rot": 15
+        }
+      ],
+      "lines": [
+        {
+          "who": "MR_WU",
+          "text": "Rest now, young man.",
+          "expr": "smile",
+          "speed": 0.85
+        }
+      ],
+      "sfx": [
+        {
+          "s": "snore",
+          "at": 1.6,
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "dur": 3.4,
+      "light": "night",
+      "lantern": 1,
+      "music": "night",
+      "cam": {
+        "on": "TEEN",
+        "size": "close",
+        "move": "push"
+      },
+      "cast": {
+        "TEEN": {
+          "at": "family_back_c",
+          "act": "hold",
+          "hold": "note",
+          "expr": "open"
+        }
+      },
+      "props": [
+        {
+          "p": "laptop",
+          "at": "family_table",
+          "dy": 0.25,
+          "rot": 180
+        },
+        {
+          "p": "jacket",
+          "at": "family_table",
+          "dx": 0.9,
+          "dy": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "TEEN",
+          "text": "\"Keep going.\"",
+          "expr": "open",
+          "after": "open",
+          "speed": 0.8,
+          "gap": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "s": "sting",
+          "at": 0.3,
+          "gain": 0.6
+        }
+      ]
+    }
+  ]
+}

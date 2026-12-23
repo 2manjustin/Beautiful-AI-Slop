@@ -1,0 +1,123 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "dur": 2.92,
+   "lines": []
+  },
+  {
+   "dur": 5.87,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "Six hundred fifty words... about myself?",
+     "expr": "worried",
+     "after": "sad",
+     "start": 0.45,
+     "end": 3.75
+    }
+   ]
+  },
+  {
+   "dur": 8.0,
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Leo. The floor is not a trash can.",
+     "expr": "angry",
+     "after": "frown",
+     "start": 3.6,
+     "end": 6.9
+    }
+   ]
+  },
+  {
+   "dur": 8.0,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "My name is Leo. I was born at a very young age.",
+     "expr": "grin",
+     "after": "worried",
+     "start": 0.6,
+     "end": 4.5
+    },
+    {
+     "who": "CHEF",
+     "text": "I have read better soup labels.",
+     "expr": "flat",
+     "after": "frown",
+     "start": 5.0,
+     "end": 7.95
+    }
+   ]
+  },
+  {
+   "dur": 3.13,
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "When we opened, we had four tables and one wok. And a lot of hope.",
+     "expr": "smile",
+     "after": "smile",
+     "start": 0.98,
+     "end": 3.13
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "lines": []
+  },
+  {
+   "dur": 3.87,
+   "lines": []
+  },
+  {
+   "dur": 9.0,
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "Welcome! You are our very first customer!",
+     "expr": "grin",
+     "after": "smile",
+     "start": 2.98,
+     "end": 6.38
+    },
+    {
+     "who": "GRANDPA",
+     "text": "Then I'll have everything.",
+     "expr": "grin",
+     "after": "smile",
+     "start": 6.6,
+     "end": 8.9
+    }
+   ]
+  },
+  {
+   "dur": 2.54,
+   "lines": []
+  },
+  {
+   "dur": 1.8,
+   "lines": []
+  },
+  {
+   "dur": 1.0,
+   "lines": []
+  },
+  {
+   "dur": 3.66,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "Four tables. One wok. Done!",
+     "expr": "grin",
+     "after": "grin",
+     "start": 1.25,
+     "end": 3.66
+    }
+   ]
+  }
+ ]
+}

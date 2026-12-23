@@ -1,0 +1,443 @@
+"""figure_ref.py — reference-textured minifigure (approach C).
+
+Every part is built at the size/position it has on the approved lineup sheet (ref_specs.py) and the sheet itself is
+front-projected onto it (characters/<ID>/tex/body.png from ref_prep.py). Sides/backs fall back to colours sampled from
+the sheet. Hair / hats are the sheet's own hair silhouette extruded into a rounded solid. Faces are decal planes
+(one per expression x talking), painted from the sheet's own eyes / brows / mouth.
+
+Rig interface = figure_hq.Figure (root, hips, hips_z, legs, torso, arms, head, head_z, face, props hand*, mouths,
+brows, extra_toggle, robot, scale) plus .faces {(expr, talking): [objs]} used by director.py.
+"""
+import json, math, os
+import numpy as np
+import bpy, bmesh
+from mathutils import Matrix, Vector
+import brick_engine as E
+from brick_engine import empty, cyl, disc, arc_ribbon, hexc, _link
+from figure_hq import rbox, torus_arc
+from ref_specs import SPECS, K
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EXPRS = ["smile", "grin", "open", "frown", "flat", "smirk", "worried", "sad", "shock", "angry"]
+
+
+def lin(c):
+    return tuple(((v + 0.055) / 1.055) ** 2.4 if v > 0.04045 else v / 12.92 for v in c[:3])
+
+
+def proj_material(name, img_path):
+    """one material per figure: base = mix(object colour, front-projected sheet, alpha * frontness).
+    Per-object projection comes from object custom props pu, pv, po (affine local->uv), pf (local front dir),
+    side (1 = ignore frontness: extruded silhouettes), rough."""
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    nt = m.node_tree; N = nt.nodes; L = nt.links
+    b = N["Principled BSDF"]
+    tc = N.new("ShaderNodeTexCoord")
+    def attr(nm):
+        a = N.new("ShaderNodeAttribute"); a.attribute_type = "OBJECT"; a.attribute_name = nm; return a
+    pu, pv, po, pf, side, rough = attr("pu"), attr("pv"), attr("po"), attr("pf"), attr("side"), attr("rough")
+    du = N.new("ShaderNodeVectorMath"); du.operation = "DOT_PRODUCT"
+    dv = N.new("ShaderNodeVectorMath"); dv.operation = "DOT_PRODUCT"
+    L.new(tc.outputs["Object"], du.inputs[0]); L.new(pu.outputs["Vector"], du.inputs[1])
+    L.new(tc.outputs["Object"], dv.inputs[0]); L.new(pv.outputs["Vector"], dv.inputs[1])
+    uvc = N.new("ShaderNodeCombineXYZ")
+    L.new(du.outputs["Value"], uvc.inputs[0]); L.new(dv.outputs["Value"], uvc.inputs[1])
+    add = N.new("ShaderNodeVectorMath"); add.operation = "ADD"
+    L.new(uvc.outputs[0], add.inputs[0]); L.new(po.outputs["Vector"], add.inputs[1])
+    img = N.new("ShaderNodeTexImage"); img.image = bpy.data.images.load(img_path, check_existing=True)
+    img.extension = "CLIP"; img.interpolation = "Cubic"
+    L.new(add.outputs[0], img.inputs[0])
+    fr = N.new("ShaderNodeVectorMath"); fr.operation = "DOT_PRODUCT"
+    L.new(tc.outputs["Normal"], fr.inputs[0]); L.new(pf.outputs["Vector"], fr.inputs[1])
+    mr = N.new("ShaderNodeMapRange"); mr.inputs["From Min"].default_value = 0.35; mr.inputs["From Max"].default_value = 0.75
+    L.new(fr.outputs["Value"], mr.inputs["Value"])
+    mx = N.new("ShaderNodeMath"); mx.operation = "MAXIMUM"
+    L.new(mr.outputs["Result"], mx.inputs[0]); L.new(side.outputs["Fac"], mx.inputs[1])
+    fac = N.new("ShaderNodeMath"); fac.operation = "MULTIPLY"
+    L.new(mx.outputs[0], fac.inputs[0]); L.new(img.outputs["Alpha"], fac.inputs[1])
+    oi = N.new("ShaderNodeObjectInfo")
+    # side texture (hair): the front image re-sampled with depth (local y) driving u -> sculpted locks on the sides
+    ps, st = attr("ps"), attr("sidetex")
+    ds = N.new("ShaderNodeVectorMath"); ds.operation = "DOT_PRODUCT"
+    L.new(tc.outputs["Object"], ds.inputs[0]); L.new(ps.outputs["Vector"], ds.inputs[1])
+    uvs = N.new("ShaderNodeCombineXYZ")
+    L.new(ds.outputs["Value"], uvs.inputs[0]); L.new(add.outputs[0], uvs.inputs[1])   # v from the front mapping
+    sep = N.new("ShaderNodeSeparateXYZ"); L.new(add.outputs[0], sep.inputs[0])
+    L.new(sep.outputs["Y"], uvs.inputs[1])
+    adds = N.new("ShaderNodeVectorMath"); adds.operation = "ADD"
+    ps0 = attr("ps0")
+    L.new(uvs.outputs[0], adds.inputs[0]); L.new(ps0.outputs["Vector"], adds.inputs[1])
+    img2 = N.new("ShaderNodeTexImage"); img2.image = bpy.data.images.load(img_path.replace("body.png", "hairtex.png"), check_existing=True); img2.extension = "CLIP"; img2.interpolation = "Cubic"
+    L.new(adds.outputs[0], img2.inputs[0])
+    sfac = N.new("ShaderNodeMath"); sfac.operation = "MULTIPLY"
+    L.new(st.outputs["Fac"], sfac.inputs[0]); L.new(img2.outputs["Alpha"], sfac.inputs[1])
+    smix = N.new("ShaderNodeMix"); smix.data_type = "RGBA"
+    L.new(sfac.outputs[0], smix.inputs["Factor"]); L.new(oi.outputs["Color"], smix.inputs[6]); L.new(img2.outputs["Color"], smix.inputs[7])
+    mix = N.new("ShaderNodeMix"); mix.data_type = "RGBA"
+    L.new(fac.outputs[0], mix.inputs["Factor"]); L.new(smix.outputs[2], mix.inputs[6]); L.new(img.outputs["Color"], mix.inputs[7])
+    tint = attr("tint"); tm = N.new("ShaderNodeMix"); tm.data_type = "RGBA"; tm.blend_type = "MULTIPLY"
+    tm.inputs["Factor"].default_value = 1.0
+    L.new(mix.outputs[2], tm.inputs[6]); L.new(tint.outputs["Color"], tm.inputs[7])
+    L.new(tm.outputs[2], b.inputs["Base Color"])
+    L.new(rough.outputs["Fac"], b.inputs["Roughness"])
+    b.inputs["Coat Roughness"].default_value = 0.15
+    cw_, sp_ = attr("coat"), attr("spec")
+    L.new(cw_.outputs["Fac"], b.inputs["Coat Weight"]); L.new(sp_.outputs["Fac"], b.inputs["Specular IOR Level"])
+    # sculpted-strand bump for the sides/back of extruded hair (per-object strength "bump")
+    wv = N.new("ShaderNodeTexWave"); wv.wave_type = "BANDS"; wv.bands_direction = "Z"
+    wv.inputs["Scale"].default_value = 7; wv.inputs["Distortion"].default_value = 5; wv.inputs["Detail"].default_value = 3
+    L.new(tc.outputs["Object"], wv.inputs["Vector"])
+    bump = N.new("ShaderNodeBump"); bs = attr("bump")
+    L.new(bs.outputs["Fac"], bump.inputs["Strength"]); L.new(wv.outputs["Fac"], bump.inputs["Height"])
+    L.new(bump.outputs["Normal"], b.inputs["Normal"])
+    return m
+
+
+def decal_material(name, path):
+    m = bpy.data.materials.new(name); m.use_nodes = True
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    t = nt.nodes.new("ShaderNodeTexImage"); t.image = bpy.data.images.load(path, check_existing=True)
+    t.extension = "CLIP"; t.interpolation = "Cubic"
+    nt.links.new(t.outputs["Color"], b.inputs["Base Color"]); nt.links.new(t.outputs["Alpha"], b.inputs["Alpha"])
+    b.inputs["Roughness"].default_value = 0.35; b.inputs["Coat Weight"].default_value = 0.25
+    b.inputs["Specular IOR Level"].default_value = 0.4
+    try:
+        m.surface_render_method = "BLENDED"
+    except Exception:
+        pass
+    return m
+
+
+class Figure:
+    def __init__(self, name, spec=None):
+        self.name = name; self.S = S = SPECS[name]
+        self.scale = 1.0; self.robot = bool(S.get("robot"))
+        self.mouths, self.brows, self.props, self.extra_toggle, self.faces = {}, {}, {}, {}, {}
+        self.legs, self.arms = {}, {}
+        d = os.path.join(ROOT, "characters", name, "tex")
+        self.texdir = d
+        self.cols = {k: (lin(v) if v else None) for k, v in json.load(open(os.path.join(d, "colors.json"))).items()}
+        for k, h in S.get("cols", {}).items():   # hand-picked overrides (hex, sRGB)
+            self.cols[k] = hexc(h)
+        self.mat = proj_material(f"{name}_proj", os.path.join(d, "body.png"))
+        self.root = empty(f"{name}_root")
+        self.textured = []   # (obj, fallback colour, rough, side)
+        if self.robot:
+            self._robot()
+        else:
+            self._human()
+        self._bind()
+
+    # sheet px -> root space
+    def X(self, px):
+        return (px - self.S["cx"]) * K
+
+    def Z(self, py):
+        return (self.S["ground"] - py) * K
+
+    def col(self, key, default=(0.5, 0.5, 0.5)):
+        c = self.cols.get(key)
+        return c if c else default
+
+    def part(self, name, size, loc, parent, colour, rough=0.45, bevel=0.06, seg=3, rot=(0, 0, 0), taper=None, side=0.0, tex=True):
+        o = rbox(name, size, loc, self.mat, parent, bevel, seg=seg, rot=rot, taper=taper)
+        self.textured.append((o, colour, rough, side, tex))
+        return o
+
+    def _bind(self):
+        """bake per-object projection params from the rest pose."""
+        bpy.context.view_layer.update()
+        S = self.S; cx0, cy0, cw, ch = S["crop"]
+        rinv = self.root.matrix_world.inverted()
+        for o, colour, rough, side, tex in self.textured:
+            M = rinv @ o.matrix_world
+            o["pu"] = [M[0][0] / (K * cw), M[0][1] / (K * cw), M[0][2] / (K * cw)]
+            o["pv"] = [M[2][0] / (K * ch), M[2][1] / (K * ch), M[2][2] / (K * ch)]
+            o["po"] = [M[0][3] / (K * cw) + (S["cx"] - cx0) / cw, M[2][3] / (K * ch) + 1 - (S["ground"] - cy0) / ch, 0.0]
+            if not tex:   # push uv far outside the image -> alpha 0 -> fallback colour
+                o["po"] = [5.0, 5.0, 0.0]
+            R = M.to_3x3().normalized()
+            f = R.transposed() @ Vector((0, -1, 0))
+            o["pf"] = list(f.normalized())
+            t_ = float(o.get("tintv", 1.0)); o["tint"] = [t_, t_, t_]
+            o["coat"] = float(o.get("coatv", 0.25)); o["spec"] = float(o.get("specv", 0.4))
+            o["side"] = float(side); o["rough"] = float(rough); o["bump"] = float(o.get("bump", 0.0))
+            o.color = tuple(colour) + (1.0,)
+            if o.get("sidetex"):   # local y (depth) -> u across the hair, centred on the head
+                o["ps"] = [0.0, 0.85 / (K * cw), 0.0]
+                hx0, hx1 = S["head"][0], S["head"][1]
+                o["ps0"] = [((hx0 + hx1) / 2 - cx0) / cw, 0.0, 0.0]
+            else:
+                o["sidetex"] = 0.0; o["ps"] = [0.0, 0.0, 0.0]; o["ps0"] = [0.0, 0.0, 0.0]
+
+    # ------------------------------------------------------------------ human
+    def _human(self):
+        S, n = self.S, self.name
+        X, Z = self.X, self.Z
+        tx0, tx1, ty0, ty1 = S["torso"]
+        tw = (tx1 - tx0) * K; th = (ty1 - ty0) * K
+        Dt = max(0.62, tw * 0.5)
+        lx0, lx1, ly0, ly1 = S["legs"]
+        hips_z = Z(ly0); self.hips_z = hips_z
+        self.hips = empty(f"{n}_hips", (0, 0, hips_z), self.root)
+        skin = self.col("skin")
+        # legs
+        sy, sx0, sx1 = S["shoe"]
+        mid = (lx0 + lx1) / 2; gap = S.get("gap", 8)
+        rbox_pel = self.part(f"{n}_pelvis", ((lx1 - lx0) * K * 0.96, Dt * 0.92, 0.22), (X(mid), 0, -0.1), self.hips, self.col("legs"), 0.55, 0.04)
+        for side, a, b_ in (("L", lx0, mid - gap / 2), ("R", mid + gap / 2, lx1)):
+            cxp = (a + b_) / 2
+            piv = empty(f"{n}_leg{side}", (X(cxp), 0, -0.05), self.hips)
+            leg_len = (sy - ly0) * K - 0.05
+            self.part(f"{n}_leg{side}_m", ((b_ - a) * K, Dt * 0.92, leg_len), (0, 0, -leg_len / 2), piv, self.col("legs"), 0.55, 0.05)
+            sw = (sx1 - sx0) / 2 * K
+            shoe_h = (S["ground"] - sy) * K
+            scx = (sx0 + (sx1 - sx0) / 4) if side == "L" else (sx1 - (sx1 - sx0) / 4)
+            self.part(f"{n}_shoe{side}", (sw * 0.98, Dt * 1.12, shoe_h), (X(scx) - X(cxp), -Dt * 0.08, -(hips_z - 0.05) + shoe_h / 2), piv,
+                      self.col("shoe", (0.05, 0.05, 0.05)), 0.35, 0.06, seg=4)
+            self.legs[side] = piv
+        # torso (origin at its bottom centre)
+        tcx = (tx0 + tx1) / 2
+        self.torso = empty(f"{n}_torso", (X(tcx), 0, Z(ty1) - hips_z), self.hips)
+        taper = S.get("taper", 1.0)
+        self.part(f"{n}_torso_m", (tw, Dt, th), (0, 0, th / 2), self.torso, self.col("torso"), 0.6, 0.07, seg=4,
+                  taper=(taper, 1.0) if taper != 1.0 else None)
+        # arms
+        arm_tex = S.get("arm_tex", "sheet")
+        for side in ("L", "R"):
+            tcx_, ty_, bcx, by_, w = S[f"arm{side}"]
+            mirrored = arm_tex == "mirror" and side != S.get("mirror_from", "R")
+            if mirrored:   # use the other arm's sheet pixels, mirrored about the body centre
+                o_t = S[f"arm{S['mirror_from']}"]
+                tcx_, ty_, bcx, by_, w = 2 * S["cx"] - o_t[0], o_t[1], 2 * S["cx"] - o_t[2], o_t[3], o_t[4]
+            piv = empty(f"{n}_arm{side}", (X(tcx_) - X(tcx), 0, Z(ty_) - Z(ty1) - 0.02), self.torso)
+            dx, dz = (bcx - tcx_) * K, -(by_ - ty_) * K
+            Lr = math.hypot(dx, dz); theta = -math.asin(max(-1, min(1, dx / Lr)))
+            geo = empty(f"{n}_armgeo{side}", (0, 0, 0), piv); geo.rotation_euler = (0, theta, 0)
+            ad = Dt * 0.92
+            arm = self.part(f"{n}_armm{side}", (w * K, ad, Lr + 0.04), (0, 0, -Lr / 2 + 0.02), geo, self.col(f"arm{side}", self.col("torso")),
+                            0.6, 0.06, tex=arm_tex != "flat")
+            if mirrored:
+                arm.scale.x = -1
+            hx0, hx1, hy0, hy1 = S[f"hand{side}"]
+            if mirrored:
+                o_h = S[f"hand{S['mirror_from']}"]
+                hx0, hx1, hy0, hy1 = 2 * S["cx"] - o_h[1], 2 * S["cx"] - o_h[0], o_h[2], o_h[3]
+            hcx = (hx0 + hx1) / 2
+            hand = empty(f"{n}_hand{side}", (dx, -0.04, dz), piv)
+            hw, hh = (hx1 - hx0) * K, (hy1 - hy0) * K
+            hz = (Z(hy0) - Z(by_))   # hand top relative to the wrist
+            hb = self.part(f"{n}_handm{side}", (hw * 0.9, ad * 0.72, hh), (X(hcx) - X(bcx), 0, hz - hh / 2), hand,
+                           self.col(f"hand{side}", skin), 0.4, 0.08, seg=4, tex=arm_tex != "flat" and not mirrored)
+            cut = rbox(f"{n}_handcut{side}", (hw * 1.3, ad * 0.5, hh * 0.3), (X(hcx) - X(bcx), -ad * 0.36, hz - hh * 0.55), self.mat, hand, 0)
+            cut.hide_render = True; cut.display_type = "WIRE"
+            bo = hb.modifiers.new("slot", "BOOLEAN"); bo.object = cut; bo.operation = "DIFFERENCE"
+            hb.modifiers.move(len(hb.modifiers) - 1, 0)
+            self.arms[side] = piv; self.props[f"hand{side}"] = hand
+        # head (origin = torso top centre)
+        hx0, hx1, hy0, hy1 = S["head"]
+        hw, hh = (hx1 - hx0) * K, (hy1 - hy0) * K
+        self.Dh = Dh = hw * 0.9
+        self.head = empty(f"{n}_head", (0, 0, th), self.torso)
+        hcx = (hx0 + hx1) / 2
+        self.head_x = X(hcx) - X(tcx)
+        neck_z = Z(hy1) - Z(ty0)
+        cyl(f"{n}_neck", hw * 0.28, max(0.06, neck_z + 0.06), (self.head_x, 0, max(0.03, neck_z / 2)), E.mat(f"{n}_neckm", skin, rough=0.4, coat=0.2), self.head, seg=24)
+        hc_z = (Z(hy0) + Z(hy1)) / 2 - Z(ty0)
+        self.part(f"{n}_headm", (hw, Dh, hh), (self.head_x, 0, hc_z), self.head, skin, 0.4, min(hw, hh) * 0.16, seg=5)
+        self.head_z = (Z(hy0) + Z(hy1)) / 2
+        self.face = empty(f"{n}_face", (self.head_x, -Dh / 2, hc_z), self.head)
+        self._hair()
+        self._faces()
+
+    def _faces(self):
+        S, n = self.S, self.name
+        fx0, fx1, fy0, fy1 = S["face"]
+        w, h = (fx1 - fx0) * K, (fy1 - fy0) * K
+        hx0, hx1, hy0, hy1 = S["head"]
+        cx = self.X((fx0 + fx1) / 2) - self.X((hx0 + hx1) / 2)
+        cz = self.Z((fy0 + fy1) / 2) - (self.Z(hy0) + self.Z(hy1)) / 2
+        me = bpy.data.meshes.new(f"{n}_decal")
+        me.from_pydata([(-w / 2, 0, -h / 2), (w / 2, 0, -h / 2), (w / 2, 0, h / 2), (-w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+        uv = me.uv_layers.new(name="UV")
+        for i, l in enumerate(me.loops):
+            uv.data[i].uv = [(0, 0), (1, 0), (1, 1), (0, 1)][l.vertex_index]
+        for e in EXPRS:
+            for talk in (False, True):
+                p = os.path.join(self.texdir, f"face_{e}{'_talk' if talk else ''}.png")
+                o = bpy.data.objects.new(f"{n}_face_{e}{'_t' if talk else ''}", me)
+                o.data = me.copy(); o.data.materials.append(decal_material(f"{n}_fm_{e}{talk}", p))
+                o.location = (cx, -0.004, cz); _link(o, self.face)
+                o.visible_shadow = False
+                o.hide_render = not (e == "smile" and not talk)
+                self.faces[(e, talk)] = [o]
+
+    SCULPT = {"TEEN": "swoop", "MOM": "bun", "GRANDMA": "curly", "GRANDPA": "side", "GIRL": "pigtails"}
+
+    def _hair_sculpt(self, style):
+        """approach A's sculpted metaball hair, fitted onto this sheet-sized head (holds up from the side)."""
+        import figure_hq as HA
+        S, n = self.S, self.name
+        hx0, hx1, hy0, hy1 = S["head"]
+        hw, hh = (hx1 - hx0) * K, (hy1 - hy0) * K
+        hc_z = (self.Z(hy0) + self.Z(hy1)) / 2 - self.Z(S["torso"][2])
+        hp = empty(f"{n}_hairpivot", (self.head_x, 0, hc_z - 0.62 * hh), self.head)
+        hp.scale = (hw / 1.02, self.Dh / 0.96, hh / 1.0)
+        shim = type("HairShim", (), {})()
+        shim.name, shim.hp, shim.spec = n, hp, {"hair_color": S["hair"], "tie_color": S.get("tie", "#F2C230")}
+        shim.c = lambda k, d: shim.spec.get(k, d) if isinstance(shim.spec.get(k, d), str) else d
+        col = {"GRANDMA": "#C8C9CC", "GRANDPA": "#ECEBE7"}.get(n, S["hair"])   # true silver / white under warm light
+        shim.spec["hair_color"] = col
+        hm = HA.tmat(f"{n}_hairA", col, "hair")
+        HA.Figure._hair(shim, style, hm, 1.0)
+
+    def _hair(self):
+        """extrude the sheet's hair silhouette (hair.png) into a rounded solid around the head."""
+        S, n = self.S, self.name
+        if n in self.SCULPT and os.environ.get("BRICK_HAIR", "sculpt") == "sculpt":
+            return self._hair_sculpt(self.SCULPT[n])
+        from PIL import Image
+        mask = np.asarray(Image.open(os.path.join(self.texdir, "hair.png"))) > 127
+        if mask.sum() < 30:
+            return
+        cx0, cy0, cw, ch = S["crop"]
+        step = 2
+        m = mask[::step, ::step]
+        # distance to the silhouette edge (px), iterative erosion
+        dist = np.zeros(m.shape, np.float32); cur = m.copy()
+        for i in range(1, 25):
+            dist[cur] = i
+            nb = cur.copy()
+            nb[1:, :] &= cur[:-1, :]; nb[:-1, :] &= cur[1:, :]; nb[:, 1:] &= cur[:, :-1]; nb[:, :-1] &= cur[:, 1:]
+            cur = nb
+            if not cur.any():
+                break
+        dist *= step
+        hx0, hx1, hy0, hy1 = S["head"]
+        Dh = self.Dh
+        vox = step * K
+        ys = np.arange(-Dh / 2 - 0.3, Dh / 2 + 0.3, vox)
+        H, W = m.shape
+        top_py = cy0 + step * int(np.nonzero(m.any(1))[0].min())
+        occ = np.zeros((W, len(ys), H), bool)   # x, y, z(row: top->down)
+        marg = 14
+        for r in range(H):
+            py = cy0 + r * step
+            for c in range(W):
+                px = cx0 + c * step
+                inside = hx0 - marg <= px <= hx1 + marg
+                if m[r, c]:
+                    d = dist[r, c]
+                    if inside:
+                        t = 0.03 + 0.11 * math.sqrt(min(d, 16) / 16)
+                        y0, y1 = -Dh / 2 - t, Dh / 2 + 0.03 + 0.3 * t
+                        if py < hy0:   # crown: round the extrusion front-to-back above the skull
+                            u = min(1.0, (hy0 - py) / max(1.0, hy0 - top_py))
+                            fsc = math.sqrt(max(0.12, 1 - u * u))
+                            mid_ = (y0 + y1) / 2; hw_ = (y1 - y0) / 2 * fsc
+                            y0, y1 = mid_ - hw_, mid_ + hw_
+                    else:
+                        half = min(Dh / 2 + 0.05, 0.05 + d * K * 1.1)
+                        y0, y1 = -half, half
+                    occ[c, (ys >= y0) & (ys <= y1), r] = True
+                if S.get("hair_back") and hx0 - 4 <= px <= hx1 + 4 and S["nape"] >= py >= hy0 - 6:
+                    occ[c, (ys >= Dh / 2 - 0.12) & (ys <= Dh / 2 + 0.07), r] = True
+        # boundary faces of the voxel solid
+        verts = {}; faces = []
+        def vid(i, j, k):
+            key = (i, j, k)
+            if key not in verts:
+                verts[key] = len(verts)
+            return verts[key]
+        P = np.pad(occ, 1)
+        for ax in range(3):
+            a = P[1:-1, 1:-1, 1:-1]
+            for sgn in (-1, 1):
+                nb = np.roll(P, -sgn, axis=ax)[1:-1, 1:-1, 1:-1]
+                for (i, j, k) in zip(*np.nonzero(a & ~nb)):
+                    base = [i, j, k]; base[ax] += 1 if sgn > 0 else 0
+                    o1, o2 = [(1, 2), (0, 2), (0, 1)][ax]
+                    q = []
+                    for d1, d2 in ((0, 0), (1, 0), (1, 1), (0, 1)):
+                        v = list(base); v[o1] += d1; v[o2] += d2; q.append(vid(*v))
+                    faces.append(q if sgn > 0 else q[::-1])
+        hcz = (self.Z(hy0) + self.Z(hy1)) / 2
+        vco = [None] * len(verts)
+        x_off = self.X(cx0) - self.X((hx0 + hx1) / 2)
+        for (i, j, k), idx in verts.items():
+            x = x_off + i * vox - vox / 2
+            y = ys[0] + j * vox - vox / 2
+            z = self.Z(cy0 + k * step - step / 2) - hcz
+            vco[idx] = (x, y, z)
+        me = bpy.data.meshes.new(f"{n}_hair"); me.from_pydata(vco, [], faces); me.update()
+        o = bpy.data.objects.new(f"{n}_hair", me); o.data.materials.append(self.mat)
+        o.location = (self.head_x, 0, (self.Z(hy0) + self.Z(hy1)) / 2 - self.Z(S["torso"][2]))
+        _link(o, self.head)
+        rm = o.modifiers.new("remesh", "REMESH"); rm.mode = "VOXEL"; rm.voxel_size = vox * 0.9; rm.use_smooth_shade = True
+        sm = o.modifiers.new("smooth", "SMOOTH"); sm.factor = 0.9; sm.iterations = 6
+        o["bump"] = 0.15; o["sidetex"] = 1.0
+        o["tintv"] = float(S.get("hair_tint", 1.0)); o["coatv"] = 0.0; o["specv"] = 0.2
+        self.textured.append((o, hexc(S["hair"]), 0.42, 0.0, True))
+
+    # ------------------------------------------------------------------ robot
+    def _robot(self):
+        S, n = self.S, self.name
+        X, Z = self.X, self.Z
+        white = self.col("torso", (0.8, 0.8, 0.78)); grey = lin((0.62, 0.64, 0.66))
+        greym = E.mat("rref_grey", grey, rough=0.3, coat=0.4, metallic=0.6)
+        dark = E.mat("rref_dark", lin((0.1, 0.1, 0.11)), rough=0.5, coat=0.2)
+        eye = E.mat("rref_eye", hexc("#4FD8FF"), emit=hexc("#4FD8FF"), emit_strength=6.0)
+        self.hips = empty(f"{n}_hips", (0, 0, 0), self.root); self.hips_z = 0.0
+        bx0, bx1, by0, by1 = S["base"]
+        bw, bh = (bx1 - bx0) * K, (by1 - by0) * K; D = bw * 0.72
+        for sx in (-1, 1):
+            for sy in (-1, 1):
+                cyl(f"{n}_wheel{sx}{sy}", 0.14, 0.16, (sx * (bw / 2 - 0.22), sy * D * 0.3, 0.14), dark, self.hips, rot=(0, math.radians(90), 0), bevel=0.04)
+        self.part(f"{n}_base", (bw, D, bh), (0, 0, Z(by1) + bh / 2 + 0.0), self.hips, self.col("base", white), 0.25, 0.12, seg=4)
+        tx0, tx1, ty0, ty1 = S["torso"]
+        tw, th = (tx1 - tx0) * K, (ty1 - ty0) * K
+        self.torso = empty(f"{n}_torso", (X((tx0 + tx1) / 2), 0, Z(ty1)), self.hips)
+        self.part(f"{n}_body", (tw, D * 0.85, th), (0, 0, th / 2), self.torso, white, 0.25, 0.14, seg=5)
+        for side in ("L", "R"):
+            tcx, ty_, bcx, by_, w = S[f"arm{side}"]
+            sx = -1 if side == "L" else 1
+            piv = empty(f"{n}_arm{side}", (X(tcx) - X((tx0 + tx1) / 2), 0, Z(ty_) - Z(ty1) - 0.1), self.torso)
+            E.sphere(f"{n}_shoulder{side}", 0.11, (-sx * 0.05, 0, 0), greym, piv)
+            L_ = (by_ - ty_) * K
+            self.part(f"{n}_armm{side}", (w * K, 0.32, L_ * 0.55), (0, 0, -L_ * 0.3), piv, white, 0.25, 0.08, tex=False)
+            cyl(f"{n}_elbow{side}", 0.1, w * K * 1.05, (0, 0, -L_ * 0.62), greym, piv, rot=(0, math.radians(90), 0), seg=16)
+            self.part(f"{n}_fore{side}", (w * K * 0.9, 0.3, L_ * 0.35), (0, 0, -L_ * 0.82), piv, white, 0.25, 0.07, tex=False)
+            hand = empty(f"{n}_hand{side}", (0, -0.03, -L_ - 0.05), piv)
+            torus_arc(f"{n}_claw{side}", 0.08, 0.04, 280, greym, hand, rot=(math.pi, math.radians(90), 0))
+            self.arms[side] = piv; self.props[f"hand{side}"] = hand
+        hx0, hx1, hy0, hy1 = S["head"]
+        hw, hh = (hx1 - hx0) * K, (hy1 - hy0) * K; Dh = hw * 0.78
+        self.head = empty(f"{n}_head", (0, 0, th), self.torso)
+        cyl(f"{n}_neck", 0.16, 0.12, (0, 0, 0.03), greym, self.head, seg=24)
+        hcz = (Z(hy0) + Z(hy1)) / 2 - Z(ty0)
+        self.part(f"{n}_headm", (hw, Dh, hh), (0, 0, hcz), self.head, self.col("head", white), 0.2, 0.22, seg=6)
+        for sx in (-1, 1):
+            cyl(f"{n}_ear{sx}", 0.17, 0.1, (sx * (hw / 2 + 0.03), 0, hcz), greym, self.head, rot=(0, math.radians(90), 0), bevel=0.03)
+            torus_arc(f"{n}_earring{sx}", 0.11, 0.02, 360, eye, self.head, (sx * (hw / 2 + 0.08), 0, hcz), rot=(0, math.radians(90), 0), nu=32, nv=8)
+        self.head_z = Z(ty1) + th + hcz
+        # screen eyes (emissive, per expression) at the sheet's eye positions
+        sx0, sx1, sy0, sy1 = S["screen"]
+        scz = (Z(sy0) + Z(sy1)) / 2 - Z(ty0)
+        self.face = empty(f"{n}_face", (0, -Dh / 2 - 0.006, hcz), self.head)
+        ez = Z(400) - Z(ty0) - hcz
+        ex = (884 - 825) / 2 * K
+        r = 11 * K
+        shapes = {"smile": (1.0, 1.0), "grin": (1.1, 0.6), "open": (1.0, 1.2), "flat": (1.15, 0.3), "frown": (1.0, 0.7),
+                  "worried": (0.9, 1.0), "sad": (1.0, 0.55), "shock": (1.2, 1.35), "smirk": (1.05, 0.7), "talk": (1.0, 1.0), "angry": (1.0, 0.6)}
+        for k, (sxs, szs) in shapes.items():
+            objs = []
+            for side, x in (("L", -ex), ("R", ex)):
+                if k in ("grin", "smirk"):
+                    objs.append(arc_ribbon(f"{n}_e_{k}{side}", r * sxs, 20, 160, r * 0.5, eye, self.face, (x, 0, ez - r * 0.3)))
+                else:
+                    o = disc(f"{n}_e_{k}{side}", r * sxs, r * szs, eye, self.face, (x, 0, ez))
+                    if k in ("sad", "worried", "angry"):
+                        o.rotation_euler = (0, math.radians((18 if x < 0 else -18) * (-1 if k == "angry" else 1)), 0)
+                    objs.append(o)
+            self.mouths[k] = objs
+        self.brows = {"neutral": [], "raised": [], "worried": [], "angry": []}

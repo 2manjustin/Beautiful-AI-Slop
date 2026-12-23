@@ -1,0 +1,311 @@
+{
+ "id": "vid_EP5",
+ "number": 5,
+ "title": "Decision Day",
+ "kicker": "MAIN QUEST · EPISODE 5",
+ "school": "YALE",
+ "set_module": "set_ep5",
+ "shots": [
+  {
+   "seg": 45,
+   "dur": 7.79,
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "MOM"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "height": 1.6,
+    "dist": 1.2
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep5_wipe",
+     "act": "write",
+     "hold": "note",
+     "expr": "worried",
+     "look": -15
+    },
+    "MOM": {
+     "at": "ep5_mom45",
+     "act": "cross_arms",
+     "expr": "smirk",
+     "look": -22
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "lone_table",
+     "dx": 0.5,
+     "dy": 0.55,
+     "rot": -20
+    },
+    {
+     "p": "teapot",
+     "at": "lone_table",
+     "dx": -0.1,
+     "dy": -0.45
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Leo. That table is already clean.",
+     "expr": "smirk",
+     "after": "smile"
+    },
+    {
+     "who": "TEEN",
+     "text": "It could be cleaner.",
+     "expr": "worried",
+     "after": "worried"
+    }
+   ],
+   "ep5": {
+    "hide_prefix": [
+     "chair1",
+     "b4_"
+    ]
+   }
+  },
+  {
+   "seg": 46,
+   "dur": 8.0,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "medium",
+    "dir": 0,
+    "height": 1.1,
+    "dist": 1.7,
+    "fstop": 0.3
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "worried",
+     "fx": [
+      "sweat"
+     ],
+     "look": 0
+    },
+    "GRANDMA": {
+     "at": "ep5_c_gma",
+     "act": "idle",
+     "expr": "worried",
+     "look": 12
+    },
+    "MOM": {
+     "at": "ep5_c_mom",
+     "act": "idle",
+     "expr": "open",
+     "look": -12
+    },
+    "GRANDPA": {
+     "at": "ep5_c_gpa",
+     "act": "idle",
+     "expr": "worried",
+     "look": -15
+    },
+    "GIRL": {
+     "at": "ep5_c_girl",
+     "act": "idle",
+     "expr": "shock",
+     "look": 20
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Nobody breathe.",
+     "expr": "open",
+     "after": "worried"
+    }
+   ],
+   "ep5": {
+    "hide_prefix": [
+     "b3_",
+     "b4_"
+    ]
+   }
+  },
+  {
+   "seg": 47,
+   "dur": 8.08,
+   "light": "day",
+   "cam": {
+    "on": "TEEN",
+    "size": "close",
+    "move": "push",
+    "dist": 0.95,
+    "fstop": 0.4
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_c",
+     "act": "type",
+     "expr": "worried",
+     "fx": [
+      "sweat"
+     ]
+    }
+   },
+   "props": [
+    {
+     "p": "laptop",
+     "at": "family_table",
+     "dy": 0.25,
+     "rot": 180
+    }
+   ],
+   "lines": [],
+   "ep5": {
+    "hide_lanterns": [
+     1
+    ],
+    "sweat": [
+     [
+      -4.53,
+      4.64,
+      3.58,
+      0.8
+     ],
+     [
+      -5.47,
+      4.64,
+      3.47,
+      0.65
+     ]
+    ],
+    "face_light": [
+     -5.0,
+     3.9,
+     2.75,
+     25
+    ]
+   }
+  },
+  {
+   "seg": 49,
+   "dur": 8.88,
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "GRANDMA"
+    ],
+    "size": "medium",
+    "dir": 0,
+    "height": 0.25,
+    "fstop": 0.3
+   },
+   "cast": {
+    "TEEN": {
+     "at": "family_back_l",
+     "act": "idle",
+     "expr": "smile",
+     "look": 12
+    },
+    "GRANDMA": {
+     "at": "family_back_r",
+     "act": "idle",
+     "expr": "smile",
+     "look": -18
+    }
+   },
+   "props": [
+    {
+     "p": "teapot",
+     "at": "family_table",
+     "dx": -1.75,
+     "dy": 0.35
+    },
+    {
+     "p": "teacups",
+     "at": "family_table",
+     "dx": 0.5,
+     "dy": -0.4
+    }
+   ],
+   "ep5": {
+    "table_photo": [
+     -0.25,
+     -0.15,
+     0
+    ],
+    "hide_lanterns": [
+     1
+    ]
+   },
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "Four tables. One wok. And now, you.",
+     "expr": "smile",
+     "after": "smile"
+    },
+    {
+     "who": "TEEN",
+     "text": "I'm taking this photo with me.",
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "seg": 50,
+   "dur": 9.0,
+   "light": "day",
+   "cam": {
+    "on": [
+     "TEEN",
+     "ep5_pennant_c"
+    ],
+    "size": "medium",
+    "dir": 8,
+    "height": 0.4
+   },
+   "cast": {
+    "TEEN": {
+     "at": "ep5_pennant_leo",
+     "act": "idle",
+     "expr": "smile"
+    }
+   },
+   "ep5": {
+    "pennant_to": [
+     -0.85,
+     4.35
+    ],
+    "pennant_scale": 0.75,
+    "hide_lanterns": [
+     3,
+     4
+    ],
+    "hide_prefix": [
+     "scroll1"
+    ]
+   },
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "...Oh no.",
+     "expr": "worried",
+     "after": "worried"
+    }
+   ]
+  }
+ ]
+}

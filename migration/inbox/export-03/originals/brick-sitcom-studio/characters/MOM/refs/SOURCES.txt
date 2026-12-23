@@ -1,0 +1,9 @@
+MOM reference sheets, assembled from existing approved assets only (no new generations, no credits):
+hero.png         crop from the approved lineup sheet (sheet_A or sheet_B)
+turnaround.png   lineup front + angles cut from the Season 1 Higgsfield videos (Seedance 2.5, 480p)
+expressions.png  face close-ups from the same videos
+actions.png      poses from the same videos
+details.png      zooms of the lineup sheet (face, outfit, shoes, props)
+Notes: turnaround: lineup front + booth 3/4, kitchen pass, cheering 3/4. expressions: 9 from the kitchen-pass close-ups (worried, gasp, nervous smile, soft smile, grin, laugh). Sweat drops in some close-ups are a scene effect, not part of her design.
+Real-world logos (laptop logo, school pennant) are not part of any character.
+voice.wav        speaker matched to who is on camera talking: 065707 0.2-3.6s + 065214 2.0-4.8s. Denoised and loudness-matched; background music is reduced, not removed. Not transcribed or checked by ear.
