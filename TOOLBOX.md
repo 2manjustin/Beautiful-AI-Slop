@@ -27,6 +27,7 @@ Keep the folders ending in `_seq` beside them, they hold the talking faces.
 - **`blender-kit/`** is the kit as it was really used, unchanged. Read it, copy from it, but do not expect every old script to run on another computer: many contain folder names of the original PC. [PATHS](setup_and_render/PATHS.md) lists them.
 - **`pipeline/`** is the repaired version for new episodes, without fixed folder names. It was tested with stand-in pictures and tones. **It has not made a real episode yet.**
 - The other folders are guides and tools, one per job.
+- **`studio/`** came from the joined older chats. For new final renders use `pipeline/render`, not `studio/render/tools/final3.py`: that one only knows Episodes 3 and 4 and needs files that are not here.
 
 ## Not in here
 
