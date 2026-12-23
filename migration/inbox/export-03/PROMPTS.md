@@ -99,4 +99,6 @@ Exact text: `originals/briefs/HANDOFF_render_split.md`
 - confidence: medium
 - evidence: condensed from a request by the other session
 
+Paraphrase of the message at transcript line 1392, not verbatim.
+
 Score each design per frame against the original, 1-10, 8 is a pass. Name the best version of each character plus room, light, arms, props. Be strict, including on your own design. For each score name the single most visible difference and a concrete fix. Do not change any files.

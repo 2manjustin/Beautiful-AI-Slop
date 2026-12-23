@@ -48,4 +48,6 @@ Goal: a reusable studio for any video, driven by `studio/config/epXX.json`, vert
 - confidence: high
 - evidence: folder paths checked on 2026-12-23
 
-The live `look4` and `final_B` folders were still in the Windows temporary folder on drive C, which a cleanup can empty. This session's own grading files were committed to this package (`originals/final_B/`) and copied to `D:/AI slop for claude/migration_export_03/at_risk_copies/`. Design C is in a backup zip on D. The other session's newer work was not checked for backups.
+Assets marked `at_risk: false` are safe because a copy is in this package or on D, even if the original is in that folder.
+
+The live `look4` and `final_B` folders were still in the Windows temporary folder on drive C, which a cleanup can empty. This session's own grading files were committed to this package (`originals/final_B/`) and copied to `D:/AI slop for claude/migration_export_03/at_risk_copies/`. Design C is in a backup zip on D. A check on 2026-12-23 found 460 distinct code and note files and 369 .blend files (about 8 GB) there without a match on D. The code files were then copied to `at_risk_copies/temp_only_code/`; the .blend files were not.
