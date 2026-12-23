@@ -1,5 +1,19 @@
 # Episode 5 draft: "County Booth Four" (42.0 s)
 
+## Newest words: version 3, up to 50 s
+
+Approved by the user on 2026-12-23, 5:26 PM New York, on a card ("Use all the new words"), to fit `../../rules/OPEN_LOOP_TEMPLATE.md`.
+These four LEO VO lines win over the table below. Every other line stays word for word.
+
+| Where | New line | Replaces |
+|---|---|---|
+| Opening | "Why am I doing AP Calc in county jail?" | "You punt *one* screaming baby to the sun…" |
+| Recap and stakes | "I punted one baby to the sun. If this hits my record, Yale is cooked. Can I talk my way out?" | "…and suddenly you're doing AP Calc in county jail. If this hits my record, Yale is cooked." |
+| Payoff | "A 1560 SAT got me nothing… but one felony finally made my parents proud." | "Never got a 'good job' for a 1560 SAT… but catching a felony finally made my parents proud." |
+| New ending, about 4 s | "I actually survived… until my Yale essay popped up. Six days left." | Nothing. Laptop ping in Booth Four, hard cut to black |
+
+## The first script (42.0 s)
+
 Pasted by the user on 2026-12-22, about 23:35. Status: final (user, 2026-12-23). Not started; Episodes 3 and 4 come first.
 Core prop: Leo's mugshot. Open loop: how does he talk his way out of jail without wrecking his Yale application, and what will Mom do when she picks him up?
 

@@ -2,6 +2,8 @@
 
 **Script final (user, 2026-12-23), film version 2 built and reviewed at 8 on 2026-12-23.** 45.0 s. The user has not watched or heard it.
 
+**Now: version 3 with four new lines, up to 50 s** (user, 2026-12-23, see `script.md`). It is built after Episode 6. Version 2 stays saved.
+
 | File | What |
 |---|---|
 | `script.md` | The saved draft with the decided staging, exact copy |

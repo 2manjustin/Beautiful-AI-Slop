@@ -12,9 +12,9 @@
   "working_on": null,
   "next_action": {
     "episode": "ep06",
-    "stage": "voices",
-    "do": "Episode 6: make and measure the voices, then set the cuts inside 45.0 s. It should be ready before Christmas Day.",
-    "then": "The user watches Episodes 4 and 5 (version 2 of each) with sound, decides on the voices and picks the covers. Then finish Episode 3."
+    "stage": "motion",
+    "do": "Episode 6: finish the last shots, render, build the film and review it as a whole. It should be ready before Christmas Day.",
+    "then": "Episode 5 version 3 with the four new lines, up to 50 s. Then finish Episode 3."
   },
   "episodes": [
     {
@@ -85,15 +85,15 @@
       "id": "ep05", "title": "County Booth Four", "status": "in_progress",
       "files": {"folder": "episodes/ep05", "script": "episodes/ep05/script.md", "publishing": "episodes/ep05/publishing"},
       "stages": {
-        "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
+        "script": {"status": "approved", "approval": "A-ep05-v3-words", "note": "Version 3 words, see script.md. The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
         "voices": {"status": "in_progress", "note": "All lines picked by measuring. The user has not heard them."},
-        "stills": {"status": "done", "note": "Grandpa stands behind Mom: Claude's pick, Q-ep05-dad is open."},
-        "motion": {"status": "done", "note": "21 of 22 shots 8 or more in every part. Below standard: Grandpa pinning the mugshot, movement 7 after three repairs, a sliver of skin at the cuff."},
-        "finals": {"status": "done", "note": "1,080 frames. Reported from the PC, 2026-12-23."},
+        "stills": {"status": "in_progress", "note": "Version 3 is being made. Version 2: Grandpa stands behind Mom: Claude's pick, Q-ep05-dad is open."},
+        "motion": {"status": "in_progress", "note": "Version 3 is being made. Version 2: 21 of 22 shots 8 or more in every part. Below standard: Grandpa pinning the mugshot, movement 7 after three repairs, a sliver of skin at the cuff."},
+        "finals": {"status": "in_progress", "note": "Version 3 is being made. Version 2: 1,080 frames. Reported from the PC, 2026-12-23."},
         "sound": {"status": "in_progress", "note": "Mix built and measured. The user has not heard it."},
-        "captions": {"status": "done", "note": "\"we're doing derivatives\" is on screen for only about half a second."},
-        "assembly": {"status": "done", "note": "Version 2, 45.0 s."},
-        "review": {"status": "done", "note": "Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
+        "captions": {"status": "in_progress", "note": "Version 3 is being made. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
+        "assembly": {"status": "in_progress", "note": "Version 3 is being made. Version 2: Version 2, 45.0 s."},
+        "review": {"status": "in_progress", "note": "Version 3 is being made. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
         "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A (mugshot), B (cellmate) and C (Mom) wait for the user's choice. The user uploads."}
       }
     },
@@ -102,11 +102,11 @@
       "files": {"folder": "episodes/ep06", "script": "episodes/ep06/script.md"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep06-script"},
-        "voices": {"status": "not_started"},
-        "stills": {"status": "not_started"},
-        "motion": {"status": "not_started"},
-        "finals": {"status": "not_started"},
-        "sound": {"status": "not_started"},
+        "voices": {"status": "in_progress", "note": "Made and measured. The user has not heard them."},
+        "stills": {"status": "done", "note": "First sample sheet shown on the PC, 2026-12-23."},
+        "motion": {"status": "in_progress", "note": "16 of 21 shots passed review at 5:25 PM New York."},
+        "finals": {"status": "in_progress", "note": "Passed shots render on the PC and the Mac."},
+        "sound": {"status": "in_progress", "note": "Mix built, 45.0 s, automatic checks passed. The user has not heard it."},
         "captions": {"status": "not_started"},
         "assembly": {"status": "not_started"},
         "review": {"status": "not_started"},
@@ -171,6 +171,7 @@
     {"id": "A-ep06-script", "what": "Episode 6 script", "strength": "confirmed", "evidence": "The user offered it and pasted it for production on 2026-12-23: \"I can give u episode 6 script if you need\""},
     {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"},
     {"id": "A-ep04-length", "what": "Episode 4 may run 45 seconds instead of 43", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep05-v3-words", "what": "Episode 5, four new Leo lines and a cliffhanger, up to 50 s", "strength": "confirmed", "evidence": "User chose \"Use all the new words\" on a card, 2026-12-23, 22:26 UTC"},
     {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
     {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"}
   ],
@@ -181,7 +182,6 @@
     {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
     {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
     {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "Grandpa for now, Claude's pick, easy to swap. Do not design a Dad unasked."},
-    {"id": "Q-ep05-ending", "episode": "ep05", "question": "The user asked on 2026-12-23 to put Episode 5 into the 50-second template. Which words: all new lines, only a new last line, or the finished film as it is?", "until_answered": "Keep version 2 unchanged."},
     {"id": "Q-ep07-08", "episode": "ep07", "question": "Titles for Episode 7 (parallel parking) and Episode 8 (spicy wings), and what should Devon look like?", "until_answered": "Both are planned after Episode 6. Do not build them."},
     {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
