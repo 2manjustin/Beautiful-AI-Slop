@@ -1,0 +1,2 @@
+cd "$(dirname "$0")/.."; P=/c/Users/justi/.cache/brick-sitcom/venv/Scripts/python.exe
+for c in $1; do N=$(grep -oE "$c=[0-9]+" ep1_test.py | head -1 | cut -d= -f2); bash mo/go.sh ep1_test.py $c e_$c ${2:-540} ${3:-8} $N ${4:-6} > mo/$c.log 2>&1; echo "== $c"; grep -vE "^Warn|RENDERED|SAVED|camera movement 0.00000; exactly one hand shape per hand and frame: True" mo/$c.log | tail -${T:-22} | cut -c1-230; $P mo/view.py mo/e_${c}g mo/$c.jpg ${C:-8} 300 1:$((N+1)):${4:-6}; done

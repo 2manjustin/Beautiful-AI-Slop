@@ -1,0 +1,578 @@
+{
+  "_doc": "Lighting + render presets. Light positions are metres RELATIVE to the scene target (usually the hero character's chest). Derived from the Higgsfield reference clips (see references/motion-analysis/REPORT.md section 'Lighting'): warm tungsten/lantern key, red-orange practicals, warm back-rim, low cool fill, shallow DOF, soft bloom on lanterns.",
+  "lighting": {
+    "studio_sheet": {
+      "_use": "model sheets / turnarounds / QC (neutral, even, mirrors the reference sheet look)",
+      "world": {
+        "color": "#f6e9dc",
+        "strength": 0.55
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            -5.720000000000001,
+            -7.800000000000001,
+            5.720000000000001
+          ],
+          "energy": 4056,
+          "color": "#fff3e6",
+          "size": 6.0
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            6.760000000000001,
+            -6.24,
+            3.12
+          ],
+          "energy": 1758,
+          "color": "#f2f4ff",
+          "size": 6.0
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            0.0,
+            7.279999999999999,
+            6.760000000000001
+          ],
+          "energy": 2163,
+          "color": "#fff1e0",
+          "size": 4.0
+        }
+      ],
+      "grade": {
+        "view_transform": "Standard",
+        "look": "None",
+        "exposure": -1.25,
+        "bloom": false,
+        "ssr": false
+      }
+    },
+    "warm_restaurant": {
+      "_use": "daytime/evening service in the family restaurant (clips 065214, 065707, 070050, 070359)",
+      "world": {
+        "color": "#3a1e12",
+        "strength": 0.6
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            -1.8,
+            -2.6,
+            1.6
+          ],
+          "energy": 380,
+          "color": "#ffd2a0",
+          "size": 2.2
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            2.2,
+            -1.5,
+            0.6
+          ],
+          "energy": 90,
+          "color": "#9fb4d8",
+          "size": 2.0
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            0.8,
+            2.4,
+            1.6
+          ],
+          "energy": 420,
+          "color": "#ffb36b",
+          "size": 1.2
+        },
+        {
+          "type": "POINT",
+          "pos": [
+            -1.2,
+            1.0,
+            1.4
+          ],
+          "energy": 90,
+          "color": "#ff5a2a",
+          "radius": 0.2
+        },
+        {
+          "type": "POINT",
+          "pos": [
+            1.6,
+            1.6,
+            1.3
+          ],
+          "energy": 90,
+          "color": "#ff6a30",
+          "radius": 0.2
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Medium High Contrast",
+        "exposure": 0.2,
+        "bloom": true,
+        "bloom_intensity": 0.05,
+        "ssr": true
+      }
+    },
+    "night_study": {
+      "_use": "closed restaurant at night, protagonist studying on laptop (clips 142827 shot 5, 142946 shots 7-9)",
+      "world": {
+        "color": "#0b1226",
+        "strength": 0.5
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            0.0,
+            -0.75,
+            -0.1
+          ],
+          "energy": 4.0,
+          "color": "#c9dcff",
+          "size": 0.4,
+          "aim": [
+            0,
+            0,
+            0.45
+          ],
+          "_role": "laptop screen bounce on face"
+        },
+        {
+          "type": "POINT",
+          "pos": [
+            0.9,
+            0.9,
+            1.3
+          ],
+          "energy": 30,
+          "color": "#ff4a22",
+          "radius": 0.15,
+          "_role": "single red lantern practical"
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            -1.5,
+            2.0,
+            1.8
+          ],
+          "energy": 140,
+          "color": "#6f8fd8",
+          "size": 1.5,
+          "_role": "cool moonlight rim"
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            2.0,
+            -2.0,
+            1.5
+          ],
+          "energy": 25,
+          "color": "#3a4a7a",
+          "size": 3.0,
+          "_role": "ambient fill"
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Medium High Contrast",
+        "exposure": 0.15,
+        "bloom": true,
+        "bloom_intensity": 0.08,
+        "ssr": true
+      },
+      "practical_scale": 0.25,
+      "practical_emission_scale": 0.45,
+      "_doc_practicals": "practical_scale / practical_emission_scale dim the environment's lantern lights and their glowing shades for this look"
+    },
+    "morning_daylight": {
+      "world": {
+        "color": "#cfe1f5",
+        "strength": 0.9
+      },
+      "lights": [
+        {
+          "type": "SUN",
+          "pos": [
+            -3,
+            -2,
+            4
+          ],
+          "energy": 3.5,
+          "color": "#fff4e2",
+          "angle_deg": 4
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            2,
+            -2,
+            1.5
+          ],
+          "energy": 150,
+          "color": "#dfe9ff",
+          "size": 3
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "None",
+        "exposure": 0.2,
+        "bloom": false
+      }
+    },
+    "afternoon_sun": {
+      "world": {
+        "color": "#d7e6f7",
+        "strength": 1.0
+      },
+      "lights": [
+        {
+          "type": "SUN",
+          "pos": [
+            3,
+            -2,
+            3
+          ],
+          "energy": 4.5,
+          "color": "#fff0d6",
+          "angle_deg": 2
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Medium High Contrast",
+        "exposure": 0.0,
+        "bloom": false
+      }
+    },
+    "golden_hour": {
+      "world": {
+        "color": "#f0a868",
+        "strength": 0.7
+      },
+      "lights": [
+        {
+          "type": "SUN",
+          "pos": [
+            -4,
+            2,
+            1.2
+          ],
+          "energy": 4.0,
+          "color": "#ffb060",
+          "angle_deg": 3
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            2,
+            -2,
+            1.5
+          ],
+          "energy": 120,
+          "color": "#8aa0d0",
+          "size": 3
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Medium High Contrast",
+        "exposure": 0.1,
+        "bloom": true,
+        "bloom_intensity": 0.05
+      }
+    },
+    "night_street": {
+      "world": {
+        "color": "#0a0f20",
+        "strength": 0.4
+      },
+      "lights": [
+        {
+          "type": "SPOT",
+          "pos": [
+            0.5,
+            -0.5,
+            3.5
+          ],
+          "energy": 900,
+          "color": "#ffc47a",
+          "spot_deg": 60,
+          "radius": 0.3
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            -2,
+            2,
+            2
+          ],
+          "energy": 120,
+          "color": "#5f7fd0",
+          "size": 2
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "High Contrast",
+        "exposure": 0.0,
+        "bloom": true,
+        "bloom_intensity": 0.08
+      }
+    },
+    "rainy_day": {
+      "world": {
+        "color": "#7f8ea0",
+        "strength": 0.8
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            0,
+            -3,
+            3
+          ],
+          "energy": 300,
+          "color": "#c8d4e4",
+          "size": 5
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Low Contrast",
+        "exposure": -0.1,
+        "bloom": false
+      }
+    },
+    "emotional_indoor": {
+      "_use": "quiet family moments; soft single source, deep falloff",
+      "world": {
+        "color": "#1e120c",
+        "strength": 0.4
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            -1.2,
+            -1.6,
+            1.2
+          ],
+          "energy": 260,
+          "color": "#ffc890",
+          "size": 1.4
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            1.0,
+            1.8,
+            1.4
+          ],
+          "energy": 140,
+          "color": "#ff9a5a",
+          "size": 0.8
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Medium High Contrast",
+        "exposure": -0.1,
+        "bloom": true
+      }
+    },
+    "nostalgic_flashback": {
+      "world": {
+        "color": "#e8c89a",
+        "strength": 0.9
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            -2,
+            -2,
+            2
+          ],
+          "energy": 420,
+          "color": "#ffe2b0",
+          "size": 3
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Low Contrast",
+        "exposure": 0.35,
+        "bloom": true,
+        "bloom_intensity": 0.12,
+        "_post": "ffmpeg: eq=saturation=0.7, vignette"
+      }
+    },
+    "dramatic_reveal": {
+      "world": {
+        "color": "#05050a",
+        "strength": 0.2
+      },
+      "lights": [
+        {
+          "type": "SPOT",
+          "pos": [
+            0,
+            -0.6,
+            3
+          ],
+          "energy": 700,
+          "color": "#fff0dc",
+          "spot_deg": 30,
+          "radius": 0.1
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            0,
+            2,
+            1.6
+          ],
+          "energy": 300,
+          "color": "#ff8040",
+          "size": 1
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Very High Contrast",
+        "exposure": 0.0,
+        "bloom": true
+      }
+    },
+    "quiet_study": {
+      "world": {
+        "color": "#202833",
+        "strength": 0.6
+      },
+      "lights": [
+        {
+          "type": "AREA",
+          "pos": [
+            -0.8,
+            -0.4,
+            1.4
+          ],
+          "energy": 140,
+          "color": "#ffd8a0",
+          "size": 0.5,
+          "_role": "desk lamp"
+        },
+        {
+          "type": "AREA",
+          "pos": [
+            1.8,
+            1.5,
+            1.5
+          ],
+          "energy": 60,
+          "color": "#8098c8",
+          "size": 2
+        }
+      ],
+      "grade": {
+        "view_transform": "Filmic",
+        "look": "Medium Contrast",
+        "exposure": 0.0,
+        "bloom": true
+      }
+    }
+  },
+  "render": {
+    "draft": {
+      "resolution": [
+        640,
+        360
+      ],
+      "samples": 8,
+      "fps": 24,
+      "_use": "blocking / timing checks, ~1-2 s/frame on 4 CPU cores",
+      "shadow_cube": "512",
+      "shadow_cascade": "1024",
+      "ssr": false,
+      "practical_shadows": false
+    },
+    "preview": {
+      "resolution": [
+        854,
+        480
+      ],
+      "samples": 16,
+      "fps": 24,
+      "_use": "matches Higgsfield 480p drafts; review renders",
+      "shadow_cube": "512",
+      "shadow_cascade": "1024",
+      "ssr": false,
+      "practical_shadows": false
+    },
+    "standard": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "samples": 48,
+      "fps": 24,
+      "motion_blur": true,
+      "shadow_cube": "1024",
+      "shadow_cascade": "2048",
+      "ssr": true,
+      "practical_shadows": true
+    },
+    "final": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "samples": 96,
+      "fps": 24,
+      "motion_blur": true,
+      "shadow_cube": "2048",
+      "shadow_cascade": "4096",
+      "ssr": true,
+      "practical_shadows": true
+    },
+    "sheet": {
+      "resolution": [
+        1024,
+        1024
+      ],
+      "samples": 32,
+      "fps": 24,
+      "shadow_cube": "1024",
+      "shadow_cascade": "2048",
+      "ssr": true,
+      "practical_shadows": true
+    },
+    "vertical_final": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "samples": 96,
+      "fps": 24,
+      "motion_blur": true,
+      "_note": "use orientation=vertical -> 1080x1920",
+      "shadow_cube": "1024",
+      "shadow_cascade": "2048",
+      "ssr": true,
+      "practical_shadows": true
+    }
+  }
+}

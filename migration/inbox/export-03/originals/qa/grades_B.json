@@ -1,0 +1,66 @@
+{
+ "EP2_s01": {
+  "seg": 11,
+  "score": 6.5,
+  "likeness": 1.5,
+  "set": 2,
+  "framing": 1.5,
+  "polish": 1,
+  "story": 1,
+  "worst_frame": 120,
+  "flicker_top_band": 0.77,
+  "notes": "Motion smooth, stable light, YALE pennant clear, Leo's expressions follow the line (worried -> flat -> talking -> smile). Off-model, so capped at 7: (1) Leo 'write' arm: right upper arm stands straight up as a tall blue block with a second gold cuff band stacked under the first, and his hand rests by the buns with no pencil (ghost-arm / stacked-cuff defect). (2) Mom: skin-coloured shoulder joint caps sit on top of her white sleeves (ref has white sleeve tops), and both arms stand away from the torso so they read as wide slabs. Hair, faces and outfits otherwise match hero.png.",
+  "fix": "Shoulder caps take the sleeve colour (shirt/jacket), not skin. 'write' pose: rotate the upper arm forward/down onto the table, show a single cuff band, and add a pencil in hand. Tuck idle arms a little closer to the torso."
+ },
+ "EP4hq_seg34": {
+  "score": 6.5,
+  "notes": "Grandpa (Mr. Whitfield) hair is a smooth white helmet blob; ref/HQ has combed swept-back strands over a visible hairline. Story: original has Leo pouring tea into Grandpa's cup; ours has the teapot sitting on the table, no pour.",
+  "fix": "Grandpa hair geometry/strand texture; add 'pour' act with teapot in Leo's hand over the cup."
+ },
+ "EP4hq_seg35": {
+  "score": 8.0,
+  "notes": "Leo close-up smile: hair, face print, jacket match HQ. Hand holding bun missing at bottom edge (minor)."
+ },
+ "EP4hq_seg36": {
+  "score": 8.0,
+  "notes": "Leo worried close-up matches beat; frown/brows slightly weaker than HQ but reads."
+ },
+ "EP4hq_seg37": {
+  "score": 6.5,
+  "notes": "Grandpa (Mr. Whitfield) hair is a smooth white helmet blob; ref/HQ has combed swept-back strands over a visible hairline. Pour action missing again (teapot static). HUD box present and readable; YALE pennant partly behind HUD.",
+  "fix": "As seg34; nudge HUD or pennant so the crest stays visible."
+ },
+ "EP4hq_seg38": {
+  "score": 6.0,
+  "notes": "Nai Nai skin reads too dark/tan vs ref (light skin), and curls look like grey-brown pebbles rather than soft white-grey perm. Grandpa (Mr. Whitfield) hair is a smooth white helmet blob; ref/HQ has combed swept-back strands over a visible hairline. Dumplings are smooth round buns; HQ shows pleated bao on a big plate (6). Nai Nai's hand-on-hip pose missing.",
+  "fix": "Lighter skin tone + whiter softer curls for Nai Nai; pleated bao prop x6; hand-on-hip act."
+ },
+ "EP4hq_seg39": {
+  "score": 6.5,
+  "notes": "Nai Nai skin reads too dark/tan vs ref (light skin), and curls look like grey-brown pebbles rather than soft white-grey perm. Grandpa (Mr. Whitfield) hair is a smooth white helmet blob; ref/HQ has combed swept-back strands over a visible hairline. Leo's V cheer reads and HUD bar is present; Nai Nai smile good.",
+  "fix": "Same character fixes as seg38."
+ },
+ "lk2_board_1613": {
+  "EP4_s04_cheer": {
+   "score": 8.0,
+   "notes": "Fixed: Mom's arms now white sleeve tops + skin forearms, attached at shoulder, V reads. Nai Nai curls lighter grey, closer to ref; face still a touch tan."
+  },
+  "EP4_s01_grandpa_teen": {
+   "score": 7.5,
+   "notes": "Grandpa hair now shows strands, but as even vertical stripes on a dome (ribbed helmet). Ref is swept-back with fuller sides and a visible hairline. Teapot upright, still no pour (EP4hq agent's job)."
+  },
+  "EP2_s01_write": {
+   "score": 8.0,
+   "notes": "Fixed: Leo's write arm lies forward on the table with a single cuff, pencil visible. Mom's white sleeve tops are correct; her arms still sit a little wide of the torso."
+  },
+  "EP2_s08_grandma_teen_mom": {
+   "score": 8.0,
+   "notes": "Nai Nai skin lighter and curls softer grey, matches ref. Mom sleeves fixed. Minor: Nai Nai's near hand/cuff reads as a tan block at the left edge."
+  },
+  "EP3_s08_grandma_grandpa": {
+   "score": 7.0,
+   "notes": "Under the warm GRAND OPENING key light both heads of hair blow out to flat white: Grandpa's strands vanish (helmet again) and Nai Nai's curls go pure white (ref is mid-grey). Off-model, so capped at 7.",
+   "fix": "Darken hair albedo / add roughness and AO in the strand grooves so they survive warm key light; Nai Nai hair base mid-grey (ref), not near-white; check under this set's light specifically."
+  }
+ }
+}

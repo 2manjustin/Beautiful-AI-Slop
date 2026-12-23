@@ -1,0 +1,46 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "leo_laptop",
+   "sec": 4,
+   "action": "The camera begins wide on the booth, where the teenage boy with messy black hair and a blue jacket sits behind an open laptop showing a blank white page, the cook blurry and dim behind him. He pulls back slightly, then leans toward the screen, eyes widening, and says in an energetic young male voice: \"My Yale essay. Six hundred fifty words... about myself?\" One warm bright spot rests on his face while the background stays twice as dark. The camera eases in just after he leans and ends close on his worried face, his mouth hanging open."
+  },
+  {
+   "part": 1,
+   "start": "mia_table",
+   "sec": 4,
+   "action": "The tiny girl with pigtails and a yellow sweater stands on her chair beside the dumplings, rocking back a little before she leans forward. She jabs one small finger toward the laptop beyond the frame, chin high, and says in a bossy little girl's voice: \"Write, I am Leo. That is three.\" The warm light slides onto her face first, the table twice as dark. Her pigtails swing and settle late as the camera eases in and ends close on her smug, proud face."
+  },
+  {
+   "part": 1,
+   "start": "leo_closeup",
+   "sec": 4,
+   "action": "The teenage boy with messy black hair and a blue jacket sighs and tilts his head back slightly as a wind-up, then drops his forehead onto the wooden table with a dull thump exactly on contact. Half a second of silence follows, then he mumbles in an energetic young male voice, muffled and flat against the wood: \"Six hundred forty-seven to go.\" His messy hair bounces and settles late. The light stays on his face, the background twice as dark, and the camera ends close on him."
+  },
+  {
+   "part": 2,
+   "start": "mom_window",
+   "sec": 4,
+   "action": "The camera begins wide on the steamy kitchen window, where the mother in the red apron holds two plates and glances down at crumpled paper balls scattered across the floor, one rolling away with a faint crunch. She pulls back slightly, then leans out with a raised eyebrow and says in a brisk warm woman's voice: \"Leo. The floor is not a trash can.\" The warm light stays on her face, the kitchen twice as dark. Steam drifts and settles late as the camera eases in to end close on her stern face."
+  },
+  {
+   "part": 2,
+   "start": "servo_floor",
+   "sec": 6,
+   "action": "The small white robot on wheels with blue dot eyes and a crooked bow tie rolls slowly among crumpled paper balls, crunching one under a wheel, and says in a flat robotic voice: \"Beep. I ate four of them.\" The teenage boy with messy black hair and a blue jacket walks in from the right, eyebrows raised hopefully, and asks in an energetic young male voice: \"Were they good?\" The robot's blue eyes blink once, slowly, before it answers in the same flat robotic voice: \"Weak ending.\" The warm light moves first to whoever speaks, and the camera ends close on the robot's unimpressed eyes."
+  },
+  {
+   "part": 3,
+   "start": "leo_pillar",
+   "sec": 6,
+   "action": "The camera begins wide on the teenage boy with messy black hair and a blue jacket standing by the pennant, a crumpled sheet of paper in one hand. He pulls back slightly, clears his throat, then raises the sheet like a trophy and reads in an energetic young male voice, proud and loud: \"My name is Leo. I was born at a very young age.\" One warm bright spot sits on his beaming face while the room is twice as dark. The sheet quivers and settles late, and the camera eases in just after he lifts it, ending close on his grin."
+  },
+  {
+   "part": 3,
+   "start": "bao_window",
+   "sec": 6,
+   "action": "The camera begins wide on the kitchen window, where the huge chef with a big black mustache and tiny white hat stares down with a flat, unimpressed frown. He leans back slightly, then forward, and says in a booming dramatic man's voice: \"I have read better soup labels.\" From off-screen, the teenage boy asks in an energetic young male voice: \"Which soup?\" Half a second of silence passes while the chef's mustache twitches. He answers in his booming dramatic man's voice: \"All of them.\" The warm bright spot stays on him, steam curls after him, and the camera ends close on his face."
+  }
+ ]
+}

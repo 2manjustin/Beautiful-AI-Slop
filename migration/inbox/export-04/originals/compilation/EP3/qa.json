@@ -1,0 +1,158 @@
+[
+ {
+  "seg": 21,
+  "attempt": 5,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "POV was blocked by front-bench backrest -> camera from Leo's seat (dir 180); screen texture added (UV), gamma-darkened emission, no clearcoat, fstop 2.0, 48 samples (speckle)"
+ },
+ {
+  "seg": 22,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "pulled back + aim lower so the laptop reads; foreshortened typing hand soft in foreground; no face-down slump"
+ },
+ {
+  "seg": 23,
+  "attempt": 3,
+  "scores": {
+   "likeness": 2,
+   "set_lighting": 2,
+   "framing": 1,
+   "polish": 2,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "paper balls moved into the visible floor band; Mom's hold_tray forearms read oversized; wider framing than HQ clips (needed for the beat)"
+ },
+ {
+  "seg": 24,
+  "attempt": 5,
+  "scores": {
+   "likeness": 2,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 8,
+  "fixes": "Chef sheet-hair rendered as slab + black blocks -> modelled toque + side tufts; kitchen light 250 (was blown); Leo turned to camera, framed on Leo with Chef soft behind"
+ },
+ {
+  "seg": 25,
+  "attempt": 3,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "removed look_at (Grandma's curls covered her face in 3/4); Leo look -22 toward her"
+ },
+ {
+  "seg": 26,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 2,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "aimed at the photo mark instead of table centre"
+ },
+ {
+  "seg": 27,
+  "attempt": 3,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 2,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "close was cropping heads -> medium x0.85 push"
+ },
+ {
+  "seg": 28,
+  "attempt": 4,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "moved to open floor between front booths, faces forward (look 0), banner hung behind them in frame; original shows YOUNG grandparents \u2014 we keep reference looks"
+ },
+ {
+  "seg": 29,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "wider so laptop + propped photo show"
+ },
+ {
+  "seg": 30,
+  "attempt": 5,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 1,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "same screen fixes as 21; flat photo reads upside-down from this side (original's was mirrored too)"
+ },
+ {
+  "seg": 31,
+  "attempt": 1,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 1,
+   "polish": 2,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": ""
+ },
+ {
+  "seg": 32,
+  "attempt": 2,
+  "scores": {
+   "likeness": 3,
+   "set_lighting": 2,
+   "framing": 2,
+   "polish": 2,
+   "story": 1
+  },
+  "total": 9,
+  "fixes": "re-rendered with the new engine cheer V pose"
+ }
+]

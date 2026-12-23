@@ -1,0 +1,303 @@
+{
+ "episode": "EP3",
+ "json": "swarm/D/skill/episodes/vid_EP3.json",
+ "set_module": "swarm/D/skill/scripts/set_ep3.py",
+ "timing": "swarm/EP3/out/timing.json",
+ "render_note": "shots 1 and 10 (laptop screens) need BRICK_SAMPLES=48 to avoid denoiser speckle; output dir must be an absolute path",
+ "segments": [
+  {
+   "i": 21,
+   "start": 134.23,
+   "end": 137.15,
+   "shot": 1,
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "BOSS: THE PERSONAL ESSAY",
+     "sub": "",
+     "colour": "red",
+     "pos": "tc",
+     "progress_from": 1.0,
+     "progress_to": 1.0,
+     "progress_preview": 1.0,
+     "start": 136.0,
+     "end": 137.15,
+     "note": "wide red boss-health bar panel, top centre (orig ~x 330-1600, y 10-230)",
+     "width": 1310,
+     "width_src": "overlay.BOSS_W"
+    }
+   ],
+   "notes": "POV on laptop, blank 'Personal Essay' doc with cursor. Boss bar fades in ~136.0 s."
+  },
+  {
+   "i": 22,
+   "start": 137.15,
+   "end": 143.02,
+   "shot": 2,
+   "subtitles": [
+    {
+     "who": "TEEN",
+     "text": "Six hundred fifty words... about myself?",
+     "start": 137.6,
+     "end": 140.9
+    }
+   ],
+   "hud": [
+    {
+     "title": "BOSS: THE PERSONAL ESSAY",
+     "sub": "",
+     "colour": "red",
+     "pos": "tc",
+     "progress_from": 1.0,
+     "progress_to": 1.0,
+     "progress_preview": 1.0,
+     "start": 137.15,
+     "end": 143.02,
+     "note": "wide red boss-health bar panel, top centre (orig ~x 330-1600, y 10-230)",
+     "width": 1310,
+     "width_src": "overlay.BOSS_W"
+    }
+   ],
+   "notes": "Leo at family booth, laptop, worried. Original ends with him slumping face-down ~141-143 s; ours goes worried->sad (no slump act)."
+  },
+  {
+   "i": 23,
+   "start": 143.02,
+   "end": 151.02,
+   "shot": 3,
+   "subtitles": [
+    {
+     "who": "MOM",
+     "text": "Leo. The floor is not a trash can.",
+     "start": 146.6,
+     "end": 149.9
+    }
+   ],
+   "hud": [
+    {
+     "title": "BOSS HP: 100%",
+     "sub": "",
+     "colour": "red",
+     "pos": "tc",
+     "progress_preview": 1.0,
+     "start": 143.02,
+     "end": 151.0,
+     "width": 1310,
+     "width_src": "overlay.BOSS_W"
+    }
+   ],
+   "notes": "Mom walks in with dumpling tray, crumpled drafts on floor/table, Leo typing."
+  },
+  {
+   "i": 24,
+   "start": 151.02,
+   "end": 159.02,
+   "shot": 4,
+   "subtitles": [
+    {
+     "who": "TEEN",
+     "text": "My name is Leo. I was born at a very young age.",
+     "start": 151.6,
+     "end": 155.5
+    },
+    {
+     "who": "CHEF",
+     "text": "I have read better soup labels.",
+     "start": 156.0,
+     "end": 159.0
+    }
+   ],
+   "hud": [
+    {
+     "title": "ATTACK MISSED",
+     "sub": "0 DAMAGE",
+     "colour": "red",
+     "pos": "tr",
+     "progress_preview": null,
+     "start": 156.0,
+     "end": 159.02
+    }
+   ],
+   "notes": "Leo at the kitchen pass reading his essay; Chef (holding the page) soft in background."
+  },
+  {
+   "i": 25,
+   "start": 159.02,
+   "end": 162.15,
+   "shot": 5,
+   "subtitles": [
+    {
+     "who": "GRANDMA",
+     "text": "When we opened, we had four tables and one wok. And a lot of hope.",
+     "start": 160.0,
+     "end": 164.9
+    }
+   ],
+   "hud": [],
+   "notes": "Leo + Nai Nai at family booth (original storyteller is GRANDMA: green cardigan, silver curls, glasses), teapot + GRAND OPENING photo."
+  },
+  {
+   "i": 26,
+   "start": 162.15,
+   "end": 164.15,
+   "shot": 6,
+   "subtitles": [
+    {
+     "who": "GRANDMA",
+     "text": "When we opened, we had four tables and one wok. And a lot of hope.",
+     "start": 160.0,
+     "end": 164.9
+    }
+   ],
+   "hud": [],
+   "notes": "Insert: GRAND OPENING photo on the table, slow push (offscreen VO)."
+  },
+  {
+   "i": 27,
+   "start": 164.15,
+   "end": 168.02,
+   "shot": 7,
+   "subtitles": [
+    {
+     "who": "GRANDMA",
+     "text": "When we opened, we had four tables and one wok. And a lot of hope.",
+     "start": 160.0,
+     "end": 164.9
+    }
+   ],
+   "hud": [],
+   "notes": "Closer two-shot, both smile (subtitle ends 164.9)."
+  },
+  {
+   "i": 28,
+   "start": 168.02,
+   "end": 177.02,
+   "shot": 8,
+   "subtitles": [
+    {
+     "who": "GRANDMA",
+     "text": "Welcome! You are our very first customer!",
+     "start": 171.0,
+     "end": 174.4
+    },
+    {
+     "who": "GRANDPA",
+     "text": "Then I'll have everything.",
+     "start": 174.6,
+     "end": 176.9
+    }
+   ],
+   "hud": [
+    {
+     "title": "DAY ONE",
+     "sub": "TABLES: 4 · WOKS: 1 · HOPE: MAX",
+     "colour": "gold",
+     "pos": "tl",
+     "progress_preview": null,
+     "start": 169.0,
+     "end": 171.0,
+     "note": "original: 4 stacked lines (DAY ONE / TABLES: 4 / WOKS: 1 / HOPE: MAX), grey panel, gold border, top-left"
+    }
+   ],
+   "notes": "Flashback: Nai Nai welcomes the first customer under a GRAND OPENING banner (YALE pennant hidden). Original used young versions (black hair, red jacket); we keep the GRANDMA/GRANDPA reference looks (customer = GRANDPA: brown tweed + moustache)."
+  },
+  {
+   "i": 29,
+   "start": 177.02,
+   "end": 179.56,
+   "shot": 9,
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "BOSS: THE PERSONAL ESSAY",
+     "sub": "",
+     "colour": "red",
+     "pos": "tc",
+     "progress_from": 1.0,
+     "progress_to": 0.72,
+     "progress_preview": 0.88,
+     "start": 177.02,
+     "end": 179.56,
+     "note": "wide red boss-health bar panel, top centre (orig ~x 330-1600, y 10-230)",
+     "width": 1310,
+     "width_src": "overlay.BOSS_W"
+    }
+   ],
+   "notes": "Leo typing, determined; GRAND OPENING photo propped by laptop, dumpling plate."
+  },
+  {
+   "i": 30,
+   "start": 179.56,
+   "end": 181.36,
+   "shot": 10,
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "BOSS: THE PERSONAL ESSAY",
+     "sub": "",
+     "colour": "red",
+     "pos": "tc",
+     "progress_from": 0.45,
+     "progress_to": 0.15,
+     "progress_preview": 0.3,
+     "start": 179.56,
+     "end": 181.36,
+     "note": "wide red boss-health bar panel, top centre (orig ~x 330-1600, y 10-230)",
+     "width": 1310,
+     "width_src": "overlay.BOSS_W"
+    }
+   ],
+   "notes": "POV laptop with the typed essay."
+  },
+  {
+   "i": 31,
+   "start": 181.36,
+   "end": 182.36,
+   "shot": 11,
+   "subtitles": [],
+   "hud": [
+    {
+     "title": "BOSS: THE PERSONAL ESSAY",
+     "sub": "",
+     "colour": "red",
+     "pos": "tc",
+     "progress_from": 0.05,
+     "progress_to": 0.0,
+     "progress_preview": 0.02,
+     "start": 181.36,
+     "end": 182.36,
+     "note": "wide red boss-health bar panel, top centre (orig ~x 330-1600, y 10-230)",
+     "width": 1310,
+     "width_src": "overlay.BOSS_W"
+    }
+   ],
+   "notes": "Leo typing, determined, YALE pennant behind."
+  },
+  {
+   "i": 32,
+   "start": 182.36,
+   "end": 186.02,
+   "shot": 12,
+   "subtitles": [
+    {
+     "who": "TEEN",
+     "text": "Four tables. One wok. Done!",
+     "start": 183.6,
+     "end": 186.0
+    }
+   ],
+   "hud": [
+    {
+     "title": "BOSS DEFEATED",
+     "sub": "+25% QUEST PROGRESS",
+     "colour": "cyan",
+     "pos": "tc",
+     "progress_preview": null,
+     "start": 182.36,
+     "end": 186.02
+    }
+   ],
+   "notes": "Cheer (new V pose) + confetti."
+  }
+ ]
+}

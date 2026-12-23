@@ -1,0 +1,255 @@
+{
+  "episode": 1,
+  "title": "The Daily Juggle",
+  "style_prefix": "Stylized low-poly 3D animation,",
+  "continuity_suffix": "warm glowing red lanterns, dark wood paneling, red vinyl booths, cozy family Chinese restaurant, soft cinematic depth of field",
+  "music_bed": "bgm_lofi.wav",
+  "clips": [
+    {
+      "id": "p1_c1",
+      "time_range": "0-6.5s",
+      "source": {
+        "path": "assets/reference/clip1_reference.mp4",
+        "trim": [
+          0.0,
+          6.9
+        ]
+      },
+      "video_prompt": "Stylized low-poly 3D animation, close-up of a young adult character taping a crisp navy blue triangular wall banner above a red vinyl corner booth inside a glowing Chinese restaurant with red lanterns",
+      "voiceover": "Everyone's got a dream school. Mine is Yale. And this corner booth is where I'm building my ticket in.",
+      "sfx": [
+        {
+          "file": "inspiring_chime.wav",
+          "at": 0.2
+        }
+      ],
+      "hud": {
+        "quest_text": "MAIN QUEST: GET INTO YALE",
+        "quest_percent": 5,
+        "stamina_percent": 100
+      },
+      "vertical_focus_x": 0.4
+    },
+    {
+      "id": "p1_c2a",
+      "time_range": "6.5-11s",
+      "video_prompt": "Stylized low-poly 3D animation, medium shot of a young adult character setting a backpack down and sitting in a red vinyl corner booth of a cozy Chinese restaurant with glowing red lanterns, opening a laptop with blue stickers next to tea cups",
+      "voiceover": "Three-thirty PM. Backpack drops. Laptop opens.",
+      "sfx": [
+        {
+          "file": "backpack_thud.wav",
+          "at": 0.9
+        },
+        {
+          "file": "laptop_startup.wav",
+          "at": 2.4
+        }
+      ],
+      "hud": {
+        "stamina_percent": 100,
+        "objective": "SIDE QUEST: CALC PROBLEM SET"
+      },
+      "vertical_focus_x": 0.33,
+      "init": "ref_face"
+    },
+    {
+      "id": "p1_c2b",
+      "time_range": "11-15s",
+      "video_prompt": "Stylized low-poly 3D animation, close-up of a young adult character in a red vinyl corner booth stacking thick hardcover notebooks next to soy sauce packets and a glowing laptop, focused expression under warm lantern light",
+      "voiceover": "Calc first. Locked in.",
+      "sfx": [
+        {
+          "file": "page_flip.wav",
+          "at": 0.3
+        }
+      ],
+      "hud": {
+        "stamina_percent": 95,
+        "popup": "+30 INT",
+        "popup_at": 1.2
+      },
+      "vertical_focus_x": 0.33,
+      "init": "p1_c2a"
+    },
+    {
+      "id": "p1_c3",
+      "time_range": "15-23.5s",
+      "voiceover": "Then the door chimes. Table four wants menus. Table six wants more tea. My equations want me back.",
+      "sfx": [
+        {
+          "file": "door_chime.wav",
+          "at": 0.3
+        },
+        {
+          "file": "whoosh.wav",
+          "at": 3.0
+        },
+        {
+          "file": "page_flip.wav",
+          "at": 6.2
+        }
+      ],
+      "hud": {
+        "objective": "SIDE QUEST: SERVE TABLE 4",
+        "orders": 2,
+        "stamina_percent": 92
+      },
+      "vertical_focus_x": 0.45,
+      "video_prompt": "Stylized low-poly 3D animation, view toward the glass front door as two customers walk in, the bell above swings, the young adult character in a blue jacket and white shirt with black hair slides out of the booth in the foreground and hurries over holding menus, warm red lantern light",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, medium shot, the young adult character in a blue jacket and white shirt with black hair pours hot tea from a white teapot into cups for two seated customers at a wooden table, steam rising, he nods politely and glances back over his shoulder, red lanterns glowing",
+        "Stylized low-poly 3D animation, close-up insert of an abandoned open notebook on the booth table, a pencil rolls slowly across a half-finished page beside soy sauce packets and a laptop, steam from a teacup drifting, slow push-in, warm lantern light"
+      ],
+      "alt_inits": [
+        "kf_table_serving",
+        "kf_booth_notebook_closeup"
+      ],
+      "init": "kf_front_door"
+    },
+    {
+      "id": "p1_c4",
+      "time_range": "23.5-30.5s",
+      "voiceover": "Sit down. Solve one line. Stand up. Sit down. Solve one line. Stand up.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 0.4
+        },
+        {
+          "file": "whoosh.wav",
+          "at": 2.4
+        },
+        {
+          "file": "cash_register_ding.wav",
+          "at": 5.4
+        }
+      ],
+      "hud": {
+        "objective": "SIDE QUEST: RING UP TAKEOUT",
+        "orders": 3,
+        "quest_percent": 7,
+        "stamina_percent": 85,
+        "popup": "+5 XP",
+        "popup_at": 5.6
+      },
+      "vertical_focus_x": 0.4,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair drops into the red vinyl booth, scribbles one fast line in a notebook beside the laptop, then looks up to the right and springs back out of the seat, quick comedic timing, warm red lanterns",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair stands behind the front counter, presses keys on the cash register, the drawer slides open, he hands a white paper takeout bag to a smiling customer and waves, warm lantern light"
+      ],
+      "alt_inits": [
+        "kf_register_counter"
+      ],
+      "init": "p1_c2a"
+    },
+    {
+      "id": "p1_c5",
+      "time_range": "30.5-38.5s",
+      "voiceover": "Every interruption eats ten minutes. Homework's at forty percent. And the clock keeps ticking toward Friday at six.",
+      "sfx": [
+        {
+          "file": "heartbeat.wav",
+          "at": 0.5
+        },
+        {
+          "file": "page_flip.wav",
+          "at": 4.6
+        }
+      ],
+      "hud": {
+        "objective": "CALC SET: 40%",
+        "orders": 3,
+        "stamina_percent": 78
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, close-up insert of a round wall clock between glowing red lanterns, the minute hand sweeps steadily forward, lanterns sway gently, slow push-in, warm light, ominous mood",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, close-up of hands at the booth table erasing a line in a notebook, then the pencil taps nervously against the page, soy sauce packets and a laptop nearby, shallow depth of field, warm lantern light"
+      ],
+      "alt_inits": [
+        "kf_booth_notebook_closeup"
+      ],
+      "init": "kf_wall_clock"
+    },
+    {
+      "id": "p1_c6",
+      "time_range": "38.5-46s",
+      "voiceover": "Dad's already prepping in the kitchen. He doesn't say it, but I know what six o'clock means.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 0.6
+        }
+      ],
+      "hud": {
+        "stamina_percent": 75
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, an older man in a white apron tosses vegetables in a wok, bright flames burst up, he wipes his brow and glances at the clock on the wall, steam and orange glow fill the kitchen, slow push-in",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, at the kitchen pass window, the young adult character in a blue jacket and white shirt with black hair stacks clean plates beside the heat lamps, an older man cooking at a wok behind him nods without speaking, steam drifting, warm light"
+      ],
+      "alt_inits": [
+        "kf_kitchen_pass"
+      ],
+      "init": "kf_kitchen_wok"
+    },
+    {
+      "id": "p1_c7",
+      "time_range": "46-50.5s",
+      "voiceover": "So I race to finish one more problem.",
+      "sfx": [
+        {
+          "file": "keyboard_typing.wav",
+          "at": 0.3
+        }
+      ],
+      "hud": {
+        "stamina_percent": 72,
+        "popup": "+20 INT",
+        "popup_at": 2.8
+      },
+      "vertical_focus_x": 0.35,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair hunches over the laptop in the red vinyl booth and types furiously, eyes darting between the screen and a notebook, quick push-in on his determined face, warm red lanterns",
+      "init": "p1_c2b"
+    },
+    {
+      "id": "p1_c8",
+      "time_range": "50.5-58s",
+      "voiceover": "Six o'clock. Door chime. Then another. And another. Boss wave incoming.",
+      "sfx": [
+        {
+          "file": "door_chime.wav",
+          "at": 0.3
+        },
+        {
+          "file": "door_chime.wav",
+          "at": 1.6
+        },
+        {
+          "file": "door_chime.wav",
+          "at": 2.6
+        },
+        {
+          "file": "boss_wave_music.wav",
+          "at": 4.4
+        }
+      ],
+      "hud": {
+        "orders": 12,
+        "stamina_percent": 70,
+        "alert_banner": "BOSS WAVE INCOMING: FRIDAY RUSH",
+        "alert_at": 4.6
+      },
+      "vertical_focus_x": 0.4,
+      "video_prompt": "Stylized low-poly 3D animation, view toward the glass front door as a steady stream of customers pours into the restaurant, the bell above swings hard, coats and chatter, red lanterns swaying, camera slowly pulls back",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair in the red vinyl booth looks up from the laptop with wide eyes, slowly closes the laptop lid and swallows hard, background crowd moving past, warm lantern light dims slightly, slow push-in"
+      ],
+      "alt_inits": [
+        "p1_c2b"
+      ],
+      "init": "kf_front_door"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+entry_id,disposition,destination,note
+EXP-01-A-001,canonical,projects/corner-booth-to-yale/voices/README.md,clips and transcripts copied byte for byte
+EXP-01-A-002,canonical,projects/corner-booth-to-yale/voices/takes/ep02/approved.json,seven takes copied byte for byte; four of six Ep 2 takes marked as not separately approved
+EXP-01-A-004,open-question,projects/corner-booth-to-yale/voices/README.md,recordings left out; rule in knowledge/audio/README.md
+EXP-01-A-005,merged,projects/corner-booth-to-yale/voices/README.md,missing takes and customer voices listed
+EXP-01-C-002,superseded,projects/corner-booth-to-yale/voices/README.md,Leo 04 is current
+EXP-01-C-003,superseded,projects/corner-booth-to-yale/voices/README.md,strong accent is current
+EXP-01-C-007,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,"resolved: voice stays, acting changes"
+EXP-01-C-009,superseded,projects/corner-booth-to-yale/voices/cast.json,AI voices are approved; old rule must not be copied
+EXP-01-C-010,rejected-recorded,providers/elevenlabs.md,paid service
+EXP-01-D-001,canonical,knowledge/audio/voices.md,"engine built; app never built, proposed only, also open question in the project voices README"
+EXP-01-D-002,canonical,providers/qwen-tts.md,
+EXP-01-D-004,merged,knowledge/audio/voices.md,design then clone
+EXP-01-D-005,superseded,projects/corner-booth-to-yale/voices/recipes/leo.json,replaced by D-006
+EXP-01-D-006,canonical,projects/corner-booth-to-yale/voices/cast.json,
+EXP-01-D-007,canonical,projects/corner-booth-to-yale/voices/recipes/mom.json,
+EXP-01-D-008,canonical,projects/corner-booth-to-yale/voices/recipes/grandpa.json,
+EXP-01-D-010,canonical,projects/corner-booth-to-yale/voices/takes/ep01/approved.json,
+EXP-01-D-011,merged,knowledge/audio/README.md,part of the natural speed rule
+EXP-01-D-013,merged,projects/corner-booth-to-yale/voices/takes/ep02/approved.json,Ep 2 lines are AI voices
+EXP-01-D-014,historical,migration/inbox/export-01/DECISIONS.md,old Ep 2 script was replaced; Mandarin rule kept in DELIVERY.md
+EXP-01-D-017,canonical,projects/corner-booth-to-yale/voices/takes/ep02/approved.json,
+EXP-01-D-018,historical,migration/inbox/export-01/DECISIONS.md,old Ep 3 script was replaced
+EXP-01-D-019,historical,migration/inbox/export-01/DECISIONS.md,old Ep 4 script was replaced; no takes were made
+EXP-01-K-001,canonical,knowledge/audio/README.md,
+EXP-01-K-010,canonical,providers/qwen-tts.md,
+EXP-01-K-011,canonical,providers/qwen-tts.md,line citation corrected by CHAT-VOICE-06
+EXP-01-K-012,canonical,knowledge/audio/voices.md,
+EXP-01-K-013,canonical,knowledge/audio/voices.md,
+EXP-01-K-014,canonical,knowledge/audio/voices.md,
+EXP-01-K-015,canonical,providers/chatterbox.md,
+EXP-01-K-016,canonical,providers/voxcpm2.md,"experimental, proposed fallback"
+EXP-01-K-017,rejected-recorded,knowledge/audio/rejected.md,
+EXP-01-K-018,canonical,knowledge/audio/README.md,natural speed rule
+EXP-01-K-019,canonical,knowledge/audio/voices.md,
+EXP-01-K-020,merged,knowledge/audio/mix.md,Mom part also in DELIVERY.md
+EXP-01-K-032,canonical,projects/corner-booth-to-yale/voices/README.md,
+EXP-01-K-033,canonical,projects/corner-booth-to-yale/voices/takes/ep01/approved.json,with takes/ep02 and takes/ep03
+EXP-01-K-034,canonical,knowledge/audio/mix.md,
+EXP-01-K-036,open-question,projects/corner-booth-to-yale/voices/README.md,origin of the first Mom and Grandpa clips unknown
+EXP-01-P-001,canonical,projects/corner-booth-to-yale/voices/recipes/leo.json,all ten descriptions
+EXP-01-P-002,rejected-recorded,projects/corner-booth-to-yale/voices/recipes/mom.json,Grandpa version in recipes/grandpa.json
+EXP-01-P-003,rejected-recorded,projects/corner-booth-to-yale/voices/recipes/mom.json,too weak; full wording stays in the inbox script accent.py
+EXP-01-P-004,canonical,projects/corner-booth-to-yale/voices/recipes/mom.json,and recipes/grandpa.json; base clips only on the PC (CHAT-VOICE-05)
+EXP-01-P-006,canonical,projects/corner-booth-to-yale/voices/recipes/leo.json,texts also in every voice.json
+EXP-01-P-007,canonical,knowledge/audio/voices.md,marked as seen in single runs
+EXP-01-P-008,merged,projects/corner-booth-to-yale/voices/takes/ep01/approved.json,released lines kept; replaced lines only in the inbox
+EXP-01-W-001,canonical,knowledge/audio/voices.md,tool: studio/voice/design_voice.py
+EXP-01-W-002,canonical,knowledge/audio/voices.md,tool: studio/voice/accent_voice.py
+EXP-01-W-003,canonical,studio/voice/README.md,tool: studio/voice/make_lines.py
+EXP-02-K-012,canonical,knowledge/audio/README.md,
+EXP-02-K-050,merged,projects/corner-booth-to-yale/voices/README.md,
+EXP-02-K-051,canonical,knowledge/audio/README.md,CURRENT rule; the label rejected in the export is wrong
+EXP-02-K-052,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,
+EXP-02-K-053,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,
+EXP-02-K-054,canonical,knowledge/audio/mix.md,
+EXP-02-K-055,canonical,knowledge/audio/mix.md,
+EXP-02-K-056,canonical,knowledge/audio/mix.md,approval limits from CHAT-RENDERS-05 noted; rejections in rejected.md
+EXP-02-P-010,merged,projects/corner-booth-to-yale/voices/recipes/mom.json,"this wording is route T, not the locked take"
+EXP-02-P-011,merged,projects/corner-booth-to-yale/voices/recipes/grandpa.json,
+EXP-02-P-012,merged,projects/corner-booth-to-yale/voices/recipes/leo.json,"resolved: sample 04 = description 4, same checksum"
+EXP-02-P-013,canonical,projects/corner-booth-to-yale/voices/DELIVERY.md,
+EXP-02-P-014,rejected-recorded,knowledge/audio/rejected.md,
+EXP-02-W-003,merged,knowledge/audio/voices.md,
+EXP-02-W-004,canonical,knowledge/audio/voices.md,tool for step 3: studio/voice/act_line.py; scripts for steps 4 and 5 incomplete in the exports
+EXP-04-A-003,historical,migration/inbox/export-04/ASSETS.md,"music underneath, not production voices"
+EXP-04-D-003,historical,migration/inbox/export-04/DECISIONS.md,replaced by Leo 04
+EXP-04-D-018,historical,migration/inbox/export-04/DECISIONS.md,only about who speaks in the old compilation video
+EXP-04-K-063,superseded,knowledge/audio/rejected.md,locked voices replace the samples

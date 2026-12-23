@@ -1,0 +1,46 @@
+{
+  "id": "MOM",
+  "display": "MOM",
+  "role": "Runs the kitchen pass. Loud and loving.",
+  "age": "adult (40s)",
+  "personality": "Warm, bossy, fast-talking, proud. Catchphrase: 'LEO! Table four!'",
+  "silhouette": "Square figure with a black side-swept bob-and-bun, white puffed short sleeves and a big red apron",
+  "build": {
+    "height": "1.00 (same as Leo)",
+    "body": "Square blocky torso, short puffed sleeve caps over bare peach forearms, block legs",
+    "head": "Rounded-cube head, same size as Leo's"
+  },
+  "head": {
+    "skin": "warm peach",
+    "skin_hex": "#F2C29B",
+    "eyes": "black oval printed eyes with a white glint and two small upturned lash flicks at the outer corners",
+    "brows": "thin arched dark printed brows",
+    "mouth": "soft closed smile with a hint of rose-pink lip colour",
+    "nose": "tiny nose dot",
+    "extras": "faint rosy cheeks"
+  },
+  "hair": {
+    "style": "sleek molded hair: side part on her left, long side-swept bangs across the forehead to her right temple, sides cover the ears down to the jaw, a low round bun at the nape",
+    "color": "glossy black",
+    "hex": "#0E0E11",
+    "detail": "forehead partly visible under the sweep; bun is visible from 3/4 and back views"
+  },
+  "outfit": [
+    {"item": "short-sleeve blouse", "color": "warm white", "hex": "#F7F3EA", "material": "cotton", "detail": "rounded puffed sleeve caps, small notched keyhole neckline"},
+    {"item": "bib apron", "color": "tomato red", "hex": "#B8333A", "material": "canvas fabric with seams", "detail": "neck straps, waist ties at both sides, large front pocket on the skirt, falls to the knees"},
+    {"item": "capri pants", "color": "black-navy", "hex": "#1B1D2A", "material": "fabric", "detail": "end mid-shin with a band of bare peach skin above the shoes"},
+    {"item": "flat shoes", "color": "black", "hex": "#151515", "material": "glossy plastic", "detail": "simple flats"}
+  ],
+  "hands": "peach C-shaped claw hands",
+  "accessories": [],
+  "signature_props": ["order slips", "steaming dumpling basket", "ladle"],
+  "expressions": {"default": "smile", "range": ["smile", "grin", "open", "angry", "worried", "smirk", "shock"]},
+  "signature_poses": ["leaning through the kitchen pass-through window", "hands on hips", "pointing at Leo"],
+  "never": ["no glasses", "apron is always red, never white", "hair always black with the low bun (never loose long hair, never a ponytail)", "no earrings or jewellery"],
+  "voice": {"kokoro": "af_bella", "speed": 1.1, "cents": 0,
+            "higgsfield": "warm, energetic mother's voice, loud and loving, slightly brisk"},
+  "sheet": {"file": "sheet_A.png", "position": "2nd from left"},
+  "blender": {"skin": "#F2C29B", "hair": "bun", "hair_color": "#0E0E11", "brow": "#141414", "lashes": true,
+              "shirt": "#F7F3EA", "short_sleeves": true, "keyhole": true, "capri": true, "seam": "#3A3A3A",
+              "apron": true, "apron_c": "#B8333A", "pants": "#1B1D2A", "shoes": "#151515"}
+}

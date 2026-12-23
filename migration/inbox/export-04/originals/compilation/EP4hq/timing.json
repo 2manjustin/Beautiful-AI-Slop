@@ -1,0 +1,79 @@
+{
+ "fps": 24,
+ "shots": [
+  {
+   "seg": 34,
+   "dur": 8.79,
+   "lines": [
+    {
+     "who": "GRANDPA",
+     "text": "Yale, eh? Class of '78.",
+     "start": 5.92,
+     "end": 8.75,
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "seg": 35,
+   "dur": 0.5,
+   "lines": []
+  },
+  {
+   "seg": 36,
+   "dur": 0.83,
+   "lines": []
+  },
+  {
+   "seg": 37,
+   "dur": 6.88,
+   "lines": [
+    {
+     "who": "GRANDPA",
+     "text": "Sit down, son. Let's practice.",
+     "start": 2.46,
+     "end": 5.21,
+     "expr": "grin",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "seg": 38,
+   "dur": 8.08,
+   "lines": [
+    {
+     "who": "GRANDMA",
+     "text": "Coaching fee. Six dumplings.",
+     "start": 2.08,
+     "end": 5.0,
+     "expr": "smirk",
+     "after": "smile"
+    },
+    {
+     "who": "GRANDPA",
+     "text": "Madam, I'd have done it for three.",
+     "start": 5.5,
+     "end": 8.08,
+     "expr": "open",
+     "after": "smile"
+    }
+   ]
+  },
+  {
+   "seg": 39,
+   "dur": 1.96,
+   "lines": [
+    {
+     "who": "TEEN",
+     "text": "Deal!",
+     "start": 1.09,
+     "end": 1.92,
+     "expr": "grin",
+     "after": "grin"
+    }
+   ]
+  }
+ ]
+}

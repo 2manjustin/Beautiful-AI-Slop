@@ -1,0 +1,3 @@
+1ba857da0d4e0ed9ff0792e4bf179a3a *../../shots/ep4.py
+18e26b1b134154157a5847692bbe627c *../../cast/cast_ep4.py
+ebefb7a6af85224fef95bf7209dd7831 *../../places/places_ep4.py

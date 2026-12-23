@@ -1,0 +1,187 @@
+{
+ "episode": "EP5",
+ "episode_json": "swarm/D/skill/episodes/vid_EP5.json",
+ "set_module": "swarm/D/skill/scripts/set_ep5.py",
+ "render_note": "render ONE shot per director call (--shots N): set_ep5 reads --shots to apply that shot's 'ep5' dressing. timing: swarm/EP5/render/timing.json",
+ "segments": [
+  {
+   "i": 45,
+   "start": 252.82,
+   "end": 260.61,
+   "shot": 1,
+   "subs": [
+    {
+     "t": [
+      2.0,
+      4.9
+     ],
+     "who": "MOM",
+     "text": "Leo. That table is already clean."
+    },
+    {
+     "t": [
+      5.0,
+      7.3
+     ],
+     "who": "TEEN",
+     "text": "It could be cleaner."
+    }
+   ],
+   "hud": {
+    "text": "DECISION IN / 00:10:00 counting down (00:09:58 at 1.5 s)",
+    "colour": "cyan glass",
+    "pos": "top centre-left",
+    "t": [
+     0.0,
+     7.79
+    ]
+   },
+   "notes": "Original: Leo standing left wiping a small table (laptop 'DECISION PENDING' + teapot), Mom standing right. Ours: lone table, Leo 3/4 wiping with a rag (note prop), Mom right with hands on hips, laptop + teapot, medium framing."
+  },
+  {
+   "i": 46,
+   "start": 260.61,
+   "end": 268.61,
+   "shot": 2,
+   "subs": [
+    {
+     "t": [
+      3.5,
+      5.4
+     ],
+     "who": "MOM",
+     "text": "Nobody breathe."
+    }
+   ],
+   "hud": {
+    "text": "FINAL STAGE / DECISION DAY",
+    "colour": "cyan glass",
+    "pos": "top centre",
+    "t": [
+     0.6,
+     8.0
+    ]
+   },
+   "notes": "Original: Leo at laptop in family booth, 7 family/staff standing in a ring (2 chefs, Nai Nai, Mom, Grandpa, 2 extras). Ours: Leo at laptop, Mei, Chef, Nai Nai, Mom, Grandpa, Mr. Wu around the booth (Bao-Bot dropped: fell out of frame). REVIEW: crowd now Mei, Nai Nai, Mom, Grandpa tight around Leo; Chef (broken toque) and Mr. Wu dropped."
+  },
+  {
+   "i": 47,
+   "start": 268.61,
+   "end": 276.69,
+   "shot": 3,
+   "subs": [],
+   "hud": null,
+   "notes": "Original: close-up of anxious Leo with sweat drops, Grand Opening photo upper-left, fu poster upper-right, eyes close at ~4 s. Ours: same close-up with push-in, wall photo + fu dressed in; no sweat decal (figure_ref has no sweat fx). REVIEW: sweat drops + laptop face glow added via set_ep5 dressing."
+  },
+  {
+   "i": 49,
+   "start": 284.77,
+   "end": 293.65,
+   "shot": 4,
+   "subs": [
+    {
+     "t": [
+      0.6,
+      3.9
+     ],
+     "who": "GRANDMA",
+     "text": "Four tables. One wok. And now, you."
+    },
+    {
+     "t": [
+      4.4,
+      7.5
+     ],
+     "who": "TEEN",
+     "text": "I'm taking this photo with me."
+    }
+   ],
+   "hud": {
+    "text": "HIDDEN ACHIEVEMENT / FOUR TABLES, ONE WOK",
+    "colour": "gold glass",
+    "pos": "top centre",
+    "t": [
+     5.8,
+     8.88
+    ]
+   },
+   "notes": "Original: Leo (left) and Nai Nai (right, glasses, green) seated at the booth, standing Grand Opening photo, teapot, teacup, YALE pennant at right edge. Ours matches (speaker is Nai Nai/GRANDMA, not Grandpa)."
+  },
+  {
+   "i": 50,
+   "start": 293.65,
+   "end": 302.65,
+   "shot": 5,
+   "subs": [
+    {
+     "t": [
+      7.2,
+      9.0
+     ],
+     "who": "TEEN",
+     "text": "...Oh no."
+    }
+   ],
+   "hud": [
+    {
+     "text": "MAIN QUEST COMPLETE / GET INTO YALE - 100% (+bar)",
+     "colour": "cyan glass",
+     "pos": "right, mid-height",
+     "t": [
+      2.6,
+      5.3
+     ]
+    },
+    {
+     "text": "NEW QUEST UNLOCKED / SURVIVE FRESHMAN YEAR",
+     "colour": "orange/gold glass",
+     "pos": "right, lower-middle",
+     "t": [
+      5.6,
+      9.0
+     ]
+    }
+   ],
+   "notes": "Original: Leo points at / stands beside the YALE pennant (first 2 s pointing), content eyes-closed smile, then worried 'Oh no'. Ours: Leo standing by a lowered YALE pennant, smile; act/expr changes for motion in phase 2 (point 0-2 s, worried at 7 s)."
+  }
+ ],
+ "board_hud_px_1920": {
+  "45": [
+   "DECISION IN",
+   "00:09:57",
+   "cyan",
+   [
+    960,
+    165
+   ]
+  ],
+  "46": [
+   "FINAL STAGE",
+   "DECISION DAY",
+   "cyan",
+   [
+    960,
+    150
+   ]
+  ],
+  "49": [
+   "HIDDEN ACHIEVEMENT",
+   "FOUR TABLES, ONE WOK",
+   "gold",
+   [
+    960,
+    150
+   ]
+  ],
+  "50": [
+   "MAIN QUEST COMPLETE",
+   "GET INTO YALE - 100% (bar 1.0)",
+   "cyan",
+   [
+    1440,
+    640
+   ]
+  ],
+  "note": "see review/mkboard.py; 50 second panel NEW QUEST UNLOCKED / SURVIVE FRESHMAN YEAR orange ~[1440,820] from 5.6 s"
+ }
+}

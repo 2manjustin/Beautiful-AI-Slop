@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "export_id": "EXP-NN",
+  "branch": "migration/export-NN",
+  "export_directory": "migration/inbox/export-NN",
+  "source": {
+    "title": "",
+    "environment": "",
+    "reference": "",
+    "dates": ""
+  },
+  "status": "extracting",
+  "delivery": "git",
+  "github_access": { "read": "not_tested", "push": "not_tested" },
+  "coverage": { "reviewed": "", "gaps": [] },
+  "assets": [],
+  "blockers": []
+}

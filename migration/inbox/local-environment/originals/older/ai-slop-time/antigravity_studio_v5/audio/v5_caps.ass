@@ -1,0 +1,101 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Arial Black,76,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,65,65,255,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.04,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}IT COSTS $90
+Dialogue: 0,0:00:01.04,0:00:02.20,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)},000 A YEAR.
+Dialogue: 0,0:00:02.74,0:00:03.92,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}LAST TUESDAY, MY
+Dialogue: 0,0:00:03.92,0:00:04.94,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FAMILY'S TAKEOUT SHOP
+Dialogue: 0,0:00:04.94,0:00:05.82,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}MADE $14.
+Dialogue: 0,0:00:06.59,0:00:08.05,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}LEO,{\c&H00FFFF&} STOP STARING
+Dialogue: 0,0:00:08.05,0:00:08.63,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}AT THAT SCREEN
+Dialogue: 0,0:00:08.63,0:00:09.27,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FOR ONE MINUTE.
+Dialogue: 0,0:00:09.79,0:00:10.69,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}TABLE{\c&H00FFFF&} {\c&H00D7FF&}FOUR{\c&H00FFFF&} IS
+Dialogue: 0,0:00:10.69,0:00:11.53,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}WAITING ON {\c&H00D7FF&}HOT{\c&H00FFFF&}
+Dialogue: 0,0:00:11.53,0:00:11.81,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}DUMPLINGS.{\c&H00FFFF&}
+Dialogue: 0,0:00:12.36,0:00:12.74,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THAT'S MY {\c&H00D7FF&}MOM.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.28,0:00:13.60,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}SHE GETS UP
+Dialogue: 0,0:00:13.60,0:00:14.48,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}AT 5 EVERY
+Dialogue: 0,0:00:14.48,0:00:15.24,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}MORNING{\c&H00FFFFFF&} TO FULL
+Dialogue: 0,0:00:15.24,0:00:16.40,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}DOUGH. AND SHE
+Dialogue: 0,0:00:16.40,0:00:17.18,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}STILL THINKS {\c&H00D7FF&}YALE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.18,0:00:17.88,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}IS JUST AN
+Dialogue: 0,0:00:17.88,0:00:18.86,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}OVERPRICED {\c&H00D7FF&}SWEATSHIRT.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.17,0:00:19.77,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}SIT DOWN AND
+Dialogue: 0,0:00:19.77,0:00:20.75,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}EAT{\c&H00FFAA&} {\c&H00D7FF&}FIRST{\c&H00FFAA&} {\c&H00D7FF&}LEO.{\c&H00FFAA&}
+Dialogue: 0,0:00:21.21,0:00:21.95,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}YOUR {\c&H00D7FF&}BOOKS{\c&H00FFAA&} ARE
+Dialogue: 0,0:00:21.95,0:00:22.61,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}NOT GOING TO
+Dialogue: 0,0:00:22.61,0:00:23.13,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}RUN AWAY.
+Dialogue: 0,0:00:23.49,0:00:24.77,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}SHE'S RIGHT, {\c&H00D7FF&}GRANDSON.{\c&H00FFD2&}
+Dialogue: 0,0:00:25.43,0:00:26.17,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}EVEN A GENIUS
+Dialogue: 0,0:00:26.17,0:00:27.49,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}NEEDS {\c&H00D7FF&}WARM{\c&H00FFD2&} {\c&H00D7FF&}SOUP{\c&H00FFD2&}
+Dialogue: 0,0:00:27.49,0:00:28.59,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}BEFORE HE CHANGES
+Dialogue: 0,0:00:28.59,0:00:29.07,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THE {\c&H00D7FF&}WORLD.{\c&H00FFD2&}
+Dialogue: 0,0:00:29.48,0:00:30.90,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}$14 DOESN'T COVER
+Dialogue: 0,0:00:30.90,0:00:31.82,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THE {\c&H00D7FF&}ELECTRIC{\c&H00D7FF&} {\c&H00D7FF&}BILL,{\c&H00D7FF&}
+Dialogue: 0,0:00:32.06,0:00:33.34,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}KID. YOUR MOM
+Dialogue: 0,0:00:33.34,0:00:34.42,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}HAS UNTIL {\c&H00D7FF&}FRIDAY{\c&H00D7FF&}
+Dialogue: 0,0:00:34.42,0:00:35.32,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}BEFORE THE CITY
+Dialogue: 0,0:00:35.32,0:00:36.12,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}SHUTS THE {\c&H00D7FF&}LIGHTS{\c&H00D7FF&}
+Dialogue: 0,0:00:36.12,0:00:36.42,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}OFF.
+Dialogue: 0,0:00:36.80,0:00:37.22,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}I SAT BACK
+Dialogue: 0,0:00:37.22,0:00:38.06,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}DOWN AND STARED
+Dialogue: 0,0:00:38.06,0:00:38.86,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}AT THE ALSA
+Dialogue: 0,0:00:38.86,0:00:40.36,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}PROMPT. DESCRIBE THE
+Dialogue: 0,0:00:40.36,0:00:41.26,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}COMMUNITY{\c&H00FFFFFF&} YOU COME
+Dialogue: 0,0:00:41.26,0:00:42.26,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FROM. HOW DO
+Dialogue: 0,0:00:42.26,0:00:42.84,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}I WRITE ABOUT
+Dialogue: 0,0:00:42.84,0:00:44.22,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}SESAME{\c&H00FFFFFF&} OIL AND
+Dialogue: 0,0:00:44.22,0:00:45.00,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}OVERDUE RINS?
+Dialogue: 0,0:00:45.32,0:00:45.82,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}YOU SKIPPED IN
+Dialogue: 0,0:00:45.82,0:00:46.96,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}OR AGAIN. I
+Dialogue: 0,0:00:46.96,0:00:48.02,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}LEFT EXTRA PORK
+Dialogue: 0,0:00:48.02,0:00:48.76,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}DUMPLINGS{\c&H00FFFF&} ON THE
+Dialogue: 0,0:00:48.76,0:00:49.80,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}COUNTER. IF YOU'RE
+Dialogue: 0,0:00:49.80,0:00:50.24,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}GOING TO STAY
+Dialogue: 0,0:00:50.24,0:00:50.78,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}UP THIS LATE,
+Dialogue: 0,0:00:51.14,0:00:51.76,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}DON'T {\c&H00D7FF&}WASTE{\c&H00FFFF&} YOUR
+Dialogue: 0,0:00:51.76,0:00:51.94,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}SHOT.{\c&H00FFFF&}
+Dialogue: 0,0:00:52.31,0:00:52.87,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THAT'S THE CLOSEST
+Dialogue: 0,0:00:52.87,0:00:53.89,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}MY {\c&H00D7FF&}MOM{\c&H00FFFFFF&} GETS
+Dialogue: 0,0:00:53.89,0:00:54.47,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}TO SAYING I
+Dialogue: 0,0:00:54.47,0:00:55.49,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}LOVE{\c&H00FFFFFF&} YOU. SHE
+Dialogue: 0,0:00:55.49,0:00:56.35,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}DOESN'T GIVE {\c&H00D7FF&}SPEECHES.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:57.03,0:00:57.45,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}SHE JUST PUTS
+Dialogue: 0,0:00:57.45,0:00:58.15,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}MORE {\c&H00D7FF&}FOOD{\c&H00FFFFFF&} IN
+Dialogue: 0,0:00:58.15,0:00:58.39,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THE {\c&H00D7FF&}BOWL.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:58.77,0:00:59.83,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}STUDY{\c&H00FFD8&} {\c&H00D7FF&}FUEL{\c&H00FFD8&} DETECTED.
+Dialogue: 0,0:01:00.43,0:01:02.17,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FRESH BALBUND'S DELIVERED.
+Dialogue: 0,0:01:02.93,0:01:04.29,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}REMINDER, EVEN FUTURE
+Dialogue: 0,0:01:04.29,0:01:05.21,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}YALE{\c&H00FFD8&} STUDENTS NEED
+Dialogue: 0,0:01:05.21,0:01:05.85,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}TO DRINK {\c&H00D7FF&}WATER.{\c&H00FFD8&}
+Dialogue: 0,0:01:06.18,0:01:06.48,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FOR A LONG
+Dialogue: 0,0:01:06.48,0:01:07.66,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}TIME, I THOUGHT
+Dialogue: 0,0:01:07.66,0:01:08.30,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THIS LITTLE {\c&H00D7FF&}SHOP{\c&H00FFFFFF&}
+Dialogue: 0,0:01:08.30,0:01:08.96,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}WAS HOLDING ME
+Dialogue: 0,0:01:08.96,0:01:10.12,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}BACK. NOW I
+Dialogue: 0,0:01:10.12,0:01:11.58,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FINALLY {\c&H00D7FF&}REALIZE{\c&H00FFFFFF&} THIS
+Dialogue: 0,0:01:11.58,0:01:12.56,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}PLACE IS MY
+Dialogue: 0,0:01:12.56,0:01:13.26,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}WHOLE{\c&H00FFFFFF&} {\c&H00D7FF&}ESSAY.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:13.66,0:01:14.10,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}BUT ONE MORE
+Dialogue: 0,0:01:14.10,0:01:15.46,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}THING, LEO, THE
+Dialogue: 0,0:01:15.46,0:01:16.28,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}WALK IN {\c&H00D7FF&}FREEZER{\c&H00D7FF&}
+Dialogue: 0,0:01:16.28,0:01:17.92,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}JUST {\c&H00D7FF&}DIED.{\c&H00D7FF&} THAT'S
+Dialogue: 0,0:01:17.92,0:01:19.18,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}$4 ,000 BY
+Dialogue: 0,0:01:19.18,0:01:19.54,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}MORNING.{\c&H00D7FF&}
+Dialogue: 0,0:01:19.91,0:01:20.53,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}PART{\c&H00FFD8&} 2 DROPS
+Dialogue: 0,0:01:20.53,0:01:22.41,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}TOMORROW. SHOULD LEO
+Dialogue: 0,0:01:22.41,0:01:23.07,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}USE HIS SAVINGS
+Dialogue: 0,0:01:23.07,0:01:23.75,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}FOR THE {\c&H00D7FF&}FREEZER{\c&H00FFD8&}
+Dialogue: 0,0:01:23.75,0:01:24.75,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}OR SUBMIT HIS
+Dialogue: 0,0:01:24.75,0:01:25.55,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}YALE {\c&H00D7FF&}ESSAY{\c&H00FFD8&} TONIGHT?
+Dialogue: 0,0:01:26.37,0:01:27.45,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}COMMENT{\c&H00FFD8&} {\c&H00D7FF&}FREEZER{\c&H00FFD8&} OR
+Dialogue: 0,0:01:27.45,0:01:27.73,Pop,,0,0,0,,{\fscx92\fscy92\t(0,75,\fscx103\fscy103)\t(75,140,\fscx100\fscy100)}{\c&H00D7FF&}ESSAY?{\c&H00FFD8&}

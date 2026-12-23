@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Pop,Arial Black,80,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,3,2,65,65,255,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.94,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}$4 ,000 FOR
+Dialogue: 0,0:00:00.94,0:00:01.60,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}A DEAD {\c&H00D7FF&}FREEZER{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.60,0:00:02.72,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}OR MY {\c&H00D7FF&}YALE{\c&H00FFFFFF&}
+Dialogue: 0,0:00:02.72,0:00:03.88,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}ESSAY.{\c&H00FFFFFF&} YOU GUYS
+Dialogue: 0,0:00:03.88,0:00:05.22,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}VOTED {\c&H00D7FF&}ESSAY,{\c&H00FFFFFF&} SO
+Dialogue: 0,0:00:05.22,0:00:05.48,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}I HIT MY
+Dialogue: 0,0:00:05.48,0:00:05.74,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}LAPTOP.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.09,0:00:07.49,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}RE -PAIR GUYS
+Dialogue: 0,0:00:07.49,0:00:09.13,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}OUTSIDE. WHY IS
+Dialogue: 0,0:00:09.13,0:00:10.03,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}THAT {\c&H00D7FF&}LAPTOP{\c&H00FFFF&} STILL
+Dialogue: 0,0:00:10.03,0:00:11.41,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}OPEN? WHERE IS
+Dialogue: 0,0:00:11.41,0:00:11.73,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}THE {\c&H00D7FF&}MONEY?{\c&H00FFFF&}
+Dialogue: 0,0:00:12.01,0:00:12.39,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}I DIDN'T FIX
+Dialogue: 0,0:00:12.39,0:00:13.03,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}THE {\c&H00D7FF&}FREEZER{\c&H00FFFFFF&} {\c&H00D7FF&}MOM.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.57,0:00:13.97,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}I PAID THE
+Dialogue: 0,0:00:13.97,0:00:15.01,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}YALE{\c&H00FFFFFF&} APPLICATION {\c&H00D7FF&}FEE.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.25,0:00:15.93,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}IF I SUBMIT
+Dialogue: 0,0:00:15.93,0:00:17.37,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}TONIGHT,{\c&H00FFFFFF&} EVERYTHING CHANGES.
+Dialogue: 0,0:00:17.78,0:00:19.16,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}GOOD! {\c&H00D7FF&}SMART{\c&H00FFAA&} {\c&H00D7FF&}GRANDSON.{\c&H00FFAA&}
+Dialogue: 0,0:00:19.72,0:00:20.88,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}FROZEN {\c&H00D7FF&}DUMPLINGS{\c&H00FFAA&} CAN
+Dialogue: 0,0:00:20.88,0:00:22.16,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}OUT. YOUR {\c&H00D7FF&}FUTURE{\c&H00FFAA&}
+Dialogue: 0,0:00:22.16,0:00:22.40,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}CANNOT.
+Dialogue: 0,0:00:22.72,0:00:23.22,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}WAIT{\c&H00D7FF&} A SECOND,
+Dialogue: 0,0:00:23.60,0:00:24.68,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}KID. LET ME
+Dialogue: 0,0:00:24.68,0:00:25.48,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}READ THAT {\c&H00D7FF&}ESSAY.{\c&H00D7FF&}
+Dialogue: 0,0:00:26.04,0:00:26.58,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}I USED TO
+Dialogue: 0,0:00:26.58,0:00:27.58,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}INTERVIEW{\c&H00D7FF&} STUDENTS FOR
+Dialogue: 0,0:00:27.58,0:00:28.40,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}YALE{\c&H00D7FF&} 20 YEARS
+Dialogue: 0,0:00:28.40,0:00:28.56,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}AGO.
+Dialogue: 0,0:00:28.82,0:00:30.24,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}WAIT, {\c&H00D7FF&}WHAT?{\c&H00FFFFFF&} MR.
+Dialogue: 0,0:00:30.38,0:00:31.42,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}WU,{\c&H00FFFFFF&} THE GUY
+Dialogue: 0,0:00:31.42,0:00:32.26,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}WHO ORDERS ONE
+Dialogue: 0,0:00:32.26,0:00:33.68,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}DUMPLING{\c&H00FFFFFF&} EVERY NIGHT.
+Dialogue: 0,0:00:34.28,0:00:34.82,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}WHEN HE YELLS.
+Dialogue: 0,0:00:35.01,0:00:35.91,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}PLOT{\c&H00FFD8&} {\c&H00D7FF&}TWIST{\c&H00FFD8&} DETECTED.
+Dialogue: 0,0:00:36.41,0:00:37.51,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}HEART RATE CRITICAL.
+Dialogue: 0,0:00:38.09,0:00:39.17,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}EMERGENCY BOWEL {\c&H00D7FF&}BUNS{\c&H00FFD8&}
+Dialogue: 0,0:00:39.17,0:00:40.09,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}DEPLOYED FOR {\c&H00D7FF&}INTERVIEW{\c&H00FFD8&}
+Dialogue: 0,0:00:40.09,0:00:40.33,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}PREP.
+Dialogue: 0,0:00:40.52,0:00:41.72,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}S8 WITH LEO.
+Dialogue: 0,0:00:42.30,0:00:43.00,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}YOU HAVE 1
+Dialogue: 0,0:00:43.00,0:00:43.66,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}{\c&H00D7FF&}HOUR{\c&H00D7FF&} TO FIX
+Dialogue: 0,0:00:43.66,0:00:45.12,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}IT. COMMENT, {\c&H00D7FF&}REWRITE{\c&H00D7FF&}
+Dialogue: 0,0:00:45.12,0:00:45.94,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}OR {\c&H00D7FF&}SUBMIT{\c&H00D7FF&} FOR
+Dialogue: 0,0:00:45.94,0:00:46.38,Pop,,0,0,0,,{\fscx92\fscy92\t(0,70,\fscx104\fscy104)\t(70,130,\fscx100\fscy100)}PART 3.

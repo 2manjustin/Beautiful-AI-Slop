@@ -1,0 +1,20 @@
+[
+ {"seg": 45, "attempt": 1, "scores": {"likeness": 2.5, "set": 1.5, "framing": 0.5, "polish": 0.5, "story": 0.5}, "total": 5.5, "fixes": "Mom blurred foreground, back of head; Leo not at a table"},
+ {"seg": 45, "attempt": 2, "scores": {"likeness": 3, "set": 1.5, "framing": 1, "polish": 1, "story": 0.5}, "total": 7, "fixes": "Leo seen from behind, Mom arms awkward, no table in view"},
+ {"seg": 45, "attempt": 3, "scores": {"likeness": 3, "set": 1.5, "framing": 1.5, "polish": 1, "story": 1}, "total": 8, "fixes": "moved to lone table; Mom head turned away (look_at), foreground booth b4 blur"},
+ {"seg": 45, "attempt": 4, "scores": {"likeness": 3, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 8.5, "fixes": "Mom's gesture arm big blurred block in foreground"},
+ {"seg": 45, "attempt": 5, "scores": {"likeness": 3, "set": 2, "framing": 1.5, "polish": 1.5, "story": 1}, "total": 9, "fixes": "FINAL. Mom hands-on-hips; laptop + teapot readable. Minor: Mom's arm edge cropped at right"},
+ {"seg": 46, "attempt": 1, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 0.5, "story": 0.5}, "total": 6, "fixes": "faces turned away (look_at), Mr Wu huge in foreground, robot missing"},
+ {"seg": 46, "attempt": 2, "scores": {"likeness": 2.5, "set": 1.5, "framing": 1.5, "polish": 1, "story": 1}, "total": 7.5, "fixes": "blurred b3 table in foreground, raised-arm block over Grandpa's face"},
+ {"seg": 46, "attempt": 3, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1, "story": 1}, "total": 8, "fixes": "Mom 'think' arm crosses Grandpa's face; robot off-frame"},
+ {"seg": 46, "attempt": 4, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1.5, "story": 1}, "total": 8.5, "fixes": "FINAL. Mom idle (no crossing arm). Remaining: Chef hat renders squashed (engine figure), Mei cut at left edge (original also cuts edge figures)"},
+ {"seg": 47, "attempt": 1, "scores": {"likeness": 3, "set": 1.5, "framing": 2, "polish": 1, "story": 0.5}, "total": 8, "fixes": "lantern tassel in front of the wall photo"},
+ {"seg": 47, "attempt": 2, "scores": {"likeness": 3, "set": 2, "framing": 2, "polish": 1.5, "story": 0.5}, "total": 9, "fixes": "FINAL. lantern 1 hidden. Missing: sweat drops (no sweat fx on figure_ref), no laptop glow on face in day light"},
+ {"seg": 49, "attempt": 1, "scores": {"likeness": 2, "set": 2, "framing": 1, "polish": 1, "story": 0.5}, "total": 6.5, "fixes": "Nai Nai hidden behind Leo/photo blur"},
+ {"seg": 49, "attempt": 2, "scores": {"likeness": 2.5, "set": 2, "framing": 1.5, "polish": 1, "story": 0.5}, "total": 7.5, "fixes": "Nai Nai half hidden behind Leo's head"},
+ {"seg": 49, "attempt": 3, "scores": {"likeness": 3, "set": 2, "framing": 2, "polish": 1.5, "story": 1}, "total": 9.5, "fixes": "FINAL. Nai Nai at back_r, photo centred"},
+ {"seg": 50, "attempt": 1, "scores": {"likeness": 3, "set": 1.5, "framing": 1.5, "polish": 1, "story": 0.5}, "total": 7.5, "fixes": "lantern tassel + scroll rod over pennant, pennant tip over bright kitchen"},
+ {"seg": 50, "attempt": 2, "scores": {"likeness": 3, "set": 1.5, "framing": 1.5, "polish": 1, "story": 0.5}, "total": 7.5, "fixes": "scroll1 bottom rod still crosses the pennant"},
+ {"seg": 50, "attempt": 3, "scores": {"likeness": 3, "set": 1.5, "framing": 1.5, "polish": 1.5, "story": 0.5}, "total": 8, "fixes": "pennant overlaps Leo's hair"},
+ {"seg": 50, "attempt": 4, "scores": {"likeness": 3, "set": 2, "framing": 2, "polish": 1.5, "story": 0.5}, "total": 9, "fixes": "FINAL. pennant scaled 0.75, clear of head; story beat (point / eyes-closed / Oh no) comes with motion"}
+]

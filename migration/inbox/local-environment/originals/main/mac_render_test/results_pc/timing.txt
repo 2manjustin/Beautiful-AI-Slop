@@ -1,0 +1,4 @@
+Blender 5.3.1 on Windows AMD64, ['NVIDIA GeForce RTX 3070']
+plate 160 samples: first 13.69 s, then 13.69 s per frame
+layer 16 samples: first 1.60 s, then 1.61 s per frame
+full 24 samples: first 3.00 s, then 2.86 s per frame

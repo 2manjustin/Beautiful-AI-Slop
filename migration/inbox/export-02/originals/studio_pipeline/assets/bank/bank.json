@@ -1,0 +1,11 @@
+{
+ "refs": {
+  "booth4": "D:/AI slop for claude/samples/ep1_stills/clip_1.png", "counter": "D:/AI slop for claude/samples/ep1_stills/clip_4b.png", "sink": "D:/AI slop for claude/samples/ep2_stills/clip_6.png", "alley": null,
+  "leo": "D:/AI slop for claude/samples/ep1_stills/clip_9.png", "mom": "D:/AI slop for claude/samples/ep2_stills/clip_2b.png", "grandpa": "D:/AI slop for claude/samples/ep2_stills/clip_5.png", "grandma": "D:/AI slop for claude/samples/ep1_stills/clip_6.png", "mei": "D:/AI slop for claude/samples/ep1_stills/clip_6.png"
+ },
+ "reactions": {
+  "grandpa_tea_slurp_2s": {"from": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/finals/s5b/graded", "first": 1, "frames": 42, "note": "1.75 s; cup hides his face from 1.27 s"},
+  "leo_deadpan_zoom_2s": {"from": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/finals/s9b/graded", "first": 1, "frames": 48, "note": "the red timer is in the picture"},
+  "mom_booth_pop_1.5s": {"from": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/finals/s4c/graded", "first": 1, "frames": 36, "note": "pops up at 0.2 s; her mouth moves from 0.4 s, so it needs a line or a cut there"}
+ }
+}

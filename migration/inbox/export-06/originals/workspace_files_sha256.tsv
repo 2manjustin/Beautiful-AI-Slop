@@ -1,0 +1,543 @@
+sha256	bytes	file in the workspace	copy exists in
+565effc67f077f8b6e4fa398501001c9c606ca1fae4a5d91613dd894d667ceae	124	.claude/scheduled_tasks.lock	-
+04cfcf90f32f6abba0fd3301ef00d8cbcc7ef5577fabecae82a783499ee880e0	223	kit/b1.log	-
+04cfcf90f32f6abba0fd3301ef00d8cbcc7ef5577fabecae82a783499ee880e0	223	kit/build1.log	-
+265157152a0c381243fdd22f4c4d2980d67686362d7d444b2a64c4c571b2eceb	229	kit/build2.log	-
+b454d6e75f7cafb921333079db9590b6a94fa840725445e430b6983258746990	233	kit/build3.log	-
+0b87c6fd8740fc6d81288469efa34078fbcf389c360042195afe6587870d5176	235	kit/build4.log	-
+783e74d99afb2028e1bf70003841ad08b66a129b1065154a123b46866e10353f	214	kit/build5.log	-
+d7548bc4eada78f3d0272381299cb828d8c7bd13456fdced93fd08c64a9eafb2	27081	kit/series_plan.before_ep6.json	LOCAL LOC-F-479 originals/older/quest-kit/kit/series_plan.before_ep6.json
+f71786ef46fd225fd09fb81f1ac586ce63e3b23c2233d7e5d18682375d9c9088	16546	kit/series_plan.original.json	LOCAL LOC-F-480 originals/older/quest-kit/kit/series_plan.original.json
+974b9894232a3e255b8dc22cf731f4a8560ff19664c8b184e1cc37b6b1e315f4	232	kit/v1.log	-
+aa21a0df35be644c2555813317690825e9098d631efb8d697fd712cd6d77c1e9	238	kit/v2.log	-
+f325514a48fb6f7127d1ec1492488eecf90d0a9d006ac79d4d9db73fa022e9e3	242	kit/v3.log	-
+9186ab0328fda504d583abebc7c6ae080724be463588f65a59a0ee02475acd4c	244	kit/v4.log	-
+eaa929d4074928299dd6d1f47a51f4a5c029b28296125e15262c27ce8e91c750	223	kit/v5.log	-
+649c9ce0b50b6df7c786ae68544468188d2e4bcbe02fc4b772faebf713a251e7	1466	kit/yale-quest-kit/AI_VIDEO_QUEUE.md	LOCAL LOC-F-481 originals/older/quest-kit/kit/yale-quest-kit/AI_VIDEO_QUEUE.md
+58461588e281191d8dbc7668a29e4d941381f5d099bc82f9d01a25d5b5b1382e	6119	kit/yale-quest-kit/CLAUDE.md	LOCAL LOC-F-482 originals/older/quest-kit/kit/yale-quest-kit/CLAUDE.original.md
+1cad004f92b7d7a05519ba2fd11750715e2bd31a2717775f56a13113d1cd53f5	3492	kit/yale-quest-kit/HOW_HIGGSFIELD_DOES_IT.md	LOCAL LOC-F-483 originals/older/quest-kit/kit/yale-quest-kit/HOW_HIGGSFIELD_DOES_IT.md
+f3064756d7517607bfd005c3526295fcd118995803c8a9c79da2961cb090a271	11937	kit/yale-quest-kit/LONG_SCRIPT.md	LOCAL LOC-F-484 originals/older/quest-kit/kit/yale-quest-kit/LONG_SCRIPT.md
+7ad77935661e2719a9026b06153e8d2d53bfcfd8e283fe1ebced774f021e2fd1	56693	kit/yale-quest-kit/SERIES_SCRIPT.md	LOCAL LOC-F-485 originals/older/quest-kit/kit/yale-quest-kit/SERIES_SCRIPT.md
+e184296a1d931ebe373dc03c333909ce340eef9ec9c96482313c800b5d5032a6	1394	kit/yale-quest-kit/START_HERE.md	LOCAL LOC-F-486 originals/older/quest-kit/kit/yale-quest-kit/START_HERE.md
+9917275f32b194d3a3543b934b5eeecd998f406b1177f321d1d57c83a6bd8708	3271368	kit/yale-quest-kit/ai_drafts/ep01_sceneA.mp4	EXP-04 EXP-04-F-214 originals/higgsfield-clips/142457_8cacf3.mp4
+3f6adecfbf01d305a00c7149df53b8d8c7b7c4efbdbc90176b7907f22e2e7ace	3158545	kit/yale-quest-kit/ai_drafts/ep01_sceneB.mp4	EXP-04 EXP-04-F-215 originals/higgsfield-clips/142827_e788c3.mp4
+ebdf29c4b5331d087c1869a9a3fd412c20a8099a6e1a95d00711082583f39710	772332	kit/yale-quest-kit/ai_drafts/ep01_shot02.mp4	EXP-04 EXP-04-F-211 originals/higgsfield-clips/065707_3855f2.mp4
+81b8432906f6d9ff328b037506f2d5172a2ef74813f51109da7411c052bb219a	2105267	kit/yale-quest-kit/ai_drafts/ep04_sceneA.mp4	EXP-04 EXP-04-F-213 originals/higgsfield-clips/070359_eb1045.mp4
+fb5b7a4098691eb50db92dba8d2f7e56082e9ec5000cc8ed8c6269f04de4c2ea	1189239	kit/yale-quest-kit/ai_drafts/ep05_shot03.mp4	EXP-04 EXP-04-F-212 originals/higgsfield-clips/070050_6fd389.mp4
+3d55855ff47d9a80eb95891d691fd87b4d0e22e02ea9a1aaf3e5b9d2e3244354	22942187	kit/yale-quest-kit/clips/ep01/sceneA.mp4	-
+3af687b50337ebbc3f2df3c0ad0ec10d43e2f08ffc971f20c59407651c53daa7	25179826	kit/yale-quest-kit/clips/ep01/sceneB.mp4	-
+68bbae8cdc373083a9c9a1a8ec9ddfb9249881c09d3c122d64e81bea2ab7a8e8	4054240	kit/yale-quest-kit/clips/ep01/shot01.mp4	LOCAL LOC-F-565 originals/older/quest-kit/kit/yale-quest-kit/clips/ep01/shot01.mp4
+0c382335ccf43ef21d352bca037f98fb9924ffdad836f1e318ae6e949b5135a6	5115100	kit/yale-quest-kit/clips/ep01/shot02.mp4	-
+db437ee2b473f134c8b66b2bc664f8f18b7d1c73ff8ddb6aa84043fd4e7f0d76	10731816	kit/yale-quest-kit/clips/ep01/shot02b.mp4	-
+ddf6ff7b960c694c7dafd5e14e1d72601781e6cf9cfe4fd88a640b0c77ad6e77	11684768	kit/yale-quest-kit/clips/ep01/shot03.mp4	-
+80646d7b9626398c0edff445a0df934d991b70f78d5e31317345b0ccf0d032a8	11511404	kit/yale-quest-kit/clips/ep01/shot03b.mp4	-
+a539a6a368ac3af2caab3986f1ae50c1dddcdaf6995ab453fb2b373109e2126b	8840306	kit/yale-quest-kit/clips/ep01/shot04.mp4	-
+1b3891fd32034cb55d062f54a64e17c3343396c9f34ebdf37cd7ed959ab5b4c2	9191179	kit/yale-quest-kit/clips/ep02/shot01.mp4	-
+382218bdb2dab2fd13fd96a170ad6cad80b1c967b4f4ac72ae952ebf910dcfd2	10591560	kit/yale-quest-kit/clips/ep02/shot01b.mp4	-
+5e01fdadfc8b155b183474f36ea4d27c5336620c32c83c2fdd9453854eb53d0f	11149554	kit/yale-quest-kit/clips/ep02/shot02.mp4	-
+a170500ccca763a61461b6a1683b26b4a81291063f09e08198796f733c53bc97	11372705	kit/yale-quest-kit/clips/ep02/shot02b.mp4	-
+ce4d4198db0fbb0ae9520ea1e10e10d2a355f0621362db99a244eadace48b4d3	11196648	kit/yale-quest-kit/clips/ep02/shot03.mp4	-
+0cb325fa463b6a1817a023c83c1e7d0da60291342b055ff8bba99cf80dc4da18	11895829	kit/yale-quest-kit/clips/ep02/shot04.mp4	-
+790bf3b57b0594a3bd85e9c96fb3c85e4a2a645371f6195985ce7758a7d9a898	9216527	kit/yale-quest-kit/clips/ep03/shot01.mp4	-
+12763b535073512d34c6cc0b1c78bb70ec4ef67b2c8938f29f41cbc631917c81	10889828	kit/yale-quest-kit/clips/ep03/shot02.mp4	-
+a31251e462a0d8429d6be96d7e722f229609f52ebb29e18b9fdc8d67a5f5c337	9106688	kit/yale-quest-kit/clips/ep03/shot02b.mp4	-
+7a82adb7cba7219f1be2bcc12a15491970bbf623fe92db95529b0ca7416c397c	12066224	kit/yale-quest-kit/clips/ep03/shot03.mp4	-
+1142474bdd79646f1f984f9254f681d75853eb8a60f9a122fd85878b29907e00	11078838	kit/yale-quest-kit/clips/ep03/shot03b.mp4	-
+e8c7f028102d3a6cd08d208340046a8504e72cb793b0e95bbcf62659812ff74d	12859201	kit/yale-quest-kit/clips/ep03/shot04.mp4	-
+8fe445f09b684621fa38599dec2a6568bfb6ca45d163c3eea76b2dc2cf4be315	4503665	kit/yale-quest-kit/clips/ep04/shot01.mp4	-
+f59b86f33e9c4de1cb1e57bce37ede53ed33ecc0f15c19356bedbd04eebbeed1	4600571	kit/yale-quest-kit/clips/ep04/shot02.mp4	-
+ec5ae05b1bff07c87486f208abfc9de179f7f2e97f0e3148f0a211b07888f4b0	6107159	kit/yale-quest-kit/clips/ep04/shot02b.mp4	-
+02eccba049eae2451b9a0200f13a16fbb2cb0bd7d2e09c1914ba1ca6b3e785e3	11313611	kit/yale-quest-kit/clips/ep04/shot03.mp4	-
+891064bf9daa92dbb70d71e8e4ba708a0c371b940050f5289ff5b804a2a6b7f1	11686280	kit/yale-quest-kit/clips/ep04/shot03b.mp4	-
+92679b3f33e60ac54495ac2abe785ff0f98eeadeef0b196d05cc6ba76824d316	11951790	kit/yale-quest-kit/clips/ep04/shot04.mp4	-
+bdd48ea457b9fbe106aeeec34fa729d8d97d5162d375f8703a16eb5f5db489d7	11226984	kit/yale-quest-kit/clips/ep05/shot00.mp4	-
+0920fd937161c1b95a84b1e2c665e3a83ac21736bd1c3d4529ede11734517b39	11553752	kit/yale-quest-kit/clips/ep05/shot01.mp4	-
+9c4514364a4f3e1dad7e3ff977e6589c63a13c1c27aeab9c0fc51de893aa1837	9186339	kit/yale-quest-kit/clips/ep05/shot02.mp4	-
+7338932bd61102bda077e50f194967fece80900542b8cf53feef54e4fa699eb8	8754115	kit/yale-quest-kit/clips/ep05/shot03.mp4	-
+53df5c0cdea22da9806741cb5d7895b909b8800fdc035a48b7c54bb01ee1231d	11279716	kit/yale-quest-kit/clips/ep05/shot03b.mp4	-
+00f75ee3bc39979166b143c5cc58b4d899eb7763267f5bb515284be03242be66	10038325	kit/yale-quest-kit/clips/ep05/shot04.mp4	-
+68bbae8cdc373083a9c9a1a8ec9ddfb9249881c09d3c122d64e81bea2ab7a8e8	4054240	kit/yale-quest-kit/clips_3d_backup/ep01/shot01.mp4	LOCAL LOC-F-565 originals/older/quest-kit/kit/yale-quest-kit/clips/ep01/shot01.mp4
+fc43dd0ffeb4950e61981e39ce8f3dc928a97089c676d552404653ed8d6054d4	7179091	kit/yale-quest-kit/clips_3d_backup/ep01/shot02.mp4	-
+db437ee2b473f134c8b66b2bc664f8f18b7d1c73ff8ddb6aa84043fd4e7f0d76	10731816	kit/yale-quest-kit/clips_3d_backup/ep01/shot02b.mp4	-
+ddf6ff7b960c694c7dafd5e14e1d72601781e6cf9cfe4fd88a640b0c77ad6e77	11684768	kit/yale-quest-kit/clips_3d_backup/ep01/shot03.mp4	-
+80646d7b9626398c0edff445a0df934d991b70f78d5e31317345b0ccf0d032a8	11511404	kit/yale-quest-kit/clips_3d_backup/ep01/shot03b.mp4	-
+a539a6a368ac3af2caab3986f1ae50c1dddcdaf6995ab453fb2b373109e2126b	8840306	kit/yale-quest-kit/clips_3d_backup/ep01/shot04.mp4	-
+1b3891fd32034cb55d062f54a64e17c3343396c9f34ebdf37cd7ed959ab5b4c2	9191179	kit/yale-quest-kit/clips_3d_backup/ep02/shot01.mp4	-
+382218bdb2dab2fd13fd96a170ad6cad80b1c967b4f4ac72ae952ebf910dcfd2	10591560	kit/yale-quest-kit/clips_3d_backup/ep02/shot01b.mp4	-
+5e01fdadfc8b155b183474f36ea4d27c5336620c32c83c2fdd9453854eb53d0f	11149554	kit/yale-quest-kit/clips_3d_backup/ep02/shot02.mp4	-
+a170500ccca763a61461b6a1683b26b4a81291063f09e08198796f733c53bc97	11372705	kit/yale-quest-kit/clips_3d_backup/ep02/shot02b.mp4	-
+ce4d4198db0fbb0ae9520ea1e10e10d2a355f0621362db99a244eadace48b4d3	11196648	kit/yale-quest-kit/clips_3d_backup/ep02/shot03.mp4	-
+0cb325fa463b6a1817a023c83c1e7d0da60291342b055ff8bba99cf80dc4da18	11895829	kit/yale-quest-kit/clips_3d_backup/ep02/shot04.mp4	-
+790bf3b57b0594a3bd85e9c96fb3c85e4a2a645371f6195985ce7758a7d9a898	9216527	kit/yale-quest-kit/clips_3d_backup/ep03/shot01.mp4	-
+12763b535073512d34c6cc0b1c78bb70ec4ef67b2c8938f29f41cbc631917c81	10889828	kit/yale-quest-kit/clips_3d_backup/ep03/shot02.mp4	-
+a31251e462a0d8429d6be96d7e722f229609f52ebb29e18b9fdc8d67a5f5c337	9106688	kit/yale-quest-kit/clips_3d_backup/ep03/shot02b.mp4	-
+7a82adb7cba7219f1be2bcc12a15491970bbf623fe92db95529b0ca7416c397c	12066224	kit/yale-quest-kit/clips_3d_backup/ep03/shot03.mp4	-
+1142474bdd79646f1f984f9254f681d75853eb8a60f9a122fd85878b29907e00	11078838	kit/yale-quest-kit/clips_3d_backup/ep03/shot03b.mp4	-
+e8c7f028102d3a6cd08d208340046a8504e72cb793b0e95bbcf62659812ff74d	12859201	kit/yale-quest-kit/clips_3d_backup/ep03/shot04.mp4	-
+008134fdd9f9aac1b53aab3a164d768286cecc754afd38b92ee4aa09b923fbc2	9531551	kit/yale-quest-kit/clips_3d_backup/ep04/shot01.mp4	-
+25db68e2a91b8ab6d3ba8c0547c462a5e4d0cbe8794c9b632d9333578925025f	10227788	kit/yale-quest-kit/clips_3d_backup/ep04/shot02.mp4	-
+2cd89fde6449476d58a892219bd9e9db4a15d088da0cc5d6c3fe1684658b2806	11284848	kit/yale-quest-kit/clips_3d_backup/ep04/shot02b.mp4	-
+02eccba049eae2451b9a0200f13a16fbb2cb0bd7d2e09c1914ba1ca6b3e785e3	11313611	kit/yale-quest-kit/clips_3d_backup/ep04/shot03.mp4	-
+891064bf9daa92dbb70d71e8e4ba708a0c371b940050f5289ff5b804a2a6b7f1	11686280	kit/yale-quest-kit/clips_3d_backup/ep04/shot03b.mp4	-
+92679b3f33e60ac54495ac2abe785ff0f98eeadeef0b196d05cc6ba76824d316	11951790	kit/yale-quest-kit/clips_3d_backup/ep04/shot04.mp4	-
+bdd48ea457b9fbe106aeeec34fa729d8d97d5162d375f8703a16eb5f5db489d7	11226984	kit/yale-quest-kit/clips_3d_backup/ep05/shot00.mp4	-
+0920fd937161c1b95a84b1e2c665e3a83ac21736bd1c3d4529ede11734517b39	11553752	kit/yale-quest-kit/clips_3d_backup/ep05/shot01.mp4	-
+9c4514364a4f3e1dad7e3ff977e6589c63a13c1c27aeab9c0fc51de893aa1837	9186339	kit/yale-quest-kit/clips_3d_backup/ep05/shot02.mp4	-
+925b7d9e0c22cc5b9d8b567859ee7e3e0dcdccc971671664be4140fa47e8a151	13594476	kit/yale-quest-kit/clips_3d_backup/ep05/shot03.mp4	-
+53df5c0cdea22da9806741cb5d7895b909b8800fdc035a48b7c54bb01ee1231d	11279716	kit/yale-quest-kit/clips_3d_backup/ep05/shot03b.mp4	-
+00f75ee3bc39979166b143c5cc58b4d899eb7763267f5bb515284be03242be66	10038325	kit/yale-quest-kit/clips_3d_backup/ep05/shot04.mp4	-
+bfead26b79d0587838475bf79d001fd84418ff5edc938916b08ca5adcbe63d40	31893738	kit/yale-quest-kit/episodes/EP01_The_Quest_Begins_1080p.mp4	-
+8599253ae5e0f893add5a4c6be22bd01fc8236adaef94d22c16876449d6820ac	22636566	kit/yale-quest-kit/episodes/EP01_The_Quest_Begins_1080p_vertical.mp4	-
+e63051b2cbdeebb2fd5d30f061382046913a0d01700b9574f4ae98fcd8ce88d5	27410139	kit/yale-quest-kit/episodes/EP02_Side_Quest__The_SAT_1080p.mp4	-
+603deca48400078bf3a14ded622412167b0574d0285cb05de91a45d98300fd67	17497455	kit/yale-quest-kit/episodes/EP02_Side_Quest__The_SAT_1080p_vertical.mp4	-
+9a24011d7123be0a5f4d4953d03152c59499bf9cb9eabc086f09bf47667d845e	28733401	kit/yale-quest-kit/episodes/EP03_Boss_Fight__The_Essay_1080p.mp4	-
+366bb5c06c28c5bfedb1090768d7db899a564bb2c32bff512c8fdca9a060ab15	18837106	kit/yale-quest-kit/episodes/EP03_Boss_Fight__The_Essay_1080p_vertical.mp4	-
+1418ba1373da0e263fdf4ccc0411812f8b8d14d45fc81c316d645197113eeb4e	22232186	kit/yale-quest-kit/episodes/EP04_Party_Member_Recruited_1080p.mp4	-
+4c9e3bf749d9dfd522b816869551eb91607f950207bb41510b98593dd8c7c655	14463436	kit/yale-quest-kit/episodes/EP04_Party_Member_Recruited_1080p_vertical.mp4	-
+629206b88c5e471dce931ad517f572ed487556879a7fe89a183688a6713420a8	26790617	kit/yale-quest-kit/episodes/EP05_Decision_Day_1080p.mp4	-
+ac3cb5c444fc92993bbc40639c9fc84e5e3511827b7f3fc57cf66e8c691dee84	16785565	kit/yale-quest-kit/episodes/EP05_Decision_Day_1080p_vertical.mp4	-
+a3081056e6c72faf2986408722d139f9a8fd6765fb6d4fc94a4a51acc8d949fd	137054609	kit/yale-quest-kit/episodes/FULL_SEASON_1080p.mp4	EXP-04 EXP-04-F-220 ref2/sample.mp4
+5b4ab38c273ea7f4500495c6a09adea99534bd882e44f50ebacf5db7248b66e5	90214648	kit/yale-quest-kit/episodes/FULL_SEASON_1080p_vertical.mp4	-
+890d31385d49321ea4a3c59f450223746ab6b7708668f38227594b5ce49ad7bd	36	kit/yale-quest-kit/episodes/README.txt	-
+2eb0335fb36a1f0fe9115d6644e5707f2b4fafe82fc15e9070abce010fdf2a94	32843100	kit/yale-quest-kit/hf_drafts/ep02_sceneA.mp4	-
+714294cc275745be9b82f0966a1884ccb595c08e1a312ac3b4284b23db66dffe	13582823	kit/yale-quest-kit/hf_drafts/ep02_sceneA_phone.mp4	-
+c3b1566dbbafaeaf9e3786a52a2b92fa78206cfe2d03d8f4742c1ec98fb0bad6	75	kit/yale-quest-kit/inbox/README.txt	LOCAL LOC-F-564 originals/older/quest-kit/kit/yale-quest-kit/inbox/README.txt
+b8bf9689618c864f868794f62a2a93b689d3a4379460952cbe3c3a5b33f3bbba	17192	kit/yale-quest-kit/make_series.py	LOCAL LOC-F-487 originals/older/quest-kit/kit/yale-quest-kit/make_series.py
+91799c159f55cf853f75884c6a2367270518d6f95749986c9df726a6484c8059	1145	kit/yale-quest-kit/prompts/ep01_shot02.txt	LOCAL LOC-F-513 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep01_shot02.txt
+4fa0bd15c8cd94ca9506fde0f9d14bf495c9e29f236c1c60d252920a1ec947ad	1130	kit/yale-quest-kit/prompts/ep01_shot02b.txt	LOCAL LOC-F-514 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep01_shot02b.txt
+1e1f1311e7a12be715b6b55232f15cbace5c886de6c371eb577c4150f22c47ed	982	kit/yale-quest-kit/prompts/ep01_shot03.txt	LOCAL LOC-F-515 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep01_shot03.txt
+609a2944dfe95e94996817122c6df0e60357e8170495274debf476d1d278ec0e	1101	kit/yale-quest-kit/prompts/ep01_shot03b.txt	LOCAL LOC-F-516 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep01_shot03b.txt
+3536eaeac763bea5c1343b96ef64852d9305679ff90b14ca9cea1adbd462e2ea	1122	kit/yale-quest-kit/prompts/ep01_shot04.txt	LOCAL LOC-F-517 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep01_shot04.txt
+ac970514750d77787157daca6599a988d29f865ffbac3e45792437fd3136cba4	998	kit/yale-quest-kit/prompts/ep02_shot01.txt	LOCAL LOC-F-518 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep02_shot01.txt
+50a40cb8f5559ff36a031ada50af35286dca788a255086140e27949eb52ad511	1234	kit/yale-quest-kit/prompts/ep02_shot01b.txt	LOCAL LOC-F-519 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep02_shot01b.txt
+670181f9a2f61d2828d407579113a3c05f1aaa16ba7cf1edca5a082866fce7aa	1121	kit/yale-quest-kit/prompts/ep02_shot02.txt	LOCAL LOC-F-520 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep02_shot02.txt
+a8aa60e9b446d98151be578d3eae3c7f161dd52d4efe2b7d2edb7d07696833b8	1226	kit/yale-quest-kit/prompts/ep02_shot02b.txt	LOCAL LOC-F-521 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep02_shot02b.txt
+f8f0bdb0d19900d1e82411e8c9807c741560326054864a884e6779e9e30fba28	974	kit/yale-quest-kit/prompts/ep02_shot03.txt	LOCAL LOC-F-522 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep02_shot03.txt
+e336b93ae21649953b16960ec4218bc0746f8aaacde0a4ba3c8f6a31e8e48cbc	1267	kit/yale-quest-kit/prompts/ep02_shot04.txt	LOCAL LOC-F-523 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep02_shot04.txt
+30516a59f316159e9297355c41a5ec2b212e28a5600c8d8f2136cd0c0a540e08	1020	kit/yale-quest-kit/prompts/ep03_shot01.txt	LOCAL LOC-F-524 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep03_shot01.txt
+39dfdd6b97dae9caf3997064682687db616d3f4e042a5a4139c816093f558e7c	1110	kit/yale-quest-kit/prompts/ep03_shot02.txt	LOCAL LOC-F-525 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep03_shot02.txt
+a15df0fb0967b1358c1bbdc4d7ca00a8738cb5e8bd7cac46458cf5f17eaee0df	1115	kit/yale-quest-kit/prompts/ep03_shot02b.txt	LOCAL LOC-F-526 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep03_shot02b.txt
+6bd218c300dcf4acdc9bdd200905f679e79e127e3d0f81f504caa5f5437d92f0	1161	kit/yale-quest-kit/prompts/ep03_shot03.txt	LOCAL LOC-F-527 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep03_shot03.txt
+2ef7f1084c4f8ef4490a6a9f0d9853e974de14fc8511cc695793d89844896ecb	1347	kit/yale-quest-kit/prompts/ep03_shot03b.txt	LOCAL LOC-F-528 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep03_shot03b.txt
+b11105b43bbd9fadcdf5c53fc593f9c6e92a081508b18907e19984a4750d236a	968	kit/yale-quest-kit/prompts/ep03_shot04.txt	LOCAL LOC-F-529 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep03_shot04.txt
+b6d16082c46f1780e56e45e8946e0512429b5827ab3a1287e6b98fdeb1a7b779	1107	kit/yale-quest-kit/prompts/ep04_shot01.txt	LOCAL LOC-F-530 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep04_shot01.txt
+052f3cb22905b7ed6cee53975ec58b39500fd0c4efc56005a21609dcfaa1b4bf	1116	kit/yale-quest-kit/prompts/ep04_shot02.txt	LOCAL LOC-F-531 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep04_shot02.txt
+37697d3d20dda61b1598a6726e79dac5270aece7c1c88cf5af3a546303defce7	1422	kit/yale-quest-kit/prompts/ep04_shot02b.txt	LOCAL LOC-F-532 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep04_shot02b.txt
+eb90794cf318f2de0398602d5a8308e1bedaf3024f766594d23873784d2803c9	1186	kit/yale-quest-kit/prompts/ep04_shot03.txt	LOCAL LOC-F-533 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep04_shot03.txt
+20ff0d91ce298430753b5b6006d2ca51f8b7f2aedf562de0cc80ece7f602c810	1342	kit/yale-quest-kit/prompts/ep04_shot03b.txt	LOCAL LOC-F-534 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep04_shot03b.txt
+568a9f1acfecfbc63d29c91131a874c2fca4cf3afcf19121803e11098cc28b54	1240	kit/yale-quest-kit/prompts/ep04_shot04.txt	LOCAL LOC-F-535 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep04_shot04.txt
+8e8964d90539884ba144c46ba1f0aeba4fc8d72303fc81e1800afc29e0b42749	1118	kit/yale-quest-kit/prompts/ep05_shot00.txt	LOCAL LOC-F-536 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep05_shot00.txt
+ed4853161a3f74d862a566328ec06cc8f706356a39184040fc49aa4fe4fb34b5	1430	kit/yale-quest-kit/prompts/ep05_shot01.txt	LOCAL LOC-F-537 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep05_shot01.txt
+b94524c6dfb0c67618df19b2d17368f7c4c5f64e6b0e0f4b02d8d42a58b562af	869	kit/yale-quest-kit/prompts/ep05_shot02.txt	LOCAL LOC-F-538 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep05_shot02.txt
+7f629f3b45eb938a2697f0aa99be6067c959034900ae3f5e1936ad30789093e1	1419	kit/yale-quest-kit/prompts/ep05_shot03.txt	LOCAL LOC-F-539 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep05_shot03.txt
+f3b9f77b773df20f83f6b8d987ca64f8bc376bb22670f5fd3360d34fcc433897	1197	kit/yale-quest-kit/prompts/ep05_shot03b.txt	LOCAL LOC-F-540 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep05_shot03b.txt
+f0a13cfd77b9f1c996ed4c0e20a5940c7085f06d084a838bc1badf27ac10fd04	1085	kit/yale-quest-kit/prompts/ep05_shot04.txt	LOCAL LOC-F-541 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep05_shot04.txt
+5e9454830c833cb81d021eaddf111b40663fea7950b7da88abf17aa85b9e1f82	973	kit/yale-quest-kit/prompts/ep06_shot01.txt	LOCAL LOC-F-542 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot01.txt
+06726ab4087c5748d0552aba98ab8ac9545f92e06a015e9b5acab3ed15006253	911	kit/yale-quest-kit/prompts/ep06_shot02.txt	LOCAL LOC-F-543 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot02.txt
+5f699f455327e31c4105355433ad869942524839b9fc9b1fbb7ca6e7a1201190	950	kit/yale-quest-kit/prompts/ep06_shot03.txt	LOCAL LOC-F-544 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot03.txt
+bac8d5156bd6ba2731aebf56e2b4f9a75b6441bce68b903b5528bb6c1f3b6be6	807	kit/yale-quest-kit/prompts/ep06_shot04.txt	LOCAL LOC-F-545 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot04.txt
+31abb923b6aac659700023744a13138ea5178aefa5b3d76358eff67246a355c0	800	kit/yale-quest-kit/prompts/ep06_shot05.txt	LOCAL LOC-F-546 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot05.txt
+47cfbe658c98c036aacb559bdc55b8b2c231edd9a830ebbf1f93638ddc4cfa51	1060	kit/yale-quest-kit/prompts/ep06_shot06.txt	LOCAL LOC-F-547 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot06.txt
+e71b6d5a32c7cf1cb4b03f74d23e24cedd68546f63dbf796b03266905aa90387	1225	kit/yale-quest-kit/prompts/ep06_shot07.txt	LOCAL LOC-F-548 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot07.txt
+17ef3c1f9de6218d5980b6cd8e5e4028a31f1979c2fcc7bfdb7e69c17997fe8f	1219	kit/yale-quest-kit/prompts/ep06_shot08.txt	LOCAL LOC-F-549 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot08.txt
+e0f151d8943666a86a97d98e33c8b7dd23ef28f3aba47c96c7b68fb0198db769	839	kit/yale-quest-kit/prompts/ep06_shot09.txt	LOCAL LOC-F-550 originals/older/quest-kit/kit/yale-quest-kit/prompts/ep06_shot09.txt
+60f680388333de8080364bac0bebad64423f7b73ea35ab09b6b6bb316ec01315	2523	kit/yale-quest-kit/prompts/long/ep01_sceneA.txt	LOCAL LOC-F-551 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep01_sceneA.txt
+9138d26233d63e7429de19382cf8756a787faa7d317a88a216c7b267467cf76c	2522	kit/yale-quest-kit/prompts/long/ep01_sceneB.txt	LOCAL LOC-F-552 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep01_sceneB.txt
+6bdd85d8de74160e7b2598788164054ba3428f7756b097f0513f2238843e148b	2427	kit/yale-quest-kit/prompts/long/ep02_sceneA.txt	LOCAL LOC-F-553 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep02_sceneA.txt
+faeb3f2af108a2502a5ada62a1b67617610e3d64942eb1c31708e88c310a9989	2483	kit/yale-quest-kit/prompts/long/ep02_sceneB.txt	LOCAL LOC-F-554 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep02_sceneB.txt
+2f0c1425fb864c1cfdd526224ae5e181308bec77df72c28eb9e5b4d0065c95b0	2518	kit/yale-quest-kit/prompts/long/ep03_sceneA.txt	LOCAL LOC-F-555 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep03_sceneA.txt
+33d905a37be555a709ce1998c20ac52fd1035636494ca74d76fbee2c9aabf6b0	2470	kit/yale-quest-kit/prompts/long/ep03_sceneB.txt	LOCAL LOC-F-556 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep03_sceneB.txt
+3aa0aec6d927d468813ed50b3f23c5ad1ede00064d3d6be499f068efd6453b3b	2396	kit/yale-quest-kit/prompts/long/ep04_sceneB.txt	LOCAL LOC-F-557 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep04_sceneB.txt
+85ddcc633115a8429ce127cf1a43ee7d5337f98deafc3f6d366c843c5f28a18b	2521	kit/yale-quest-kit/prompts/long/ep05_sceneA.txt	LOCAL LOC-F-558 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep05_sceneA.txt
+83bc2067e434e8bc454ace35df36f300f09bdabf219b4f8df2700a47fd222408	2473	kit/yale-quest-kit/prompts/long/ep05_sceneB.txt	LOCAL LOC-F-559 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep05_sceneB.txt
+840fd750470e5dcc7d21501741f506bdd7335ac44d346e57a8807231c4540934	2480	kit/yale-quest-kit/prompts/long/ep06_sceneA.txt	LOCAL LOC-F-560 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep06_sceneA.txt
+587d848f9557ba9d9cccefccb7d1dff74745d2d18022e0f61a93541314cff029	2376	kit/yale-quest-kit/prompts/long/ep06_sceneB.txt	LOCAL LOC-F-561 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep06_sceneB.txt
+423d47735c89f89abdbab5ebda65cb6a741230cc082d8a13521b06098e9b7169	2714	kit/yale-quest-kit/prompts/long/ep06_sceneC.txt	LOCAL LOC-F-562 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/ep06_sceneC.txt
+a4d3f661e6031874883df5fe135884501c9cb4fefb6995e6d22f7a092af1be4a	2571	kit/yale-quest-kit/prompts/long/scenes.json	LOCAL LOC-F-563 originals/older/quest-kit/kit/yale-quest-kit/prompts/long/scenes.json
+b78435aaecf720c22edc3ce93701be79cf23ab11ee06125b0efc6601a78864b2	154251	kit/yale-quest-kit/refs/cast.png	LOCAL LOC-F-490 originals/older/quest-kit/kit/yale-quest-kit/refs/cast.png
+1ce5d1bcf1f310796b0906f5527d25804c276e6ad504fe06405fa6216787952b	1307499	kit/yale-quest-kit/refs/cast_funny.png	EXP-03 EXP-03-F-003 originals/brick-sitcom-studio/assets/sheet_B.png
+2de2bf66bb80ce16c654486eec98957a00162c4f7bfcd007dccd0a5b05bb6cfd	262800	kit/yale-quest-kit/refs/keyframes/bao_window.png	LOCAL LOC-F-496 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/bao_window.png
+4b0a479254c5f80451e331ffcb58838036ec448d3f484579a0e04405ba36c02b	453360	kit/yale-quest-kit/refs/keyframes/family_booth.png	LOCAL LOC-F-497 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/family_booth.png
+96b48fb3a7e6601a1ce950252a6d3fd371beee8a0f6832cbf2456abfc2c8abaa	295607	kit/yale-quest-kit/refs/keyframes/gary_door.png	LOCAL LOC-F-498 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/gary_door.png
+6e34b78e7c5bc9764fad111de120647bb184b368a4268c630d050be3bdfc0363	241442	kit/yale-quest-kit/refs/keyframes/leo_closeup.png	LOCAL LOC-F-499 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_closeup.png
+c7ac2369c49a8b28b07b69340e7612dd3fec5b4db458a11e517baa6551ed2fbd	304591	kit/yale-quest-kit/refs/keyframes/leo_laptop.png	LOCAL LOC-F-500 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_laptop.png
+58b8881bc28f87e154479ce5019bdc3aa2ceb6bf00e6ee923c1c6a6ec7ebc9c1	406135	kit/yale-quest-kit/refs/keyframes/leo_mom_window.png	LOCAL LOC-F-501 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_mom_window.png
+bae93d1951f3e0acd01948cb41fad439758c3acf4de18d80ec4eee3d572f29fa	369310	kit/yale-quest-kit/refs/keyframes/leo_pillar.png	LOCAL LOC-F-502 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_pillar.png
+11422983846a38255258d051379fce36378d054cefa37c907c48fc1c3719007d	341122	kit/yale-quest-kit/refs/keyframes/leo_servo.png	LOCAL LOC-F-503 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_servo.png
+037b0f01d8af4110d85c51f14f6b87b28bb6b1d500422244834ee314f992caa8	357604	kit/yale-quest-kit/refs/keyframes/leo_tray.png	LOCAL LOC-F-504 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_tray.png
+1af39560d99336ad96cdc627684011664b8fba37bfce97c3bd1c344a548471cf	353932	kit/yale-quest-kit/refs/keyframes/mia_table.png	LOCAL LOC-F-505 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/mia_table.png
+2d698210fafe068f6738722887a5c684676fc685185e4efb04944b81269e73e0	270904	kit/yale-quest-kit/refs/keyframes/mom_window.png	LOCAL LOC-F-506 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/mom_window.png
+faeb87c2c0557182988c8b389f8c892b4473666ad04191211b7606db7ee4fcdd	462371	kit/yale-quest-kit/refs/keyframes/nainai_whitfield_leo.png	LOCAL LOC-F-507 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/nainai_whitfield_leo.png
+e54c083fc26bdbb2dac2a729645c02a716a7bf5d3981a1013b88c90d84b96b25	284681	kit/yale-quest-kit/refs/keyframes/night_laptop_servo.png	LOCAL LOC-F-508 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/night_laptop_servo.png
+ae69cbdda31c843c53eaccaec58e66fc8951cd602b17bb9d6203d74b6f2a935d	227634	kit/yale-quest-kit/refs/keyframes/servo_floor.png	LOCAL LOC-F-509 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/servo_floor.png
+ee655ae8dcf97eed162fda88033109c9737caa036a6d1a8eb7a0259907f3101a	430837	kit/yale-quest-kit/refs/keyframes/whitfield_leo_seated.png	LOCAL LOC-F-510 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/whitfield_leo_seated.png
+c1b7e46c70030793dd056b90d2d59fe61bd100a7789ad8daefbda7e40c9f975b	419919	kit/yale-quest-kit/refs/keyframes/whitfield_leo_tea.png	LOCAL LOC-F-511 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/whitfield_leo_tea.png
+9566f325d38f1b4ff12f3d400375a1a0a3d69e49b47b869526387f9a81fd5c80	350901	kit/yale-quest-kit/refs/keyframes/whitfield_leo_water.png	LOCAL LOC-F-512 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/whitfield_leo_water.png
+57741919ba707aff9c9929276f7346ec05f6ce1972566dfa0092da21b1c67b05	854875	kit/yale-quest-kit/refs/leo_clean.png	LOCAL LOC-F-491 originals/older/quest-kit/kit/yale-quest-kit/refs/leo_clean.png
+e0597be0807795e1607ee76f01eb9b688c2f67bbb2eb54143f072a6262b298c6	1241236	kit/yale-quest-kit/refs/leo_reference.png	LOCAL LOC-F-492 originals/older/quest-kit/kit/yale-quest-kit/refs/leo_reference.png
+ddb632f2d22462f03df66ab0b612d3ad57f8fef684651f1b9a38f6b1a896036a	808904	kit/yale-quest-kit/refs/set_5.0.png	LOCAL LOC-F-493 originals/older/quest-kit/kit/yale-quest-kit/refs/set_5.0.png
+f7feb750073a55385b021e47a72cc8b24edba5df815741791ece15e871f8e0d1	781158	kit/yale-quest-kit/refs/set_5.6.png	LOCAL LOC-F-494 originals/older/quest-kit/kit/yale-quest-kit/refs/set_5.6.png
+da4422f4f609c799880a52e7e2de916e12aabb61c5e5df2c694d6904a4b15ed7	795965	kit/yale-quest-kit/refs/set_6.0.png	LOCAL LOC-F-495 originals/older/quest-kit/kit/yale-quest-kit/refs/set_6.0.png
+8d6a1f8c9fe750f4788ae78ac3eefaa866b934fd3d4e61cd32a1f600d204717d	5018529	kit/yale-quest-kit/refs/style_examples/ep01_sceneB_kling.mp4	EXP-04 EXP-04-F-216 originals/higgsfield-clips/142946_5fb125.mp4
+ebdf29c4b5331d087c1869a9a3fd412c20a8099a6e1a95d00711082583f39710	772332	kit/yale-quest-kit/refs/style_examples/ep01_shot02.mp4	EXP-04 EXP-04-F-211 originals/higgsfield-clips/065707_3855f2.mp4
+81b8432906f6d9ff328b037506f2d5172a2ef74813f51109da7411c052bb219a	2105267	kit/yale-quest-kit/refs/style_examples/ep04_sceneA.mp4	EXP-04 EXP-04-F-213 originals/higgsfield-clips/070359_eb1045.mp4
+fb5b7a4098691eb50db92dba8d2f7e56082e9ec5000cc8ed8c6269f04de4c2ea	1189239	kit/yale-quest-kit/refs/style_examples/ep05_shot03.mp4	EXP-04 EXP-04-F-212 originals/higgsfield-clips/070050_6fd389.mp4
+c32b51b68e2cbac7607e22e0fcf8d43a5216c9f2230df40d5ef76d4b0c20b643	32561	kit/yale-quest-kit/series_plan.json	LOCAL LOC-F-488 originals/older/quest-kit/kit/yale-quest-kit/series_plan.json
+61c23d25279226812fecdb22b4d8cacc0ff6097058959b5ac6f205eb06018d39	6904	kit/yale-quest-kit/upscale.py	LOCAL LOC-F-489 originals/older/quest-kit/kit/yale-quest-kit/upscale.py
+2cfe26c4541db05c681de0c3e89c24d237bad27dc239f6831bf57f4d3760d283	2043585	ref/orig.png	-
+a55df035a0793f7735cd3d552881351f296ff6045696809ab60b7383ec1b3e72	593846	ref/prev.png	-
+58eed3e625e1824b353c47d1a1bac34ceee7cc7cb612b8050c4f846bcbf8435e	2973	studio/AUTORUN.md	LOCAL LOC-F-566 originals/older/quest-kit/studio/AUTORUN.md
+fea7f7fcb3d571b15adaef9fbaabc659f10717f2ecbb1de6e3c826410a7c150c	1626	studio/GO.md	LOCAL LOC-F-567 originals/older/quest-kit/studio/GO.md
+1aa107c0a1bece013ed97ae08184c90aef73f0dc08adb6fab60dda138815ea69	7874	studio/__pycache__/ai_install.cpython-312.pyc	-
+aebf6c66744edfedff209fad8f86da33d9d397da96063a0fa7f3610168ba035d	10371	studio/__pycache__/autorun.cpython-312.pyc	-
+24e8118b05f34ac941d34069a4544ab869101c87e54e42d64d17c617dcf905cc	7972	studio/__pycache__/fastget_next.cpython-312.pyc	-
+eb705892a2471378a3c967b72bb8193f5f1cac419a84b3071e011aab0ac50e09	31022	studio/__pycache__/local_studio.cpython-312.pyc	-
+d68426cfd16f4dfdec76420333498ca0c1442703203109b118eeca3fd5d248b7	5898	studio/add_ep6.py	LOCAL LOC-F-568 originals/older/quest-kit/studio/add_ep6.py
+19f59afc811f8868e6a7fca6d1f8604e2260b429a6047a49a44338e7502b72da	3347	studio/ai_install.py	LOCAL LOC-F-569 originals/older/quest-kit/studio/ai_install.py
+f96dccb21c4586586924c8313fe8a4f5bae7563c7f8ae449c5faf756baef5254	3482	studio/ai_shots.json	LOCAL LOC-F-570 originals/older/quest-kit/studio/ai_shots.json
+3b411e6f6d85d037c4b9632ad3e7cee116f899b75a371a6c59e4936bbb1d2cf9	480044	studio/audio/bed_soft.wav	-
+605076c6ed6c5bbc29afa2514e9485d92e29431b69ace0f81e9b761a80e20031	480044	studio/audio/bed_tense.wav	-
+b26d287678a107ab2c97e74bcfda98be5c1b7c021e47d6932497a37ff05dd979	480044	studio/audio/bed_up.wav	-
+5b778a7c46d1d242a929839b321aa2ea8289460c0ff57d6fcfac487f1e6a7f1a	67244	studio/audio/boom.wav	-
+087e91a2e7dd42740494c0b2a737d3c2179bde924d7814d773b9c4a9e26b54ba	172844	studio/audio/cheer.wav	-
+73d55b5fb52b67dcacb86c7ebfeaf155a4c2be0d1fb6e09d975862ffb161818c	48044	studio/audio/chime.wav	-
+028989244fbf4ef73b8dfbb6cdd5f57b56e5dfbc8f9a566999f0127dcf5e48b6	24044	studio/audio/glitch.wav	-
+19774fa7023af6be0f9ff75d7338875135dd9292435dc85529fc05828bfc936c	33644	studio/audio/heartbeat.wav	-
+0dc4c4ed6b5d2fe903ae971f374365c54380f8cd7841f451ed444200ee64e2ee	3365	studio/audio/jobs.json	-
+69c0029454e202927bf747a8cc06201a9d6b20deb63e58a0fdb00eb63581e6e4	72044	studio/audio/levelup.wav	-
+3d38a0c07abd529bad83fb6c00747d2a045f5c8a38437cbe8f8e77a5c5f6c36d	9644	studio/audio/pop.wav	-
+bb07e54f0093815d9f362e4c6066888d7f81bc3b1586be650cf1bf38966a854b	52844	studio/audio/shatter.wav	-
+a0b001d989484d612fe043f754ecaa7fdefb882e87d136df2e041b203859a299	43244	studio/audio/sparkle.wav	-
+796318e205ebbb96fb332dde28be2106d73119fed68efa1a2dd4019a61ec8830	3884	studio/audio/tick.wav	-
+604d2dc098a34988374c9cf9621cc90b07834140d281247a666dbc73b3457535	120044	studio/audio/typing.wav	-
+b4e88c3282b0ac874c5ea4f5b5dd0bf51a1d4ba4f59f6a87bd65fc78a1600a49	118420	studio/audio/v_01_shot02_0.wav	-
+92af6fb00ab2f9850045343c9368f84965794b0e81b458492b929069401d3ef4	42652	studio/audio/v_01_shot02_1.wav	-
+99276c8dc126640a4895f1c48f25341ddc441bfc5700d9cf95e8a396a866d175	95706	studio/audio/v_01_shot03_0.wav	-
+674f9910fd7ac1dfd1aafed34fad70a658c245a4d58fed952bdb8a00386297ed	64180	studio/audio/v_01_shot03_1.wav	-
+edeca56c3dd3f25d636638ad2df9bdf90d35573aa1af5a4619f377b3cf70d506	113128	studio/audio/v_01_shot03b_0.wav	-
+d0dd08c65175fdc0c6bb0234b9eebb1089dd4ffd7dbf66b7a41a475a3ae7fb76	60502	studio/audio/v_01_shot03b_1.wav	-
+2a919aee11d32919dbaefce20c8ff31be6937f9b01c2c09c3d4f9d617293bcc8	143776	studio/audio/v_01_shot03b_2.wav	-
+4771bcdf73993041e73e505f46989d7b363c2e5b80f70ed67f5a8aaa83842400	103866	studio/audio/v_01_shot04_0.wav	-
+9379529792985edf7454f656a8a246c8dec9013370524468dcdbe9cba144b5e8	101656	studio/audio/v_01b_shot02b_0.wav	-
+65fd2f2d792f1cdb5dd3cfcfccadddb58e9c424051111ff3ad326442f9119178	157664	studio/audio/v_01b_shot02b_1.wav	-
+6ad778d67e13ea9d118aa2b9877480bad324ea746276dc16acddf52baa8131fb	70860	studio/audio/v_01b_shot02b_2.wav	-
+5ce43ab5e0ca6569a51d743f53078aef09b1ee55aed6a40cdd8355bb619d8cfe	111362	studio/audio/v_02_shot01_0.wav	-
+ccb8278f103ec5f6b6621a3e4251a3bfbfb1b2502a9bd2e103b2d976b1d20e80	51394	studio/audio/v_02_shot01_1.wav	-
+b47bd096f3f3bd125eb357028698b356a715c62a6f1df491286233ea3332ac4d	131652	studio/audio/v_02_shot02_0.wav	-
+63a814c5bda51a0e0202ced03db47c3a4027b92d9c1be703200cf7af10b08692	80346	studio/audio/v_02_shot02_1.wav	-
+d01f57610cf86e325ecc96e9bf387a0b2c26807fe885c1a3264ce08a6ccd84fb	112688	studio/audio/v_02_shot02b_0.wav	-
+e206cb8f85feb120a0c2b8d1f9b395e4d930b7c80ce09684006508f5c889a802	66676	studio/audio/v_02_shot02b_1.wav	-
+29a21354374c4aef87070c62a809729fb97d9a87b5e290ab60feb7ea553af930	120848	studio/audio/v_02_shot02b_2.wav	-
+046574bdc36ab647cea09bdf5c5cb6f58551886b7cbe7f72eefd9f64d7162e38	48748	studio/audio/v_02_shot04_0.wav	-
+20093085162eb744883384f706a418d07ea876890cdc211a7637bcd27e0345a5	63520	studio/audio/v_02_shot04_1.wav	-
+0842e48c4b7125f58a7eae8881d028e1c30a1962bff8aac3a50f21661c7dafd4	116434	studio/audio/v_02b_shot01b_0.wav	-
+d93676662d01e409acf689ca9d7128b2b63c9e8e737fca74f5a805f2132c5446	130988	studio/audio/v_02b_shot01b_1.wav	-
+47c136faeea4bf3c42a4c2160996dab244219dac81af07a9a062cd62a2dba7f2	103650	studio/audio/v_02b_shot01b_2.wav	-
+6c15c84e21af64f1b7f8593fe60c3d3efaee3095a0b20bd02aef01f10c155223	133406	studio/audio/v_03_shot01_0.wav	-
+6f1f874c45ff28aa3b5d50f46ceaf5e856bd28745614d6a58446c676668b03c0	132088	studio/audio/v_03_shot02_0.wav	-
+c619ec727e09086371daae520487e89a9847145e7952abfcacf1b43f9110a8a7	272962	studio/audio/v_03_shot03_0.wav	-
+bec4517c06f1514af0002de71887e1ecf56c17fdf3bc155688876ed7afe8299a	195586	studio/audio/v_03_shot03b_0.wav	-
+47826886d4dbf74b1afd43eed0939120dc94a63a27d880b888ae0d31249d9cb2	98356	studio/audio/v_03_shot03b_1.wav	-
+b7cd0cea40262146bd8c901d19548daa12782d21aedb905a70ffeafd645ce260	155464	studio/audio/v_03_shot04_0.wav	-
+ea102cf7e34941c6de3cf8f92f675a181cca234607a236001537c7c17c707184	152148	studio/audio/v_03b_shot02b_0.wav	-
+d086afb7d46d723844d740261efe8087929dca8a7ea9a52782bd528d5feca9b9	97908	studio/audio/v_03b_shot02b_1.wav	-
+6aef48561e66c59155d2b6c5ee2cc848c2e593558287b7b428836db3023c1d78	193824	studio/audio/v_04_shot01_0.wav	-
+f73a9ae53e6d17890582dbcd2658358cb0ddee89d730cfac7eddce419427789f	199996	studio/audio/v_04_shot02_0.wav	-
+f764bd142cc848e2fc6ee919bc551253571d4323606ad306b6087a1aea622255	71904	studio/audio/v_04_shot03_0.wav	-
+fd0243a700e55e5e87da7244bf2ce12d6a46d8b13447411d2bffc8de3beaac57	142956	studio/audio/v_04_shot03_1.wav	-
+97918cdba6e63fbd5ce24a34dadb7d282bbfedeb06a6ce22518c416e8cdddf58	178384	studio/audio/v_04_shot03b_0.wav	-
+d0c4197eae779a5f2333d658ab025ba0957fb6021e460361d3183f33c806a2f4	92402	studio/audio/v_04_shot03b_1.wav	-
+7d7d44361f730807bcc54312ddc67d375e84339c982c97f25328335231842a4e	95272	studio/audio/v_04_shot04_0.wav	-
+83c0e5906b2e5264a62449080c6ec93b9dbed9dd637bb81ea6396c56bece646b	54700	studio/audio/v_04_shot04_1.wav	-
+c20c859e4f5ada1f922fb10fadaf3426a987a33b3a523ad5ee5cc2fa4025fe95	171996	studio/audio/v_04b_shot02b_0.wav	-
+ac2c273d2570c7d39ae222096b1cbc9b6d9ea8c5cdbbe17da31558580abbc061	142008	studio/audio/v_04b_shot02b_1.wav	-
+164ccb3e4b91bc560bceaa48536ffeb5debebc9644743d9004269553cbe285c7	44122	studio/audio/v_04b_shot02b_2.wav	-
+42ccab6cada7175b9a04c9bb7012aa09b9d79bd54d4595cc747ce476349ae1ad	81822	studio/audio/v_05_shot01_0.wav	-
+afaad247cfda11285754f4334751eeeed8fe9cdef5fc4814ab246f17f3baf16b	53378	studio/audio/v_05_shot03_0.wav	-
+b7711bb8d32efd49f17ae990da10da0dfd6daf1818e5d392a2bf3e1b7982a798	95052	studio/audio/v_05_shot03_1.wav	-
+370eefb9776d5ef71af3ba08a1651047dc17bfaf3a5895a8d207cad1d507d1c4	249830	studio/audio/v_05_shot03b_0.wav	-
+a4b1d51eed81049ef6d0a11f90bdbe98b81b8b69c9cc88812037e1a3d84d3bc7	85342	studio/audio/v_05_shot03b_1.wav	-
+51a548a64d7b03e328ea8d8d1b64dcbc983e6e2d96e8ed140711f0f0661ccf6d	44562	studio/audio/v_05_shot04_0.wav	-
+38ba173e03a914ca05c03b1627c1177d1a68da535b5c7bf560e0e9d09a4603dc	129664	studio/audio/v_05b_shot00_0.wav	-
+ee8d8915c9005cfc2f9018bb879968ff00f467c5551fa58e344108942abd1a8d	61530	studio/audio/v_05b_shot00_1.wav	-
+809cb10db693361878f421d7ef8b19ccb0c9fae719e3c4386e6bfc2783f510ed	115244	studio/audio/victory.wav	-
+e393fb4491b1bbdd25b44a7b0d4a3ddeff8b4966c106cd86a2498f902c0dc5fd	24044	studio/audio/whoosh.wav	-
+60b9d6689bdddafec2306601ff517fbdd0b499674b82dd8e231094c47733099c	3931	studio/autorun.py	LOCAL LOC-F-571 originals/older/quest-kit/studio/autorun.py
+7fe0976b1188c5b3b3a5192e1a153a02f4cdeccdf9a089699ca341c046ad65f1	425	studio/autorun_state.json	-
+ff3721c75f76c379bf80252d2ed8d4ef019e63efabb1a5178d1ac13ffcee725b	1964	studio/check_scene.py	LOCAL LOC-F-573 originals/older/quest-kit/studio/check_scene.py
+adc4cae686304b3522b6fa1cca5b2a8bd549a9de1f3303daabe6377425e5f8e7	2473	studio/directing.py	LOCAL LOC-F-574 originals/older/quest-kit/studio/directing.py
+1c24fcfdff7ec06174eae2749f05195bd9dc7797f3c50287e6adc49ff3589f10	27217	studio/engine.js	LOCAL LOC-F-575 originals/older/quest-kit/studio/engine.js
+794b42c0eb248a1abfc5d4fd16542e312a927f61489daf5321ec1e89b67135e7	877	studio/ep01.extra.json	LOCAL LOC-F-576 originals/older/quest-kit/studio/ep01.extra.json
+23a75e5b3d888d6d4f0e5bc605fa0995d4dfa3dbebd4258f6e981590e990d599	5246	studio/ep01.js	LOCAL LOC-F-577 originals/older/quest-kit/studio/ep01.js
+6a4c2a211133e649b022a83cca8dd4a510b34c08e9709346d72f7d9cc9ba6da5	472	studio/ep01.lines.json	LOCAL LOC-F-578 originals/older/quest-kit/studio/ep01.lines.json
+c43c831073832299ad5f96d4a35f43c6e4f731f04e34503d2122564d3a8baadb	223	studio/ep01.sfx.json	LOCAL LOC-F-579 originals/older/quest-kit/studio/ep01.sfx.json
+ded3123a8f7e5f53fc56b0324dad3135860818b93bb8bbf31d85cfc89dcbba84	736	studio/ep01b.extra.json	LOCAL LOC-F-580 originals/older/quest-kit/studio/ep01b.extra.json
+bc223d09cb378feed681b7248bbffa72eb1aec8ef99f1241d177050e33faa331	1949	studio/ep01b.js	LOCAL LOC-F-581 originals/older/quest-kit/studio/ep01b.js
+651adf53da74191b9275ff1ce88972807222133202e1e3b9fae6eb49d45ef5fe	186	studio/ep01b.lines.json	LOCAL LOC-F-582 originals/older/quest-kit/studio/ep01b.lines.json
+9bc1ef49fbf3db391c948c1aee56c2bc47fcab7be6b887cfe7d9d2535e53f103	59	studio/ep01b.sfx.json	LOCAL LOC-F-583 originals/older/quest-kit/studio/ep01b.sfx.json
+d560ec4bdc1771399f55c7412423324fe9e618f0e4b332c012d74ed525a5a62a	867	studio/ep02.extra.json	LOCAL LOC-F-584 originals/older/quest-kit/studio/ep02.extra.json
+357d73c440595a114fcb31885a46bc556f1d6fce6a2be961ebc877505f956679	8260	studio/ep02.js	LOCAL LOC-F-585 originals/older/quest-kit/studio/ep02.js
+9738b7ffcbde298bcad228522380681b1be6b3c36ab63c33ced81940e88d621d	522	studio/ep02.lines.json	LOCAL LOC-F-586 originals/older/quest-kit/studio/ep02.lines.json
+846fa6361a2a8f98eb9a61a77c352a60e122fdfb15ef9522009b6f3e973eb7b7	448	studio/ep02.sfx.json	LOCAL LOC-F-587 originals/older/quest-kit/studio/ep02.sfx.json
+5ade766c2ab2633607bcd8757029c29fe943a108f564f339d77dfba434a661c6	840	studio/ep02b.extra.json	LOCAL LOC-F-588 originals/older/quest-kit/studio/ep02b.extra.json
+2ee4ecc60af56b744ac9991981c33aa7f5dcafc8ca762702eb9ace3affe11c94	2067	studio/ep02b.js	LOCAL LOC-F-589 originals/older/quest-kit/studio/ep02b.js
+8807bfbf246682634923e193665928ece3672232998b3999036ca548c2789929	188	studio/ep02b.lines.json	LOCAL LOC-F-590 originals/older/quest-kit/studio/ep02b.lines.json
+bd8409cf9caa3801457c20bc7efb138e57d4ff70afec853f4cf6e435869955e5	85	studio/ep02b.sfx.json	LOCAL LOC-F-591 originals/older/quest-kit/studio/ep02b.sfx.json
+ae2833ca039c1ab6f81ccca18c4ed41f7755151ea1b20c27d5bf19efbdfff5a9	962	studio/ep03.extra.json	LOCAL LOC-F-592 originals/older/quest-kit/studio/ep03.extra.json
+c068eb64776a519d26560e785ebeb9f697bdcd1495f0666ddfda5aada5264ba5	9409	studio/ep03.js	LOCAL LOC-F-593 originals/older/quest-kit/studio/ep03.js
+5b2ed17d6621226baad50d8b697df620d3e839b25cf47dd32f40381c72a143d9	500	studio/ep03.lines.json	LOCAL LOC-F-594 originals/older/quest-kit/studio/ep03.lines.json
+07124e7ca1996275ad59cf0f87ebd8dd8189b189247e176faa539af28f0c7e77	343	studio/ep03.sfx.json	LOCAL LOC-F-595 originals/older/quest-kit/studio/ep03.sfx.json
+a34556eaffe8bd6b31e13ccfb6dd4d5ffdea6ddcb71e3097c6bbb35b585707ec	837	studio/ep03b.extra.json	LOCAL LOC-F-596 originals/older/quest-kit/studio/ep03b.extra.json
+db9311b2effdb0faa2c6489410fd4d8179cfeb7ee227ee95e30ceed5098a5d42	1656	studio/ep03b.js	LOCAL LOC-F-597 originals/older/quest-kit/studio/ep03b.js
+a75854782ac1dd2054afba46b7d39bdafad0db488db394415c02829c2e46407a	157	studio/ep03b.lines.json	LOCAL LOC-F-598 originals/older/quest-kit/studio/ep03b.lines.json
+5f13f30d0373c5dfdbbb22bf97c4b89a79085ad8a4cf507f4e8f03124bb5dce9	60	studio/ep03b.sfx.json	LOCAL LOC-F-599 originals/older/quest-kit/studio/ep03b.sfx.json
+eaf8a6587ba941c49d1a4477fd51f3a62ff75b5b4cf42ef43f58a30a6fc7c54e	782	studio/ep04.extra.json	LOCAL LOC-F-600 originals/older/quest-kit/studio/ep04.extra.json
+ef0a1b77da0692cafb5c225a979386b03631ed3578ade8a7f78fad58e57a5eeb	7407	studio/ep04.js	LOCAL LOC-F-601 originals/older/quest-kit/studio/ep04.js
+eb06452fb8bc3e90633f81d64470c0199484152c4669c6b3cc51be2159b18d16	551	studio/ep04.lines.json	LOCAL LOC-F-602 originals/older/quest-kit/studio/ep04.lines.json
+2ece30ace296cec9d5c462a9811002763681c11121a8827b8a936b2f88a9051a	329	studio/ep04.sfx.json	LOCAL LOC-F-603 originals/older/quest-kit/studio/ep04.sfx.json
+dd4dacec936b0778ea7d4a94551cacc8173640aab449b98633d4c1fb889b782f	880	studio/ep04b.extra.json	LOCAL LOC-F-604 originals/older/quest-kit/studio/ep04b.extra.json
+afe50bdfd0d924eb72de983205ce2c72549a468b2b5d05c7e1a0cfb4177be7ff	1991	studio/ep04b.js	LOCAL LOC-F-605 originals/older/quest-kit/studio/ep04b.js
+d15a8bdf0b86dd3c090e7396ee442b3ff864659f33647e71f38febeeea58a539	186	studio/ep04b.lines.json	LOCAL LOC-F-606 originals/older/quest-kit/studio/ep04b.lines.json
+c789a3301a4a9ac612247159a6259e1a7b41eefbfb8cc5c8546d45882472263d	103	studio/ep04b.sfx.json	LOCAL LOC-F-607 originals/older/quest-kit/studio/ep04b.sfx.json
+043642e125332201c21cd17da1d67da2ed41480f9348a704376e3def39da58b1	831	studio/ep05.extra.json	LOCAL LOC-F-608 originals/older/quest-kit/studio/ep05.extra.json
+3a0e0d2f057c1f0f1ae1cb009e69b31f8e271b2841015c2bb40d6139dd47792c	7517	studio/ep05.js	LOCAL LOC-F-609 originals/older/quest-kit/studio/ep05.js
+2f71562f15330ec23243e40b73c6d3f6f0fd4bd7ed2e14558394fefb26b79827	362	studio/ep05.lines.json	LOCAL LOC-F-610 originals/older/quest-kit/studio/ep05.lines.json
+de2fb6c71df273fc3a4913ab6c4d6999c897b34d0002c63684e9bf320e205a89	426	studio/ep05.sfx.json	LOCAL LOC-F-611 originals/older/quest-kit/studio/ep05.sfx.json
+db035ffbf52b355eacd47f3d83c88f734ed96d5527d585ade7b383899475b1c6	713	studio/ep05b.extra.json	LOCAL LOC-F-612 originals/older/quest-kit/studio/ep05b.extra.json
+edf6905b0c80dea61c9f62c91e833cbfb398b3c40efe80a7d0c21b79efcc2e9a	1895	studio/ep05b.js	LOCAL LOC-F-613 originals/older/quest-kit/studio/ep05b.js
+633bc561483b2595c0f9d564b6943c0887bb5fa3a53bcf048e6ba69afae8f3b8	130	studio/ep05b.lines.json	LOCAL LOC-F-614 originals/older/quest-kit/studio/ep05b.lines.json
+7782be6751b59d5ffc50f637952a60b13f240779da90be694e3627fcf003edad	180	studio/ep05b.sfx.json	LOCAL LOC-F-615 originals/older/quest-kit/studio/ep05b.sfx.json
+b39d0178681295d115f5f332bc2ed486ced12d9a52bbcaec71233b2c2575f6c6	853	studio/ep99.js	LOCAL LOC-F-616 originals/older/quest-kit/studio/ep99.js
+62fd7a7ee81a1a8c589b46afe926c8e3e1f95c840eac57322bdc67a1530fc8ba	66	studio/ep99.lines.json	LOCAL LOC-F-617 originals/older/quest-kit/studio/ep99.lines.json
+58fc4dc421562e2de54ef98195b62976eb72a75790d68c6c0e5e08ac20a5097d	7661	studio/finish.py	LOCAL LOC-F-618 originals/older/quest-kit/studio/finish.py
+68f6e470f50e195e99d7591c57098fdd10774988b1d4a18a2d0e12176c471a90	1410	studio/hyperframes/build.sh	LOCAL LOC-F-642 originals/older/quest-kit/studio/hyperframes/build.sh
+9cbcc0e98d0aa822402173789c5c7e7fdc66f4746370fb11df6e653e48908327	32784	studio/hyperframes/engine2.js	LOCAL LOC-F-643 originals/older/quest-kit/studio/hyperframes/engine2.js
+983502d06e5bbc1446d1a5a029bce905ee4023387439e8f4fc8bb98457f7eec8	37	studio/hyperframes/ep02_sceneA/.hyperframes/history-id	-
+2954435050803212a26c7e54006442f8c2c2bbe4de6781726b9db1861a0e4499	28796	studio/hyperframes/ep02_sceneA/.hyperframes/video-state.json	-
+0741e9f310187aa872cec1c5939b9b9ad8c8aad21b53a149b4b3f942b1029e7d	28764	studio/hyperframes/ep02_sceneA/.hyperframes/video-state.json.bak	-
+4c3ee4a4ec3016bf8c69a6a2c5253c82a0e48d4654bb7d98ec48b38021345977	534471	studio/hyperframes/ep02_sceneA/bundle.js	-
+3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b	73357	studio/hyperframes/ep02_sceneA/gsap.min.js	-
+84c37b9fcb066e9e20b2c97fb3fb90868c4327aac7dfee9302bb69f98a6c8c8d	827	studio/hyperframes/ep02_sceneA/index.html	LOCAL LOC-F-646 originals/older/quest-kit/studio/hyperframes/ep02_sceneA/index.html
+b655af0f8ade332bbc04de57d2fa18adc3714132161fe43ed196db09f9dc3a4d	11074	studio/hyperframes/ep02_sceneA/scene.js	LOCAL LOC-F-647 originals/older/quest-kit/studio/hyperframes/ep02_sceneA/scene.js
+013312435ce1b98a0d5cc24dfa32fbc6648a7d078fc69baba5f5e9964ee9d582	608	studio/hyperframes/main.js	LOCAL LOC-F-644 originals/older/quest-kit/studio/hyperframes/main.js
+1f9b12581913eaba62754dd2c46f737847b82b8308cb1d8d28d2012259ee1bcd	9412	studio/hyperframes/make_engine.py	LOCAL LOC-F-645 originals/older/quest-kit/studio/hyperframes/make_engine.py
+76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495	1272972	studio/hyperframes/three.module.js	-
+40ff0fb8da7cc21ef6a8fd1f5ebfdea5dbc93b586946a570bd4dde339d8b3d07	3422	studio/local_scenes/SPEC.md	LOCAL LOC-F-628 originals/older/quest-kit/studio/local_scenes/SPEC.md
+cd944331dde70ceb45ccf1da0eae0773b33267ef38a4e5fd5b715fc9c99b26b8	2559	studio/local_scenes/dinner_rush.json	LOCAL LOC-F-629 originals/older/quest-kit/studio/local_scenes/dinner_rush.json
+6527de4c7d71932bd1cb827df8bfe91221c659b274dcf2c96761162a2458a8c5	4235	studio/local_scenes/ep01_sceneA.json	LOCAL LOC-F-630 originals/older/quest-kit/studio/local_scenes/ep01_sceneA.json
+2ff57470f148d8f2f3b273c0b84b68b26e5f0d0ef7347867914f0c280ef6cb19	3982	studio/local_scenes/ep01_sceneB.json	LOCAL LOC-F-631 originals/older/quest-kit/studio/local_scenes/ep01_sceneB.json
+e8ab4fb8c056241504db73aabdd01d96dcfd51ad4a211026f42d0b33db120e61	3717	studio/local_scenes/ep02_sceneA.json	LOCAL LOC-F-632 originals/older/quest-kit/studio/local_scenes/ep02_sceneA.json
+66d053d929589ec7846491c16380d996f9a6a74536fd50c07f35d9099a8481d7	4416	studio/local_scenes/ep02_sceneB.json	LOCAL LOC-F-633 originals/older/quest-kit/studio/local_scenes/ep02_sceneB.json
+fe187d982a761b0ac7dbffe6b29e400e442d686f86c38e0f4fca559729002ca5	4288	studio/local_scenes/ep03_sceneA.json	LOCAL LOC-F-634 originals/older/quest-kit/studio/local_scenes/ep03_sceneA.json
+c9498f81e51b457095698b70090120d6ac0ecca193154e78c1d9e9325fbb196d	4242	studio/local_scenes/ep03_sceneB.json	LOCAL LOC-F-635 originals/older/quest-kit/studio/local_scenes/ep03_sceneB.json
+35338326185f2af656e537c72c70e964efe1932cd4cc8040adacdda48d836a27	4091	studio/local_scenes/ep04_sceneB.json	LOCAL LOC-F-636 originals/older/quest-kit/studio/local_scenes/ep04_sceneB.json
+2a544342b227ee3d8b9d896d71d2a1bc4c1e054e3b7839637ae1c8741bbeaf1b	3742	studio/local_scenes/ep05_sceneA.json	LOCAL LOC-F-637 originals/older/quest-kit/studio/local_scenes/ep05_sceneA.json
+6fc90c28b09f54baaa4ca105080755fafbf90816a4287fabf4ab58a2394fc9e0	4459	studio/local_scenes/ep05_sceneB.json	LOCAL LOC-F-638 originals/older/quest-kit/studio/local_scenes/ep05_sceneB.json
+00ea3ded11581a120dce4fa97055c0ff44843aaa0a52c57516fe849d41cc599e	3932	studio/local_scenes/ep06_sceneA.json	LOCAL LOC-F-639 originals/older/quest-kit/studio/local_scenes/ep06_sceneA.json
+e32c88cd67a85c9e4aea8ab2b5878c350fdb1a721e04f83d4c5134f2a6d4ad4d	3541	studio/local_scenes/ep06_sceneB.json	LOCAL LOC-F-640 originals/older/quest-kit/studio/local_scenes/ep06_sceneB.json
+8a052f4c3c99b65692b1979cebb197613f0ecdbce4ac0d63ebdfc78f937b4971	4433	studio/local_scenes/ep06_sceneC.json	LOCAL LOC-F-641 originals/older/quest-kit/studio/local_scenes/ep06_sceneC.json
+a30048c6bd6df7a52c4b25add3ea6bdabe885f75a90f35e0967d3b09dbe18efe	14870	studio/local_studio.py	LOCAL LOC-F-619 originals/older/quest-kit/studio/local_studio.py
+91b2308e1018bee2a1fd4a0be016289b79521c8085e773cd748ab7ed098671ff	3550	studio/long_scenes.py	LOCAL LOC-F-620 originals/older/quest-kit/studio/long_scenes.py
+d15b78f9c56f101a5a8f4588035119176a8bd188d10b27231a188a1dd573600f	145787	studio/out/R01.jpg	-
+cfb211371c7f91009686cc7cb92807d440188c20b714719a18c379a2fd7c1feb	193956	studio/out/R02.jpg	-
+a0471eb75e061cfe542e2f7105590fff12edbedde812b33d01a1951921f2630c	220654	studio/out/R03.jpg	-
+d20cd83c70fc08e93d23e7de441922cb984dfaae61b0beac3378a25715feab53	220572	studio/out/R04.jpg	-
+177c4091aa66836d9c67c5fac4c98e5ce9a91eeba654489c2530205fc24a936f	188081	studio/out/R05.jpg	-
+3d55855ff47d9a80eb95891d691fd87b4d0e22e02ea9a1aaf3e5b9d2e3244354	22942187	studio/out/ai_ep01_sceneA.mp4	-
+3af687b50337ebbc3f2df3c0ad0ec10d43e2f08ffc971f20c59407651c53daa7	25179826	studio/out/ai_ep01_sceneB.mp4	-
+0c382335ccf43ef21d352bca037f98fb9924ffdad836f1e318ae6e949b5135a6	5115100	studio/out/ai_ep01_shot02.mp4	-
+8fe445f09b684621fa38599dec2a6568bfb6ca45d163c3eea76b2dc2cf4be315	4503665	studio/out/ai_ep04_shot01.mp4	-
+f59b86f33e9c4de1cb1e57bce37ede53ed33ecc0f15c19356bedbd04eebbeed1	4600571	studio/out/ai_ep04_shot02.mp4	-
+ec5ae05b1bff07c87486f208abfc9de179f7f2e97f0e3148f0a211b07888f4b0	6107159	studio/out/ai_ep04_shot02b.mp4	-
+7338932bd61102bda077e50f194967fece80900542b8cf53feef54e4fa699eb8	8754115	studio/out/ai_ep05_shot03.mp4	-
+5e1e13c31b9942d8552dc56e24edce33eb6282528ec2f213897c1cdb93ae1ed9	138	studio/out/b1.txt	-
+9f071db8a622314be0906e239f90246b33bb265c600cd0ccbdd475c19ec69c5e	147	studio/out/b1v.txt	-
+f651e8da5bf29b7337a97b0884b82cbf7ef55365cc071c5a3f490c070dfef943	32265	studio/out/chk.jpg	-
+645b494753c878df03cf661972d8536ec5264ddfaca066d36d8ad35c4b5d7157	2135409	studio/out/e1a.png	-
+e8e13a033190c8e19797f57cac4aaccf8e8e2837ca34cbf3c6a2e0a96bb2c1e2	1567734	studio/out/e1b.png	-
+082eacf9e3730ea095fdfab0887a6ec63ff33ca783bc12732e40acd6889eb4a7	157633	studio/out/ep01_all.jpg	-
+2cd5c4f45abd9d311aa2f00bff3e19dd4f9bd061b180ac41e5526ac95485d137	93412	studio/out/ep01_check.jpg	-
+5a568083ed4e2d0deee61884d3ad927ea1d53c7591ae4e215bf9b24e8030495c	6987789	studio/out/ep01_shot02.mp4	-
+acddd046c40fe072c89be9f7956f0b4ce535a48103ea902633e015e10734d136	104552	studio/out/ep01_shot02_sheet.jpg	-
+55352cbe2e9802f50b560e126240f83092cb77114cdf87fad8d9ec1ef109927f	11493468	studio/out/ep01_shot03.mp4	-
+b7dd7e2fd3b8029895252d5a7a024d59fce5453b4b5e7d8fe40298b26fda4d10	121960	studio/out/ep01_shot03_sheet.jpg	-
+5141b691d29f6aa1ce3795a0b9a1ea8cb71562348b5c9aa8a46588e6425b239e	11294532	studio/out/ep01_shot03b.mp4	-
+430f0f5c8281e8e4ff2e0991a089ae0b15f48eb3a05c8043859ac0a6e0fd9e4f	130363	studio/out/ep01_shot03b_sheet.jpg	-
+a139312449280d3f09b0124d1c5ebef6db01a853cb6714ef7cc4b04e711c6a0f	8621892	studio/out/ep01_shot04.mp4	-
+9f3f3d52102c850a8984436d6634895883c899016a27b8556f48f6a7472b6a1f	111615	studio/out/ep01_shot04_sheet.jpg	-
+416821b86504558c55c3a2bd6e9d4a8f66424bd68d5a25b61245157ae45f641c	90277	studio/out/ep01b_check.jpg	-
+6c3437a3e905e4cede5d8450ab9c121df943ca385343117d11be87da93d74b6c	10540834	studio/out/ep01b_shot02b.mp4	-
+317966ed930801f245b83ca39b12bdda2f686b0a78e64ecd98e609d32fad1880	120666	studio/out/ep01b_shot02b_sheet.jpg	-
+0e5b72ecee62ac10c106b8320c646596c0b87fc82e0f0f42d5c6804b88427ae7	202465	studio/out/ep02_all.jpg	-
+b75c76726ff7b3dc25047d523c25ebe0c5c9f096f090717bf07c8e00717a5d3a	169384	studio/out/ep02_c_shot01_1.5.png	-
+d42115bd0d22c7980209c1a37d1711e96bfee1ba62da9bc0c0c00448dc3c9331	185788	studio/out/ep02_c_shot02b_6.5.png	-
+4af2d2f9235ef3554bd33ffdbc3d9acaf220177b7c0eb99cfa7ffc2cad28aa2f	161410	studio/out/ep02_c_shot04_3.png	-
+3b5a7015cea069dc709de171ea570cf00cf10cb3c2ddf9307d8d1115d3298df7	194687	studio/out/ep02_c_shot04_7.png	-
+adffabc7d2992f613ee4d333867ce12dab95d69f9370964074ba5a0bcc89ff07	710422	studio/out/ep02_chk.png	-
+b4c5765de293f27435b9d7e6fcbd5e6de45aa17636871ace3b6fdec82aa7208b	8999264	studio/out/ep02_shot01.mp4	-
+38d66979be91fccd2566724d32399685783b29633fecfa5bf9987ca70955b981	114539	studio/out/ep02_shot01_sheet.jpg	-
+2e58244842edc5a23c89f50ba6bc59670a365e3699d28d65a41aaf6c0d5e41cf	10945593	studio/out/ep02_shot02.mp4	-
+5400f72476b76071df2be5f99798c0703663256336b06570ce3df50095a23def	126412	studio/out/ep02_shot02_sheet.jpg	-
+ef78a098a1555cdc71f3c772ed0be322fb983065872151c861bb094b71468119	11153137	studio/out/ep02_shot02b.mp4	-
+a241d680f0480f963aee81adb99ebc7683f2a1a5c3bb2f22620d5e0f46d7d29a	136038	studio/out/ep02_shot02b_sheet.jpg	-
+d572cd9dd45da427020b33cdc436b518c859f4ce328d8d282a4dee4e67ad212b	11002987	studio/out/ep02_shot03.mp4	-
+7efacebef59fa412124327f4c6c6f327548c92fa6f227a8df6356ab3ee910c95	126934	studio/out/ep02_shot03_sheet.jpg	-
+8dc7789c43b668870789ad7c118fe3aa579dfc96235150fdafc0bf98d3179856	11691828	studio/out/ep02_shot04.mp4	-
+635b9131e6d6f77c034c95e03681a82288ed414607db217d715dcef4aa994322	139541	studio/out/ep02_shot04_sheet.jpg	-
+ffcc7b0a1b4f778ca848134513315467a7092a907593af422e84e0e7b7687249	29834	studio/out/ep02b_chk.jpg	-
+75404faa4a220272b1490ddbec29f9189368ae33409a0d6fbfef15f9beb81fbc	10396342	studio/out/ep02b_shot01b.mp4	-
+cc833e6da3a6b9e24a6cb3ff60ae2e69d0f48f0d9d698013615e19d5c50bc8e1	125233	studio/out/ep02b_shot01b_sheet.jpg	-
+4015118640ae6096e06e663524ffadff5491df2048b585aeb0fc72079170c447	215501	studio/out/ep03_all.jpg	-
+f7a43b47eb6eb56972858758f02d419ae00ef09f423d4084102ff6114fd7b925	18085	studio/out/ep03_chk.jpg	-
+ed51e2b964097eab95a1797a2fad1b3016d924df42a3629385010d52884e478c	8998751	studio/out/ep03_shot01.mp4	-
+5cd0c91fe454520f6309d665265d7ffc4704318cc18e644aeef021ad7040ea7a	121901	studio/out/ep03_shot01_sheet.jpg	-
+02ac40224c340403ff625225be2f8ed95b596b40b23006ddae0eb0302f9067cf	10697836	studio/out/ep03_shot02.mp4	-
+a8490001efd670bb473178ae41c5f1038159af8dd1885a8f3740227517abeed5	127367	studio/out/ep03_shot02_sheet.jpg	-
+bc0c405d65ede74f0ceacbea4b8c819d391ba77c41eccfbe71d63dcbbcb58821	11848736	studio/out/ep03_shot03.mp4	-
+ac2a123cdb8ebcf37f4195ad6b161cf2b1656fdb8022b4dba0236a89ec9bc591	141808	studio/out/ep03_shot03_sheet.jpg	-
+ec15fa441546cddda33df837cc44d092f4c6cc935a724e37f5db4907ced23c61	10860347	studio/out/ep03_shot03b.mp4	-
+136e1db9864798004e8ec3e46a74334d48ceadbc12300d83b73a701bfc462c75	131971	studio/out/ep03_shot03b_sheet.jpg	-
+d5b4ec45985313e301dff6b48160aff87a8f3e9e67f57a15bfb6e9ff8c37a7c9	12641953	studio/out/ep03_shot04.mp4	-
+e21600dec870e358a1733bca92b95facff59f1e31c8a706a9dbdaaa1bfaeb98c	136068	studio/out/ep03_shot04_sheet.jpg	-
+246152d54b7136a7696155c0040e7da8794b14ad30dd3528a5537f8d6445ce88	33049	studio/out/ep03b_check.jpg	-
+ff6507b0941cd0dc4b763011d2368a475d6f2850cb9237cbd5c8547d2e5e8050	8916084	studio/out/ep03b_shot02b.mp4	-
+ec1bac2e841071dcdf860db6a809b52292a7395d3eeead4e571adc322cd09909	110584	studio/out/ep03b_shot02b_sheet.jpg	-
+9e125f8c88de9cd614ee8082b02c2e77376dc84b1efc004f1aa3fb61262d6a94	214924	studio/out/ep04_all.jpg	-
+5d78439bfba864090dd34ef9963551bd9e6eb44de334a8af7253e660c69d1e2a	46941	studio/out/ep04_chk.jpg	-
+e9f18a6aff7e21b602aefbd446f59ab4d7fa2e6016f450bf2d9629bab2475752	9340972	studio/out/ep04_shot01.mp4	-
+1ec69d3f3e05abb3a724465b61c772638001ac073b1fe57160fa829536d4bee7	111595	studio/out/ep04_shot01_sheet.jpg	-
+9cdd783ca934629090c1df28c409fbc75efdd7c8143bcc33fb2cadeb784f66aa	10037407	studio/out/ep04_shot02.mp4	-
+4d3a3abc173dbd6c98943f54dd23ddc7c85368d0c95aca35fbdd16e4f1a0c7f8	125140	studio/out/ep04_shot02_sheet.jpg	-
+b67189aacdbbafa16f9953354a098930953b237de00965cc2c4ceebf6ff81c36	11096915	studio/out/ep04_shot03.mp4	-
+7bc5cf9c67bd97271dc87b1ae7a916ea78faaab055129be8597228f6ba53a219	129903	studio/out/ep04_shot03_sheet.jpg	-
+07d98572c0af09334ef3a220001b07b946ece98a6537812bdfbc09d3649ac232	11481913	studio/out/ep04_shot03b.mp4	-
+00d117830a54fe929e12be8f6377d5457725bc96b92ea8a6a284b11e262a0cf1	139204	studio/out/ep04_shot03b_sheet.jpg	-
+769b30b879dd223f5fbc4db3464a5c4ce77e8c55b62f5765239eeff91e8c0d0d	11734683	studio/out/ep04_shot04.mp4	-
+4390358e3d90cb14c1ec1330cc8677145cc28039ce0e0b2996dfd9c6f398e5cc	138293	studio/out/ep04_shot04_sheet.jpg	-
+7efab3a8890e994dceccf91e346783f970d57036ec59960787dc9c0826b79acb	11093369	studio/out/ep04b_shot02b.mp4	-
+63ac654eb57e3e4aceb60a39dfb3ea72db38b674c9c9fe68d3c0146bf22b7c75	129161	studio/out/ep04b_shot02b_sheet.jpg	-
+c891871e3814952530d4bc79ec1e29bae680df987ba850383ee64919c3ad46d7	221837	studio/out/ep05_all.jpg	-
+357480cf0ce316baf0d9938b2a9f1504ce4684743b721eed3a1570cb2a5816c8	22922	studio/out/ep05_chk.jpg	-
+608a039b5c9d9fe69212fd1aa24b4fe734676c45c713bca383624f3b0a0d40a7	11359747	studio/out/ep05_shot01.mp4	-
+d2c7343c067e39f23f8baf8dbd9fde61dd404d0668924365a85bea4090094bfe	128504	studio/out/ep05_shot01_sheet.jpg	-
+6b37f43dee86199d0dc5571d22205dcd8a8bc5f40101e0a130a8cd0722ecc8c8	8991131	studio/out/ep05_shot02.mp4	-
+75be2b8df47bf9990302cef840180e0231cee5d6af7bc3b237a29645c54018a7	102549	studio/out/ep05_shot02_sheet.jpg	-
+200f44ec4b59768292d3a1c46027b76a5967edbc01fad8f21589ea3283de8977	13378015	studio/out/ep05_shot03.mp4	-
+3f6cbe472b9f229aedc5e2a18e280fafce4804f66d6a4a3de6cd87da04c11e81	150327	studio/out/ep05_shot03_sheet.jpg	-
+876d247bdaafc8301e4b19656adc9add096499f181b6ea80ff50d73814cc96d5	11061241	studio/out/ep05_shot03b.mp4	-
+2e71c27b5d6d62cd77d77fe4e087414deb3e95fd594820e76c0c53173159f675	134677	studio/out/ep05_shot03b_sheet.jpg	-
+45e2e77fbbc4a2fe965d735fe22953e0d065c0a356f158926510b994de9f2d04	9820192	studio/out/ep05_shot04.mp4	-
+541c52ebc67d6ec452a057cdf4ba85a71bd5487344317970755873ba6b71f737	120793	studio/out/ep05_shot04_sheet.jpg	-
+62eeaf67ebff10923bdc5e41cf13a0865b4fae18f015fdfe07cc617aa4e20018	29196	studio/out/ep05b_check.jpg	-
+852c5bf860eb22a58e36d655f3a483611239ec2cc2d4a35fb673c06ec3ae6271	11033557	studio/out/ep05b_shot00.mp4	-
+a07e00fa6edf64c9cb74da03f84d049aacfc9fd082e2746ab47db87750f3975f	130713	studio/out/ep05b_shot00_sheet.jpg	-
+01b0aabce03442c7b5f4757d0c2177e01ff63538b793cb6d7825a5ced825d66a	1316119	studio/out/ep1.png	-
+93841ba84e7018529391cd5037faab44b01fc74780a667589f723dfc0b471307	74674	studio/out/ep99_shot01_sheet.jpg	-
+47e22fe17e68ef801c0d8a4ee4f770227b61c48bb759341c5f1c73dc5e8ab998	157230	studio/out/hf_sheet.jpg	-
+db6f8689c258ef2b5e1725884fd0fc46d4e6a9c5577a70ad3f2642493dac4fe3	99293	studio/out/kf.jpg	-
+4b0a479254c5f80451e331ffcb58838036ec448d3f484579a0e04405ba36c02b	453360	studio/out/kf0.png	LOCAL LOC-F-497 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/family_booth.png
+6e34b78e7c5bc9764fad111de120647bb184b368a4268c630d050be3bdfc0363	241442	studio/out/kf1.png	LOCAL LOC-F-499 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_closeup.png
+c7ac2369c49a8b28b07b69340e7612dd3fec5b4db458a11e517baa6551ed2fbd	304591	studio/out/kf2.png	LOCAL LOC-F-500 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_laptop.png
+bae93d1951f3e0acd01948cb41fad439758c3acf4de18d80ec4eee3d572f29fa	369310	studio/out/kf3.png	LOCAL LOC-F-502 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/leo_pillar.png
+2d698210fafe068f6738722887a5c684676fc685185e4efb04944b81269e73e0	270904	studio/out/kf4.png	LOCAL LOC-F-506 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/mom_window.png
+faeb87c2c0557182988c8b389f8c892b4473666ad04191211b7606db7ee4fcdd	462371	studio/out/kf5.png	LOCAL LOC-F-507 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/nainai_whitfield_leo.png
+ee655ae8dcf97eed162fda88033109c9737caa036a6d1a8eb7a0259907f3101a	430837	studio/out/kf6.png	LOCAL LOC-F-510 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/whitfield_leo_seated.png
+c1b7e46c70030793dd056b90d2d59fe61bd100a7789ad8daefbda7e40c9f975b	419919	studio/out/kf7.png	LOCAL LOC-F-511 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/whitfield_leo_tea.png
+8d6a1f8c9fe750f4788ae78ac3eefaa866b934fd3d4e61cd32a1f600d204717d	5018529	studio/out/kling.mp4	EXP-04 EXP-04-F-216 originals/higgsfield-clips/142946_5fb125.mp4
+e5e2f47eaee24b3d8b847a5d6171ccf6f06e128672fc96f18632f37d40895af4	1497985	studio/out/kling.png	-
+da705edcbe773f6dd7655c76f72c3dcc8151b406670d66ebb8a9c02a1204d57c	2525	studio/out/p.txt	-
+7c5986d27b538c3ff7eae2d584e572c3eaad7632dae882ef5a7583d0c0e6fef6	80358	studio/out/refs.jpg	-
+bafd0e61591f66b85b60b516613319e43e9b49f084405001ce663cb20ab122b7	1755055	studio/out/refs.png	-
+ca29110baa2d6d2cbf9b82c2f9ea818759546c02c45dfaa2fae643fd0a6b90b1	412030	studio/out/refs2.png	-
+efe8beac0c6119a2a64ff8ee078c34361ace5afd2f8b3fd725474dc6a136968e	113783	studio/out/rev01.jpg	-
+4b5b0f62b261c7b117f0bbb0f320a5bdd8d61fd3756b20d9517fc9beb623f44f	136485	studio/out/rev02.jpg	-
+312856e928334a360e1082248c1dc529121bf1809c0958cd96666243b4af4f30	143226	studio/out/rev03.jpg	-
+0d26ae4769dc6c5dcfab7f97a801f010328846324456133a35f0c4d5880f767a	145412	studio/out/rev04.jpg	-
+6dd09ebc28c8194d94b11377611eaa9a3ece2533d14af834014a0ee15e8f5720	145784	studio/out/rev05.jpg	-
+bc0cf743dcaff35f21175db607534cd9da5bdf51d1550fd0de2e1f33fc621c6e	19	studio/out/s1.txt	-
+bc0cf743dcaff35f21175db607534cd9da5bdf51d1550fd0de2e1f33fc621c6e	19	studio/out/s2.txt	-
+fc212a2bde404d17bf19c96d3040e6fb126c3260cd2bfffca7aa61ad8b359289	161883	studio/out/sceneA.jpg	-
+7c965fc77aa39f9de5d2106c9e64f2fa400f8f4d54363f43d08caa1ec2964161	9450	studio/out/scenes_full.before_clarity.py	-
+f17c67df80a86d9f40d5d154c51c13d64c90dadfb79219d083da3848de8e5f64	73618	studio/out/season.jpg	-
+ae69cbdda31c843c53eaccaec58e66fc8951cd602b17bb9d6203d74b6f2a935d	227634	studio/out/servo.png	LOCAL LOC-F-509 originals/older/quest-kit/kit/yale-quest-kit/refs/keyframes/servo_floor.png
+2f4717a133a8ca5d9be74e2c5e1d76ca98235b9426f79370a68de4dc0c1e4d28	248413	studio/out/snaps/contact-sheet-1.jpg	-
+c0404f49d64f8cd1a01cb3a2bbfb6619db50b61ef2365afc6189bd88fb987e63	91600	studio/out/snaps/contact-sheet-2.jpg	-
+58858822af1888fdeb788228268676cc502404be2e929f3a1664671bba8125c3	938483	studio/out/snaps/frame-00-at-1.5s.png	-
+1988cd87ab195d30d4d1ba0a8dc427599ef08acc1c266dc65a62eb5354ebe1b7	892420	studio/out/snaps/frame-01-at-5s.png	-
+d201a736e8c4bae72aa6df84df29bfd98d7ee6623abb5525b72210f4b6f47425	835548	studio/out/snaps/frame-02-at-8.6s.png	-
+8dc106b64020213872bdcea0f008ea564906cad257253cb665b9a692244293e2	819599	studio/out/snaps/frame-03-at-10.6s.png	-
+49940e9c869d2c2f23b747a038a8a342d1ee6ede1652a294856193ed2b4ee4dc	618059	studio/out/snaps/frame-04-at-12.9s.png	-
+1f766329d2d1cc438ee1fcb09a4d797d849b0e9781c6e41e83ac21e2395e43a6	813515	studio/out/snaps/frame-05-at-15.4s.png	-
+44a7a2f7fea3b9a02c0b710c063bfd4cffd9808cc52d3c112438359a1f5a80d4	762200	studio/out/snaps/frame-06-at-19.7s.png	-
+ad619e44257abc7f479644155a2b8d00285f74c2c1e037d76119ee4345a10b06	620925	studio/out/snaps/frame-07-at-22.4s.png	-
+2fb4d9db20f4e7d67b3f71d7d2ac1fdb9d1873424e493097b8e763ca794f4402	1077441	studio/out/snaps/frame-08-at-25.2s.png	-
+1d5a07a67b5c9fd9807e285e7b61febc49abf03dde3d505af966e24134459eae	1035005	studio/out/snaps/frame-09-at-27.4s.png	-
+c3345900a148dcaa9ea96e04f886a91877e4145b49a0daa528297980afaeea54	977807	studio/out/snaps/frame-10-at-30.5s.png	-
+ea1b96587ac113751436244680b424901201b365682d3632e2692bd5178ed999	851333	studio/out/snaps/frame-11-at-34s.png	-
+b9700a2041c7686e54316c13411f2824d5f3b8fd0523f48f857ce0988a5dd71f	283011	studio/out/snaps2/contact-sheet-1.jpg	-
+7d29c8f6d5b7cb7a99d4a0e026fdd05a1f91766c2df26984dbf7ad0602720acf	101478	studio/out/snaps2/contact-sheet-2.jpg	-
+ff7e8091c206094c0aa07346bb05fcfdfc5868291b485fbfed115b497c75e701	929227	studio/out/snaps2/frame-00-at-1.5s.png	-
+a70abeb0248ba694b76bc9bb793624c5de97bc1fece5d40caa4bb17c26eeb04e	948020	studio/out/snaps2/frame-01-at-5s.png	-
+4fa5e0d0f2ae91abb6154637071ff4e7773dc179b83f4c75c3eefe4664ba71af	924957	studio/out/snaps2/frame-02-at-8.6s.png	-
+5ab0cdf43fcd3fd76859dfee70dc43414861aefe4974e7ccedfcad4fbf9eb44a	891540	studio/out/snaps2/frame-03-at-10.6s.png	-
+7456d6e274796ad4919c9b2656f9b77708f829bb41c4554a6429c37bc5705e97	672044	studio/out/snaps2/frame-04-at-12.9s.png	-
+a225ec48e99d2706be3f05654641c860d857fad74126637b748196415d166e1f	907575	studio/out/snaps2/frame-05-at-15.4s.png	-
+ef3a4bfea16f624928ec1e80a8887d091441c475b6de81d8ab8cddeb4cd91a85	946858	studio/out/snaps2/frame-06-at-19.7s.png	-
+136682c8d5042f026be32e4d40a48af070233fad8cae67d9e110c579a5930903	725888	studio/out/snaps2/frame-07-at-22.4s.png	-
+54b04d81c6ec52316a48be9b6a3101feb3118042fba0bf8c9ab0341b3a255f61	1095549	studio/out/snaps2/frame-08-at-25.2s.png	-
+7785ade6682f827d535c39d9c32a691935a38dd86507007ec93c71a4feefe490	1022952	studio/out/snaps2/frame-09-at-30s.png	-
+535fc0991f9d454f9da0a805130d7a21b1c6cd14c4446a8d5c8a4832af3e6321	1016863	studio/out/snaps2/frame-10-at-32.4s.png	-
+247f433bcf337d83e1a700ed429259e10dc2ecdffd80972f5ecb2a956fae35d9	930274	studio/out/snaps2/frame-11-at-34.2s.png	-
+34817316495a052793f583932d1b47a5d7863338ce450eb2a1804480d682730b	64125	studio/out/snaps3/contact-sheet.jpg	-
+ca97a88aca56975c3338651853200833efd012140d37760b4ee494d7a0b3e4fa	669089	studio/out/snaps3/frame-00-at-12.9s.png	-
+26e9644424ee96054585d763a47e263d2848ce50c443c5d98dcc5809575795d1	1032219	studio/out/snaps3/frame-01-at-34.2s.png	-
+eb7db2c27e9f2a79c6dee32292151bf6b8b0cfec26bd25e729d2a4b85462c97e	40099	studio/out/strip_ep01_shot02.jpg	-
+eb2e2608dff5674c647df5be738b3544ef1f3de6aa3ebc718096b34d6470cde8	50523	studio/out/strip_ep01_shot03.jpg	-
+e9a5c5b9d91cc4000c5e8fa23e3148d7086677d33d8785d6cfd746a0d66ba63e	50340	studio/out/strip_ep01_shot03b.jpg	-
+280679de69a58c4e9e09aa86ead04ea29e2e22fdcf0bd76f99f93636b8cdba34	38722	studio/out/strip_ep01_shot04.jpg	-
+2f9f9ee3ddd6927a12b5d6156c7546e6a850e81e3e885ebe4d1de26f9439722b	43749	studio/out/strip_ep02_shot01.jpg	-
+cf6eebabc5cdd86b230a33827949d95b89d998ca1c4a776669159e6de62edf81	45216	studio/out/strip_ep02_shot02.jpg	-
+fe0f38d6ad91cef71a9ebb2b3e0b43a242acc67d319b9ccb13586834bb264642	48811	studio/out/strip_ep02_shot02b.jpg	-
+0a455e37839478497920abe899939b9a633ecf67ae98a9e801fdb22e0ebc7f19	48998	studio/out/strip_ep02_shot03.jpg	-
+463117c796a01345dd108f275dfa73a711eb06bfc4ddd2529c2b6c0333adee3b	47062	studio/out/strip_ep02_shot04.jpg	-
+6c50ebd58b6e60d2616a12b717047b173025564d56e7370344446543de0ed333	41907	studio/out/strip_ep03_shot01.jpg	-
+cf1f29e1b01412a0b7be63a9c038611e6ce0fb7eab9e71ceb03c707b44dd21aa	50616	studio/out/strip_ep03_shot02.jpg	-
+5b48eec81012ba2b7c088589189e77526afba396738bbb938f6180c4c58661c8	52497	studio/out/strip_ep03_shot03.jpg	-
+435aedbba2b12faaba45af65498053bcfcd32f239602f5abbb2386022844d361	49895	studio/out/strip_ep03_shot03b.jpg	-
+8a4620d20a3f7d35b39664dbd943bb1ff998b58f42b6ca93ee0800346c494fb7	48693	studio/out/strip_ep03_shot04.jpg	-
+2ee17091387b9fa74b6b001dd7ec8e8c736f80fe059c11835921d9eba61b66c9	43332	studio/out/strip_ep03b_shot02b.jpg	-
+3e325e420b348314ef4d6c234fb6c5bf76464af270eb128ac95156ef18800d18	44190	studio/out/strip_ep04_shot01.jpg	-
+b99fa87992d11ea53361ba1c81eb6f271298c3ec117b977692cac57d2580d2c1	50730	studio/out/strip_ep04_shot02.jpg	-
+7ec4b99cbb5b60dd37e91d6a1edb2fd62f3c8926b42473d2963f08fdf1aa9dd2	46382	studio/out/strip_ep04_shot03.jpg	-
+1e6b6870c1bf2aa27604fefc6811405f27552d9dba5ac311c663746ce5ee9353	50794	studio/out/strip_ep04_shot03b.jpg	-
+7f2b8110593362b06666d68790bbed34de634a48bdae6b0a374479d5153fa6a6	47731	studio/out/strip_ep04_shot04.jpg	-
+4db47231c49a144560c447b8b49df00e3b50b4d6bbb4a18455df64b1bece27bf	51217	studio/out/strip_ep04b_shot02b.jpg	-
+4f9fda09b15cb401cf2ea5c996d3c227d7db4baaa940285913c3744ff3ca62c1	51483	studio/out/strip_ep05_shot01.jpg	-
+af5fdb6cf118d264fe1b112a0a5ede3c90afb01f9b2d2eedca44bd5896914952	38243	studio/out/strip_ep05_shot02.jpg	-
+0ce74ab0cff1a13d7b5416f61eddb447a4b7d111ce54abb71331f93b183068a8	54729	studio/out/strip_ep05_shot03.jpg	-
+5e16973262c63bd504a7c6b61cc1b1c2f5e0da49f2bda496dbb51e1d25ce6071	49093	studio/out/strip_ep05_shot03b.jpg	-
+b8c52aa3c0245991b2831a663119ce8e96cf13a7aeffe324979e31d21ac73441	46413	studio/out/strip_ep05_shot04.jpg	-
+bdfcab2935db13df3d4439a2deae2c15d1e3acb9d5c5d89d0233c3e329369418	97	studio/out/t1.txt	-
+5b76c3f242833a3f3a45c72e9829af230e9b6987306a3c16ebd7709b3a9dfd6a	90	studio/out/t2.txt	-
+669c7c63d25382c8914d7198a037fa6650a8c133ec47efba5d6187843c58f16b	2236052	studio/out/tA.png	-
+e54cf58c3c31a4aab1f294fb1cf79209e025cc69dea944c9614d194034449d9d	2062636	studio/out/tB.png	-
+ab5b47d652a23b3b655c3c7a4a57eab61b1b3f44bb65a6c72974c8a6ddc3739c	82171	studio/out/test.jpg	-
+3d819a65e8fe1593a21f77567cc6982ace5ee7d2aa93893c8919060316f21c60	53004	studio/out/vert.jpg	-
+d71e5614e3af5e3815b4644ee527297ea7ca23f5839a065a9a544ba3cd4840fb	206152	studio/out/z.jpg	-
+8e960a611cef35d60bf7c495a8296f7ec3b570b43d561486351ab5ddd4fbbd7a	198906	studio/out/z1.png	-
+74c833137dbf11a90dedfea1b3932851016b05644b65529d06ec4a39c12eccd3	247037	studio/out/z2.png	-
+4557d1e2579a63b423bd9b5d222f20e0fdd2cd8a8b71923826488c5231a08ca7	269363	studio/out/z3.png	-
+65523b1c083bfb75ba27c760e0328749e7081568987155bd2b71d729d20ea741	284393	studio/out/z4.png	-
+7a44a1919e196bb5ea4f700ca5b09375274835749dcbf6e75474343180736271	282848	studio/out/z5.png	-
+137777d2f5b82ae83421ddaee7304004203cbee2c3afa93da04da22a107217cc	287640	studio/out/z6.png	-
+d457c606effc850fe35f111df756e15cfefb7c9e5733919c9a362d8bf135695a	299547	studio/out/z7.png	-
+7daa268a004f67dfc1acbc4a8d72e4b56a46c8e9a6845604127009b3caeff0e7	303597	studio/out/z8.png	-
+5e6ebc386fbd48877f054f05a7956f03e851685f32a4293803aee2dd7bf5f6bc	295653	studio/out/z9.png	-
+03feae98f511d9b7fe488eb43c7a199bdfa2eeee57970aeb0efdfe516a447ce7	1085	studio/overlay.html	LOCAL LOC-F-621 originals/older/quest-kit/studio/overlay.html
+9c4cb81d69513c4f1b624eedbfce2ad2aa42345939fbb7ae7d743e6fca46baf9	522	studio/page.html	LOCAL LOC-F-622 originals/older/quest-kit/studio/page.html
+8d4e4cdf0e46793dbd035b87a0b0f98f1441d5bc2e383c0490c8b1cff25a9b19	1142	studio/preflight.py	LOCAL LOC-F-623 originals/older/quest-kit/studio/preflight.py
+98d32453dff6ba5eb1d6d3d8015b742878aa0e20bd811159664a24ae8e16a3e6	2941	studio/render.py	LOCAL LOC-F-624 originals/older/quest-kit/studio/render.py
+c12adb5a8db8dc5bc5a8ed7e56ce298ea9229570ae064d864bb309ceb1db71b8	9653	studio/scenes_full.py	LOCAL LOC-F-625 originals/older/quest-kit/studio/scenes_full.py
+b9b310fb1030a2c58834f2b02af43ddd6b32bc5039b9dd19e9e784a12d67ba56	838	studio/soundtest.py	LOCAL LOC-F-626 originals/older/quest-kit/studio/soundtest.py
+76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495	1272972	studio/three.module.js	-
+287ca094659d1976425aaf55bfe46a13ade39310cb5bd4b57829dd5ca305ed89	837	studio/verify_install.py	LOCAL LOC-F-627 originals/older/quest-kit/studio/verify_install.py

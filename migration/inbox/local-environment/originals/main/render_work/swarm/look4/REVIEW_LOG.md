@@ -1,0 +1,41 @@
+- Ep 2 V3 s3: HOLD, movement 7 (elbow flips in f44-46), fix with a3bc0c67dad62b83f.
+- Ep 2 V3 s7a new build 6ee743f647: PASS (8 everywhere). s8 new build d25254daf7 (s8_v2): PASS (story 9). s7c: back for hand through cuff (found at full size), fix with ae9245fad6cca7097.
+- 2026-12-22 about 19:20: the user on the first full Ep 2 preview (samples/ep2_v3_samples/ep2_preview_1.mp4): "looks great so far". Keep its timing, captions, HUD and sound; only finish the pictures.
+- 2026-12-22 about 20:00: user on the Ep 3/4 sound samples (16 effects + organ): "sound great!" = approved.
+- 22 Dec 20:22, Ep 2 V3, a68e24000e854b123: PASS s3 (f1-27 01a63c1b18, f28-72 a09a10c16e), s5a f6-9 (01041ba9d8, look at motion f4-12 open), s6 dab9051969, s7b cd31a443af, s7c 525ada6314. Decided by main: cuff speck in s5a and the hand behind the water in s7c stay; yardstick "visible in the full picture without zoom". s8 (3fe797bebe) open.
+- Finals passed by aa8e9e274dba0b945: s1, s2, s4a, s4b, s4c, s5b, s5c, s7a, s9b. Cover A2 "MOM vs. TIMER" small v2: PASS 8.
+- Ep 3 V3: s2a 528308b378 PASS; s1 9c59c37cb7 hold (look down not visible).
+- 22 Dec about 20:40: user on the Ep 3 alley stills (medium_v6 + wide): "yes animate the alley scene like this" = approved; ae88573dd34199c55 animates s3. Smoke cloud, squint, cough, hands and mouth empty.
+
+- 20:45 s3 final complete (72 frames, join f27/28 good per adfa), hold removed. s9a final: hand pokes through trash-bag collar f10-45, seen by me in the full picture f14 -> partial repair (about f8-57) by a1d42fb6898146677, limit 21:10; existing s9a is the fallback.
+- 20:50 s3 second review: movement 7, hand cuts into cuff corner f7-24 -> partial repair f6-25 by a3bc0c67dad62b83f, limit 21:10; finished s3 is the fallback.
+- 21:10 s6 final PASS (second review). s7b final: f6-8 and f15-23 need repair (ae9245fad6cca7097), limit 21:30, finished s7b is the fallback. s3 4d8df799fa and s9a 6bc84d0c13 repairs passed, rendering.
+- 21:10 Ep 3 voices chosen (7 lines, 8 takes each, measured only), mix 40.96 s; sample ep3_voices.mp3 sent to user, opinion open (line 3 take 1 vs 2, line 6 take 6 vs 8). Mom's lips s9 depend on line 7, cut on Crab on line 6.
+- 21:12 user on ep3_voices.mp3: "Voices sound good" = the 7 chosen Ep 3 lines are approved and LOCKED (line 3 take 1, line 6 take 6).
+- 21:12 s3 cuff repair 4d8df799fa swapped in, final PASS. s7c final complete (417dd35c7a, 132 frames, auto check OK), hold removed; word on coloured frames open.
+- 21:35 Ep 2: all 16 finals PASS (aa8e9e274dba0b945, 8+ everywhere). Assembling. s1/s2 foam difference stays (decided).
+- 21:35 EP 2 FINAL FILM: a68e24000e854b123 whole film 8/9/8/8/9, captions 9, one fault (YALE ODDS box over Leo's face at the end) -> moved to xy .21/.50, checked by main. 42.96 s, -14.1 LUFS, 0 faults. Sent to the user with full-size cover A2 and title/caption (samples/ep2_final/).
+- 21:45 user uploaded Episode 2 (no changes asked). Episode 3 is now the main job.
+- 21:52 Ep 3 s5a PASS 72e02dca4c. s5b f1-56 PASS 59a96c3bfd; f57-82 HOLD by main: elbows flip f63/64, soft fix by a1581d98da8faee9f. Reviews split: aa8e = s3, s8, s9, s10; a68e = s5b, s6, Ep 4.
+- 21:58 user: "make the sounds more engaging and more upbeat" -> afe491d5a465f8c22 makes Ep 3 mixes A and B (samples/ep3_sound_upbeat/).
+- 22:00 user: less boring, more like B, more samples -> B1 hip-hop, B2 arcade, B3 takeout funk (afe491d5a465f8c22).
+- 22:08 user: Leo should sound like screaming but not really -> samples S1-S3 by ae9245fad6cca7097. All Ep 3 shots of a1581 passed (s6 f37-74 1c7c471f0e). Only s3 open.
+- 22:12 s3 wide 058a28b802 PASS (f28-37 held, blink check), medium 8b0650ae74 re-check; look seen and liked by main. s2b f13-38 pass withdrawn (hand through cuff), s2/e by a1581. Finish still ~23:55.
+- 22:13 user on the Ep 4 first look (scream, Leo studying, Booth Two, Dad scrolling, police light): "episode 4 shots look amazing" = look APPROVED, keep it for all remaining Ep 4 shots.
+- 22:20 user: no hip-hop; means the VOICE should be like screaming, not the background. B1-B3 stopped, S1-S4 voice samples first.
+- 22:15 Mac drops out (battery power, slow/lossy network; PC->router also lost 2 of 5 pings). User asked to plug in / move closer. adfa plans PC-only finish. 243/983 raw frames at 22:12.
+- 22:19 user: Episodes 1 and 2 completely done, close their tasks. No program was running for them; files stay. Mac back on AC power, 0 of 8 pings lost, new worker started 22:17.
+- 22:21 s2b PASS again (f1-12 s2/d, f13-38 s2/f aad6056f4a). s7 withdrawn: resting hand hides cuff front f1-21, f52-108 (main looked at f10 full size, agrees); a1581 repairs + checks s1/s4/s5. PC finals: after 2 tests OR 3 min wait. Voice jobs max ~3 min, order S3,S4,S1,S2. Usable 248/983 less s7.
+- 22:30 Ep 3 covers A/B/C + texts in samples/ep3_final (A recommended, sent to user). ep03.json: caption of 3_leo smaller and lower (size 1.05, y .785), chin/mouth free. Backup tmp/ep03_before_caption.json. Check s4 in the final. Cover B uses withdrawn s2b f24: remake from s2/f if chosen.
+- 22:35 user chose Ep 3 cover A ("What did I write?!") = samples/ep3_final/episode3_cover.png
+- 22:43 Ep 4 card tests PAUSED until Ep 3 frames are done: gpu_late/last set 4 h ahead (gpu.sh unchanged). Undo: touch -d '1 hour ago' C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/gpu_late/last
+- 23:00 s6 f24-43 withdrawn (sleeve wedge in the cuff at f24-37), a1581 repairs. New: riskiest bent-arm frames of open shots are rendered and checked at full size first. S3 first listen (lines 1, 6) sent to the user, answer open.
+- 23:12 user on S3: forced, up-pitched -> rejected. New: MAD, chest shout at own pitch (Qwen: ae9245; VoxCPM2 + user's recordings: afe491). s6/f repair rejected, next build by a1581; s7 final review passed.
+- 23:15 user recorded lines 1,4,6 angry (E3_v3/user_mad/<REDACTED:RECORDING_NAME>.m4a) = acting for Leo. ae9245: Qwen with user's acting + Leo print -> samples/ep3_mad_voice/leo_from_your_voice_v1.mp3; afe491: measure + research a free voice conversion tool (no download without the user's OK). Local only.
+- 23:25 gpu.sh: voice jobs only lane 1 (backup gpu_before_voice.sh). s6/h f19-39 passed by both.
+- 23:37 user: Ep 3 line 1 ends "life" (with the new take; text+captions change together). Ep 5 draft saved: story_research/EP5_USER_SCRIPT_DRAFT_2026-12-22.md; jail bit: user keeps the original lines (Leo 18), staged as unhinged tutor, no flirting.
+- 23:59 user likes PURE FUCKING SHAKESPEARE scream (4_own_v3s5_loud) as THE level, but every other time. Plan: L1 RUINED MY ENTIRE LIFE; L3 GREATEST ESSAY IDEA...; L4 PURE F SHAKESPEARE; L6 CRAB RANGOON...; rest normal. Full mix ep3_full_mad_v4.mp3 by afe491. Listening tool: render_work/tools/listen.py
+- 00:14 (23 Dec) Earshot works on whole lines (user 9.0/9.9/5.3, calm -3.7/3.3/-3.4) but rates the rejected forced S3 takes highest: hears loudness/pitch, not "forced". Samples 1 and 2 and full mix ep3_full_mad_v4 sent; user has not chosen yet. ae9245 makes angrier phrases for L1, L6, L3. afe491 assembles ep03 --final with sample 1. E3 all 14 shots passed, frames final. E4: h2 done, c9 -> c9_r2.
+- 00:20 USER approved Ep 3 sound v4 ('good enough, refine in future episodes'). Locked. Voice work -> Ep 4 screams.
+- 00:26 Ep 3 FINAL built, checked by main chat (sheets, sound = approved v4 r=.99999, 983 frames), in samples/ep3_final/ and sent to user.
+- 00:40 USER: PAUSE everything (not stop), wait for the user's go. User halted ae9245 (Leo Ep 4 voice) and afe491 (sound/captions): do not restart them without the user. Ep 3 with fixed captions: studio/build/ep03/final/ep03.mp4 (00:36, 983 frames, sound identical to approved). STILL TO DO after the go: look at the caption frames (render_work/tmp/cap.jpg), "DEGREES?!" stands alone 1 s, phone copy is only half written (make again), copy to samples/ep3_final/ (there: older complete version). Ep 4 done: h1, h2, h3c; open: h3a, h3b, c9_r2, c8a, c8c, c3a, c3b, c4-c7, voices.

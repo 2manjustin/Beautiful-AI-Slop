@@ -1,0 +1,314 @@
+{
+ "ep2/1b_mom_z1_t1": {
+  "sec": 3.44,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t2": {
+  "sec": 3.44,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t3": {
+  "sec": 3.28,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t4": {
+  "sec": 3.36,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t5": {
+  "sec": 3.92,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t6": {
+  "sec": 3.52,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t7": {
+  "sec": 2.96,
+  "room": 1.9,
+  "like": 0.989,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/1b_mom_z1_t8": {
+  "sec": 3.28,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "Leo. 你什么时候洗碗？When are you doing the dishes?"
+ },
+ "ep2/4_mom_z1_t1": {
+  "sec": 9.2,
+  "room": 8.2,
+  "like": 0.996,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t2": {
+  "sec": 8.88,
+  "room": 8.2,
+  "like": 0.997,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t3": {
+  "sec": 8.8,
+  "room": 8.2,
+  "like": 0.997,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t4": {
+  "sec": 9.84,
+  "room": 8.2,
+  "like": 0.997,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t5": {
+  "sec": 8.96,
+  "room": 8.2,
+  "like": 0.997,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t6": {
+  "sec": 8.72,
+  "room": 8.2,
+  "like": 0.996,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t7": {
+  "sec": 9.2,
+  "room": 8.2,
+  "like": 0.997,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/4_mom_z1_t8": {
+  "sec": 8.4,
+  "room": 8.2,
+  "like": 0.997,
+  "text": "哎呀！Am I annoying? Tell me. Be honest. Am I an annoying mom? I work twelve hours, I ask one tiny thing, 什么时候洗碗？And suddenly I'm the villain."
+ },
+ "ep2/8_mom_t1": {
+  "sec": 2.64,
+  "room": 4.0,
+  "like": 0.988,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t2": {
+  "sec": 2.72,
+  "room": 4.0,
+  "like": 0.989,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t3": {
+  "sec": 2.96,
+  "room": 4.0,
+  "like": 0.989,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t4": {
+  "sec": 2.8,
+  "room": 4.0,
+  "like": 0.988,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t5": {
+  "sec": 3.04,
+  "room": 4.0,
+  "like": 0.986,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t6": {
+  "sec": 2.16,
+  "room": 4.0,
+  "like": 0.983,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t7": {
+  "sec": 2.48,
+  "room": 4.0,
+  "like": 0.987,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_t8": {
+  "sec": 2.8,
+  "room": 4.0,
+  "like": 0.989,
+  "text": "Okay, good. Now when are you gonna take out the trash?"
+ },
+ "ep3/9_mom_t1": {
+  "sec": 5.04,
+  "room": 6.0,
+  "like": 0.991,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t2": {
+  "sec": 4.64,
+  "room": 6.0,
+  "like": 0.991,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t3": {
+  "sec": 4.88,
+  "room": 6.0,
+  "like": 0.992,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t4": {
+  "sec": 5.12,
+  "room": 6.0,
+  "like": 0.992,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t5": {
+  "sec": 5.2,
+  "room": 6.0,
+  "like": 0.993,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t6": {
+  "sec": 4.88,
+  "room": 6.0,
+  "like": 0.992,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t7": {
+  "sec": 4.4,
+  "room": 6.0,
+  "like": 0.99,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_t8": {
+  "sec": 4.4,
+  "room": 6.0,
+  "like": 0.991,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? Go do the dishes."
+ },
+ "ep3/9_mom_z1_t1": {
+  "sec": 5.12,
+  "room": 6.0,
+  "like": 0.992,
+  "text": "哎呀！Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！"
+ },
+ "ep3/9_mom_z1_t2": {
+  "sec": 6.0,
+  "room": 6.0,
+  "like": 0.994,
+  "text": "哎呀！Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！"
+ },
+ "ep3/9_mom_z1_t3": {
+  "sec": 5.6,
+  "room": 6.0,
+  "like": 0.994,
+  "text": "哎呀！Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！"
+ },
+ "ep3/9_mom_z1_t4": {
+  "sec": 5.44,
+  "room": 6.0,
+  "like": 0.993,
+  "text": "哎呀！Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！"
+ },
+ "ep3/9_mom_z2_t1": {
+  "sec": 6.08,
+  "room": 6.0,
+  "like": 0.992,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！Go do the dishes."
+ },
+ "ep3/9_mom_z2_t2": {
+  "sec": 5.92,
+  "room": 6.0,
+  "like": 0.993,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！Go do the dishes."
+ },
+ "ep3/9_mom_z2_t3": {
+  "sec": 5.76,
+  "room": 6.0,
+  "like": 0.993,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！Go do the dishes."
+ },
+ "ep3/9_mom_z2_t4": {
+  "sec": 5.92,
+  "room": 6.0,
+  "like": 0.992,
+  "text": "Why are you telling Yale you're a Crab Rangoon? And who drank Grandpa's tea? 快去洗碗！Go do the dishes."
+ },
+ "ep2/2b_mom_z1_t1": {
+  "sec": 3.04,
+  "room": 2.4,
+  "like": 0.983,
+  "text": "好好好。Okay, okay. I don't bother you."
+ },
+ "ep2/2b_mom_z1_t2": {
+  "sec": 2.88,
+  "room": 2.4,
+  "like": 0.984,
+  "text": "好好好。Okay, okay. I don't bother you."
+ },
+ "ep2/2b_mom_z1_t3": {
+  "sec": 2.56,
+  "room": 2.4,
+  "like": 0.982,
+  "text": "好好好。Okay, okay. I don't bother you."
+ },
+ "ep2/2b_mom_z1_t4": {
+  "sec": 2.48,
+  "room": 2.4,
+  "like": 0.981,
+  "text": "好好好。Okay, okay. I don't bother you."
+ },
+ "ep2/3b_mom_z1_t1": {
+  "sec": 1.68,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "哎呀... you're not doing the dishes?"
+ },
+ "ep2/3b_mom_z1_t2": {
+  "sec": 2.08,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "哎呀... you're not doing the dishes?"
+ },
+ "ep2/3b_mom_z1_t3": {
+  "sec": 1.84,
+  "room": 1.9,
+  "like": 0.99,
+  "text": "哎呀... you're not doing the dishes?"
+ },
+ "ep2/3b_mom_z1_t4": {
+  "sec": 1.6,
+  "room": 1.9,
+  "like": 0.984,
+  "text": "哎呀... you're not doing the dishes?"
+ },
+ "ep2/8_mom_z1_t1": {
+  "sec": 2.64,
+  "room": 4.0,
+  "like": 0.987,
+  "text": "好，good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_z1_t2": {
+  "sec": 2.72,
+  "room": 4.0,
+  "like": 0.99,
+  "text": "好，good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_z1_t3": {
+  "sec": 2.4,
+  "room": 4.0,
+  "like": 0.989,
+  "text": "好，good. Now when are you gonna take out the trash?"
+ },
+ "ep2/8_mom_z1_t4": {
+  "sec": 2.96,
+  "room": 4.0,
+  "like": 0.989,
+  "text": "好，good. Now when are you gonna take out the trash?"
+ }
+}

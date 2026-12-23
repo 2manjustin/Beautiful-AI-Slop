@@ -1,0 +1,165 @@
+{
+  "keyframes": [
+    {
+      "name": "kf_front_door",
+      "source": "ref_wide",
+      "instruction": "Same character and same low-poly art style, same warm red lantern lighting. New camera angle inside the same Chinese restaurant looking toward the glass front entrance door with a small brass bell above it; two customers in coats are stepping in from the evening street. He stands in the left foreground in his blue jacket and white shirt, turning toward the door. Wide shot, red lanterns, dark wood, red vinyl booths along the wall.",
+      "used_by": [
+        "p1_c3",
+        "p1_c8",
+        "p2_c7"
+      ]
+    },
+    {
+      "name": "kf_table_serving",
+      "source": "ref_frame",
+      "instruction": "Same character and same low-poly art style, same warm red lantern lighting. He now stands beside a square wooden dining table in the restaurant, holding a round tray with two steaming bowls, smiling at two seated customers. Medium-wide shot of the dining room, red lanterns overhead, dark wood paneling, red vinyl booths in the background.",
+      "used_by": [
+        "p1_c3",
+        "p2_c2",
+        "p4_c2",
+        "p4_c8"
+      ]
+    },
+    {
+      "name": "kf_register_counter",
+      "source": "ref_frame",
+      "instruction": "Same character and same low-poly art style, same warm red lantern lighting. He now stands behind the restaurant's wooden front counter next to a cash register, handing a white paper takeout bag across the counter to a customer. Medium shot, red lanterns and a lucky cat figurine on the counter, warm light.",
+      "used_by": [
+        "p1_c4",
+        "p4_c2"
+      ]
+    },
+    {
+      "name": "kf_booth_notebook_closeup",
+      "source": "ref_face",
+      "instruction": "Same art style and warm red lantern lighting. Close-up, slightly overhead view of the red vinyl booth table: an open spiral notebook with pencil scribbles of math (no readable text), a yellow pencil, a pile of soy sauce packets, a white teacup with steam, and the corner of an open laptop. His blue jacket sleeve and hand rest at the edge of the frame. Shallow depth of field.",
+      "used_by": [
+        "p1_c3",
+        "p1_c5",
+        "p3_c3"
+      ]
+    },
+    {
+      "name": "kf_wall_clock",
+      "source": "ref_wide",
+      "instruction": "Same art style and warm lighting. Close-up insert of a simple round wall clock with plain tick marks and no numbers, hands near six o'clock, mounted on the dark wood wall of the same Chinese restaurant between two glowing red paper lanterns. No people. Shallow depth of field.",
+      "used_by": [
+        "p1_c5",
+        "p3_c7",
+        "p4_c1"
+      ]
+    },
+    {
+      "name": "kf_kitchen_wok",
+      "source": "ref_wide",
+      "instruction": "Same low-poly art style and same restaurant. Now inside the restaurant's busy kitchen: an older man in a white apron cooking at a large wok on a gas burner, bright orange flames rising, steam, stainless steel counters, hanging ladles, warm orange light. Medium shot. The young man is not in this frame.",
+      "used_by": [
+        "p1_c6",
+        "p2_c3",
+        "p4_c4"
+      ]
+    },
+    {
+      "name": "kf_kitchen_pass",
+      "source": "ref_frame",
+      "instruction": "Same character and same low-poly art style. He now stands at the kitchen pass window of the restaurant: a stainless steel counter with plates of steaming dumplings under glowing heat lamps and a rail of blank paper order tickets above. Through the window behind him, an older man in a white apron cooks at a wok with flames. Medium shot, warm light.",
+      "used_by": [
+        "p1_c6",
+        "p2_c2",
+        "p2_c4"
+      ]
+    },
+    {
+      "name": "kf_dining_rush",
+      "source": "ref_wide",
+      "instruction": "Same character and same low-poly art style, same warm red lantern lighting. Wide shot of the restaurant dining room completely packed: every table full of chatting customers, steaming dishes everywhere. He is in the middle of the room in his blue jacket and white shirt, carrying a round tray of steaming bowls between the tables. Red lanterns overhead, busy and lively.",
+      "used_by": [
+        "p2_c1",
+        "p2_c4",
+        "p2_c6",
+        "p2_c8",
+        "p4_c1",
+        "p4_c3"
+      ]
+    },
+    {
+      "name": "kf_booth_abandoned",
+      "source": "ref_wide",
+      "instruction": "Same art style and warm red lantern lighting. The red vinyl corner booth is now empty: a closed laptop, a neat stack of notebooks and a backpack sit on the table, a navy blue triangular wall banner taped on the dark wood pillar above. Busy customers pass in the softly blurred foreground. No main character in frame.",
+      "used_by": [
+        "p2_c1"
+      ]
+    },
+    {
+      "name": "kf_mom_register",
+      "source": "ref_wide",
+      "instruction": "Same low-poly art style and same restaurant, warm red lantern lighting. A middle-aged woman in a red apron with her hair in a bun stands behind the wooden front counter at the cash register, a phone tucked between her ear and shoulder, packing takeout boxes into a paper bag. A short line of customers waits. Medium shot.",
+      "used_by": [
+        "p2_c3",
+        "p2_c7"
+      ]
+    },
+    {
+      "name": "kf_pass_scribble",
+      "source": "kf_kitchen_pass",
+      "instruction": "Same character, same kitchen pass, same art style and lighting. He now leans over the stainless steel counter, writing quickly with a pen on a folded sheet of paper flattened on the counter, glancing sideways. Plates under the heat lamps beside him. Closer medium shot.",
+      "used_by": [
+        "p2_c5",
+        "p2_c6",
+        "p2_c8"
+      ]
+    },
+    {
+      "name": "kf_night_cleanup",
+      "source": "ref_wide",
+      "instruction": "Same character and same low-poly art style, same restaurant but late at night after closing: chairs turned upside down on the tables, most lights off, only a few red lanterns glowing dimly. He stands alone in the middle of the dining room holding a mop, tired posture. Wide shot, quiet, moody blue and red light.",
+      "used_by": [
+        "p3_c1",
+        "p3_c2"
+      ]
+    },
+    {
+      "name": "kf_night_booth",
+      "source": "ref_face",
+      "instruction": "Same character and same low-poly art style. Late at night, he now sits in the red vinyl corner booth facing the camera, an open laptop in front of him casting cool blue light on his tired face, notebooks stacked beside it. The restaurant behind is dark and empty with chairs on tables, a few dim red lanterns. The navy blue triangular wall banner on the wood pillar behind him. Medium shot.",
+      "used_by": [
+        "p3_c2",
+        "p3_c3",
+        "p3_c4",
+        "p3_c6",
+        "p3_c7",
+        "p3_c8"
+      ]
+    },
+    {
+      "name": "kf_night_family_booth",
+      "source": "kf_night_booth",
+      "instruction": "Same scene, same character, same night lighting. A middle-aged woman in a red apron now stands beside the booth setting down a plate of steaming dumplings, and an older man in a white apron sits across the table from him, both smiling gently. Medium-wide shot, warm lantern glow mixing with cool laptop light.",
+      "used_by": [
+        "p3_c5",
+        "p3_c6"
+      ]
+    },
+    {
+      "name": "kf_family_crowd_booth",
+      "source": "ref_face",
+      "instruction": "Same character and same low-poly art style, same warm red lantern lighting, evening. He sits in the red vinyl corner booth facing the camera with an open laptop, and a crowd gathers tightly behind and around the booth leaning in to look at the screen: a middle-aged woman in a red apron, an older man in a white apron, and several customers. The navy blue triangular wall banner on the wood pillar. Medium shot, tense.",
+      "used_by": [
+        "p4_c4",
+        "p4_c5",
+        "p4_c6"
+      ]
+    },
+    {
+      "name": "kf_celebration",
+      "source": "kf_family_crowd_booth",
+      "instruction": "Same scene, same characters and lighting. Now everyone is celebrating: he stands in the booth with both arms raised, mouth open in a joyful shout, the middle-aged woman in the red apron and customers cheering with arms up, napkins flying through the air. Wide shot of the dining room, red lanterns swinging.",
+      "used_by": [
+        "p4_c7",
+        "p4_c8",
+        "p4_c9"
+      ]
+    }
+  ]
+}

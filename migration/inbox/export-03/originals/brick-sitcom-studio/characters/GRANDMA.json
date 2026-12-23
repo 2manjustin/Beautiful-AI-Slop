@@ -1,0 +1,47 @@
+{
+  "id": "GRANDMA",
+  "display": "GRANDMA",
+  "role": "Feeds everyone; drops sly one-liners.",
+  "age": "elderly (70s)",
+  "personality": "Sly, sweet, unflappable, secretly the smartest in the room.",
+  "silhouette": "Shorter, softer figure with a huge silver curly hair cloud, round glasses and a green knit cardigan",
+  "build": {
+    "height": "0.88 (a little shorter than Leo)",
+    "body": "Rounded softer torso with sloped shoulders and slightly shorter legs; knit sleeves",
+    "head": "Rounder, softer-cornered head, same width as the others"
+  },
+  "head": {
+    "skin": "light peach",
+    "skin_hex": "#EDBE98",
+    "eyes": "black oval printed eyes with glints, seen through her glasses",
+    "brows": "thin soft grey brows",
+    "mouth": "small content closed smile",
+    "nose": "small nose line",
+    "extras": "printed crow's-feet and smile-line wrinkles"
+  },
+  "hair": {
+    "style": "big cloud of tight sculpted curls, wider than her head, covering the ears and puffing up on top",
+    "color": "silver grey",
+    "hex": "#B9B9B9",
+    "detail": "individual rounded curl bumps all over, darker grey in the crevices"
+  },
+  "outfit": [
+    {"item": "cable-knit cardigan", "color": "leaf green", "hex": "#3D8A46", "material": "chunky knit with vertical ribs", "detail": "V-neck, button band with small dark-green buttons, ribbed hem and cuffs"},
+    {"item": "collared blouse", "color": "cream", "hex": "#E4D8BA", "material": "cotton", "detail": "rounded Peter-Pan collar showing in the V-neck"},
+    {"item": "trousers", "color": "black", "hex": "#1E1E1E", "material": "fabric", "detail": "plain"},
+    {"item": "shoes", "color": "black", "hex": "#151515", "material": "glossy plastic", "detail": "sensible flats"}
+  ],
+  "hands": "peach C-shaped claw hands, often slightly open and relaxed",
+  "accessories": ["round thin silver wire-rim glasses"],
+  "signature_props": ["teapot", "teacups", "a plate of dumplings for someone else"],
+  "expressions": {"default": "smile", "range": ["smile", "smirk", "grin", "open", "worried", "shock"]},
+  "signature_poses": ["sitting at the family booth with hands folded", "pouring tea", "a knowing side-eye smirk"],
+  "never": ["glasses always on", "hair always silver curls (never straight, never a bun)", "cardigan always green", "never taller than Mom"],
+  "voice": {"kokoro": "bf_lily", "speed": 0.92, "cents": -80,
+            "higgsfield": "soft, slightly creaky grandmother voice, dry and sly"},
+  "sheet": {"file": "sheet_A.png", "position": "3rd from left"},
+  "blender": {"skin": "#EDBE98", "hair": "curly", "hair_color": "#B9B9B9", "brow": "#8C8C8C",
+              "shirt": "#3D8A46", "shirt_kind": "knit", "cardigan": true, "inner": "#E9DFC4", "collar_c": "#E4D8BA",
+              "buttons_c": "#2C5E33", "round_body": true, "head_bevel": 0.26, "pants": "#1E1E1E", "shoes": "#151515",
+              "accessories": ["glasses"], "wrinkles": true}
+}

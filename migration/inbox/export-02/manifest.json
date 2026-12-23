@@ -1,0 +1,2675 @@
+{
+ "schema_version": 1,
+ "export_id": "EXP-02",
+ "branch": "migration/export-02",
+ "export_directory": "migration/inbox/export-02",
+ "source": {
+  "title": "Video rendering model selection",
+  "environment": "claude_code_local",
+  "reference": "local session 30842ca1-9271-49fc-8e3e-07c603366ac7",
+  "dates": "2026-12-22 to 2026-12-23"
+ },
+ "status": "exported",
+ "delivery": "git",
+ "github_access": {
+  "read": "verified",
+  "push": "verified"
+ },
+ "coverage": {
+  "reviewed": "All user messages from the local transcript; 19 compaction summaries; plans, review logs, memory notes, scripts, settings and finished files on the PC",
+  "gaps": [
+   "Long assistant and helper messages were read through summaries, plans and logs, not one by one",
+   "Pictures attached by the user were not collected again",
+   "Voice approvals were given in the conversation of EXP-01 and are quoted second-hand here",
+   "Work of helpers that were stopped at the pause is unreviewed (Episode 4: c8a repair, c3a, c3b, c9, Leo takes)"
+  ]
+ },
+ "assets": [
+  {
+   "id": "EXP-02-F-001",
+   "type": "other",
+   "description": "studio pipeline: README.md (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/README.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/README.md",
+   "size_bytes": 2165,
+   "sha256": "d72acce1b42c021d5583eef0bb11d406d02f6d500e3339cd6c37059a3f9e5f6b",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-002",
+   "type": "configuration",
+   "description": "studio pipeline: pronunciations.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/pronunciations.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/pronunciations.json",
+   "size_bytes": 312,
+   "sha256": "8190a442c6533414ee69ed6f6676a50828404be8e2eae02e04e19bb1a156e047",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-003",
+   "type": "configuration",
+   "description": "studio pipeline: ep02.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/config/ep02.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/config/ep02.json",
+   "size_bytes": 27304,
+   "sha256": "350aa163a9790f3e24071707bcee11e79b18233d11d39f213814b148bf240f1e",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-004",
+   "type": "configuration",
+   "description": "studio pipeline: ep03.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/config/ep03.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/config/ep03.json",
+   "size_bytes": 22228,
+   "sha256": "c45540c29f463d1e9446f8967d472968076a6207b0a0c501db3f3b43e2d39c66",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-005",
+   "type": "configuration",
+   "description": "studio pipeline: ep04.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/config/ep04.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/config/ep04.json",
+   "size_bytes": 32313,
+   "sha256": "fdeec584b328a3b33d4c29ff22b0c1879e3a04f8a3bbfac5688598004cd0a1bc",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-006",
+   "type": "configuration",
+   "description": "studio pipeline: captions.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/templates/captions.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/templates/captions.json",
+   "size_bytes": 444,
+   "sha256": "daa0f77888281dbdca40a8d40c5f52cbd6336538a03450bf88cdee41a9cd4cd0",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-007",
+   "type": "configuration",
+   "description": "studio pipeline: safe_zones.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/templates/safe_zones.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/templates/safe_zones.json",
+   "size_bytes": 298,
+   "sha256": "5ab8c611aecb51c62eb7411617c2d550fce82ebc10bdd3e64bad183469d63de1",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-008",
+   "type": "configuration",
+   "description": "studio pipeline: sfx.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/templates/sfx.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/templates/sfx.json",
+   "size_bytes": 1363,
+   "sha256": "0cccf52b3f866d9b9cc42eeff12576a803e17535a9a39b5aa31f520919bfc555",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-009",
+   "type": "configuration",
+   "description": "studio pipeline: style.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/templates/style.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/templates/style.json",
+   "size_bytes": 392,
+   "sha256": "8475ae289ec992252bd9143a003a7126688080553e077c1d5c683fcf20b4c35d",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-010",
+   "type": "script",
+   "description": "studio pipeline: build_audio.py (private details masked in 2 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/build_audio.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/build_audio.py",
+   "size_bytes": 15674,
+   "sha256": "c3bb08ba9a3f246c5eefc5f9e402a4fd3aa8b0343c6820a41516f4957ac5ec1d",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-011",
+   "type": "script",
+   "description": "studio pipeline: render_episode.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/render_episode.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/render_episode.py",
+   "size_bytes": 9633,
+   "sha256": "86584e10c9c56a5ca90978bd6d8e2331ace543a1637d3f41375684735d23a498",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-012",
+   "type": "script",
+   "description": "studio pipeline: qa_check.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/qa_check.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/qa_check.py",
+   "size_bytes": 5762,
+   "sha256": "32e02ded8b50925cbd965d92c7d4092713b90e9a98271a3ff297691702bd894b",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-013",
+   "type": "script",
+   "description": "studio pipeline: bank.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/bank.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/bank.py",
+   "size_bytes": 1675,
+   "sha256": "51636c167b877ec7590419bfb17ef97c5a56bfa82f84ba5441f02371b6e9dd96",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-014",
+   "type": "script",
+   "description": "studio pipeline: finish_kit.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/finish_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/finish_kit.py",
+   "size_bytes": 45548,
+   "sha256": "27dc553542cba321fdf6bb1fa62a03082f9435fd0c854c3d38d02fe980899aed",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-015",
+   "type": "script",
+   "description": "studio pipeline: fx3.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/fx3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/fx3.py",
+   "size_bytes": 8615,
+   "sha256": "8afe29bd72d1945e6d146fcf2c916f308480699a0f659e4ea7e643797c474988",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-016",
+   "type": "script",
+   "description": "studio pipeline: fx4.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/fx4.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/fx4.py",
+   "size_bytes": 13651,
+   "sha256": "6882b44ca7cd2aba2be8d348af4be4ba2ca9361fb36b6d58dfb04c5794167015",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-017",
+   "type": "script",
+   "description": "studio pipeline: manifest.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/manifest.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/manifest.py",
+   "size_bytes": 8951,
+   "sha256": "c176389cb96552325f98b58ea7471b2cd809295128158566b2b5559f137ca25d",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-018",
+   "type": "script",
+   "description": "studio pipeline: sound_kit.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/sound_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/sound_kit.py",
+   "size_bytes": 62970,
+   "sha256": "a4e999301e3ca569e02cad93f985723ea931911c2ebebff308eeea963d1578df",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-019",
+   "type": "script",
+   "description": "studio pipeline: tts_local.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/tts_local.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/tts_local.py",
+   "size_bytes": 845,
+   "sha256": "8ccdec6b6cac15c04535aa3d189511419f4f22319e25ee176fe703f0fc4777b8",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-020",
+   "type": "script",
+   "description": "studio pipeline: words.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/scripts/lib/words.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/scripts/lib/words.py",
+   "size_bytes": 1079,
+   "sha256": "8c8b7ac5fb40081c2c19b9241512638fb52a8d9e3094d1ca1374883e4952a010",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-021",
+   "type": "configuration",
+   "description": "studio pipeline: bank.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/studio_pipeline/assets/bank/bank.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/bank.json",
+   "size_bytes": 1155,
+   "sha256": "d72f41d19976b4bb65f7ff9dd186f726b6d8430a5c11023e4821778d4c1f07aa",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-022",
+   "type": "other",
+   "description": "scripts and rules: EP3_EP4_USER_SCRIPTS_2026-12-22.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/EP3_EP4_USER_SCRIPTS_2026-12-22.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/EP3_EP4_USER_SCRIPTS_2026-12-22.md",
+   "size_bytes": 14928,
+   "sha256": "b7eaa6df1d1e924244cbed1c5bd50d0a20a5765b0df88ff0b7a968a861d186ae",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-023",
+   "type": "other",
+   "description": "scripts and rules: EP3_EP4_USER_SCRIPTS_first_version.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/EP3_EP4_USER_SCRIPTS_first_version.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/EP3_EP4_USER_SCRIPTS_first_version.md",
+   "size_bytes": 9825,
+   "sha256": "c6ce414f246924734f696a8ef29582df4e7d54fda8d0fb2db93cc6246d48fe9c",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-024",
+   "type": "other",
+   "description": "scripts and rules: EP3_V2_DRAFT.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/EP3_V2_DRAFT.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/EP3_V2_DRAFT.md",
+   "size_bytes": 9317,
+   "sha256": "745fa6339a64e58e6927629996619795c106c4cdc75a7fb1e7fbab56734659a3",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-025",
+   "type": "other",
+   "description": "scripts and rules: EP4_V2_DRAFT.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/EP4_V2_DRAFT.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/EP4_V2_DRAFT.md",
+   "size_bytes": 9084,
+   "sha256": "c0290470e82381a1e218fd87081cb0a61c6d334dbb71ba6ce58f9755df93b4af",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-026",
+   "type": "other",
+   "description": "scripts and rules: EP5_USER_SCRIPT_DRAFT_2026-12-22.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/EP5_USER_SCRIPT_DRAFT_2026-12-22.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/EP5_USER_SCRIPT_DRAFT_2026-12-22.md",
+   "size_bytes": 3890,
+   "sha256": "1b975555b694f1974a9c7c86442bdb51b50719d4486d71d5a5eff3b212883909",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-027",
+   "type": "other",
+   "description": "scripts and rules: STORY_RULES.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/STORY_RULES.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/STORY_RULES.md",
+   "size_bytes": 5448,
+   "sha256": "fd90b60345d25ad3386a38f30e95b600f2ff9bc7a34a2209b121b6646fb04eb7",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-028",
+   "type": "other",
+   "description": "scripts and rules: V2_BRIEF.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/V2_BRIEF.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/V2_BRIEF.md",
+   "size_bytes": 5806,
+   "sha256": "2c36517ce65b2cd9c82e4fa89c3ef085e8804a46894df042bf8ec2929a732ab6",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-029",
+   "type": "other",
+   "description": "scripts and rules: WOULD_JUSTIN_WANT_IT.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/WOULD_JUSTIN_WANT_IT.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/WOULD_JUSTIN_WANT_IT.md",
+   "size_bytes": 2086,
+   "sha256": "8580df964fa89bd31d77a70f3fbbd1fec81ce4073eee6d6b757c17dc8e6f3323",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-030",
+   "type": "other",
+   "description": "scripts and rules: EP1_Booth_Four.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/EP1_Booth_Four.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/EP1_Booth_Four.md",
+   "size_bytes": 4623,
+   "sha256": "94289b9a693d2cda55cd1230c7c00611180c4513487cca69832a8d8fcc834593",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-031",
+   "type": "other",
+   "description": "scripts and rules: EP2_Dishes.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/EP2_Dishes.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/EP2_Dishes.md",
+   "size_bytes": 4335,
+   "sha256": "ec6d43aeaf2045d95f4c95bcbba9fef1cf33c0d63c74e68f45251fcc723ba329",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-032",
+   "type": "other",
+   "description": "scripts and rules: EP3_Crab_Rangoon.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/EP3_Crab_Rangoon.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/EP3_Crab_Rangoon.md",
+   "size_bytes": 4638,
+   "sha256": "2e2782200439e97fe516dbecccf17ba85666b1511a30897fded9b7d05d49d7a0",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-033",
+   "type": "other",
+   "description": "scripts and rules: EP3_tea_changes.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/EP3_tea_changes.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/EP3_tea_changes.md",
+   "size_bytes": 1172,
+   "sha256": "940e44ecc1408067628c5a06ea857218dd8428108b3e64ade6ae488d9b26e572",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-034",
+   "type": "other",
+   "description": "scripts and rules: EP4_animation_plan.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/EP4_animation_plan.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/EP4_animation_plan.md",
+   "size_bytes": 2461,
+   "sha256": "587e580bc1b51a43098c120a0945eff2aa9b15b1adee32535ef8a7e8678c2c0e",
+   "authority": [
+    "superseded"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-035",
+   "type": "other",
+   "description": "scripts and rules: EP4_Projectile_Motion.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/EP4_Projectile_Motion.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/EP4_Projectile_Motion.md",
+   "size_bytes": 4488,
+   "sha256": "595e7d6abcf54fb57274c9c191c1b6b6f58e1162febaae5495737a3a7fb572d0",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-036",
+   "type": "other",
+   "description": "scripts and rules: Last_Stop_Lost_Time.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/Last_Stop_Lost_Time.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/Last_Stop_Lost_Time.txt",
+   "size_bytes": 2112,
+   "sha256": "051df91ca0829aeead3bbe7d68b9fe750252ec9b76256069a9c9ee6014365790",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-037",
+   "type": "other",
+   "description": "scripts and rules: The_Last_Dryer.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/The_Last_Dryer.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/The_Last_Dryer.txt",
+   "size_bytes": 1951,
+   "sha256": "5bca4271d40922363e4b333ddf87c15752d46d7b9e017b4392e9e60a81ba4a71",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-038",
+   "type": "other",
+   "description": "scripts and rules: The_Punch_Card.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/scripts/The_Punch_Card.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/scripts/The_Punch_Card.txt",
+   "size_bytes": 1957,
+   "sha256": "5181f625efb92bf28bd9b0ee4a7a019d562e7f9f77e2a55bc63caabeebdc05c9",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-039",
+   "type": "script",
+   "description": "render tools: farm.py (private details masked in 2 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/render_tools/farm.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_farm/farm.py",
+   "size_bytes": 3422,
+   "sha256": "06b89bc6b0fdc712b460c975e1d8f2da70ed647d5c2c87e43ec97e6615fd26a6",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-040",
+   "type": "script",
+   "description": "render tools: layers.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/render_tools/layers.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_farm/layers.py",
+   "size_bytes": 3916,
+   "sha256": "82c64c3b0829b8b8c994025d4d1148cd61945b9d6299763374a5e8da1ae3872b",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-041",
+   "type": "script",
+   "description": "render tools: portable.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/render_tools/portable.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_farm/portable.py",
+   "size_bytes": 1742,
+   "sha256": "20c1f1cd65d5a9c23108271fd6119f9587618e5fab8d639adb6fbda00d21250e",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-042",
+   "type": "script",
+   "description": "render tools: worker.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/render_tools/worker.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_farm/worker.py",
+   "size_bytes": 4259,
+   "sha256": "651c0d99287d44f47aace963bf97c7d605f278cdacf20b668a81bc9fcb6ab326",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-043",
+   "type": "script",
+   "description": "render tools: final3.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/render_tools/final3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/farm3/final3.py",
+   "size_bytes": 29202,
+   "sha256": "c35e09a4016928fc39cb27ecfbb8a9d173d803ef6446755be350f2ad170cd4dc",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-044",
+   "type": "script",
+   "description": "render tools: gpu.sh (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/render_tools/gpu.sh",
+   "source_location": "user's Windows PC: <look4-C>/gpu.sh",
+   "size_bytes": 2346,
+   "sha256": "02cef584a0a8ed44cf352eb192c1b0ab68f28ea24876ba97367a537c598886a2",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-045",
+   "type": "script",
+   "description": "render tools: cpu.sh (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/render_tools/cpu.sh",
+   "source_location": "user's Windows PC: <look4-C>/cpu.sh",
+   "size_bytes": 1380,
+   "sha256": "c1df209386c9f3052d22c34f155af6dfd770c00594526d882f6bbf23d50347bf",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-046",
+   "type": "script",
+   "description": "render tools: still_mac.sh (private details masked in 2 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/render_tools/still_mac.sh",
+   "source_location": "user's Windows PC: <look4-C>/still_mac.sh",
+   "size_bytes": 1288,
+   "sha256": "222dcc023449cda688c4674eac3907b0996d1a46baa06b86eec4557ca2a4b33a",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-047",
+   "type": "script",
+   "description": "render tools: to_d.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/render_tools/to_d.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/tools/to_d.py",
+   "size_bytes": 3302,
+   "sha256": "f49bf40e5d3ef4519027e416f9100349d88a301dc3641595547d53b38a187e27",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-048",
+   "type": "script",
+   "description": "voice tools: listen.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/listen.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/tools/listen.py",
+   "size_bytes": 1972,
+   "sha256": "f5ec927b843825740fc6c480d166ef5aefc812669a475df908a4d7da449ba13e",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-049",
+   "type": "script",
+   "description": "voice tools: check.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/check.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/check.py",
+   "size_bytes": 1039,
+   "sha256": "c324337d0f253bc0fba57ac3b8269421f74040aca961a70675a956a6e2b1a938",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-050",
+   "type": "script",
+   "description": "voice tools: check_acted.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/check_acted.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/check_acted.py",
+   "size_bytes": 866,
+   "sha256": "084af2c66e84b5e7aff2f216f5a384be6270f9b8716eb35fb386dc2f266658a0",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-051",
+   "type": "script",
+   "description": "voice tools: check_mom.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/check_mom.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/check_mom.py",
+   "size_bytes": 442,
+   "sha256": "201d55564e78ec04244aafde7f6fe432e523b3ba8c97fcc50902de8bc2286500",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-052",
+   "type": "script",
+   "description": "voice tools: common.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/common.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/common.py",
+   "size_bytes": 2714,
+   "sha256": "0e2d3f6c475ab507063016bee3f3f57379908b1bdc415f7f4397b681eb6d1292",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-053",
+   "type": "script",
+   "description": "voice tools: design.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/design.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/design.py",
+   "size_bytes": 542,
+   "sha256": "4ef248884467725dbcc09d508ddf54f0e015a1fc2f1664a016588e9137ef2726",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-054",
+   "type": "script",
+   "description": "voice tools: leo_lines.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/leo_lines.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/leo_lines.py",
+   "size_bytes": 5203,
+   "sha256": "f26b83000b1cb7bc7613876d4ebea67f62f257cf582814c3bf33fbd6bca5a35a",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-055",
+   "type": "script",
+   "description": "voice tools: mom_lines.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/voicestudio/mom_lines.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/scripts/mom_lines.py",
+   "size_bytes": 3178,
+   "sha256": "b46ebfe6b18c4d3b8847c59550cf1f3929d674cd2cb9a44db70562b7d737af48",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-056",
+   "type": "configuration",
+   "description": "voice tools: mom.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/locked_voices/mom.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/voices/mom/voice.json",
+   "size_bytes": 307,
+   "sha256": "04f8f9484927baf761c9558080889f4ee775c82ce8fbe11d06e69f79d2f3d305",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-057",
+   "type": "configuration",
+   "description": "voice tools: grandpa.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/locked_voices/grandpa.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/voices/grandpa/voice.json",
+   "size_bytes": 190,
+   "sha256": "e14202490b1cc38f9f57fa58a15c41fa170f8b5e23b67be21d5137818c4b4ccc",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-058",
+   "type": "script",
+   "description": "voice tools: own.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/own.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/own.py",
+   "size_bytes": 2177,
+   "sha256": "bade434bd6a3e83971b8c179bca4dd162274112bcafc3d4d84b09adca46ce1d0",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-059",
+   "type": "script",
+   "description": "voice tools: own2.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/own2.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/own2.py",
+   "size_bytes": 2175,
+   "sha256": "5230751da2dab074636de4b04127fec1025eb7b2f6f965957387af321c604935",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-060",
+   "type": "script",
+   "description": "voice tools: ownvc.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/ownvc.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/ownvc.py",
+   "size_bytes": 2207,
+   "sha256": "f36a822eece1cd5ae0986adc9b7c7285d79f0258fc5d2f5f4b3250310ce86ee8",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-061",
+   "type": "script",
+   "description": "voice tools: ownvc2.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/ownvc2.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/ownvc2.py",
+   "size_bytes": 2205,
+   "sha256": "f48f8db9ca090fdad2afe2c9869ce0da828c541c7f7fadd6753f63e3551624cc",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-062",
+   "type": "script",
+   "description": "voice tools: ownvc3.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/ownvc3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/ownvc3.py",
+   "size_bytes": 2388,
+   "sha256": "60bb21b4e89fd969044ffebbb6bf79f07c0368d756dd3597153c80b56d00c2f1",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-063",
+   "type": "script",
+   "description": "voice tools: ownvc4.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/ownvc4.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/ownvc4.py",
+   "size_bytes": 2394,
+   "sha256": "fc049301cfa702cf8bc7a7ead18925b959b17e35c6d97cf346be7ea3216f8601",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-064",
+   "type": "script",
+   "description": "voice tools: ownx.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/ownx.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream/ownx.py",
+   "size_bytes": 2436,
+   "sha256": "a93a176c7927fb51b23f868d944d3b36d52596035428b95b37c8c55ccff5fcf6",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-065",
+   "type": "script",
+   "description": "voice tools: cut_samples.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/cut_samples.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/user_mad/cut_samples.py",
+   "size_bytes": 2398,
+   "sha256": "95d293d21642403e67be342a947e3c50b541f6daf330d9f4f2f879cc4329ae30",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-066",
+   "type": "script",
+   "description": "voice tools: build_mad.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/build_mad.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_mix/build_mad.py",
+   "size_bytes": 4764,
+   "sha256": "8644736caa04801a233954c350d982166066a3d9aaad13e71715feaa0677a0b7",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-067",
+   "type": "script",
+   "description": "voice tools: caprules.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/caprules.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_mix/caprules.py",
+   "size_bytes": 2508,
+   "sha256": "b76589c6dc1b065f1cb2e064d1c023195ca2efc4e0bbfc155cff92f7f62e490e",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-068",
+   "type": "script",
+   "description": "voice tools: check.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/check.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_mix/check.py",
+   "size_bytes": 1782,
+   "sha256": "70bf1cf036e4509be2fde2eb9d0156e118e69acbe26854a52c84d0adbd55971a",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-069",
+   "type": "script",
+   "description": "voice tools: vc_cb.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/vc_cb.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/mad_vc/vc_cb.py",
+   "size_bytes": 892,
+   "sha256": "3018ae53f4fc2bdd4f6138f8ef3d9a4bce605e68a1276453e0dbbd39a9c005fb",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-070",
+   "type": "configuration",
+   "description": "voice tools: voice_lines.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/voice_tools/mad_voice_ep3/voice_lines.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/voice_lines.json",
+   "size_bytes": 4782,
+   "sha256": "b7594bd1cfad675e86ad2b19800f0b1ef8e809ecdbe63800906aa5e9e223a0b2",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-071",
+   "type": "other",
+   "description": "plans: E2_v3_PLAN.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/E2_v3_PLAN.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E2_v3/PLAN.md",
+   "size_bytes": 7619,
+   "sha256": "f85f86c287bed589dd1ca4d35c9ff36897eb63577612c64f4fc0dbcccd038bc6",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-072",
+   "type": "other",
+   "description": "plans: E3_v3_PLAN.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/E3_v3_PLAN.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/PLAN.md",
+   "size_bytes": 7258,
+   "sha256": "ef7580f1367107546d860ce51b6776f93032a7b2347fe9c6472095db97e9b502",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-073",
+   "type": "other",
+   "description": "plans: E4_v3_PLAN.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/E4_v3_PLAN.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E4_v3/PLAN.md",
+   "size_bytes": 6229,
+   "sha256": "aa8593b55fa0a543d114148e2f570b63cd064e6e7ef2f850779c371cef11fbea",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-074",
+   "type": "other",
+   "description": "plans: BRIEF.md (private details masked in 3 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/helper_briefs/BRIEF.md",
+   "source_location": "user's Windows PC: <look4-C>/BRIEF.md",
+   "size_bytes": 4381,
+   "sha256": "088e18c3c04e5135ae14d0d24fed0f4b4f61dd5b9f077b2fa49d02436bb2e516",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-075",
+   "type": "other",
+   "description": "plans: BRIEF_EP1.md (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/helper_briefs/BRIEF_EP1.md",
+   "source_location": "user's Windows PC: <look4-C>/BRIEF_EP1.md",
+   "size_bytes": 14767,
+   "sha256": "da13f91f6e997cc75456cfa816aeaa251a9369c69d69a8d99e4177ab4849ac7f",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-076",
+   "type": "other",
+   "description": "plans: BRIEF_EP3.md (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/helper_briefs/BRIEF_EP3.md",
+   "source_location": "user's Windows PC: <look4-C>/BRIEF_EP3.md",
+   "size_bytes": 2205,
+   "sha256": "66835298ad9d53198f1a695886378b978afc23d3b203df5a90259fd1573e8014",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-077",
+   "type": "other",
+   "description": "plans: BRIEF_EP4.md (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/helper_briefs/BRIEF_EP4.md",
+   "source_location": "user's Windows PC: <look4-C>/BRIEF_EP4.md",
+   "size_bytes": 1180,
+   "sha256": "9caf558065b5b59dec1c3bec27d5dca9ee645884ee2bdfd61ac373bfa2dc7233",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-078",
+   "type": "other",
+   "description": "plans: BRIEF_KIT.md (private details masked in 4 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/helper_briefs/BRIEF_KIT.md",
+   "source_location": "user's Windows PC: <look4-C>/BRIEF_KIT.md",
+   "size_bytes": 5625,
+   "sha256": "922ad1acede2c46e15beaa58634e57191969d6c9250febe2cc0adb74f458e3fd",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-079",
+   "type": "other",
+   "description": "plans: BRIEF_STAGE.md (private details masked in 3 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/helper_briefs/BRIEF_STAGE.md",
+   "source_location": "user's Windows PC: <look4-C>/BRIEF_STAGE.md",
+   "size_bytes": 4194,
+   "sha256": "ab94a942175103fa6a89a97483ee4cc3a5cf4758f270ea22157158646fa16a1e",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-080",
+   "type": "other",
+   "description": "plans: REVIEW_LOG.md (private details masked in 2 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/REVIEW_LOG.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/REVIEW_LOG.md",
+   "size_bytes": 7991,
+   "sha256": "20bed4e731ffb4d0c34a55e558993465ef5b31fc8d82d74a37b10d8244fce344",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-081",
+   "type": "other",
+   "description": "plans: REVIEW_LOG_early.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/REVIEW_LOG_early.md",
+   "source_location": "user's Windows PC: <look4-C>/REVIEW_LOG.md",
+   "size_bytes": 63093,
+   "sha256": "b84c5b817b64ec99f36b5d8758c11822a669ccdc1631db3abe70781c8702624c",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-082",
+   "type": "other",
+   "description": "plans: HANDOFF_new_chat.md (private details masked in 3 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/plans/HANDOFF_new_chat.md",
+   "source_location": "user's Windows PC: D:/AI slop for claude/HANDOFF_new_chat.md",
+   "size_bytes": 23493,
+   "sha256": "d311103994c426665bf839713679696386ce5d5b75126c8f25a5ab14ef1387ba",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-083",
+   "type": "other",
+   "description": "plans: D.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/helper_notes/D.md",
+   "source_location": "user's Windows PC: <look4-C>/D/NOTES.md",
+   "size_bytes": 4345,
+   "sha256": "a5d44ade59d6c616cee5a239cc924907416b9caadba3d186a6a14d201ddf7e3f",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-084",
+   "type": "other",
+   "description": "plans: N2.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/helper_notes/N2.md",
+   "source_location": "user's Windows PC: <look4-C>/N2/NOTES.md",
+   "size_bytes": 3623,
+   "sha256": "026bf3cbeca49e1710a31e0b1e7da62a8fd24421dd828112c1201538935c0508",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-085",
+   "type": "other",
+   "description": "plans: N_ch.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/helper_notes/N_ch.md",
+   "source_location": "user's Windows PC: <look4-C>/N_ch/NOTES.md",
+   "size_bytes": 3369,
+   "sha256": "23d2630fd75b0164b2038f21a4f5a61a8095a42a7c0e6dd7bf7553d3ba1314b0",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-086",
+   "type": "other",
+   "description": "plans: S2.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/plans/helper_notes/S2.md",
+   "source_location": "user's Windows PC: <look4-C>/S2/NOTES.md",
+   "size_bytes": 1226,
+   "sha256": "cf5d2993afec7f48e9652965910afa4578aa23e8f8b1a97d7aa523aff790ff68",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-087",
+   "type": "script",
+   "description": "look: beauty3.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/beauty3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/BEAUTY/beauty3.py",
+   "size_bytes": 7494,
+   "sha256": "516257e4184afe8abf059ddc69670a30c7e0791407f433009f67a656276869ac",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-088",
+   "type": "script",
+   "description": "look: post3.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/post3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/BEAUTY/post3.py",
+   "size_bytes": 589,
+   "sha256": "4b6d84940d19f3dc7d15cbb55b991744e53f40e458202901ecba4d9adc8e8f40",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-089",
+   "type": "script",
+   "description": "look: beauty_v3.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/beauty_v3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E2_v3/beauty_v3.py",
+   "size_bytes": 26764,
+   "sha256": "b5467a1bef9aefc3d8a682c178c61490b2cbefa1dbf3b4a0e8b583dc00c3a4f6",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-090",
+   "type": "script",
+   "description": "look: look.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/look.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E2_v3/look.py",
+   "size_bytes": 980,
+   "sha256": "17a1f97f5c8ced5ee3c53991c94e8418d2c8778dae00cfbd24513399519a8607",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-091",
+   "type": "configuration",
+   "description": "look: look.json (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/look.json",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E2_v3/look.json",
+   "size_bytes": 23,
+   "sha256": "66ed5c4550154034fc466e60ff93ea3020cf7447afd4ce87287647327818d6ce",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-092",
+   "type": "script",
+   "description": "look: ep3.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/look/ep3.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/ep3.py",
+   "size_bytes": 29513,
+   "sha256": "50e49a43243b43b521da68af0e67b5e4992944f9ca570694131cf6bc601705c7",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-093",
+   "type": "script",
+   "description": "covers: cover.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/covers/cover.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/thumbnails/cover.py",
+   "size_bytes": 2647,
+   "sha256": "212b45da6c6b0e12474a854dd0fe6b8da7cdc04f28a6eeed918f6efe51c577fc",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-094",
+   "type": "script",
+   "description": "covers: crop.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/covers/crop.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/thumbnails/crop.py",
+   "size_bytes": 1446,
+   "sha256": "daa08fe178aeccadeef5627fa219851586ba88aa3827a267b6dfae4a12be62f8",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-095",
+   "type": "script",
+   "description": "look: act_kit.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/act_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/act_kit.py",
+   "size_bytes": 54784,
+   "sha256": "c75d4e667920eeae57d24c5b426ab384cfe3ea1fec465d7dab76a1290a4d4156",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-096",
+   "type": "script",
+   "description": "look: cam_kit.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/cam_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/cam_kit.py",
+   "size_bytes": 64349,
+   "sha256": "0da673ca3049f12e2e127a5b5bcdbec6228e5a92cb0038a3565ebeffaaeb0542",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-097",
+   "type": "script",
+   "description": "look: finish_kit.py (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/finish_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/finish_kit.py",
+   "size_bytes": 45053,
+   "sha256": "d5fe8199f9ce51b92e39977c867ad6ec0490097528c5e1211643ae7e901d8823",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-098",
+   "type": "script",
+   "description": "look: props_kit.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/props_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/props_kit.py",
+   "size_bytes": 46478,
+   "sha256": "c08450b60eaf08c8a2345860136c88ff685751cbdc5b7e1870aaeff511b68651",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-099",
+   "type": "script",
+   "description": "look: set_kit.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/set_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/set_kit.py",
+   "size_bytes": 48522,
+   "sha256": "dfd316b46c9fa69c4a0ffaae39b588eb1d25d7acbda8f43ce4b266abb1a39267",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-100",
+   "type": "script",
+   "description": "look: sound_kit.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/sound_kit.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/sound_kit.py",
+   "size_bytes": 51541,
+   "sha256": "07425e076a309e329c780d233f7d3102ea843405fd1f0a8fa1164beab03d6734",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-101",
+   "type": "script",
+   "description": "look: figure_e.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/figure_e.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/figure_e.py",
+   "size_bytes": 34355,
+   "sha256": "2ab928f88536edfdf230da27854ddd3fc0b305eb043ee825970655fedf3f8883",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-102",
+   "type": "script",
+   "description": "look: set_tex.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/set_tex.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/set_tex.py",
+   "size_bytes": 11498,
+   "sha256": "dc6721c0205c93a9c29b18dd6dd2f4b97251e585e6b47e3bbad3f747048d605e",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-103",
+   "type": "script",
+   "description": "look: texb.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/texb.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/texb.py",
+   "size_bytes": 29674,
+   "sha256": "e6eb91b49146e9279500099996e78a1edd26ca808df811808c421c7eafc19919",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-104",
+   "type": "script",
+   "description": "look: hair_black.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/hair_black.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/hair_black.py",
+   "size_bytes": 23400,
+   "sha256": "0db4bfaa002a022a5050ca5d8d53c16cfdbd38f3507597139e123da7a17471b0",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-105",
+   "type": "script",
+   "description": "look: shots.py (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/look/blender_kits_ep1/shots.py",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look/shots.py",
+   "size_bytes": 10332,
+   "sha256": "723fe151d60f373e1190eaf4cd6fc429e9ef531f227638c149473b39f57859b2",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-106",
+   "type": "other",
+   "description": "publishing: episode1_title_and_caption.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/ep1/episode1_title_and_caption.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_clips_v3/episode1_title_and_caption.txt",
+   "size_bytes": 644,
+   "sha256": "d7f3e6a7ea68ba9e90a76bc82ac010329abc2faceddccc176cba4062a25f044a",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-107",
+   "type": "other",
+   "description": "publishing: episode1_full_v3.srt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/ep1/episode1_full_v3.srt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_clips_v3/episode1_full_v3.srt",
+   "size_bytes": 2688,
+   "sha256": "60c55605a731812ddc6162c37f4bf40dfa720cd5792d70f2102a7da93c483457",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-108",
+   "type": "other",
+   "description": "publishing: episode2_title_and_caption.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/ep2/episode2_title_and_caption.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep2_final/episode2_title_and_caption.txt",
+   "size_bytes": 648,
+   "sha256": "258ebe664a6ed986ca228e00e0d7f05d25cd22cd5d3a6e9355a0d45bb7c1d536",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-109",
+   "type": "other",
+   "description": "publishing: episode2_subtitles.srt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/ep2/episode2_subtitles.srt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep2_final/episode2_subtitles.srt",
+   "size_bytes": 703,
+   "sha256": "5f418ac7500f9f35588d5ae68fa9b7827ff7ffafeddd039ce6e45d4d7ed51262",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-110",
+   "type": "other",
+   "description": "publishing: episode3_title_and_caption.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/ep3/episode3_title_and_caption.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_final/episode3_title_and_caption.txt",
+   "size_bytes": 839,
+   "sha256": "9e06820e2036661394b23e7b4a3e6164b95d77fe375942db07cc987b4241728d",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-111",
+   "type": "other",
+   "description": "publishing: episode3_captions.srt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/ep3/episode3_captions.srt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_final/episode3_captions.srt",
+   "size_bytes": 1568,
+   "sha256": "b462d4d9120584c88d571ba9c637f6e0b08b1b1a7e98fcfa40ed8f2a6983719c",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-112",
+   "type": "other",
+   "description": "publishing: bio.txt (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/publishing/bio.txt",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/profile_pictures/bio.txt",
+   "size_bytes": 631,
+   "sha256": "2d840fea84260a472f9e6245fe85f3beede895742a40391894d509fb2b24ffa3",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-113",
+   "type": "other",
+   "description": "scripts and rules: USER_PIPELINE_SPEEDUP_DIRECTIVE.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/user_messages/USER_PIPELINE_SPEEDUP_DIRECTIVE.md",
+   "source_location": "user's Windows PC: conversation message c42efc61",
+   "size_bytes": 10308,
+   "sha256": "e69ba19d4738375aa2ca887c61e418c648c4337af11fe19056f7309c3cf2a63f",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-114",
+   "type": "other",
+   "description": "scripts and rules: USER_V2_BRIEF_verbatim.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/user_messages/USER_V2_BRIEF_verbatim.md",
+   "source_location": "user's Windows PC: conversation message a942ddc9",
+   "size_bytes": 11261,
+   "sha256": "c775617d9c2a72b96aec03e9fe86a575d714fc49ec3551f818d0a2cf3c300915",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-115",
+   "type": "other",
+   "description": "scripts and rules: USER_EP1_ANALYTICS_AND_HOOK_REQUEST.md (private details masked in 1 places or line endings normalised; differs from the original)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/user_messages/USER_EP1_ANALYTICS_AND_HOOK_REQUEST.md",
+   "source_location": "user's Windows PC: conversation message 838fd983",
+   "size_bytes": 2527,
+   "sha256": "f46ff3c5a9e0d28b017036eb9a48c6b4e8e2974103fa3c67117013a230e90546",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-116",
+   "type": "other",
+   "description": "scripts and rules: USER_OPEN_LOOP_REVIEW.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/user_messages/USER_OPEN_LOOP_REVIEW.md",
+   "source_location": "user's Windows PC: conversation message b8dfedd0",
+   "size_bytes": 4866,
+   "sha256": "fcb482f0a5c501ce5497b1bb48017e4b0da6a676f0d68281804e5887e408b0c0",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-117",
+   "type": "other",
+   "description": "scripts and rules: USER_EP5_DRAFT_verbatim.md (text copy, line endings normalised)",
+   "storage": "committed",
+   "path": "originals/scripts_and_rules/user_messages/USER_EP5_DRAFT_verbatim.md",
+   "source_location": "user's Windows PC: conversation message 498784f2",
+   "size_bytes": 6236,
+   "sha256": "55e3975204b854b2dc76947e6dc8f100434c02c565599d7295feb1becd80acdf",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-118",
+   "type": "other",
+   "description": "Quality floor picture: floor_F1.png",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/floor_F1.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/floor_F1.png",
+   "size_bytes": 599797,
+   "sha256": "ecfd0576c54a6e22fb0d416f0e86a1009f10086bfdf53819f1879a240bc35bcb",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-119",
+   "type": "other",
+   "description": "Quality floor picture: floor_F2.png",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/floor_F2.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/floor_F2.png",
+   "size_bytes": 605575,
+   "sha256": "d7fbfa3673247033c8fcdfedcacaab5795a7b4555f520db0074764a9bbd6df4a",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-120",
+   "type": "other",
+   "description": "Quality floor picture: floor_F3.png",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/floor_F3.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/floor_F3.png",
+   "size_bytes": 598793,
+   "sha256": "86378a565d339e8926e4f7ad6a30bbe82f75569f3625d3f88b3dd548327730cd",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-121",
+   "type": "other",
+   "description": "Quality floor picture: original_F1.png",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/original_F1.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/original_F1.png",
+   "size_bytes": 1331278,
+   "sha256": "1aee8b8b90b83c335f126e496cbc440282144f1d24a567c1a348ec650ba57a8d",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-122",
+   "type": "other",
+   "description": "Quality floor picture: original_F2.png",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/original_F2.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/original_F2.png",
+   "size_bytes": 1298127,
+   "sha256": "18303bda8f028e25ba3e85fb325aba2688b37e88e7bad62d98353bb0805ab4cf",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-123",
+   "type": "other",
+   "description": "Quality floor picture: original_F3.png",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/original_F3.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/original_F3.png",
+   "size_bytes": 1297531,
+   "sha256": "8e1907e917cac67206a98150f0c2b931d7fcfc686837fae4808051e32776fb3d",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-124",
+   "type": "other",
+   "description": "Quality floor picture: user_benchmark.jpg",
+   "storage": "committed",
+   "path": "originals/images/quality_benchmark/user_benchmark.jpg",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark/user_benchmark.jpg",
+   "size_bytes": 581400,
+   "sha256": "32fe88c2b0cec01e1ef0eb3c9398a5d51fda667c63653bdb7fd97be6efd455ef",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-125",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_1.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_1.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_1.png",
+   "size_bytes": 1757936,
+   "sha256": "ad01f4f6679ceb84def8ac5a2221633cd237575fe2fdfff01e5e85a92409231e",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-126",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_2.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_2.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_2.png",
+   "size_bytes": 1811562,
+   "sha256": "bfc8d24fe2148ea6d2eaf74bae8c82286186a59714d010e02ae120e656b46fde",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-127",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_3a.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_3a.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_3a.png",
+   "size_bytes": 1900567,
+   "sha256": "775a3cce194aa10d3547e7b9b306fcb240aae7dfdf2560f572e3d5a7f097e23b",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-128",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_3b.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_3b.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_3b.png",
+   "size_bytes": 1666732,
+   "sha256": "43e03e6f3da68f36c73b77386b1425edd8b856997ef54e741a8dc2393c73a94c",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-129",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_4a.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_4a.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_4a.png",
+   "size_bytes": 1857244,
+   "sha256": "f737c10a896370675a24a2bbaa6ae428d4d7aaf4ae365629c8ace6cee79c98b5",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-130",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_4b.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_4b.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_4b.png",
+   "size_bytes": 1835463,
+   "sha256": "23cd56d7a3fc89810b2d38bba021f3349e2ca955c3d4fd76988c61050eb27007",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-131",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_4c.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_4c.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_4c.png",
+   "size_bytes": 1647123,
+   "sha256": "301a363e4b1292c570dcffa7404e4493bd54e35a76628522811af6580b9cb822",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-132",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_5.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_5.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_5.png",
+   "size_bytes": 1731362,
+   "sha256": "afd00cec4d8e71c5b3443d8a0c7149cf6adc3ba6c4b2ac0461426d9edcd1e2c1",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-133",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_6.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_6.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_6.png",
+   "size_bytes": 1842041,
+   "sha256": "f32603fb1fb39a939ea7271b0f9a2b4373d363f37804d6495b1567b2d94afcab",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-134",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_7.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_7.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_7.png",
+   "size_bytes": 1705094,
+   "sha256": "363446fdb50fea52710a134b0d095089d791e2111991a5413752e4ee6505b75c",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-135",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_8.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_8.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_8.png",
+   "size_bytes": 1774612,
+   "sha256": "91c1a98a05197bf2837d54db14492ff9c70d99e2f8691bc1dd80dec66c8813db",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-136",
+   "type": "other",
+   "description": "Approved Episode 1 still: clip_9.png",
+   "storage": "committed",
+   "path": "originals/images/ep1_approved_stills/clip_9.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills/clip_9.png",
+   "size_bytes": 1787269,
+   "sha256": "87c6d08f00b3570adb0122b4834bed9718eb64f3f7a0bfc5d921aa2760e67787",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-137",
+   "type": "other",
+   "description": "Episode 2 cover as delivered: episode2_cover.png",
+   "storage": "committed",
+   "path": "originals/images/covers/episode2_cover.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep2_final/episode2_cover.png",
+   "size_bytes": 2021177,
+   "sha256": "904a5e1d555a6477e17257986c785066f6127da3b1878ce51139e8227f7af978",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-138",
+   "type": "other",
+   "description": "Episode 3 cover A, chosen by the user: episode3_cover.png",
+   "storage": "committed",
+   "path": "originals/images/covers/episode3_cover.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_final/episode3_cover.png",
+   "size_bytes": 1705736,
+   "sha256": "c7bd68d4f92002621d263c70388b1f02eb1ad8595d922ef3acf2374990e1d303",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-139",
+   "type": "other",
+   "description": "Episode 4 look sheet (first approved, second without answer): ep4_first_look.jpg",
+   "storage": "committed",
+   "path": "originals/images/ep4_look/ep4_first_look.jpg",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep4_v3_samples/ep4_first_look.jpg",
+   "size_bytes": 312863,
+   "sha256": "d22d20cecc87909f15bfeae541fa08dd593a1bf56189d8cf37d3f11a25dbb994",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-140",
+   "type": "other",
+   "description": "Episode 4 look sheet (first approved, second without answer): ep4_second_look.jpg",
+   "storage": "committed",
+   "path": "originals/images/ep4_look/ep4_second_look.jpg",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep4_v3_samples/ep4_second_look.jpg",
+   "size_bytes": 308178,
+   "sha256": "a177ee0dc0d952023d9e1b54f1694bb2bce96b9889da5c38bd79fa1ab965c5d8",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-141",
+   "type": "other",
+   "description": "Episode 3 alley still, approved: alley_first_look.png",
+   "storage": "committed",
+   "path": "originals/images/ep3_alley/alley_first_look.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_alley/alley_first_look.png",
+   "size_bytes": 1115403,
+   "sha256": "fcae7155b048c74f32839562f2ccf1fa601e1302c2392f04105bb010bb843253",
+   "authority": [
+    "user_approved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-142",
+   "type": "character_image",
+   "description": "Reference picture of the current look: booth4.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/booth4.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/booth4.png",
+   "size_bytes": 1757936,
+   "sha256": "ad01f4f6679ceb84def8ac5a2221633cd237575fe2fdfff01e5e85a92409231e",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-143",
+   "type": "character_image",
+   "description": "Reference picture of the current look: counter.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/counter.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/counter.png",
+   "size_bytes": 1835463,
+   "sha256": "23cd56d7a3fc89810b2d38bba021f3349e2ca955c3d4fd76988c61050eb27007",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-144",
+   "type": "character_image",
+   "description": "Reference picture of the current look: grandma.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/grandma.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/grandma.png",
+   "size_bytes": 1842041,
+   "sha256": "f32603fb1fb39a939ea7271b0f9a2b4373d363f37804d6495b1567b2d94afcab",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-145",
+   "type": "character_image",
+   "description": "Reference picture of the current look: grandpa.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/grandpa.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/grandpa.png",
+   "size_bytes": 1808393,
+   "sha256": "b8a3eb2e8f5480e512828bbc4831ebde1ea844d022169008b078309293284c0f",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-146",
+   "type": "character_image",
+   "description": "Reference picture of the current look: leo.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/leo.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/leo.png",
+   "size_bytes": 1787269,
+   "sha256": "87c6d08f00b3570adb0122b4834bed9718eb64f3f7a0bfc5d921aa2760e67787",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-147",
+   "type": "character_image",
+   "description": "Reference picture of the current look: mei.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/mei.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/mei.png",
+   "size_bytes": 1842041,
+   "sha256": "f32603fb1fb39a939ea7271b0f9a2b4373d363f37804d6495b1567b2d94afcab",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-148",
+   "type": "character_image",
+   "description": "Reference picture of the current look: mom.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/mom.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/mom.png",
+   "size_bytes": 1652782,
+   "sha256": "4a000009510bed307ae0f3accd5681ae87b5ceaaaa9d848fc3ae11b05a61c2f2",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-149",
+   "type": "character_image",
+   "description": "Reference picture of the current look: sink.png",
+   "storage": "committed",
+   "path": "originals/images/reference_bank/sink.png",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank/refs/sink.png",
+   "size_bytes": 1937289,
+   "sha256": "ec8b586417f0d35e79719a311bbfef53b8cdb458ba067f49bbe813ab59780092",
+   "authority": [
+    "implemented_verified"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-150",
+   "type": "audio",
+   "description": "Leo's locked voice clip",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/voices/leo/voice.wav",
+   "size_bytes": 890924,
+   "sha256": "3a5e3100334acd317b94207a71af17092977cf1ceeba0a0ff61ba5842921e175",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "EXP-01 holds this file. Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-151",
+   "type": "audio",
+   "description": "Mom's locked voice clip",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/voices/mom/voice.wav",
+   "size_bytes": 468558,
+   "sha256": "972807b2d3bee66ad5c6fda9b19ba0da53d258c232c95301d17359766a6931bf",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "EXP-01 holds this file. Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-152",
+   "type": "audio",
+   "description": "Grandpa's locked voice clip",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/VoiceStudio/voices/grandpa/voice.wav",
+   "size_bytes": 138284,
+   "sha256": "1b7e1e1ee4d543014359f73acc9da87c8cb638c817c89f55673eb1b93d0fef3e",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "EXP-01 holds this file. Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-153",
+   "type": "video",
+   "description": "Episode 1 film",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_clips_v3/episode1_full_v3.mp4",
+   "size_bytes": 55515609,
+   "sha256": "fc919ec0a7bad80307c058ab7133a0cc22283f9a8414b56de4d31f453dc386ae",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-154",
+   "type": "other",
+   "description": "Episode 2 film, phone copy, cover, texts (5 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep2_final",
+   "size_bytes": 70423701,
+   "sha256": null,
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-155",
+   "type": "video",
+   "description": "Episode 3 film, first complete version",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_final/episode3_final.mp4",
+   "size_bytes": 39546720,
+   "sha256": "3abae4c98bc81dabecc5642f6c45cb318e3fee2280634c6b8d0a7a8ad994a17a",
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-156",
+   "type": "video",
+   "description": "Episode 3 film, better captions",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/build/ep03/final/ep03.mp4",
+   "size_bytes": 39546501,
+   "sha256": "81e437357ce52edccb51eeefe1f790f6fd6eeb314d5075f0a1b562ef5a19667a",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-157",
+   "type": "video",
+   "description": "Episode 3 phone copy",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/build/ep03/final/ep03_phone.mp4",
+   "size_bytes": 2097200,
+   "sha256": "4d195988662636e9e48e52fc087e94cf975d4a56ac9c57d7cc7ee5a461cd0b81",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-158",
+   "type": "other",
+   "description": "Episode 3 cover A",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_final/episode3_cover.png",
+   "size_bytes": 1705736,
+   "sha256": "c7bd68d4f92002621d263c70388b1f02eb1ad8595d922ef3acf2374990e1d303",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-159",
+   "type": "audio",
+   "description": "Episode 3 full sound v4",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_mad_voice/ep3_full_mad_v4.mp3",
+   "size_bytes": 1312557,
+   "sha256": "ac4f27199829759a2448cd1c4627ead636413aa229f732a26b42ece3a78da4cc",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-160",
+   "type": "audio",
+   "description": "Episode 3 calm voices",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_v3_voices/ep3_voices.mp3",
+   "size_bytes": 1414125,
+   "sha256": "c952ac1232191a41c332fb54e5051f39375a80a65664c558f6d5e50ad4b19382",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-161",
+   "type": "audio",
+   "description": "16 effects and organ",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_ep4_sounds/sounds_ep3_ep4.mp3",
+   "size_bytes": 1732077,
+   "sha256": "850f8dd113b4ac6bf0dcb8aea8fb29a9793386700e09214082e578814d42fbae",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-162",
+   "type": "audio",
+   "description": "Music A mix, level reference",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_music_and_effects_lighter.mp3",
+   "size_bytes": 1441197,
+   "sha256": "b98e6b2055fd27c4748890b0d3d1e261e6fc37998b9bacc7a7f95b3aff92f9d6",
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-163",
+   "type": "research_database",
+   "description": "User's Viral Content Intelligence data (29 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/research",
+   "size_bytes": 806305,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-164",
+   "type": "research_database",
+   "description": "Same, spreadsheet",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/Viral_Content_Intelligence_Database.xlsx",
+   "size_bytes": 278056,
+   "sha256": "47c24bf32d6585295e720f853ee067f95ceb258849aeef29efdead361a9694b5",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-165",
+   "type": "other",
+   "description": "Quality floor pictures (7 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/quality_benchmark",
+   "size_bytes": 6312501,
+   "sha256": null,
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-166",
+   "type": "other",
+   "description": "12 approved Episode 1 stills (12 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep1_stills",
+   "size_bytes": 21317005,
+   "sha256": null,
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-167",
+   "type": "other",
+   "description": "Alley stills and film (2 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep3_alley",
+   "size_bytes": 2189762,
+   "sha256": null,
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-168",
+   "type": "other",
+   "description": "Episode 4 first and second look (2 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/ep4_v3_samples",
+   "size_bytes": 621041,
+   "sha256": null,
+   "authority": [
+    "user_approved"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-169",
+   "type": "other",
+   "description": "Older covers Ep 1 to 4 (4 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/thumbnails",
+   "size_bytes": 7180582,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-170",
+   "type": "other",
+   "description": "Three profile pictures, bio text (4 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/samples/profile_pictures",
+   "size_bytes": 2851081,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-171",
+   "type": "audio",
+   "description": "39 own sound effects (39 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/sfx",
+   "size_bytes": 17926218,
+   "sha256": null,
+   "authority": [
+    "user_approved",
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-172",
+   "type": "other",
+   "description": "Reference pictures and 3 reaction clips (138 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/bank",
+   "size_bytes": 248036861,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-173",
+   "type": "audio",
+   "description": "Finished voice lines (40 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/studio/assets/voice_cache",
+   "size_bytes": 25146366,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-174",
+   "type": "audio",
+   "description": "Voice references from the user's old videos (10 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/voice_check",
+   "size_bytes": 358165,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-175",
+   "type": "audio",
+   "description": "User's own recordings (13 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/story_research/voices",
+   "size_bytes": 7372159,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Private voice recordings: stay on the PC; ask the user",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-176",
+   "type": "other",
+   "description": "User's angry recordings and takes made from them (68 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/user_mad",
+   "size_bytes": 34687418,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Private voice recordings: stay on the PC; ask the user",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-177",
+   "type": "audio",
+   "description": "Episode 4 Leo takes (32 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E4_v3/leo_voice",
+   "size_bytes": 4776924,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-178",
+   "type": "other",
+   "description": "Episode 1 scenes, figures, code (356 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode1_look",
+   "size_bytes": 284644481,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-179",
+   "type": "other",
+   "description": "Old Episode 2 scenes (38 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode2_look",
+   "size_bytes": 441691865,
+   "sha256": null,
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-180",
+   "type": "other",
+   "description": "Old Episode 3 scenes (35 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode3_look",
+   "size_bytes": 128290362,
+   "sha256": null,
+   "authority": [
+    "superseded"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-181",
+   "type": "other",
+   "description": "Episode 4 cast and places (2467 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode4_look",
+   "size_bytes": 559737077,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-182",
+   "type": "other",
+   "description": "User's Higgsfield videos",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/original_video.zip",
+   "size_bytes": 142144271,
+   "sha256": "7d58d0de059bd45b719797543d3e21dc2c7abe7562a593fcee632d15a60c003a",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-183",
+   "type": "other",
+   "description": "First Blender engine",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/project_backup/episode_engine.zip",
+   "size_bytes": 498666458,
+   "sha256": "975f430b63dcb520d8bea4247198ddb482d6435c916de596c6bfa4ab9ed9f3e5",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-184",
+   "type": "other",
+   "description": "Packaged skill v2",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/brick-sitcom-studio-v2.zip",
+   "size_bytes": 33902651,
+   "sha256": "1736eda2188ef1d4236043695ec712f64263815eb7cf97417769fce88ef2c560",
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-185",
+   "type": "other",
+   "description": "Episode 3 finished frames (4589 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals",
+   "size_bytes": 4875353738,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from the user's PC; can be rendered again from the scenes",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-186",
+   "type": "other",
+   "description": "Episode 4 frames so far (3028 files)",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals",
+   "size_bytes": 1007255941,
+   "sha256": null,
+   "authority": [
+    "implemented_unverified"
+   ],
+   "retrieval": "Copy from the user's PC; can be rendered again from the scenes",
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-187",
+   "type": "other",
+   "description": "Blender work folder of the look and Episodes 1 to 4 (scenes, figures, tools), several GB",
+   "storage": "referenced",
+   "source_location": "user's Windows PC: Windows temporary folder, .../scratchpad/swarm/look4 (partly links to D:/AI slop for claude/render_work/swarm/look4)",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "implemented_verified"
+   ],
+   "retrieval": "Copy from the PC before Windows clears the temporary folder; partial copies in D:/AI slop for claude/project_backup",
+   "at_risk": true
+  },
+  {
+   "id": "EXP-02-F-188",
+   "type": "video",
+   "description": "Episode 3 phone copy with the new captions (only half written)",
+   "storage": "missing",
+   "source_location": "not existing yet",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ],
+   "at_risk": false
+  },
+  {
+   "id": "EXP-02-F-189",
+   "type": "audio",
+   "description": "Episode 4 voices for Mom and Customer 2 (never made)",
+   "storage": "missing",
+   "source_location": "not existing yet",
+   "size_bytes": null,
+   "sha256": null,
+   "authority": [
+    "unresolved"
+   ],
+   "at_risk": false
+  }
+ ],
+ "blockers": []
+}

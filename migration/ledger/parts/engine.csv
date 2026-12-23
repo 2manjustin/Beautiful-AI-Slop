@@ -1,0 +1,101 @@
+entry_id,disposition,destination,note
+EXP-01-A-003,merged,studio/voice/README.md,voice tools rewritten from the pattern scripts; the old scripts stay in the inbox
+EXP-01-C-001,merged,studio/pipeline/TROUBLESHOOTING.md,live lock script is studio/render/tools/gpu.sh
+EXP-01-C-004,merged,studio/pipeline/HANDOFF.md,captions English only; the checker refuses Chinese letters in text
+EXP-01-C-005,merged,studio/pipeline/TROUBLESHOOTING.md,"marked as practice, not a user rule"
+EXP-01-C-011,open-question,studio/pipeline/TROUBLESHOOTING.md,C: folder must be checked before anything is deleted
+EXP-01-D-003,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-D-009,merged,studio/pipeline/HANDOFF.md,"say = spoken, text = English caption; also DECISIONS.md"
+EXP-01-D-012,merged,studio/pipeline/TROUBLESHOOTING.md,practice
+EXP-01-D-015,superseded,migration/inbox/export-01/DECISIONS.md,line of a replaced script; principle kept by EXP-01-K-005
+EXP-01-K-003,merged,studio/pipeline/HANDOFF.md,also projects/USER_RULES.md
+EXP-01-K-006,canonical,studio/pipeline/TROUBLESHOOTING.md,also projects/USER_RULES.md
+EXP-01-K-007,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-025,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-026,canonical,providers/whisper.md,
+EXP-01-K-027,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-028,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-029,merged,knowledge/production/rendering.md,one graphics job; also studio/pipeline/TROUBLESHOOTING.md
+EXP-01-K-030,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-01-K-031,open-question,studio/pipeline/TROUBLESHOOTING.md,older copy on C: not checked since
+EXP-02-A-051,merged,studio/pipeline/README.md,what is needed without voice model or Blender
+EXP-02-K-038,canonical,studio/pipeline/templates/safe_zones.json,"estimates, not verified on each app"
+EXP-02-K-058,canonical,studio/pipeline/templates/captions.json,"rules are in lib/manifest.py; for project: colours of the cast must go to projects/corner-booth-to-yale/captions.json (leo and mei white; mom, grandpa, grandma #FFD84A)"
+EXP-02-K-060,merged,providers/blender.md,
+EXP-02-K-061,merged,knowledge/production/rendering.md,
+EXP-02-K-062,rejected-recorded,knowledge/production/rendering.md,
+EXP-02-K-063,merged,knowledge/production/rendering.md,
+EXP-02-K-064,merged,knowledge/production/rendering.md,
+EXP-02-K-065,merged,knowledge/production/rendering.md,also make-episode skill
+EXP-02-K-066,merged,providers/qwen-tts.md,also voxcpm2.md and chatterbox.md
+EXP-02-K-067,canonical,studio/pipeline/README.md,
+EXP-02-P-001,historical,migration/inbox/export-02/PROMPTS.md,"picture prompt of one series, not needed for Blender; still inside the prompt fields of ep02 to ep04"
+EXP-02-P-002,merged,projects/corner-booth-to-yale/characters/README.md,current cast sheets
+EXP-02-P-020,merged,projects/corner-booth-to-yale/rules/ACCEPTANCE_CHECKLIST.md,
+EXP-02-P-040,canonical,studio/pipeline/README.md,ported and compared with the original
+EXP-02-P-041,merged,projects/corner-booth-to-yale/episodes/ep02/config.json,unchanged copies; new episodes start from templates/episode_config.json
+EXP-02-P-042,merged,studio/render/tools,
+EXP-02-P-043,merged,studio/voice/README.md,
+EXP-02-P-044,merged,studio/voice/check_anger.py,
+EXP-02-P-045,merged,studio/voice/act_line.py,mix fields scream and file_gain in studio/pipeline/HANDOFF.md
+EXP-02-P-046,merged,studio/render/README.md,
+EXP-02-P-047,merged,studio/render/covers,
+EXP-02-P-048,historical,migration/inbox/export-02/PROMPTS.md,plans are in the episode folders; review logs stay in the inbox
+EXP-02-P-049,superseded,migration/inbox/export-02/PROMPTS.md,"12 fps skill, must not become active"
+EXP-02-P-050,merged,projects/corner-booth-to-yale/episodes,in each episode's publishing folder
+EXP-02-W-002,canonical,studio/pipeline/README.md,
+EXP-02-W-005,merged,knowledge/production/rendering.md,
+EXP-02-W-010,canonical,studio/pipeline/TROUBLESHOOTING.md,"proposed, not built"
+EXP-03-C-001,historical,migration/inbox/export-03/CONFLICTS.md,this repository is the one in use; nothing to do in the builder
+EXP-03-C-006,merged,studio/pipeline/TROUBLESHOOTING.md,D is current
+EXP-03-C-007,open-question,studio/pipeline/TROUBLESHOOTING.md,temporary folder still holds work
+EXP-03-C-009,merged,knowledge/production/rendering.md,measured per scene
+EXP-03-D-001,superseded,migration/inbox/export-03/DECISIONS.md,queue of the old look
+EXP-03-D-002,superseded,studio/pipeline/TROUBLESHOOTING.md,one owner per queue
+EXP-03-D-012,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-006,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-007,merged,projects/USER_RULES.md,
+EXP-03-K-026,merged,knowledge/production/rendering.md,detailed older timings stay in the inbox
+EXP-03-K-027,merged,studio/pipeline/TROUBLESHOOTING.md,"slowdown expected, not measured alone"
+EXP-03-K-032,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-033,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-K-034,merged,studio/pipeline/HANDOFF.md,expressions now in timing.json and handoff.json
+EXP-03-P-002,merged,studio/pipeline/TROUBLESHOOTING.md,full prompt stays in the inbox
+EXP-03-P-006,superseded,migration/inbox/export-03/PROMPTS.md,
+EXP-03-W-003,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-03-W-004,superseded,studio/pipeline/README.md,resume is built in; checked by a test
+EXP-04-A-006,historical,migration/inbox/export-04/ASSETS.md,old skill
+EXP-04-A-007,historical,migration/inbox/export-04/ASSETS.md,"old skill, outdated"
+EXP-04-A-017,historical,migration/inbox/export-04/ASSETS.md,previews in the old look
+EXP-04-A-018,historical,migration/inbox/export-04/ASSETS.md,content survives elsewhere
+EXP-04-A-019,open-question,migration/inbox/export-04/ASSETS.md,prompts not recovered; Higgsfield is not used
+EXP-04-A-020,superseded,projects/corner-booth-to-yale/voices/README.md,AI voices are used now
+EXP-04-A-021,open-question,migration/inbox/export-04/ASSETS.md,missing character views
+EXP-04-A-022,historical,migration/inbox/export-04/ASSETS.md,"old look, only on the PC"
+EXP-04-A-024,historical,migration/inbox/export-04/ASSETS.md,design A was not chosen as such; textures only on the PC
+EXP-04-C-001,open-question,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-C-005,superseded,migration/inbox/export-04/CONFLICTS.md,old skill is not active
+EXP-04-C-011,merged,studio/pipeline/TROUBLESHOOTING.md,the builder is upright; the old splice tools are not
+EXP-04-C-012,canonical,studio/pipeline/README.md,engine separated from the series
+EXP-04-C-013,historical,migration/inbox/export-04/CONFLICTS.md,older repository
+EXP-04-D-007,superseded,migration/inbox/export-04/DECISIONS.md,replaced by EXP-04-D-009
+EXP-04-D-011,superseded,studio/pipeline/TROUBLESHOOTING.md,one owner per queue
+EXP-04-D-017,merged,knowledge/production/rendering.md,
+EXP-04-K-005,merged,projects/USER_RULES.md,
+EXP-04-K-008,merged,studio/pipeline/HANDOFF.md,panels = hud_states
+EXP-04-K-011,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-040,merged,knowledge/production/rendering.md,
+EXP-04-K-041,merged,knowledge/production/rendering.md,
+EXP-04-K-042,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-043,merged,knowledge/production/rendering.md,
+EXP-04-K-044,merged,providers/blender.md,ffmpeg part in providers/ffmpeg.md; old BRICK_ switches belong to the old engine
+EXP-04-K-046,merged,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-047,canonical,studio/pipeline/TROUBLESHOOTING.md,
+EXP-04-K-072,historical,migration/inbox/export-04/KNOWLEDGE.md,old test piece
+EXP-04-P-013,historical,migration/inbox/export-04/PROMPTS.md,1920x1080 only; pointed to from studio/pipeline/TROUBLESHOOTING.md
+EXP-04-P-016,historical,migration/inbox/export-04/PROMPTS.md,benchmark of the old engine; results in knowledge/production/rendering.md
+EXP-04-P-022,historical,migration/inbox/export-04/PROMPTS.md,replaced by STATE.json
+EXP-04-W-003,merged,studio/pipeline/TROUBLESHOOTING.md,paused method
+EXP-04-W-005,merged,studio/pipeline/TROUBLESHOOTING.md,1920x1080 only
+EXP-04-W-009,superseded,START_HERE.md,repository replaces the handoff file; pack.py stays in the inbox
+EXP-04-W-010,canonical,studio/pipeline/HANDOFF.md,"proposal now built, not yet used on a real episode"

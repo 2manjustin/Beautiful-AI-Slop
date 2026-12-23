@@ -1,0 +1,294 @@
+{
+ "about": "Render code copied unchanged from the exports. Checked by studio/render/check_assets.py. What each file does: studio/render/README.md",
+ "folders": [
+  "studio/render"
+ ],
+ "own_files": [
+  "studio/render/README.md",
+  "studio/render/SOURCES.json",
+  "studio/render/check_assets.py",
+  "studio/render/check_modules.py"
+ ],
+ "files": [
+  {
+   "path": "studio/render/kits/act_kit.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/act_kit.py",
+   "size_bytes": 54784,
+   "sha256": "c75d4e667920eeae57d24c5b426ab384cfe3ea1fec465d7dab76a1290a4d4156",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/cam_kit.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/cam_kit.py",
+   "size_bytes": 64349,
+   "sha256": "0da673ca3049f12e2e127a5b5bcdbec6228e5a92cb0038a3565ebeffaaeb0542",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/figure_e.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/figure_e.py",
+   "size_bytes": 34355,
+   "sha256": "2ab928f88536edfdf230da27854ddd3fc0b305eb043ee825970655fedf3f8883",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/finish_kit.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/finish_kit.py",
+   "size_bytes": 45053,
+   "sha256": "d5fe8199f9ce51b92e39977c867ad6ec0490097528c5e1211643ae7e901d8823",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/hair_black.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/hair_black.py",
+   "size_bytes": 23400,
+   "sha256": "0db4bfaa002a022a5050ca5d8d53c16cfdbd38f3507597139e123da7a17471b0",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/props_kit.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/props_kit.py",
+   "size_bytes": 46478,
+   "sha256": "c08450b60eaf08c8a2345860136c88ff685751cbdc5b7e1870aaeff511b68651",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/set_kit.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/set_kit.py",
+   "size_bytes": 48522,
+   "sha256": "dfd316b46c9fa69c4a0ffaae39b588eb1d25d7acbda8f43ce4b266abb1a39267",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/set_tex.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/set_tex.py",
+   "size_bytes": 11498,
+   "sha256": "dc6721c0205c93a9c29b18dd6dd2f4b97251e585e6b47e3bbad3f747048d605e",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/shots.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/shots.py",
+   "size_bytes": 10332,
+   "sha256": "723fe151d60f373e1190eaf4cd6fc429e9ef531f227638c149473b39f57859b2",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/sound_kit.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/sound_kit.py",
+   "size_bytes": 51541,
+   "sha256": "07425e076a309e329c780d233f7d3102ea843405fd1f0a8fa1164beab03d6734",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/kits/texb.py",
+   "original": "migration/inbox/export-02/originals/look/blender_kits_ep1/texb.py",
+   "size_bytes": 29674,
+   "sha256": "e6eb91b49146e9279500099996e78a1edd26ca808df811808c421c7eafc19919",
+   "group": "kits"
+  },
+  {
+   "path": "studio/render/look/beauty3.py",
+   "original": "migration/inbox/export-02/originals/look/beauty3.py",
+   "size_bytes": 7494,
+   "sha256": "516257e4184afe8abf059ddc69670a30c7e0791407f433009f67a656276869ac",
+   "group": "look"
+  },
+  {
+   "path": "studio/render/look/beauty_v3.py",
+   "original": "migration/inbox/export-02/originals/look/beauty_v3.py",
+   "size_bytes": 26764,
+   "sha256": "b5467a1bef9aefc3d8a682c178c61490b2cbefa1dbf3b4a0e8b583dc00c3a4f6",
+   "group": "look"
+  },
+  {
+   "path": "studio/render/look/ep3.py",
+   "original": "migration/inbox/export-02/originals/look/ep3.py",
+   "size_bytes": 29513,
+   "sha256": "50e49a43243b43b521da68af0e67b5e4992944f9ca570694131cf6bc601705c7",
+   "group": "look"
+  },
+  {
+   "path": "studio/render/look/look.json",
+   "original": "migration/inbox/export-02/originals/look/look.json",
+   "size_bytes": 23,
+   "sha256": "66ed5c4550154034fc466e60ff93ea3020cf7447afd4ce87287647327818d6ce",
+   "group": "look"
+  },
+  {
+   "path": "studio/render/look/look.py",
+   "original": "migration/inbox/export-02/originals/look/look.py",
+   "size_bytes": 980,
+   "sha256": "17a1f97f5c8ced5ee3c53991c94e8418d2c8778dae00cfbd24513399519a8607",
+   "group": "look"
+  },
+  {
+   "path": "studio/render/look/post3.py",
+   "original": "migration/inbox/export-02/originals/look/post3.py",
+   "size_bytes": 589,
+   "sha256": "4b6d84940d19f3dc7d15cbb55b991744e53f40e458202901ecba4d9adc8e8f40",
+   "group": "look"
+  },
+  {
+   "path": "studio/render/tools/cpu.sh",
+   "original": "migration/inbox/export-02/originals/render_tools/cpu.sh",
+   "size_bytes": 1380,
+   "sha256": "c1df209386c9f3052d22c34f155af6dfd770c00594526d882f6bbf23d50347bf",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/farm.py",
+   "original": "migration/inbox/export-02/originals/render_tools/farm.py",
+   "size_bytes": 3422,
+   "sha256": "06b89bc6b0fdc712b460c975e1d8f2da70ed647d5c2c87e43ec97e6615fd26a6",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/final3.py",
+   "original": "migration/inbox/export-02/originals/render_tools/final3.py",
+   "size_bytes": 29202,
+   "sha256": "c35e09a4016928fc39cb27ecfbb8a9d173d803ef6446755be350f2ad170cd4dc",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/gpu.sh",
+   "original": "migration/inbox/export-02/originals/render_tools/gpu.sh",
+   "size_bytes": 2346,
+   "sha256": "02cef584a0a8ed44cf352eb192c1b0ab68f28ea24876ba97367a537c598886a2",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/layers.py",
+   "original": "migration/inbox/export-02/originals/render_tools/layers.py",
+   "size_bytes": 3916,
+   "sha256": "82c64c3b0829b8b8c994025d4d1148cd61945b9d6299763374a5e8da1ae3872b",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/portable.py",
+   "original": "migration/inbox/export-02/originals/render_tools/portable.py",
+   "size_bytes": 1742,
+   "sha256": "20c1f1cd65d5a9c23108271fd6119f9587618e5fab8d639adb6fbda00d21250e",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/still_mac.sh",
+   "original": "migration/inbox/export-02/originals/render_tools/still_mac.sh",
+   "size_bytes": 1288,
+   "sha256": "222dcc023449cda688c4674eac3907b0996d1a46baa06b86eec4557ca2a4b33a",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/to_d.py",
+   "original": "migration/inbox/export-02/originals/render_tools/to_d.py",
+   "size_bytes": 3302,
+   "sha256": "f49bf40e5d3ef4519027e416f9100349d88a301dc3641595547d53b38a187e27",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/tools/worker.py",
+   "original": "migration/inbox/export-02/originals/render_tools/worker.py",
+   "size_bytes": 4259,
+   "sha256": "651c0d99287d44f47aace963bf97c7d605f278cdacf20b668a81bc9fcb6ab326",
+   "group": "tools"
+  },
+  {
+   "path": "studio/render/covers/cover.py",
+   "original": "migration/inbox/export-02/originals/covers/cover.py",
+   "size_bytes": 2647,
+   "sha256": "212b45da6c6b0e12474a854dd0fe6b8da7cdc04f28a6eeed918f6efe51c577fc",
+   "group": "covers"
+  },
+  {
+   "path": "studio/render/covers/crop.py",
+   "original": "migration/inbox/export-02/originals/covers/crop.py",
+   "size_bytes": 1446,
+   "sha256": "daa08fe178aeccadeef5627fa219851586ba88aa3827a267b6dfae4a12be62f8",
+   "group": "covers"
+  },
+  {
+   "path": "studio/render/review/crops.py",
+   "original": "migration/inbox/export-04/originals/tools/look4/crops.py",
+   "size_bytes": 1404,
+   "sha256": "8702cc35fd3e6852db7e9acb1579d6f78720fc32ab98cc61bab87d31cdfdabde",
+   "group": "review"
+  },
+  {
+   "path": "studio/render/review/sheets.py",
+   "original": "migration/inbox/export-04/originals/tools/reference-sheets/sheets.py",
+   "size_bytes": 4260,
+   "sha256": "d7a1b523ae1af91a79185d9ab76f26e7c32effbfa50695e116e451645a5ba43b",
+   "group": "review"
+  },
+  {
+   "path": "studio/render/base_older/brick_engine.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/brick_engine.py",
+   "size_bytes": 51077,
+   "sha256": "b14602590021e15a4450e1f2a8d63f93263f0b046e13c49635d19ddb16c9ce49",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/figure_b.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/figure_b.py",
+   "size_bytes": 40896,
+   "sha256": "05effde9c7ad2368e824daf141756c6d9a014cca14984e9348cd4940c46da853",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/figure_sculpt.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/figure_sculpt.py",
+   "size_bytes": 51034,
+   "sha256": "6dc98fee67ca0cc80bb1ecfab07d29bcb2567dd9298066f9e2f79a52fcf4d494",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/grade_a.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/grade_a.py",
+   "size_bytes": 1192,
+   "sha256": "8836af81497f0ac965f5f1d500d7bfda9b6478087e37066305e33ebbffbae501",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/hair_black/hair.py",
+   "original": "migration/inbox/export-04/originals/look-designs/hair_black/hair.py",
+   "size_bytes": 20990,
+   "sha256": "7e1afdc2e96153098b1a55e87aa0a99d0cdb2f0eceecceb9084e0037352fe7cf",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/hair_grey/hair.py",
+   "original": "migration/inbox/export-04/originals/look-designs/hair_grey/hair.py",
+   "size_bytes": 21387,
+   "sha256": "8e6b299d7751baf83caf0c8aa98d8a79e280d5f6542b5ee78e5d38f087116c1a",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/hairshell.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/hairshell.py",
+   "size_bytes": 6899,
+   "sha256": "3e617d8af950c4fe8638d63924277d174fa5d834285ddb5747fd7e84e4adf1f7",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/newhair.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/newhair.py",
+   "size_bytes": 785,
+   "sha256": "52429a37059d79095453597f960ec7244ab3e312604a9c42c5c4c15884aa5593",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/props_a.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/props_a.py",
+   "size_bytes": 8105,
+   "sha256": "90ab3ed2a5c850e95dbb125dd54951584d0523307ee8cf4d4640f4915959ab13",
+   "group": "base_older"
+  },
+  {
+   "path": "studio/render/base_older/room.py",
+   "original": "migration/inbox/export-04/originals/look-designs/E/skill/scripts/room.py",
+   "size_bytes": 25034,
+   "sha256": "122b396c08beb8af6d5506fb5fbe36f1b01895ca67ef07b23a3c935f34598f18",
+   "group": "base_older"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "_": "How the locked Grandpa was made: route T of studio/voice/accent_voice.py, seed 21 (grandpa_actT1), then convert_voice.py with seed 0 onto grandpa_clone_0. Copied unchanged. The base clip exists only on the user's PC.",
+ "status": "user_approved: route T",
+ "steps": [
+  "old character clip voice_check/GRANDPA.mp3 (origin not verified) cloned, seed 0 -> grandpa_clone_0 = sample grandpa_cloned_1",
+  "accent_description acted by VoiceDesign, seed 21 -> grandpa_actT1",
+  "converted onto grandpa_clone_0 -> grandpa_T1 = locked clip, sample grandpa_strong_2"
+ ],
+ "base_clip": "D:/AI slop for claude/VoiceStudio/takes/grandpa_clone_0.wav",
+ "base_sha256": "bd8dcb2b36ad08927bd8a8e0c95a25b18c26bf849dd44b200c9956069b8abd12",
+ "base_text": "Yale is good. Harvard is also good.",
+ "character": "grandpa",
+ "accent_language": "Chinese",
+ "native_sentence": "耶鲁很好。哈佛也很好。坐下来，我们慢慢说。",
+ "text": "Yale is good. Harvard is also good.",
+ "accent_description": "Male, late 70s, Chinese immigrant grandfather speaking English as a second language with a strong, thick Mandarin Chinese accent: Mandarin vowels and rhythm, clipped syllables, softened final consonants, tonal pitch. Low, warm, slow and deadpan. Every word understandable. Real person, not a caricature.",
+ "rejected": {
+  "light accent": "too weak",
+  "designed from scratch": "Male, late 70s, Chinese grandfather with a gentle Chinese accent. Low, warm, slightly raspy voice. Calm, slow and deadpan, with a half second pause between the two sentences."
+ },
+ "evidence": "EXP-01-K-032, EXP-01-P-004, EXP-02-P-011"
+}

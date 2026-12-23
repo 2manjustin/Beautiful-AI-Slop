@@ -1,0 +1,132 @@
+{
+ "_": "Episode 1 is finished and uploaded. Leo's takes were liked as a set (\"Leos voice sounds good\", relayed, EXP-01-D-006) and exist only on the user's PC.",
+ "episode": "ep01",
+ "lines": {
+  "3b_mom": {
+   "file": "3b_mom_z1_t1.wav",
+   "sha256": "86115c8d52cd566ae1c230ff7eec24b3f96509c782e0cce397f6d12a0d29b115",
+   "character": "mom",
+   "text": "Leo! Hurry up! Front counter, now!",
+   "spoken": "Leo! 快点！Front counter, now!",
+   "language": "Chinese",
+   "speech_seconds": 2.52,
+   "status": "user_approved",
+   "user_words": "chose the 快点 version (relayed, EXP-01-D-010)",
+   "made": {
+    "seed": 200,
+    "batch": 4,
+    "index": 0
+   }
+  }
+ },
+ "only_on_pc": {
+  "1_leo": {
+   "file": "1_leo_t3.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "df2ed98db6032de5a10aabd47749e4d6a720a65e44c529265ad890b43cbecfd9",
+   "spoken": "Every kid has a dream school. Mine is Yale. Every kid has a study desk. Mine is Booth Four.",
+   "language": "English",
+   "made": {
+    "seed": 100,
+    "batch": 3,
+    "index": 2
+   }
+  },
+  "2_leo": {
+   "file": "2_leo_t3.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "254a30d65827647d9f3f0b2ebb29e65b727cc3512280202b7f7e63067bdb2382",
+   "spoken": "Three thirty PM. The golden hour. Ninety quiet minutes before dinner rush to finish this AP Calc packet. No private tutor. Just me, a pencil, and pure discipline.",
+   "language": "English",
+   "made": {
+    "seed": 100,
+    "batch": 3,
+    "index": 2
+   }
+  },
+  "3a_leo": {
+   "file": "3a_leo_t1.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "df7b9bce03c8f461edc8a445474ce0c7e7400cb294b33c09ed12907599db3846",
+   "spoken": "Locked in. Unstoppable. Until four oh five PM hits.",
+   "language": "English",
+   "made": {
+    "seed": 100,
+    "batch": 3,
+    "index": 0
+   }
+  },
+  "4_leo": {
+   "file": "4_leo_t4.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "9369107556f5b4d529021d5a295171b60d266a4b9e3202d5b00dfab50b732c5f",
+   "spoken": "Two General Tso's, extra crispy. Refill tea for Table Three. Meanwhile, my Calculus packet is just sitting over there watching my GPA fight for its fucking life.",
+   "language": "English",
+   "made": {
+    "seed": 101,
+    "batch": 3,
+    "index": 0
+   }
+  },
+  "5a_leo": {
+   "file": "5a_leo_t6.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "9c5022e21db39628a8af40bb496f9dbf6a10e15aee7bf3b4256c3aeffa1515f8",
+   "spoken": "Yes, fifteen minutes! No broccoli! Extra duck sauce!",
+   "language": "English",
+   "made": {
+    "seed": 101,
+    "batch": 3,
+    "index": 2
+   }
+  },
+  "5b_leo": {
+   "file": "5b_leo_t2.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "0ff7d6e73b56dcdc1549733dd2da3b1c9b289d4fbdbf043865b479f5f3aa8af5",
+   "spoken": "Bro, who orders six orders of crab rangoon at five PM?",
+   "language": "English",
+   "made": {
+    "seed": 100,
+    "batch": 3,
+    "index": 1
+   }
+  },
+  "6_leo": {
+   "file": "6_leo_t3.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "28bc4f5b430c2a6621b2db8f62b15a8fa7440ea58aae4f3b128523f9a99f7d56",
+   "spoken": "By ten o'clock, my brain is fried. Then Grandma drops fresh bao without saying a word. And my eight-year-old sister flexes her spelling test like we're both getting into Yale.",
+   "language": "English",
+   "made": {
+    "seed": 100,
+    "batch": 3,
+    "index": 2
+   }
+  },
+  "7_leo": {
+   "file": "7_leo_t6.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "b6d9ac51828dafb89c7faf244352f8aaf87ed6d3dadd018b29532974342b2b28",
+   "spoken": "Chairs up. Grill off. Admissions officers don't have a checkbox for, survived Friday night. So I'll just have to outwork every rich kid on earth.",
+   "language": "English",
+   "made": {
+    "seed": 101,
+    "batch": 3,
+    "index": 2
+   }
+  },
+  "9_leo": {
+   "file": "9_leo_t4.wav",
+   "where": "VoiceStudio/out/ep1/",
+   "sha256": "85b4f89d77e14d715d59725f9a5c8016088f7f734f15a646e79fc39a99676a25",
+   "spoken": "Cool. So Yale is my safety school. Back to page thirteen.",
+   "language": "English",
+   "made": {
+    "seed": 101,
+    "batch": 3,
+    "index": 0
+   }
+  }
+ }
+}

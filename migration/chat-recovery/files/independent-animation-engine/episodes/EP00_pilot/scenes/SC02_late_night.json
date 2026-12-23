@@ -1,0 +1,320 @@
+{
+  "scene_id": "SC02_late_night",
+  "episode_id": "EP00_pilot",
+  "title": "Late night study - Grandmother comforts the protagonist (NEW scene, reuse test)",
+  "environment": "restaurant",
+  "lighting": "night_study",
+  "lighting_target": [
+    0.0,
+    1.55,
+    1.15
+  ],
+  "quality": "preview",
+  "fps": 24,
+  "duration_s": 15.0,
+  "orientation": "horizontal",
+  "characters": [
+    {
+      "id": "CHAR_01",
+      "mark": "boothA_back_center",
+      "start_pose": "seated",
+      "expression": "exhausted"
+    },
+    {
+      "id": "CHAR_03",
+      "pos": [
+        1.95,
+        0.15
+      ],
+      "heading": -30,
+      "expression": "worried"
+    }
+  ],
+  "props": [
+    {
+      "id": "laptop",
+      "at": "tableA_top",
+      "offset": [
+        0,
+        0.2,
+        0
+      ],
+      "rot_deg": [
+        0,
+        0,
+        180
+      ]
+    },
+    {
+      "id": "book_stack",
+      "at": "tableA_top",
+      "offset": [
+        -0.42,
+        0.12,
+        0
+      ],
+      "rot_deg": [
+        0,
+        0,
+        12
+      ]
+    },
+    {
+      "id": "tea_cup",
+      "at": "tableA_top",
+      "offset": [
+        0.4,
+        0.1,
+        0
+      ]
+    }
+  ],
+  "performance": [
+    {
+      "t": 0.0,
+      "char": "CHAR_01",
+      "gaze": [
+        0,
+        -0.7
+      ]
+    },
+    {
+      "t": 0.0,
+      "char": "CHAR_01",
+      "motion": "type_laptop",
+      "params": {
+        "duration": 2.6,
+        "intensity": 0.55
+      }
+    },
+    {
+      "t": 2.7,
+      "char": "CHAR_01",
+      "motion": "release_arms",
+      "params": {
+        "duration": 0.6
+      }
+    },
+    {
+      "t": 2.8,
+      "char": "CHAR_01",
+      "motion": "exhausted",
+      "params": {
+        "duration": 3.2
+      }
+    },
+    {
+      "t": 0.8,
+      "char": "CHAR_03",
+      "motion": "walk",
+      "params": {
+        "to": [
+          0.98,
+          1.52
+        ],
+        "face": -70,
+        "speed": 1.25
+      }
+    },
+    {
+      "t": 6.1,
+      "char": "CHAR_01",
+      "face": "surprised"
+    },
+    {
+      "t": 6.15,
+      "char": "CHAR_01",
+      "motion": "recover",
+      "params": {
+        "duration": 0.4
+      }
+    },
+    {
+      "t": 6.2,
+      "char": "CHAR_01",
+      "motion": "look_at",
+      "params": {
+        "target": "CHAR_03",
+        "duration": 0.45
+      }
+    },
+    {
+      "t": 6.7,
+      "char": "CHAR_01",
+      "face": "sad"
+    },
+    {
+      "t": 6.8,
+      "char": "CHAR_03",
+      "face": "happy"
+    },
+    {
+      "t": 6.9,
+      "char": "CHAR_03",
+      "motion": "comfort_shoulder",
+      "params": {
+        "hand": "R",
+        "duration": 4.0
+      }
+    },
+    {
+      "t": 7.0,
+      "char": "CHAR_03",
+      "motion": "talk",
+      "params": {
+        "duration": 3.9,
+        "intensity": 0.6,
+        "hands": false
+      }
+    },
+    {
+      "t": 10.6,
+      "char": "CHAR_01",
+      "face": "happy"
+    },
+    {
+      "t": 10.7,
+      "char": "CHAR_01",
+      "motion": "nod",
+      "params": {
+        "times": 1,
+        "depth": 8
+      }
+    },
+    {
+      "t": 11.3,
+      "char": "CHAR_01",
+      "motion": "talk",
+      "params": {
+        "duration": 2.8,
+        "intensity": 0.7
+      }
+    },
+    {
+      "t": 11.3,
+      "char": "CHAR_03",
+      "motion": "listen",
+      "params": {
+        "duration": 3.2
+      }
+    },
+    {
+      "t": 14.2,
+      "char": "CHAR_01",
+      "face": "determined"
+    }
+  ],
+  "dialogue": [
+    {
+      "t": 7.0,
+      "char": "CHAR_03",
+      "text": "It's late, sweetheart. You worked so hard.",
+      "expression_after": "happy"
+    },
+    {
+      "t": 11.3,
+      "char": "CHAR_01",
+      "text": "Thanks, Grandma. Just one more page.",
+      "expression_after": "happy"
+    }
+  ],
+  "audio": {
+    "ambience": "room_tone",
+    "ambience_level": 0.008,
+    "music": {
+      "mood": "night",
+      "t": 0.0,
+      "level": 0.05
+    },
+    "sfx": [
+      {
+        "id": "keys",
+        "t": 0.4
+      },
+      {
+        "id": "keys",
+        "t": 0.9
+      },
+      {
+        "id": "keys",
+        "t": 1.6
+      },
+      {
+        "id": "keys",
+        "t": 2.2
+      }
+    ]
+  },
+  "shots": [
+    {
+      "id": "A",
+      "start_s": 0.0,
+      "end_s": 3.6,
+      "camera": {
+        "subject": "CHAR_01",
+        "size": "wide",
+        "size_to": "medium_wide",
+        "move": "push_in",
+        "angle": 38,
+        "height": 0.3,
+        "lens": 32,
+        "fstop": 2.8,
+        "ease": "ease_in_out"
+      }
+    },
+    {
+      "id": "B",
+      "start_s": 3.6,
+      "end_s": 6.9,
+      "camera": {
+        "preset": "emotional_push_in",
+        "subject": "CHAR_01",
+        "angle": -18,
+        "height": -0.04
+      }
+    },
+    {
+      "id": "C",
+      "start_s": 6.9,
+      "end_s": 11.1,
+      "camera": {
+        "subject": [
+          "CHAR_01",
+          "CHAR_03"
+        ],
+        "size": 1.6,
+        "size_to": 1.35,
+        "move": "push_in",
+        "angle": -28,
+        "height": 0.05,
+        "lens": 40,
+        "fstop": 2.4,
+        "aim_offset": [
+          0,
+          0,
+          0.2
+        ]
+      }
+    },
+    {
+      "id": "D",
+      "start_s": 11.1,
+      "end_s": 15.0,
+      "camera": {
+        "preset": "close_up",
+        "subject": "CHAR_01",
+        "angle": 26,
+        "height": -0.02,
+        "move": "push_in",
+        "size_to": 0.78,
+        "drift": 0.004,
+        "aim_offset": [
+          0,
+          0,
+          0.05
+        ],
+        "size": "medium_close"
+      }
+    }
+  ]
+}

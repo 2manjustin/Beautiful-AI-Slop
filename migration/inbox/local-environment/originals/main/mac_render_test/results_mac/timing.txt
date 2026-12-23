@@ -1,0 +1,4 @@
+Blender 5.3.1 on Darwin arm64, ['Apple M4 Pro (GPU - 16 cores)']
+plate 160 samples: first 21.76 s, then 21.76 s per frame
+layer 16 samples: first 2.54 s, then 2.51 s per frame
+full 24 samples: first 4.69 s, then 4.71 s per frame

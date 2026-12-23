@@ -1,0 +1,99 @@
+{
+ "note": "Scores by a fresh outside reviewer agent that saw only the originals, F1-F3 and crops.jpg. Recorded as given, not edited.",
+ "round7": {
+  "characters": {
+   "Grandpa F1": 5,
+   "Leo F1": 6,
+   "Nai Nai F2": 6,
+   "Grandpa F2": 6,
+   "Leo F2": 7,
+   "Mom F3": 6,
+   "Mei F3": 6,
+   "Nai Nai F3": 6
+  },
+  "frames": {
+   "F1": 6,
+   "F2": 6,
+   "F3": 6
+  },
+  "main_differences": {
+   "Grandpa F1": "hair tall, flat-topped, mauve-grey; face too frontal; thin ^ eyes; moustache half the volume",
+   "Leo F1": "two separate blocky fists on the pot; left sleeve a detached slab; hair uniform glossy balls",
+   "Nai Nai F2": "curls shallow and melted; head too frontal; far hand not an open C",
+   "Grandpa F2": "hair a squared grey helmet; sits low; moustache thin and flat",
+   "Leo F2": "hair too regular; face too frontal; brows thin",
+   "Mom F3": "hair without strands; near arm a thick bent block ending in a mitten",
+   "Mei F3": "raised arm missing, hand against cheek; pigtails thin; grin small",
+   "Nai Nai F3": "hair noisy ridges; face too frontal; glasses dark; knit a large chevron",
+   "F1": "too crisp, near-black shadows, no haze; pennant text level",
+   "F2": "background too dark, sharp and empty; menus blown out",
+   "F3": "table grain; wall has orange patches; dumplings larger and whiter"
+  },
+  "defects": [
+   "F3 Mei's raised hand touches her cheek with no visible arm",
+   "F2 cook reads as a floating head",
+   "F2 Grandpa's and Leo's hands merge behind the cup; F1 Grandpa's hands hover at the table edge"
+  ]
+ },
+ "round8_final": {
+  "characters": {
+   "Grandpa F1": {
+    "score": 5,
+    "score_without_hair": 6
+   },
+   "Leo F1": {
+    "score": 6,
+    "score_without_hair": 6
+   },
+   "Nai Nai F2": {
+    "score": 6,
+    "score_without_hair": 7
+   },
+   "Grandpa F2": {
+    "score": 6,
+    "score_without_hair": 7
+   },
+   "Leo F2": {
+    "score": 7,
+    "score_without_hair": 7
+   },
+   "Mom F3": {
+    "score": 6,
+    "score_without_hair": 6
+   },
+   "Mei F3": {
+    "score": 6,
+    "score_without_hair": 7
+   },
+   "Nai Nai F3": {
+    "score": 6,
+    "score_without_hair": 7
+   }
+  },
+  "frames": {
+   "F1": 6,
+   "F2": 6,
+   "F3": 7
+  },
+  "main_differences": {
+   "Grandpa F1": "hair a tall grey block; face small and flat; ^ arc eyes instead of heavy-lidded squint; brows and moustache too small",
+   "Leo F1": "two separate fists on the pot instead of one arch over the lid; left sleeve a loose slab; hem and shirt under the pot lost",
+   "Nai Nai F2": "curls shallow, outline tight; head 15-20 deg too frontal; near hand a faceted claw",
+   "Grandpa F2": "hair a squared grey helmet; moustache thin, smooth and flat; sits slightly low",
+   "Leo F2": "head 10-15 deg too frontal; brows thin; hair too regular",
+   "Mom F3": "near arm a horizontal block with a mitten, should slope to a slotted C-hand; far hand hidden behind plate; hair without strands",
+   "Mei F3": "pigtails thin; sits 15-20 px too low; hand low across the paper; grin narrower",
+   "Nai Nai F3": "hair noisy ridges; knit too large and contrasty; far hand has no slot",
+   "F1": "background too dark and too sharp; no red lantern spill",
+   "F2": "right wall and ceiling too dark and bare; menus overexposed; floor too contrasty",
+   "F3": "orange hot patches on the wall, no doorway; table hides the laps"
+  },
+  "defects": [
+   "F3 Mei's hand overlaps the paper and covers the A+",
+   "F2 Grandpa's hand and Leo's far hand merge behind the cup",
+   "F1 Grandpa's near hand hangs in front of the table edge and looks as if it floats"
+  ],
+  "pass": false,
+  "pass_mark": 8
+ }
+}

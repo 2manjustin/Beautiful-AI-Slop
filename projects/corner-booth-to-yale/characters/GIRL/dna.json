@@ -1,0 +1,115 @@
+{
+  "id": "GIRL",
+  "display": "MEI",
+  "role": "8-year-old regular; smug quiz-master who eats impossible numbers of dumplings.",
+  "age": "child (8)",
+  "personality": "Smug, confident, mischievous, competitive. Catchphrase: 'Pop quiz, Tenacious!'",
+  "silhouette": "Small figure with an adult-size head, black hair with two spiky high pigtails, mustard-yellow knit sweater",
+  "build": {
+    "height": "0.75 (child): body is scaled down but the head stays adult-size",
+    "body": "Short square torso, short block legs, small arms",
+    "head": "Adult-size rounded-cube head on a child body (big-head proportion)"
+  },
+  "head": {
+    "skin": "warm peach",
+    "skin_hex": "#F2C29B",
+    "eyes": "black oval printed eyes with glints and small lash flicks",
+    "brows": "short dark brows angled down toward the centre (confident, scheming)",
+    "mouth": "one-sided smirk",
+    "nose": "no nose print",
+    "extras": "pink blush on both cheeks"
+  },
+  "hair": {
+    "style": "short black cap with spiky side-swept bangs, two high pigtails sprouting up and out from the top sides, spiky tufted ends",
+    "color": "glossy black",
+    "hex": "#0E0E11",
+    "detail": "yellow round hair ties at the base of each pigtail"
+  },
+  "outfit": [
+    {
+      "item": "chunky knit sweater",
+      "color": "mustard yellow",
+      "hex": "#F2B32A",
+      "material": "cable/rib knit",
+      "detail": "ribbed cuffs and hem"
+    },
+    {
+      "item": "pants",
+      "color": "navy",
+      "hex": "#22305A",
+      "material": "denim",
+      "detail": "plain"
+    },
+    {
+      "item": "sneakers",
+      "color": "white",
+      "hex": "#F6F6F6",
+      "material": "glossy plastic",
+      "detail": "light grey soles"
+    }
+  ],
+  "hands": "peach C-shaped claw hands",
+  "accessories": [
+    "yellow hair ties"
+  ],
+  "signature_props": [
+    "quiz card",
+    "tall stack of empty plates",
+    "chopsticks"
+  ],
+  "expressions": {
+    "default": "smirk",
+    "range": [
+      "smirk",
+      "grin",
+      "open",
+      "shock",
+      "angry",
+      "smile"
+    ]
+  },
+  "signature_poses": [
+    "holding up a quiz card",
+    "sitting in the booth behind a tall plate stack",
+    "pointing at Leo"
+  ],
+  "never": [
+    "head never shrinks to child size",
+    "pigtails always high with yellow ties",
+    "sweater always mustard yellow",
+    "never as tall as Leo"
+  ],
+  "voice": {
+    "kokoro": "af_sky",
+    "speed": 1.12,
+    "cents": 380,
+    "higgsfield": "high, bright, sassy little-girl voice, quick and smug"
+  },
+  "sheet": {
+    "file": "sheet_B.png",
+    "position": "4th from left"
+  },
+  "blender": {
+    "skin": "#F2C29B",
+    "hair": "pigtails",
+    "hair_color": "#0E0E11",
+    "brow": "#141414",
+    "tie_color": "#F2C230",
+    "lashes": true,
+    "shirt": "#F2B32A",
+    "shirt_kind": "knit",
+    "pants": "#22305A",
+    "pants_kind": "denim",
+    "shoes": "#F6F6F6",
+    "sole": "#D9D9D9",
+    "sneakers": true,
+    "scale": 0.78,
+    "head": 1.38,
+    "sheet": {
+      "mouth": "smirk",
+      "extra": [
+        "blush"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Voice reference for MOM: warm, energetic mother's voice, loud and loving, slightly brisk.
+Make a clean 5-10 s clip of the character speaking with no music or background noise. Two easy sources:
+  a) Lane A's local Kokoro voice (af_bella, speed 1.1, pitch 0 cents): run scripts/voices.py on any episode and take one of MOM's line files from OUT/voice/.
+  b) The approved test clip: ffmpeg -i characters/MOM/refs/test_clip.mp4 -ss 3 -t 5 -vn -ac 1 -ar 44100 voice.wav
+Then: character_forge.py add MOM voice voice.wav. Episode packs attach it to Seedance as an audio reference.

@@ -1,0 +1,24 @@
+--- a/brick_engine.py
++++ b/brick_engine.py
+@@ -806,8 +806,8 @@
+         ld = bpy.data.lights.new(name, "AREA"); ld.size = size; ld.color = color
+         lo = bpy.data.objects.new(name, ld); lo.location = loc; lo.rotation_euler = rot; _link(lo)
+         return lo
+-    S["key"] = area("key", (-6, -10, 10), (math.radians(50), 0, math.radians(-30)), 8, (1.0, 0.83, 0.64))
+-    S["fill"] = area("fill", (8, -10, 6), (math.radians(65), 0, math.radians(30)), 12, (1.0, 0.88, 0.76))
++    S["key"] = area("key", (-6, -10, 10), (math.radians(50), 0, math.radians(-30)), 8, (1.0, 0.95, 0.88))
++    S["fill"] = area("fill", (8, -10, 6), (math.radians(65), 0, math.radians(30)), 12, (1.0, 0.97, 0.93))
+     S["rim"] = area("rim", (0, 6.5, 10.5), (math.radians(-35), 0, 0), 14, (1.0, 0.8, 0.62))
+     S["kitchen_light"] = area("kitchen_light", (kx, 10.0, 7.0), (0, 0, 0), 4, (1.0, 0.85, 0.6))
+     S["moon"] = area("moon", (0, -8, 11), (math.radians(40), 0, 0), 20, (0.35, 0.55, 1.0))
+@@ -826,8 +826,8 @@
+         o.data.materials[0] = lm
+     if mode == "day":
+         for lo in S["lanterns"]:
+-            lo.data.energy = 90
+-        S["key"].data.energy = 1500; S["fill"].data.energy = 450; S["rim"].data.energy = 550
++            lo.data.energy = 45
++        S["key"].data.energy = 1300; S["fill"].data.energy = 700; S["rim"].data.energy = 550
+         S["kitchen_light"].data.energy = 900; S["moon"].data.energy = 0; S["door_light"].data.energy = 0
+         bg.inputs[0].default_value = (0.30, 0.17, 0.09, 1); bg.inputs[1].default_value = 0.25
+         set_lantern_strength(lm, 0.8)

@@ -1,0 +1,699 @@
+{
+  "schema_version": 1,
+  "export_id": "EXP-01",
+  "branch": "migration/export-01",
+  "export_directory": "migration/inbox/export-01",
+  "source": {
+    "title": "AI voice creation app",
+    "environment": "claude_code_local",
+    "reference": "local session transcript ea821687-3185-4625-95bd-d5fcd0fd16d2",
+    "dates": "2026-12-22 to 2026-12-23"
+  },
+  "status": "exported",
+  "delivery": "git",
+  "github_access": {
+    "read": "verified",
+    "push": "verified"
+  },
+  "coverage": {
+    "reviewed": "All user messages, all Claude replies and all messages between chats, from the full local transcript, plus the voice scripts, voices, takes, checks and project notes on the PC",
+    "gaps": [
+      "The conversation was summarized once; the full transcript was still on disk and was used instead of the summary.",
+      "Long tool output was searched and read in part, not in full.",
+      "Work done inside other chats is known only from their messages and project notes.",
+      "Claude cannot hear audio; no entry rests on listening.",
+      "VoxCPM2 samples and newer Episode 3 and 4 takes were not reviewed."
+    ]
+  },
+  "assets": [
+    {
+      "id": "EXP-01-F-001",
+      "type": "audio",
+      "description": "Locked voice clip: leo, voice 04, designed",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/voices/leo/voice.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\leo\\voice.wav",
+      "size_bytes": 890924,
+      "sha256": "3a5e3100334acd317b94207a71af17092977cf1ceeba0a0ff61ba5842921e175",
+      "authority": [
+        "user_approved",
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-002",
+      "type": "configuration",
+      "description": "Transcript and status of the locked leo clip",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/voices/leo/voice.json",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\leo\\voice.json",
+      "size_bytes": 387,
+      "sha256": "e03d7a6e7e2950db4b9499535e5f3d2e6966d12609c92e34460320624a70ffc7",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-003",
+      "type": "audio",
+      "description": "Locked voice clip: mom, strong accent, version 4",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/voices/mom/voice.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\mom\\voice.wav",
+      "size_bytes": 468558,
+      "sha256": "972807b2d3bee66ad5c6fda9b19ba0da53d258c232c95301d17359766a6931bf",
+      "authority": [
+        "user_approved",
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-004",
+      "type": "configuration",
+      "description": "Transcript and status of the locked mom clip",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/voices/mom/voice.json",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\mom\\voice.json",
+      "size_bytes": 307,
+      "sha256": "04f8f9484927baf761c9558080889f4ee775c82ce8fbe11d06e69f79d2f3d305",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-005",
+      "type": "audio",
+      "description": "Locked voice clip: grandpa, strong accent, version 2",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/voices/grandpa/voice.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\grandpa\\voice.wav",
+      "size_bytes": 138284,
+      "sha256": "1b7e1e1ee4d543014359f73acc9da87c8cb638c817c89f55673eb1b93d0fef3e",
+      "authority": [
+        "user_approved",
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-006",
+      "type": "configuration",
+      "description": "Transcript and status of the locked grandpa clip",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/voices/grandpa/voice.json",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\grandpa\\voice.json",
+      "size_bytes": 190,
+      "sha256": "e14202490b1cc38f9f57fa58a15c41fa170f8b5e23b67be21d5137818c4b4ccc",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-007",
+      "type": "audio",
+      "description": "Episode 1, Mom: \"Leo! 快点！Front counter, now!\"",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep1/3b_mom_z1_t1.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep1\\3b_mom_z1_t1.wav",
+      "size_bytes": 134444,
+      "sha256": "86115c8d52cd566ae1c230ff7eec24b3f96509c782e0cce397f6d12a0d29b115",
+      "authority": [
+        "user_approved",
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-008",
+      "type": "audio",
+      "description": "Episode 2 released take: Dishes. Now.",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/mom_1_t3.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\mom_1_t3.wav",
+      "size_bytes": 53804,
+      "sha256": "ef27106c6e5280a5241e02f076c9fd0502d78ae22a182fc717e8325ceda08682",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-009",
+      "type": "audio",
+      "description": "Episode 2 released take: Ten minutes. Eight words left.",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/leo_1_t4.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\leo_1_t4.wav",
+      "size_bytes": 107564,
+      "sha256": "f40b6ac8c7374425d39c2b9fcea8369cc0603f2ddfaf004bb342f6bd9476b223",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-010",
+      "type": "audio",
+      "description": "Episode 2 released take: So... you're not doing the dishes?",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/mom_2_t4.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\mom_2_t4.wav",
+      "size_bytes": 69164,
+      "sha256": "e729fb01ea4cc23354c09111715a72e078e806c187f60ce4d6a7b1d6090f352d",
+      "authority": [
+        "user_approved",
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-011",
+      "type": "audio",
+      "description": "Episode 2 released take: Am I annoying? speech, opening with 哎呀",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/mom_3_MANDARIN_t7.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\mom_3_MANDARIN_t7.wav",
+      "size_bytes": 326446,
+      "sha256": "9072d420eead82cd0c0b6ff67ea5cf8ae53bc82fed0349fdf780140c1f8e1311",
+      "authority": [
+        "user_approved",
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-012",
+      "type": "audio",
+      "description": "Episode 2 released take: Eight minutes fifty-five. Then I'm all yours.",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/leo_2_t1.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\leo_2_t1.wav",
+      "size_bytes": 149804,
+      "sha256": "4884bfefdd3c8ee859aaa204dd1228e558f8961da444557955513effa11d205b",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-013",
+      "type": "audio",
+      "description": "Episode 2 released take: Trash. Ten minutes.",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/mom_4_t8.wav",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\mom_4_t8.wav",
+      "size_bytes": 76844,
+      "sha256": "2f8e9f4a225154972077a7790bf84683c77e73323aaf1491e0a493edffc566ef",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-014",
+      "type": "script",
+      "description": "Keeps temporary files and caches on D:",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/env.sh",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\env.sh",
+      "size_bytes": 346,
+      "sha256": "85044b6dd1aa3b90dce12d748e2576bc9aa200016e7aa498787df7cd26417c4b",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-015",
+      "type": "script",
+      "description": "Voice descriptions, audition text, model loader",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/common.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\common.py",
+      "size_bytes": 2714,
+      "sha256": "0e2d3f6c475ab507063016bee3f3f57379908b1bdc415f7f4397b681eb6d1292",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-016",
+      "type": "script",
+      "description": "Creates new voices from descriptions",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/design.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\design.py",
+      "size_bytes": 542,
+      "sha256": "4ef248884467725dbcc09d508ddf54f0e015a1fc2f1664a016588e9137ef2726",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-017",
+      "type": "script",
+      "description": "Prepares and transcribes reference clips",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/refs.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\refs.py",
+      "size_bytes": 493,
+      "sha256": "f95609bbcb75718ea7bec2841d4b209595df148f443c67e4cb8a04adbf4329fb",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-018",
+      "type": "script",
+      "description": "Clones from a reference clip",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/clone.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\clone.py",
+      "size_bytes": 653,
+      "sha256": "60f69131a588e00807aa3bf733a981b6eba98ddbb8db5b561e4c6c3d710fd414",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-019",
+      "type": "script",
+      "description": "Light accent, three routes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/accent.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\accent.py",
+      "size_bytes": 2104,
+      "sha256": "fd94f5fe231295ad03b5eafe1bae096714923a78cf737b8129f51a580cf6c246",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-020",
+      "type": "script",
+      "description": "Strong accent, the approved recipes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/accent2.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\accent2.py",
+      "size_bytes": 1814,
+      "sha256": "279c1410f0d3cd3b7e3921a3f08b185a499e1630cc5c1a490326440855aa82f6",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-021",
+      "type": "script",
+      "description": "Leo lines, Episodes 1 to 4 (2 to 4 superseded)",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/leo_lines.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\leo_lines.py",
+      "size_bytes": 5203,
+      "sha256": "f26b83000b1cb7bc7613876d4ebea67f62f257cf582814c3bf33fbd6bca5a35a",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-022",
+      "type": "script",
+      "description": "Mom lines with Mandarin versions (Episodes 2 to 4 superseded)",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/mom_lines.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\mom_lines.py",
+      "size_bytes": 3178,
+      "sha256": "b46ebfe6b18c4d3b8847c59550cf1f3929d674cd2cb9a44db70562b7d737af48",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-023",
+      "type": "script",
+      "description": "New Episode 2 lines; best template for new episodes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/v3_lines.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\v3_lines.py",
+      "size_bytes": 1926,
+      "sha256": "1ef205c4f6c713d24f6ea6bc22d66bc55ef388d354f35b74dfad1637684fee74",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-024",
+      "type": "script",
+      "description": "Word and length check",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/check_any.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\check_any.py",
+      "size_bytes": 524,
+      "sha256": "860debe26213c7ac6469b9d5ced0da7bb02b83ca10b09ad850b29ec6aa8d1acf",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-025",
+      "type": "script",
+      "description": "Earlier word check",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/check_lines.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\check_lines.py",
+      "size_bytes": 965,
+      "sha256": "c707b10894f0ebaba27d309fe351f7215f87aa6c49f5e0a6f5db120b821b7260",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-026",
+      "type": "script",
+      "description": "Earlier word check for auditions",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/check2.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\check2.py",
+      "size_bytes": 942,
+      "sha256": "ffd36120b25a76b57c2ff62d189595b96ac16ec0d75bb52fa6e1aa14bf334318",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-027",
+      "type": "script",
+      "description": "Voice closeness",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/like.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\like.py",
+      "size_bytes": 706,
+      "sha256": "68d9c8e76e58df3314362ecd7eb9c20384a18c0a8ea1f2ac4ee25c3728dc57c7",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-028",
+      "type": "script",
+      "description": "Pitch check with self-test",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/scripts/pitch.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\scripts\\pitch.py",
+      "size_bytes": 1340,
+      "sha256": "2183ece6dc2e350e74110c3e48765205c5fc33c4e5f5ee4263cd2b4fd203477b",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-029",
+      "type": "script",
+      "description": "Chatterbox voice conversion helper (not written in this conversation)",
+      "storage": "committed",
+      "path": "originals/project_backup/episode1_look/voice_tools/vc.py",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\project_backup\\episode1_look\\voice_tools\\vc.py",
+      "size_bytes": 639,
+      "sha256": "849020486b9863fd34806fad36191b0e51c9cb2c312ac247f6992784f88efee6",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-030",
+      "type": "script",
+      "description": "Live graphics card lock, copied because its only home is a temporary folder; owned by export 02",
+      "storage": "committed",
+      "path": "originals/look4/gpu.sh",
+      "source_location": "user's Windows PC, C:\\Users\\justi\\AppData\\Local\\Temp\\claude\\s\\005653541762\\scratchpad\\swarm\\look4\\gpu.sh",
+      "size_bytes": 2345,
+      "sha256": "a040bb4612632bcd32b0bfdaf395a94fd3962aa4e01b4bc33815219c9aed4a38",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-031",
+      "type": "other",
+      "description": "Word check, old Episode 3 takes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/check_ep3.txt",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\check_ep3.txt",
+      "size_bytes": 8244,
+      "sha256": "bd89149241998f420f2d18432ab93d40441ce96bb6cffcc66b0b9e75935aad36",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-032",
+      "type": "other",
+      "description": "Word check, new Episode 2 takes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/check_v3_words.txt",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\check_v3_words.txt",
+      "size_bytes": 3936,
+      "sha256": "44522d2d0ca094b33af81eab97e91a34c265ee0b78b72c31e60e9c2344ca3808",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-033",
+      "type": "other",
+      "description": "Pitch check, new Episode 2 takes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/check_v3_pitch.txt",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\check_v3_pitch.txt",
+      "size_bytes": 2922,
+      "sha256": "612b3f5fb0dae232f9194cee150f830b4c59a73edd61f13c08850d987f889d68",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-034",
+      "type": "other",
+      "description": "Lengths and closeness, Mom takes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/mom_takes.json",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\mom_takes.json",
+      "size_bytes": 9038,
+      "sha256": "7016a4e4dae2c366bef5c2c5301daa298aebe2d06725f4c009d63b7b04e630f6",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-035",
+      "type": "other",
+      "description": "Lengths and closeness, new Episode 2 takes",
+      "storage": "committed",
+      "path": "originals/VoiceStudio/out/ep2_v3/takes.json",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out\\ep2_v3\\takes.json",
+      "size_bytes": 6862,
+      "sha256": "3930db1d46771b8a623887dc1385357ad81e8cb7bb0d54e6baeb914954c0b618",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-036",
+      "type": "configuration",
+      "description": "Exact software list of the VoiceStudio environment (pip freeze, made for this export)",
+      "storage": "committed",
+      "path": "originals/generated/requirements.lock.txt",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\venv (pip freeze on 2026-12-23)",
+      "size_bytes": 1651,
+      "sha256": "333d84bbbddde34cbce556fef88fac85dc90701f944d225a9b547e13b13a1c03",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-037",
+      "type": "other",
+      "description": "Checksum listing of 393 files: voice_takes",
+      "storage": "committed",
+      "path": "originals/listings/voice_takes.sha256",
+      "source_location": "generated for this export",
+      "size_bytes": 39578,
+      "sha256": "05052e0444e790e3f9bb614b60f71d3ae59007e3b309d488131b72e065cd65e9",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-038",
+      "type": "audio",
+      "description": "All voice takes and auditions, raw (314 episode takes plus auditions)",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\out and \\takes",
+      "size_bytes": 93800158,
+      "sha256": null,
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the PC; per-file checksums in originals/listings/voice_takes.sha256"
+    },
+    {
+      "id": "EXP-01-F-039",
+      "type": "other",
+      "description": "Checksum listing of 46 files: voice_samples",
+      "storage": "committed",
+      "path": "originals/listings/voice_samples.sha256",
+      "source_location": "generated for this export",
+      "size_bytes": 5146,
+      "sha256": "48d88050229546a6a4ee1c8fe4232e2d3098fb8fc07cae321026fe4b6e981dc8",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-040",
+      "type": "audio",
+      "description": "Listening files the user chose from",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\samples (five voice folders)",
+      "size_bytes": 9409494,
+      "sha256": null,
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the PC; checksums in originals/listings/voice_samples.sha256"
+    },
+    {
+      "id": "EXP-01-F-041",
+      "type": "other",
+      "description": "Checksum listing of 4 files: voices_unused",
+      "storage": "committed",
+      "path": "originals/listings/voices_unused.sha256",
+      "source_location": "generated for this export",
+      "size_bytes": 452,
+      "sha256": "d34fb5d060a32207868efeab03efe18728064c80e522f6f01e8cc9a88d3e8979",
+      "authority": [
+        "implemented_verified"
+      ]
+    },
+    {
+      "id": "EXP-01-F-042",
+      "type": "audio",
+      "description": "Set-aside voices: Leo 01 and Mom without accent",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\voices\\unused",
+      "size_bytes": 1179642,
+      "sha256": null,
+      "authority": [
+        "superseded"
+      ],
+      "retrieval": "copy from the PC; checksums in originals/listings/voices_unused.sha256"
+    },
+    {
+      "id": "EXP-01-F-043",
+      "type": "video",
+      "description": "Finished Episode 1, checked in this conversation",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\samples\\ep1_clips_v3\\episode1_full_v3.mp4",
+      "size_bytes": 55515609,
+      "sha256": "fc919ec0a7bad80307c058ab7133a0cc22283f9a8414b56de4d31f453dc386ae",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the PC; over the 10 MiB limit"
+    },
+    {
+      "id": "EXP-01-F-044",
+      "type": "video",
+      "description": "Finished Episode 2; owned by export 02",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\samples\\ep2_final\\episode2_the_ten_minute_timer.mp4",
+      "size_bytes": 53654436,
+      "sha256": "5a3c60bc01c9bc1541636b0e98c4923eee3506bae96cfe97b55bd5cffbfd9f2d",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the PC; over the 10 MiB limit"
+    },
+    {
+      "id": "EXP-01-F-045",
+      "type": "other",
+      "description": "Qwen3-TTS 1.7B VoiceDesign and Base models, about 9 GB",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\VoiceStudio\\models",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "download Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign and Qwen/Qwen3-TTS-12Hz-1.7B-Base from Hugging Face (Apache-2.0)"
+    },
+    {
+      "id": "EXP-01-F-046",
+      "type": "audio",
+      "description": "Early character clip TEEN; source of the first clones, own origin not verified",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\voice_check\\TEEN.mp3",
+      "size_bytes": 28737,
+      "sha256": "fd3507bae1c99617c12ef2f6e507179863b10e78fe1961e4eacde124214f8412",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the PC"
+    },
+    {
+      "id": "EXP-01-F-047",
+      "type": "audio",
+      "description": "Early character clip MOM; source of the first clones, own origin not verified",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\voice_check\\MOM.mp3",
+      "size_bytes": 61389,
+      "sha256": "6948f85dc91b58e036a1fd16ccb7bb5fdbfd0278af8423bd9f3cb710b2c41c9b",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the PC"
+    },
+    {
+      "id": "EXP-01-F-048",
+      "type": "audio",
+      "description": "Early character clip GRANDPA; source of the first clones, own origin not verified",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\voice_check\\GRANDPA.mp3",
+      "size_bytes": 50373,
+      "sha256": "7683f3232e6b9cdfe67f62e29a1bbfaaea4e1cee8d587d2fda8e3ed3e64b527f",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the PC"
+    },
+    {
+      "id": "EXP-01-F-049",
+      "type": "audio",
+      "description": "The user's own acted recordings and tone guide, left out on purpose",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:\\AI slop for claude\\story_research\\voices\\Booth Four",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "unresolved"
+      ],
+      "retrieval": "ask the user first, then copy from the PC"
+    },
+    {
+      "id": "EXP-01-F-050",
+      "type": "other",
+      "description": "Chatterbox voice conversion software and model",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, C: drive, .cache\\brick-sitcom\\chatterbox in the user folder",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the PC, or reinstall chatterbox-tts and the ResembleAI/chatterbox model (MIT)"
+    },
+    {
+      "id": "EXP-01-F-051",
+      "type": "audio",
+      "description": "Newer Episode 3 and 4 takes and the customer1 and customer2 voices",
+      "storage": "missing",
+      "source_location": "made in other conversations; customer folders not found in VoiceStudio/voices on 2026-12-23",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "unresolved"
+      ]
+    }
+  ],
+  "blockers": []
+}

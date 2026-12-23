@@ -1,0 +1,47 @@
+{
+  "id": "MR_WU",
+  "display": "MR. WU",
+  "role": "The quiet regular. Always a table for one, always one dumpling. Secretly a retired admissions interviewer.",
+  "age": "older adult (60s)",
+  "personality": "Sad, quiet, tired, kind eyes; warms up slowly.",
+  "silhouette": "Square figure in a buttoned beige suit, bald dome with brown side tufts, droopy tired eyes",
+  "build": {
+    "height": "1.00 (same as Leo)",
+    "body": "Square blocky torso in a closed suit jacket, flush square beige SLEEVED arms, block legs",
+    "head": "Rounded-cube head with small protruding ears"
+  },
+  "head": {
+    "skin": "light peach",
+    "skin_hex": "#EDBE98",
+    "eyes": "heavy-lidded droopy black eyes with printed eye bags beneath",
+    "brows": "brown brows tilted up in the middle (worried)",
+    "mouth": "small downturned frown",
+    "nose": "small nose line",
+    "extras": "visible ears, faint forehead lines"
+  },
+  "hair": {
+    "style": "bald shiny dome with brown hair tufts on both sides above the ears only",
+    "color": "mid brown",
+    "hex": "#6B4A32",
+    "detail": "nothing on top"
+  },
+  "outfit": [
+    {"item": "buttoned single-breasted suit jacket", "color": "beige khaki", "hex": "#BFA27A", "material": "soft wool with fold creases", "detail": "notched lapels, three brown buttons, side flap pockets, full square sleeves"},
+    {"item": "shirt", "color": "cream", "hex": "#EFE6D2", "material": "cotton", "detail": "collar visible at the neck, no tie"},
+    {"item": "trousers", "color": "khaki", "hex": "#A88B63", "material": "wool", "detail": "front crease"},
+    {"item": "shoes", "color": "brown", "hex": "#4A2E1A", "material": "polished plastic", "detail": "plain"}
+  ],
+  "hands": "peach C-shaped claw hands",
+  "accessories": [],
+  "signature_props": ["a paper receipt", "one dumpling on a small plate", "a folded note"],
+  "expressions": {"default": "frown", "range": ["frown", "sad", "worried", "flat", "smile (rare, small)", "open"]},
+  "signature_poses": ["standing alone just inside the door holding a receipt", "sitting alone at the corner table", "a small slow nod"],
+  "never": ["the jacket is a normal suit jacket with real sleeves: never a cape, poncho or shoulder cloak", "never hair on top of the head", "never a tie or bow tie", "never brightly coloured clothes"],
+  "voice": {"kokoro": "am_michael", "speed": 0.85, "cents": -180,
+            "higgsfield": "quiet, slow, tired older man's voice, gentle"},
+  "sheet": {"file": "sheet_B.png", "position": "1st from left"},
+  "blender": {"skin": "#EDBE98", "hair": "bald", "hair_color": "#6B4A32", "brow": "#5A3E28",
+              "jacket": true, "jacket_c": "#BFA27A", "jacket_kind": "fabric", "inner": "#EFE6D2", "lapels": true,
+              "jacket_closed": true, "pants": "#A88B63", "shoes": "#4A2E1A", "droopy": true, "nose": true, "ears": true,
+              "sheet": {"mouth": "frown", "brows": "worried"}}
+}

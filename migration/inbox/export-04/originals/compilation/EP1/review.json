@@ -1,0 +1,96 @@
+{
+ "grader": "blind subagent",
+ "round": 2,
+ "stills": {
+  "seg_01a": {
+   "score": 6,
+   "issues": "Unchanged since round 1. Beat is wrong: hero faces camera waving beside an already-mounted, bracket-hung pennant, while the original has him 3/4 from behind, both arms up, taping it to the post. No red booths or lantern cluster; the wall is a flat plank field cut by a hard diagonal shadow.",
+   "fix": "Re-pose: 3/4 back view, both arms raised pressing the pennant to the wood post, tape strips at the corners. Add red booth backs at the bottom and 2-3 defocused lanterns.",
+   "engine": "skin tone; glossy hair; pennant crest glyph"
+  },
+  "seg_01b": {
+   "score": 7,
+   "issues": "Unchanged. HUD text is good, but the bar has no striped fill or tick marker. Hero sits dead-center with flat framing; the original puts him lower-left with the HUD beside his head.",
+   "fix": "Move the hero to the left third, and add the striped 5% fill and marker to the bar.",
+   "engine": "skin tone; glossy hair; pennant crest glyph"
+  },
+  "seg_02a": {
+   "score": 6,
+   "issues": "Improved: Mom now smiles. She is still tiny in the far pass-through window, and her hair has no side bun. The big silver coffee pot is not in the foreground (only a small pot sits on the sill). The lower-right third is still a dead dark blurry block, and there is no red booth behind the hero.",
+   "fix": "Push in so Mom fills the right ~40% at the counter. Put the large coffee pot in the foreground center, add a red booth behind the hero, and crop or fill the lower right.",
+   "engine": "skin tone; glossy hair; pennant crest glyph"
+  },
+  "seg_02b": {
+   "score": 5,
+   "issues": "Unchanged. A blurred chair back dominates the bottom center. The pot is tiny at the hero's hip. Wu stands shoulder to shoulder with the hero instead of across the room in the doorway, with no receipt. It is dim with no lantern in frame.",
+   "fix": "Remove the foreground chair. Scale the pot about 2.5x, held forward. Place Wu at mid-depth on the left holding a receipt, and add a lantern at the top with a warmer key.",
+   "engine": "skin tone; glossy hair"
+  },
+  "seg_02c": {
+   "score": 6,
+   "issues": "Unchanged. Hero's arm over-stretches across grandpa, pouring from a small pot; the original beat is a hand at a blue water glass on the table between them. The glass is milky, not blue. The hero's head dominates while grandpa is pushed right.",
+   "fix": "Hand at the glass, a clear glass with blue water, a centered square table, and a slightly wider two-shot with equal weight.",
+   "engine": "skin tone; glossy hair; grandpa hair"
+  },
+  "seg_02d": {
+   "score": 6,
+   "issues": "Unchanged. Expression is an open smile, but the original is an eyes-closed laugh with a hand on the hip. Arms hang down. Glass is milky, and the table sits off to the right instead of between them.",
+   "fix": "Use the eyes-closed laugh face print and a hand-on-hip pose, a blue water glass, and center the table.",
+   "engine": "skin tone; glossy hair; grandpa hair"
+  },
+  "seg_02e": {
+   "score": 7,
+   "issues": "Unchanged. Good blocking and DOF. Hero holds a small plate at the waist; the original has a tray raised on the flat of the hand plus an order slip in the other hand. Robot shows no wheel base or tray.",
+   "fix": "Use the 'carry' act with the tray at shoulder level and a paper slip in the other hand. Frame the robot lower so its wheels show, and add its tray.",
+   "engine": "skin tone; glossy hair; dumpling model"
+  },
+  "seg_03": {
+   "score": 7,
+   "issues": "Improved: shocked expression. But the mouth is a tiny dot-O, much smaller than the original's big open O, and the brows aren't raised. The foreground dumpling/tray at frame left is missing.",
+   "fix": "Use a larger open-O mouth print with raised brows, and add the blurred tray and dumpling at frame left.",
+   "engine": "skin tone; glossy hair (incl. dark side-flaps beside face)"
+  },
+  "seg_04": {
+   "score": 6,
+   "issues": "Appears unchanged. Mei is not holding up the note, which is the story beat. All three are squat and crammed side by side in the booth; the original has Mom and Grandma at the ends turned inward around the table.",
+   "fix": "Raise Mei's right arm holding the note. Spread the three out and turn Mom and Grandma toward center, with the table in the foreground.",
+   "engine": "skin tone; pigtail mesh; dumpling model"
+  },
+  "seg_05": {
+   "score": 6,
+   "issues": "Unchanged. Too wide and centered: the original is a medium close-up with a big rectangular metal tray of 8 dumplings filling the foreground and a nervous teeth-grimace. Ours has a small round plate and a mild frown, and the head is small in frame.",
+   "fix": "Push in to chest-up framing with a large rectangular tray held at the bottom of frame, and use the grimace/teeth face print.",
+   "engine": "skin tone; glossy hair; dumpling model"
+  },
+  "seg_06": {
+   "score": 6,
+   "issues": "Improved: open-mouth surprise. But the brows are angled down in an angry/determined look, not raised. The chef in the window is still cropped at the top of frame (head cut above the eyes, no hat). Mei's hands are hidden below the table edge. No receipt on the table. The table is high, so she looks sunk in.",
+   "fix": "Use a raised-brow surprised print. Tilt or raise the camera so the chef's full head and hat sit soft in the window. Rest both hands on the table, add the receipt, and lower the table or raise Mei.",
+   "engine": "skin tone; pigtail mesh; dumpling model"
+  },
+  "seg_07": {
+   "score": 6,
+   "issues": "Composition now matches the corrected original: chef in the pass-through over blurred foreground diners. But the chef wears a friendly smile; the original has a scowling, gritted-teeth glare. His hat is hidden behind or under the HUD. He is too large and close in the window; the original has him smaller, with the window frame around him. The foreground blur is too low and indistinct to read as Mei and Grandma.",
+   "fix": "Use the angry-brow, teeth-grit chef print. Pull the camera back or reduce the focal length so the chef and his full hat sit under the HUD inside the window frame. Raise the defocused Mei (yellow) and Grandma (green, grey hair) shoulders into the bottom corners.",
+   "engine": "skin tone"
+  },
+  "seg_08": {
+   "score": 6,
+   "issues": "Appears unchanged. Happy face is right, but Mei is not holding a dumpling up. Hands are hidden. The chef is cropped at the top of frame again (eyes and hat cut).",
+   "fix": "Raise her hand holding a dumpling, show her hands on the table, and reframe so the chef's full head and hat show soft in the window.",
+   "engine": "skin tone; pigtail mesh; dumpling model"
+  },
+  "seg_09a": {
+   "score": 6,
+   "issues": "Improved: the robot faces camera with two eyes and a bow tie. But it now sits large in the foreground right, cut off at the bottom and right edges and blocking Wu. No wheels or tray are visible. Lighting is still warm orange; the original is a dark, cool night scene with the laptop lighting the hero's face. Wu stands right behind the hero instead of in the back mid-ground.",
+   "fix": "Move the robot to the far right mid-ground, fully in frame with wheels and tray. Move Wu back. Cut the warm fill to near-black, and make the laptop a cool-white key on the hero's face.",
+   "engine": "skin tone; glossy hair"
+  },
+  "seg_09b": {
+   "score": 6,
+   "issues": "Improved: the head now clears the HUD. But the top of the scalp shows a flat rectangular slot or plane, which looks like a clipping artefact or missing top cap. Expression is a content half-smile; the original is a worried grimace with teeth. Warm orange background instead of cool dark blue. Wu sits right of center rather than centered.",
+   "fix": "Fix the scalp geometry (hide the stray plane or cap the head). Use the worried/teeth face print. Center Wu under the HUD with a cooler, darker background and a soft face key.",
+   "engine": "skin tone"
+  }
+ }
+}
