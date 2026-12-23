@@ -1,0 +1,23 @@
+# Exact versions read from the working computer on 2026-12-23 (Windows 10, Python 3.13.17).
+# Install:  python -m pip install -r requirements.txt     (Python 3.13 only; bpy is refused by other versions)
+# check_setup.py reads this file. Keep the two "# ---" lines.
+
+# --- RENDER: needed to open, build and render scenes
+bpy==5.3.1
+numpy==2.5.5
+pillow==13.0.0
+zstandard==0.26.0
+Cython==3.3.2
+cattrs==26.2.1
+requests==2.34.2
+
+# --- SOUND: only for the sound pipeline and the old Kokoro test voices
+soundfile==0.14.0
+kokoro-onnx==0.6.1
+onnxruntime==1.32.0
+phonemizer==3.6.0
+espeakng-loader==0.2.4
+
+# Also present, pulled in by the packages above (not pinned here):
+# attrs 26.1.0, certifi 2026.11.20, cffi 2.1.1, charset-normalizer 3.5.3, cloudpickle 3.1.3, dlinfo 2.0.0, flatbuffers 26.12.11,
+# idna 3.22, joblib 1.6.0, packaging 26.4, pip 26.3.1, protobuf 7.37.1, pycparser 3.12, typing_extensions 4.16.0, urllib3 2.8.1

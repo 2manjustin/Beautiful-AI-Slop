@@ -1,0 +1,14 @@
+{
+ "_help": "Copy to farm.local.json (never committed). No password here: the login uses the SSH key of this computer; its .pub line must be in ~/.ssh/authorized_keys on the Mac. dir is relative to the home folder of the Mac user and must start with brick_render/. Then: python farm.py 5 link Mac",
+ "computers": {
+  "Mac": {
+   "enabled": true,
+   "kind": "ssh",
+   "address": "<user>@<name-or-address-of-the-Mac>",
+   "dir": "brick_render/studio",
+   "blender": "/Applications/Blender.app/Contents/MacOS/Blender",
+   "lock": "mac",
+   "batch": 12
+  }
+ }
+}

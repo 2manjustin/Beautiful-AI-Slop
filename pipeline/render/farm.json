@@ -1,0 +1,23 @@
+{
+ "_help": "Settings of the render service. Settings of only this computer (second computer, its address, another Python) go into farm.local.json; see farm.local.example.json. Read again while the service runs.",
+ "size": [1080, 1920],
+ "fps": 24,
+ "samples": 48,
+ "default_look": "beauty_v3",
+ "looks": {"beauty_v3": "post:look", "beauty_v3_soft": "post_soft:a"},
+ "grade_folders": ["kit:scripts/beauty", "kit:scripts/render_farm3"],
+ "blender_version": "5.3.1",
+ "engine": "engine/worker.py",
+ "min_free_gb": 12,
+ "frozen_minutes": 10,
+ "remote_seconds_per_frame": 90,
+ "finish_minutes": 20,
+ "finish_tries": 3,
+ "shot_tries": 3,
+ "computer_tries": 10,
+ "retry_seconds": 10,
+ "away_minutes": 30,
+ "computers": {
+  "PC": {"enabled": true, "kind": "local", "lock": "gpu", "batch": 8}
+ }
+}

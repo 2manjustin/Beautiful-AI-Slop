@@ -37,6 +37,7 @@ Full list with evidence: `projects/USER_RULES.md`.
 |---|---|
 | `projects/<slug>/` | One series: state, decisions, rules, characters, look, voices, episodes |
 | `studio/` | Reusable tools: `pipeline` (sound, captions, final file), `voice`, and `render` (Blender queue and review tools, plus the figures and rooms of Corner Booth to Yale) |
+| `TOOLBOX.md` | Front page of the complete kit: `blender-kit/` (figures, sets, scenes as really used), `pipeline/` (repaired program, not yet used for a real episode), and guides for characters, voice, sound, quality, setup and a new episode |
 | `knowledge/` | Reusable lessons: story, research, production, audio, publishing |
 | `providers/` | One page per outside tool: allowed or not, limits |
 | `docs/PIPELINE_MAP.md` | Every stage from idea to analytics, how it hands over, and how far it was tested |

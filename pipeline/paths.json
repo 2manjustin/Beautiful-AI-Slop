@@ -1,0 +1,12 @@
+{
+ "_help": "All folders of the pipeline. Relative paths start at the top folder of the repository. The environment variable VIDEO_WORK changes the work folder. For settings of only this computer, copy the lines you need into paths.local.json (never committed).",
+ "kit": "blender-kit",
+ "work": "pipeline/work",
+ "episodes": "episodes",
+ "assets": "assets",
+ "voices": "voices",
+ "ffmpeg": "ffmpeg",
+ "ffprobe": "ffprobe",
+ "ssh": "ssh",
+ "scp": "scp"
+}

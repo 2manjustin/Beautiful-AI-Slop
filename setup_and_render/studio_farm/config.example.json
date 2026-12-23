@@ -1,0 +1,10 @@
+{
+ "python": "<full path of the Python with bpy, for example D:/brick/venv/Scripts/python.exe>",
+ "ssh": "C:/Windows/System32/OpenSSH/",
+ "mac": "<REDACTED:MAC_USER>@<REDACTED:MAC_ADDRESS>",
+ "mac_dir": "brick_render/studio",
+ "mac_blender": "/Applications/Blender.app/Contents/MacOS/Blender",
+ "pc_lock": "<work folder>/gpu.lock",
+ "mac_lock": "<work folder>/mac.lock",
+ "voices_root": "<folder with the approved voice files>"
+}

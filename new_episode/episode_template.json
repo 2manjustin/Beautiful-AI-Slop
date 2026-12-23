@@ -1,0 +1,51 @@
+{
+ "_help": "Explained in episode_template_EXPLAINED.md. Replace EPISODE_FOLDER by the full path of your work folder, with / and without a / at the end.",
+ "episode": 99,
+ "title": "REPLACE: title",
+ "fps": 24,
+ "size": [1080, 1920],
+ "max_seconds": 45.0,
+ "loudness": {"lufs": -14.0, "true_peak": -1.0},
+ "open_loop": {"question": "REPLACE: the question the first 3 seconds raise", "opens": "s2", "second_loop": "s8", "answered": "s10.answer"},
+ "props": [
+  {"name": "REPLACE: the prop that comes back", "planted": "s4", "returns": "s11.prop"}
+ ],
+ "shots": [
+  {"id": "s1", "beat": "01 Hook", "frames": 40, "visual": "Tight on Leo's face. Frame 1 is already the peak of the action.", "beats": {"hit": 0.0}, "pictures": {"final": "EPISODE_FOLDER/finals/s1/graded", "tests": ["EPISODE_FOLDER/s1/**/motion"]}},
+  {"id": "s2", "beat": "02 Stakes", "frames": 30, "visual": "What he is looking at.", "beats": {"see": 0.1}, "pictures": {"final": "EPISODE_FOLDER/finals/s2/graded", "tests": ["EPISODE_FOLDER/s2/**/motion"]}},
+  {"id": "s3", "beat": "03 Problem", "frames": 60, "visual": "Leo at Booth Four, turns his head and lifts a hand (the shot of motion_template.py).", "beats": {"lift": 0.8}, "pictures": {"final": "EPISODE_FOLDER/finals/s3/graded", "tests": ["EPISODE_FOLDER/s3/**/motion"]}},
+  {"id": "s4", "beat": "03 Problem", "frames": 58, "visual": "The other side of the table. The returning prop is in the picture.", "beats": {}, "pictures": {"final": "EPISODE_FOLDER/finals/s4/graded", "tests": ["EPISODE_FOLDER/s4/**/motion"]}},
+  {"id": "s5", "beat": "04 First try", "frames": 58, "visual": "Leo tries something.", "beats": {"start": 0.2}, "pictures": {"final": "EPISODE_FOLDER/finals/s5/graded", "tests": ["EPISODE_FOLDER/s5/**/motion"]}},
+  {"id": "s6", "beat": "05 It gets worse", "frames": 120, "visual": "The plan goes wrong.", "beats": {"wrong": 2.0}, "pictures": {"final": "EPISODE_FOLDER/finals/s6/graded", "tests": ["EPISODE_FOLDER/s6/**/motion"]}},
+  {"id": "s7", "beat": "05 It gets worse", "frames": 111, "visual": "It gets even worse.", "beats": {"stop": 4.0}, "pictures": {"final": "EPISODE_FOLDER/finals/s7/graded", "tests": ["EPISODE_FOLDER/s7/**/motion"]}},
+  {"id": "s8", "beat": "06 New question", "frames": 50, "visual": "Everything is quiet. He has an idea.", "beats": {"idea": 0.8}, "pictures": {"final": "EPISODE_FOLDER/finals/s8/graded", "tests": ["EPISODE_FOLDER/s8/**/motion"]}},
+  {"id": "s9", "beat": "07 Climax", "frames": 169, "visual": "The biggest action of the film.", "beats": {"yell": 2.0}, "pictures": {"final": "EPISODE_FOLDER/finals/s9/graded", "tests": ["EPISODE_FOLDER/s9/**/motion"]}},
+  {"id": "s10", "beat": "08 Answer", "frames": 140, "visual": "The question of the first seconds is answered.", "beats": {"answer": 1.0}, "pictures": {"final": "EPISODE_FOLDER/finals/s10/graded", "tests": ["EPISODE_FOLDER/s10/**/motion"]}},
+  {"id": "s11", "beat": "09 Last picture", "frames": 124, "visual": "The prop comes back.", "beats": {"prop": 0.5}, "pictures": {"final": "EPISODE_FOLDER/finals/s11/graded", "tests": ["EPISODE_FOLDER/s11/**/motion"]}}
+ ],
+ "vo_lines": [
+  {"id": "1_leo", "character": "leo", "text": "This is the first line of the story.", "delivery": "how it is played", "at": "s2", "take": 1, "voice_settings": {"engine": "Qwen3-TTS local", "voice": "VoiceStudio/voices/leo", "language": "English", "speed": "natural"}},
+  {"id": "2_leo", "character": "leo", "text": "I did not do it.", "delivery": "how it is played", "at": "s3+0.5", "take": 1, "voice_settings": {"engine": "Qwen3-TTS local", "voice": "VoiceStudio/voices/leo", "language": "English", "speed": "natural"}},
+  {"id": "3_mom", "character": "mom", "text": "Dishes. Now.", "delivery": "how it is played", "at": "s7+1.0", "take": 1, "voice_settings": {"engine": "Qwen3-TTS local", "voice": "VoiceStudio/voices/mom", "language": "English", "speed": "natural"}},
+  {"id": "4_leo", "character": "leo", "text": "This is my biggest moment!", "delivery": "how it is played", "at": "s9.yell", "take": 1, "voice_settings": {"engine": "Qwen3-TTS local", "voice": "VoiceStudio/voices/leo", "language": "English", "speed": "natural"}, "yell": true}
+ ],
+ "sfx": [
+  {"sound": "whoosh", "at": "s1.hit", "gain": -5, "bus": "sfx"},
+  {"sound": "vine_boom", "at": "s7.stop", "gain": -3, "bus": "sfx"},
+  {"sound": "crowd_murmur", "at": "s4", "gain": -14, "bus": "sfx", "until": "s6", "fill": true}
+ ],
+ "music": [
+  {"style": "lofi", "from": "s2", "until": "s6", "gain": -9, "opts": {"bpm": 90}},
+  {"style": "boss", "from": "s6", "until": "s7.stop", "gain": -3},
+  {"style": "piano", "from": "s8", "until": "s9.end", "gain": -1, "opts": {"peak": 0}, "fade_in": 0.4}
+ ],
+ "music_mute_windows": [
+  {"before": "s9.yell", "seconds": 0.2, "why": "room for the yell"}
+ ],
+ "hud_states": [
+  {"title": "QUEST: REPLACE", "color": "cyan", "from": "s2+0.15", "to": "s2.end"},
+  {"title": "SANITY: 30%", "color": "orange", "from": "s6.wrong", "to": "s6.end", "bar": 0.3}
+ ],
+ "graphics": [],
+ "captions": {"style": "templates/captions.json", "overrides": [], "strict": true}
+}
