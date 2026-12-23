@@ -78,7 +78,7 @@ A new seat or turn needs new resting hands. The program finds them by itself, ab
 
     $PY motion_template.py "$WORK/s3" s3 lips_example.json
 
-Writes `s3_motion.blend`, `s3_faces/` (one face per frame) and `s3_motion.json` (what was measured). 15 to 50 seconds.
+Writes `s3_motion.blend`, `s3_faces/` (one face per frame) and `s3_motion.json` (what was measured). About 15 to 60 seconds.
 Keep `s3_faces` beside the .blend file.
 The last check must say `CHECK MOTION OK`. It looks for:
 
