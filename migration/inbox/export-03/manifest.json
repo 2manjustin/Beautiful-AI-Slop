@@ -1,0 +1,866 @@
+{
+  "schema_version": 1,
+  "export_id": "EXP-03",
+  "branch": "migration/export-03",
+  "export_directory": "migration/inbox/export-03",
+  "source": {
+    "title": "Continue brick sitcom renders",
+    "environment": "claude_code_local",
+    "reference": "session 8c22463b-0fda-46b7-9f0a-5075ae131615",
+    "dates": "2026-12-21 to 2026-12-23"
+  },
+  "status": "exported",
+  "delivery": "git",
+  "github_access": {
+    "read": "verified",
+    "push": "verified"
+  },
+  "coverage": {
+    "reviewed": "Every user message, the assistant's replies, the messages exchanged with the other session, and the files this conversation produced or used",
+    "gaps": [
+      "The conversation was compacted. The transcript is complete, but not every early tool output was reread, and some long messages were read only in part.",
+      "Several user decisions are known only as quoted by another Claude session.",
+      "Work done later in other sessions was read only to mark what is outdated.",
+      "Nothing from this session was tested in motion."
+    ]
+  },
+  "assets": [
+    {
+      "id": "EXP-03-F-001",
+      "type": "other",
+      "description": "briefs / BRIEF.md",
+      "storage": "committed",
+      "path": "originals/briefs/BRIEF.md",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/BRIEF.md",
+      "size_bytes": 4378,
+      "sha256": "b9226281482679105ad937551c0ce339fa85e29ad3c7b7940cb0cf2dbb9bb46b",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-002",
+      "type": "other",
+      "description": "briefs / BRIEF2.md",
+      "storage": "committed",
+      "path": "originals/briefs/BRIEF2.md",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/BRIEF2.md",
+      "size_bytes": 4672,
+      "sha256": "9955b6166941e3290c0808e4de1a7167a4651ab29d66a4286160b91dd1c182cd",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-003",
+      "type": "other",
+      "description": "briefs / HANDOFF_render_split.md",
+      "storage": "committed",
+      "path": "originals/briefs/HANDOFF_render_split.md",
+      "source_location": "user's Windows PC, D:/AI slop for claude/HANDOFF_render_split.md",
+      "size_bytes": 8211,
+      "sha256": "deb3bec3fc59f8b18b1f23ca7794dc90d21acdd83757a7b5ee6e1ff85c5c969f",
+      "authority": [
+        "superseded"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-004",
+      "type": "other",
+      "description": "briefs / session_opening_brief_verbatim.md",
+      "storage": "committed",
+      "path": "originals/briefs/session_opening_brief_verbatim.md",
+      "source_location": "user's Windows PC, extracted from the session transcript 8c22463b-0fda-46b7-9f0a-5075ae131615.jsonl",
+      "size_bytes": 1838,
+      "sha256": "dfe7d3f178a0ec48697737f5394c4b605f05b08573723bb469b250ed91fd1f8b",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-005",
+      "type": "other",
+      "description": "design_c / NOTES.md",
+      "storage": "committed",
+      "path": "originals/design_c/NOTES.md",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/NOTES.md",
+      "size_bytes": 1719,
+      "sha256": "9c2b2779f35288775835a0f49636827a9d91cd951b7c259259db06c181966b29",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-006",
+      "type": "script",
+      "description": "design_c / cmp.py",
+      "storage": "committed",
+      "path": "originals/design_c/cmp.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/cmp.py",
+      "size_bytes": 484,
+      "sha256": "7088b932f91af7cd4255535d5c51d6cc977f38562ccf629a42c28ce1439d041f",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-007",
+      "type": "script",
+      "description": "design_c / frames.py",
+      "storage": "committed",
+      "path": "originals/design_c/frames.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/frames.py",
+      "size_bytes": 9148,
+      "sha256": "9dba170ae2f71dfcdee2a0f31af0c75a8333c0e441b34e840b3defac718bf257",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-008",
+      "type": "script",
+      "description": "design_c / go.sh",
+      "storage": "committed",
+      "path": "originals/design_c/go.sh",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/go.sh",
+      "size_bytes": 180,
+      "sha256": "108ca563f2abf57a6ba3ae61e420dd326e2dd9493fcc46477b80ec3f32b7de66",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-009",
+      "type": "script",
+      "description": "design_c / still.sh",
+      "storage": "committed",
+      "path": "originals/design_c/still.sh",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/still.sh",
+      "size_bytes": 585,
+      "sha256": "25398e4fecafafb863b22fa79820d0965b1315198d075d70370ef356105e838d",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-010",
+      "type": "other",
+      "description": "design_c / images / F1.png",
+      "storage": "committed",
+      "path": "originals/design_c/images/F1.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/F1.png",
+      "size_bytes": 573964,
+      "sha256": "6ca68a18fb19b74ab057f3e159c32df88110dff917083d310f582f1ef12d524a",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-011",
+      "type": "other",
+      "description": "design_c / images / F2.png",
+      "storage": "committed",
+      "path": "originals/design_c/images/F2.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/F2.png",
+      "size_bytes": 621907,
+      "sha256": "2945f69973351f3b91d09a871d1aecd2d6982e7fc7b3b069ce062ad7b36e7abc",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-012",
+      "type": "other",
+      "description": "design_c / images / F3.png",
+      "storage": "committed",
+      "path": "originals/design_c/images/F3.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/F3.png",
+      "size_bytes": 605912,
+      "sha256": "2f84aa5778f7aa9e6b82b3a338de1e4c73dd4e463b4040ff73d104612e48d6ab",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-013",
+      "type": "other",
+      "description": "design_c / images / chars.jpg",
+      "storage": "committed",
+      "path": "originals/design_c/images/chars.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/chars.jpg",
+      "size_bytes": 261125,
+      "sha256": "ababb34e65547f5f25ba9ee0be91cad722946612008ce6df0acc0a95991f962f",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-014",
+      "type": "other",
+      "description": "design_c / images / compare.jpg",
+      "storage": "committed",
+      "path": "originals/design_c/images/compare.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/compare.jpg",
+      "size_bytes": 584021,
+      "sha256": "7814813e25aab1da08bccc4309600fa7ab5c03c13e41f82cd0bb732c44acb5ee",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-015",
+      "type": "other",
+      "description": "design_c / images / hair_ref.jpg",
+      "storage": "committed",
+      "path": "originals/design_c/images/hair_ref.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/hair_ref.jpg",
+      "size_bytes": 282686,
+      "sha256": "edd1cf2642b4ecc1b31ac675567b57d58643f100916d65d9b7306e527329fa02",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-016",
+      "type": "script",
+      "description": "design_c / patches / brick_engine.patch",
+      "storage": "committed",
+      "path": "originals/design_c/patches/brick_engine.patch",
+      "source_location": "user's Windows PC, generated for this export: diff of scripts_orig/ and skill/scripts/ in C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry",
+      "size_bytes": 1580,
+      "sha256": "f7c20aa63bc408a5c44e171ac1ca294f67b535c6bcce26c4e0eb014f5119a48f",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-017",
+      "type": "script",
+      "description": "design_c / patches / director.patch",
+      "storage": "committed",
+      "path": "originals/design_c/patches/director.patch",
+      "source_location": "user's Windows PC, generated for this export: diff of scripts_orig/ and skill/scripts/ in C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry",
+      "size_bytes": 1760,
+      "sha256": "d31016edb59ca93d920a49f6c64ee6ad1b470ff6eea86915d92ba230e25f68e1",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-018",
+      "type": "script",
+      "description": "design_c / patches / figure_ref.patch",
+      "storage": "committed",
+      "path": "originals/design_c/patches/figure_ref.patch",
+      "source_location": "user's Windows PC, generated for this export: diff of scripts_orig/ and skill/scripts/ in C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry",
+      "size_bytes": 15119,
+      "sha256": "cc1211e30671dba67f5593b8e44e3a0839489fedc362cc456f9452c9beb4e17f",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-019",
+      "type": "script",
+      "description": "design_c / scripts / figure_ref.py",
+      "storage": "committed",
+      "path": "originals/design_c/scripts/figure_ref.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/skill/scripts/figure_ref.py",
+      "size_bytes": 55012,
+      "sha256": "1981d7a92c3ce88f292539a38ab8251962599d4de8d5d273954e6b273aaa6d66",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-020",
+      "type": "script",
+      "description": "design_c / scripts / hair_locks.py",
+      "storage": "committed",
+      "path": "originals/design_c/scripts/hair_locks.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/skill/scripts/hair_locks.py",
+      "size_bytes": 14548,
+      "sha256": "24b54139d13274d51bd5864d47a76e247bb47670084c9b8a4e99b89373cb3c36",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-021",
+      "type": "script",
+      "description": "design_c / scripts / room.py",
+      "storage": "committed",
+      "path": "originals/design_c/scripts/room.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/skill/scripts/room.py",
+      "size_bytes": 22987,
+      "sha256": "12df7053f95d0459cea9f6bbdcede0da64ef0f782390f2d744b890e410d2cdf2",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-022",
+      "type": "other",
+      "description": "design_c / tex / menu0.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/menu0.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/menu0.png",
+      "size_bytes": 59588,
+      "sha256": "52f152b5e7fd4f14b6d88ae77cfc17bfe241f88d4e6b0d64ed96cf33719ed433",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-023",
+      "type": "other",
+      "description": "design_c / tex / menu1.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/menu1.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/menu1.png",
+      "size_bytes": 14171,
+      "sha256": "461ff8410160b667b82365155dc560571a3a62c2953c1392ef22c5bf1d348e7e",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-024",
+      "type": "other",
+      "description": "design_c / tex / menu2.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/menu2.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/menu2.png",
+      "size_bytes": 10674,
+      "sha256": "a0bb42cd36ddae8e181c7399f57665a13b5f868977179cade96408e6f0d5e9f9",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-025",
+      "type": "other",
+      "description": "design_c / tex / menu_burger.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/menu_burger.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/menu_burger.png",
+      "size_bytes": 12495,
+      "sha256": "6a1e057516a4ef6c1c04ac054111470f06adacefc12f8a95daf9c47e753b31e2",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-026",
+      "type": "other",
+      "description": "design_c / tex / menu_text.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/menu_text.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/menu_text.png",
+      "size_bytes": 10992,
+      "sha256": "ac95c04c644550113b25b16175112b8aab9bd2be5ac56f48a56c12423e46062b",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-027",
+      "type": "other",
+      "description": "design_c / tex / pennant_src.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/pennant_src.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/pennant_src.png",
+      "size_bytes": 446152,
+      "sha256": "af583ec1a4c7c88ac4d1cd684b84bc6b0fd4c3b74ef649c19104165c543ac0d2",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-028",
+      "type": "other",
+      "description": "design_c / tex / picture.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/picture.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/picture.png",
+      "size_bytes": 19476,
+      "sha256": "f68d1cf52d3c95515fd5c71fe1c966e227c07d02d42a130ac17f79d818123286",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-029",
+      "type": "other",
+      "description": "design_c / tex / picture_clean.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/picture_clean.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/picture_clean.png",
+      "size_bytes": 3861,
+      "sha256": "bf0d6a8c2547ba6ee07beb994a044078094151c7b8041d205ed80e7506109c97",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-030",
+      "type": "other",
+      "description": "design_c / tex / scroll1.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/scroll1.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/scroll1.png",
+      "size_bytes": 9959,
+      "sha256": "867edf1ef51080c065c49933592994ae0fce28481bdd23eafeb3123bd7c44f31",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-031",
+      "type": "other",
+      "description": "design_c / tex / scroll_red.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/scroll_red.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/scroll_red.png",
+      "size_bytes": 9911,
+      "sha256": "3024f73671d79bc8b0e4fa991f3eeedb0690a3daac6dce71c0d005a0aff46f38",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-032",
+      "type": "other",
+      "description": "design_c / tex / test_sheet.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/test_sheet.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/test_sheet.png",
+      "size_bytes": 8283,
+      "sha256": "e4fefa812265a284fef8e168cdbed36299289851643b6f527a29cbb8afbfd360",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-033",
+      "type": "other",
+      "description": "design_c / tex / wood.png",
+      "storage": "committed",
+      "path": "originals/design_c/tex/wood.png",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/tex/wood.png",
+      "size_bytes": 16283,
+      "sha256": "c4f51c51cef12230fe83b49e56a8d8258433ce6f7b035c62099c4f434d0fdac2",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-034",
+      "type": "other",
+      "description": "listings / characters.sha256",
+      "storage": "committed",
+      "path": "originals/listings/characters.sha256",
+      "source_location": "user's Windows PC, generated for this export from D:/AI slop for claude/src_extract/brick-sitcom-studio/characters/",
+      "size_bytes": 24348,
+      "sha256": "fe9013919d2cba5d7d84a570d45a5831023419864c8270f61a8646d52427cfa4",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-035",
+      "type": "script",
+      "description": "ops / chain_redos.sh",
+      "storage": "committed",
+      "path": "originals/ops/chain_redos.sh",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/chain_redos.sh",
+      "size_bytes": 493,
+      "sha256": "3ad6b4f2787523422a5aa13fb38227927c18e54c31e7ac098b8b172022ef8cd7",
+      "authority": [
+        "superseded"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-036",
+      "type": "script",
+      "description": "ops / gpu_live_2026-12-23.sh",
+      "storage": "committed",
+      "path": "originals/ops/gpu_live_2026-12-23.sh",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/gpu.sh",
+      "size_bytes": 2345,
+      "sha256": "a040bb4612632bcd32b0bfdaf395a94fd3962aa4e01b4bc33815219c9aed4a38",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-037",
+      "type": "script",
+      "description": "ops / gpu_old.sh",
+      "storage": "committed",
+      "path": "originals/ops/gpu_old.sh",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/gpu_old.sh",
+      "size_bytes": 511,
+      "sha256": "916e858b069b1677007035b3931a59bf22c0593da6659385220cd5543d478acb",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-038",
+      "type": "other",
+      "description": "qa / QA.md",
+      "storage": "committed",
+      "path": "originals/qa/QA.md",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/QA.md",
+      "size_bytes": 3327,
+      "sha256": "93382a304a5087a0d79c1804b5f146091314e845ee558a479c5b5a97ee5a5fc0",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-039",
+      "type": "script",
+      "description": "qa / crops.py",
+      "storage": "committed",
+      "path": "originals/qa/crops.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/crops.py",
+      "size_bytes": 1404,
+      "sha256": "8702cc35fd3e6852db7e9acb1579d6f78720fc32ab98cc61bab87d31cdfdabde",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-040",
+      "type": "configuration",
+      "description": "qa / grades_B.json",
+      "storage": "committed",
+      "path": "originals/qa/grades_B.json",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/qa/grades_B.json",
+      "size_bytes": 4424,
+      "sha256": "1c005c3fbee2102d3d1abe056a4942024488cc0d87ae3857ff4aeee15f27158b",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-041",
+      "type": "script",
+      "description": "qa / qa_sheet_final.py",
+      "storage": "committed",
+      "path": "originals/qa/qa_sheet_final.py",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/qa_sheet_final.py",
+      "size_bytes": 1674,
+      "sha256": "0232ead234590c329cc8596c77f5095eb55793ebe05d41e7a0a16f5afb5bc22c",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-042",
+      "type": "other",
+      "description": "qa / images / board_ABC.jpg",
+      "storage": "committed",
+      "path": "originals/qa/images/board_ABC.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/board_ABC.jpg",
+      "size_bytes": 915147,
+      "sha256": "f68423d4d39d6cd6579e0474006df4e5de5c1334e74d1dbfdbed80fa62069285",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-043",
+      "type": "other",
+      "description": "qa / images / check1_board_D_E_interim.jpg",
+      "storage": "committed",
+      "path": "originals/qa/images/check1_board_D_E_interim.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/check1/board.jpg",
+      "size_bytes": 853064,
+      "sha256": "6e3ace1639def6ebdef113cea835a74c29ee017fb48bc830ceaccb3ee8ac468a",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-044",
+      "type": "other",
+      "description": "qa / images / check1_crops_D.jpg",
+      "storage": "committed",
+      "path": "originals/qa/images/check1_crops_D.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/check1/crops_D.jpg",
+      "size_bytes": 544595,
+      "sha256": "2febd304a1d0388b9426fdb2287251991233366b6d48de3d55a626f4d4942b8a",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-045",
+      "type": "other",
+      "description": "qa / images / check2_crops_E_correct.jpg",
+      "storage": "committed",
+      "path": "originals/qa/images/check2_crops_E_correct.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/check2/crops_E.jpg",
+      "size_bytes": 568589,
+      "sha256": "dbb167fd04ef9ca2ec4479f8aaba14c5557aec05ba2622ed864f214e3cab735b",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-046",
+      "type": "other",
+      "description": "qa / images / lk2_board_1613_REJECTED_as_seen_by_user.jpg",
+      "storage": "committed",
+      "path": "originals/qa/images/lk2_board_1613_REJECTED_as_seen_by_user.jpg",
+      "source_location": "user's Windows PC, extracted from the session transcript 8c22463b-0fda-46b7-9f0a-5075ae131615.jsonl",
+      "size_bytes": 508570,
+      "sha256": "b5d42e49f4c7599b7f3bf59156c5e8f73398b84a1a1d131d3a28687146401454",
+      "authority": [
+        "rejected"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-047",
+      "type": "other",
+      "description": "qa / images / retry_r4_before_mine_ref.jpg",
+      "storage": "committed",
+      "path": "originals/qa/images/retry_r4_before_mine_ref.jpg",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B/retry/cmp_r4.jpg",
+      "size_bytes": 737794,
+      "sha256": "ee642da244a78818d660c422cd900adc2898369f0a4059ec8fccff0eb6bb6959",
+      "authority": [
+        "implemented_verified"
+      ],
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-048",
+      "type": "video",
+      "description": "User's original 306 s video with cut data",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/project_backup/original_video.zip",
+      "size_bytes": 142144271,
+      "sha256": "7d58d0de059bd45b719797543d3e21dc2c7abe7562a593fcee632d15a60c003a",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-049",
+      "type": "other",
+      "description": "Original frame F1, t=197.5 s",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/quality_benchmark/original_F1.png",
+      "size_bytes": 1331278,
+      "sha256": "1aee8b8b90b83c335f126e496cbc440282144f1d24a567c1a348ec650ba57a8d",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-050",
+      "type": "other",
+      "description": "Original frame F2, t=211 s",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/quality_benchmark/original_F2.png",
+      "size_bytes": 1298127,
+      "sha256": "18303bda8f028e25ba3e85fb325aba2688b37e88e7bad62d98353bb0805ab4cf",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-051",
+      "type": "other",
+      "description": "Original frame F3, t=44.5 s",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/quality_benchmark/original_F3.png",
+      "size_bytes": 1297531,
+      "sha256": "8e1907e917cac67206a98150f0c2b931d7fcfc686837fae4808051e32776fb3d",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-052",
+      "type": "other",
+      "description": "Full design C working folder",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/project_backup/design_C_dumplings.zip",
+      "size_bytes": 97261535,
+      "sha256": "492be15090990fc5619fb0ee805ee79ce7fb755ee27fb159b78e5434c8364515",
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-053",
+      "type": "other",
+      "description": "Designs B, D and E",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/project_backup/look_designs_1_people_B_D_E.zip",
+      "size_bytes": 493178127,
+      "sha256": "d27827176bd0248a9324e017361af849e1ec0123fd311963402baeaa20bc86c2",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-054",
+      "type": "other",
+      "description": "Hair, motion test and full-HD target frames",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/project_backup/look_designs_2_hair_motion_target.zip",
+      "size_bytes": 674129667,
+      "sha256": "3d1b848b3aa4485fecd39e76f4b507c5ad60e96db5f9dbeb7799871d655c0d19",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-055",
+      "type": "script",
+      "description": "Old episode engine and shot staging",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/project_backup/episode_engine.zip",
+      "size_bytes": 498666458,
+      "sha256": "975f430b63dcb520d8bea4247198ddb482d6435c916de596c6bfa4ab9ed9f3e5",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-056",
+      "type": "skill",
+      "description": "brick-sitcom-studio skill, version 2",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/brick-sitcom-studio-v2.zip",
+      "size_bytes": 33902651,
+      "sha256": "1736eda2188ef1d4236043695ec712f64263815eb7cf97417769fce88ef2c560",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-057",
+      "type": "character_sheet",
+      "description": "Character reference sheets for eight characters (folder)",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/src_extract/brick-sitcom-studio/characters/",
+      "size_bytes": 31957017,
+      "sha256": "fe9013919d2cba5d7d84a570d45a5831023419864c8270f61a8646d52427cfa4",
+      "authority": [
+        "implemented_unverified"
+      ],
+      "retrieval": "copy the folder from the user's PC; per-file checksums in originals/listings/characters.sha256 (sha256 here is of that listing)",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-058",
+      "type": "other",
+      "description": "Interim grading frames and sheets for designs D and E (folder)",
+      "storage": "referenced",
+      "source_location": "user's Windows PC, D:/AI slop for claude/migration_export_03/at_risk_copies/",
+      "size_bytes": 12298296,
+      "sha256": null,
+      "authority": [
+        "implemented_verified"
+      ],
+      "retrieval": "copy from the user's PC",
+      "at_risk": false
+    },
+    {
+      "id": "EXP-03-F-059",
+      "type": "other",
+      "description": "Full-size likeness board of 16:13, overwritten at 17:33; only the resized copy survives",
+      "storage": "missing",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/lk2/board.jpg",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "rejected"
+      ]
+    },
+    {
+      "id": "EXP-03-F-060",
+      "type": "video",
+      "description": "Finished motion clips in the old look; the project handoff says they were not backed up. Not checked further",
+      "storage": "missing",
+      "source_location": "user's Windows PC, C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final/",
+      "size_bytes": null,
+      "sha256": null,
+      "authority": [
+        "superseded"
+      ]
+    }
+  ],
+  "blockers": []
+}

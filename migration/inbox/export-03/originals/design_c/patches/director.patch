@@ -1,0 +1,27 @@
+--- a/director.py
++++ b/director.py
+@@ -176,6 +176,16 @@
+     figs = {n: (FR.Figure(n, look(n)) if n in FR.SPECS and os.environ.get('BRICK_FIG', 'ref') == 'ref' else FH.Figure(n, look(n))) for n in CAST}
+     import likeness_fixes as LF
+     LF.apply(E)   # shared sheet-likeness fixes (CHEF toque/tufts, ...)
++    # retry: soft near-neutral beauty light that travels with the camera and lights ONLY the cast (Cycles light linking),
++    # so skin reads peach like the reference clips while the room keeps its warm lantern mood
++    cast_c = bpy.data.collections.new("CAST_LIT")
++    for f in figs.values():
++        for o in [f.root] + list(f.root.children_recursive):
++            if o.type == "MESH": cast_c.objects.link(o)
++    bl = bpy.data.lights.new("cast_beauty", "SUN"); bl.angle = math.radians(50); bl.color = (1.0, 0.93, 0.92); bl.energy = float(os.environ.get("BEAUTY", "0.42"))   # sun = same strength at any distance
++    blo = bpy.data.objects.new("cast_beauty", bl); bpy.context.scene.collection.objects.link(blo)
++    blo.parent = bpy.context.scene.camera; blo.location = (-1.6, 2.2, 0.5); blo.rotation_euler = (math.radians(-14), math.radians(-9), 0)
++    blo.light_linking.receiver_collection = cast_c
+     for f in figs.values():
+         f.root.location = (0, 0, -60)
+ 
+@@ -219,6 +229,7 @@
+             f.root.location = (0, 0, -60)
+             f.root.keyframe_insert("location", frame=1)
+         E.set_lighting(S, sh.get("light", "day"), sh.get("lantern"))
++        for nm_ in filter(None, os.environ.get("LIGHTS_OFF", "").split(",")): S[nm_].data.energy = 0   # debug
+         night = sh.get("light", "day") != "day"
+         sc.view_settings.exposure = 0.35 if night else 0.35
+         laptop_light_data.energy = 90 if night else 1.5
