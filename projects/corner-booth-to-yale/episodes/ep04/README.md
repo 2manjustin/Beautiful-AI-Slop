@@ -16,14 +16,18 @@
 
 ## Shots
 Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12).
+Checked on the PC on 2026-12-23, about 08:05 UTC.
 
 | State | Shots |
 |---|---|
-| Finals passed | h1, h2, h3c |
-| All frames there, no final check | h3a (58 frames) |
-| Partly rendered | h3b: 17 of 46 raw. c8a: 15 of 24, frames 1 to 15 good, 16 to 24 to repair |
-| Waiting | c9 for a repair, c8c for a new pose |
-| Open | c3a, c3b, c4b, c4c, c4d, c5a, c5b, c6a, c6b, c6c, c7a, c7b, c7c, c7d, c7e |
+| Finals there, automatic check passed | h1, h2, h3c |
+| All frames there, final check never completed | h3a (58 frames). The video step crashed |
+| Partly rendered | h3b: 17 of 46. c8a: 15 of 24, frames 16 to 24 to repair |
+| Repaired version built, not reviewed | c9 (3 final frames) |
+| Built, small motion test complete, no review found | c7a to c7e; older versions of c4b, c4d |
+| Built, motion test missing or partial, no review found | c3a, c3b, c4c, c5a, c5b, c6a, c6b, c6c, c8c; newest c4b, c4d |
+
+Speech on camera, so they wait for voices: c3a, c3b, c4b, c4d, c7b. Leo takes: 5 of line 1 (3.5 to 4.8 s), 10 of line 4 (2.7 to 3.5 s), 6 of line 8 (0.7 to 1.0 s), none heard by the user. No other Episode 4 takes were found.
 
 **Known fault:** Leo's resting hands cut into his cuffs. Proposed fix: one shared resting-hand pose for all shots, `D:/AI slop for claude/render_work/swarm/look4/E4_v3/shared/rest_hand.py` on the PC.
 `plan.md` is older (22 Dec, 22:00) and lists h3a and c9 as passed. The state above wins.
