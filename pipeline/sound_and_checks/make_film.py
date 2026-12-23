@@ -4,7 +4,7 @@ make_film.py EP --preview    540x960: finished pictures where they exist, else t
 make_film.py EP --final      full size, only finished pictures. All checks run before and after -> film/epNN.mp4, _phone.mp4, .srt
   --accept-not-checked       makes the final although some checks could not run. A FAIL always stops it.
   --no-audio                 a preview without sound"""
-import os, subprocess, sys, time
+import multiprocessing, os, subprocess, sys, time
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -99,7 +99,8 @@ def make(E, final, sound=True):
     parts.mkdir(parents=True, exist_ok=True)
     size = E.size if final else (E.size[0] // 2, E.size[1] // 2)
     C, hud, graphics, made = captions.make(E), E.hud(), E.graphics(), 0
-    with ProcessPoolExecutor(3) as pool:
+    # "spawn": on Linux a forked helper would hold ffmpeg's input open and the film would never end
+    with ProcessPoolExecutor(3, mp_context=multiprocessing.get_context("spawn")) as pool:
         for c in E.shots:
             src = E.pictures(c) if full(E.pictures(c), c["frames"]) else None
             if not src and final:

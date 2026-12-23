@@ -11,7 +11,8 @@ Cython==3.3.2
 cattrs==26.2.1
 requests==2.34.2
 
-# --- SOUND: only for the sound pipeline and the old Kokoro test voices
+# --- SOUND: for the sound pipeline and the old Kokoro test voices.
+# kokoro-onnx is ALSO needed to build scenes in which somebody talks: the mouth shapes come from its word list (no model needed)
 soundfile==0.14.0
 kokoro-onnx==0.6.1
 onnxruntime==1.32.0

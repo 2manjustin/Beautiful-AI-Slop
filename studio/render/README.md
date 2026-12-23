@@ -1,12 +1,13 @@
 # Render code: from a Blender scene to finished frames
 
-> **New shots cannot be rendered from this folder alone.** 14 Blender helper modules, the textures and the scenes are not in this repository. The code here shows how it is done and is ready for the day they arrive. Existing finished frames can be assembled without it: `studio/pipeline/`.
+> **To make new shots, use the complete kit, not this folder:** `blender-kit/` (figures, sets, textures, scenes) with `pipeline/scenes` and `pipeline/render`. Start at `TOOLBOX.md`. This folder holds earlier copies that explain how the look and the queue were made; alone it lacks 14 modules.
 
 > **The kits belong to one series.** `kits/` and `look/` build the cast, restaurant and light of Corner Booth to Yale. For another series reuse the queue (`tools/`), grading, checks, cameras and the way of working, and build a new cast and set.
 
 **Where the complete kit is**
+0. In this repository: `blender-kit/`. Never edit it; build in a new folder.
 1. On the user's PC: `D:/AI slop for claude/project_backup/current_kit_2026-12-23/E4/` (8,540 files, about 2.1 GB). Take the whole folder; it loads through `kit_env.py`. Its own chat says this is the current one (CHAT-VIDEO-04, CHAT-VIDEO-16).
-2. On GitHub: branch `kit/blender-video-kit` (452 MB, seen 2026-12-23 at 4f44a0a). Rendering code, scenes, textures, voices, 39 sounds, setup guide and code review. **Its own chat is still repairing and testing it, so it is not in `main` yet.** To use it, get that branch into its own folder and start with setup_and_render/README.md there.
+2. Branch `kit/blender-video-kit` was joined into `main` on 2026-12-23.
 3. More episode code, not run: `migration/inbox/local-environment/originals/main/project_backup/` (closes most of the gap in export 02).
 
 The files here are the Episode 1 kit and the Episode 2 and 3 light code from export 02. Where the complete kit has a newer file, use the newer file.
