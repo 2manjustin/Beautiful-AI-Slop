@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "note": "Written only by the master session, on migration/ai-video-staging. Status values are defined in MIGRATION_PROTOCOL.md.",
+  "repository": "2manjustin/Beautiful-AI-Slop",
+  "baseline_commit": "c0974ad450cc68c970267a5d468b8f7d022cdafb",
+  "initialization_commit": null,
+  "staging_branch": "migration/ai-video-staging",
+  "consolidation_branch": "migration/consolidation",
+  "consolidation_branch_created": false,
+  "exports": [
+    {
+      "export_id": "EXP-01",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-01",
+      "directory": "migration/inbox/export-01",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-02",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-02",
+      "directory": "migration/inbox/export-02",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-03",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-03",
+      "directory": "migration/inbox/export-03",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-04",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-04",
+      "directory": "migration/inbox/export-04",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-05",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-05",
+      "directory": "migration/inbox/export-05",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-06",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-06",
+      "directory": "migration/inbox/export-06",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-07",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-07",
+      "directory": "migration/inbox/export-07",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-08",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-08",
+      "directory": "migration/inbox/export-08",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-09",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-09",
+      "directory": "migration/inbox/export-09",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "EXP-10",
+      "source_title": null,
+      "source_environment": null,
+      "branch": "migration/export-10",
+      "directory": "migration/inbox/export-10",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    },
+    {
+      "export_id": "LOC",
+      "source_title": "Local computer",
+      "source_environment": "local_computer",
+      "branch": "migration/local-environment",
+      "directory": "migration/inbox/local-environment",
+      "status": "pending",
+      "commit": null,
+      "asset_availability": "unknown",
+      "verification": "not_started",
+      "blockers": [],
+      "consolidation": "not_started"
+    }
+  ],
+  "candidate_sources": {
+    "note": "Claude Code sessions found by title only; their content was not read. Not assigned: the user decides which are relevant and gives each a number. Claude Projects and standard chats cannot be listed from here.",
+    "sessions": [
+      {
+        "title": "Continue brick sitcom renders",
+        "created": "2026-12-21",
+        "environment": "claude_code_local"
+      },
+      {
+        "title": "Character creation refinement for brick-sitcom-studio",
+        "created": "2026-12-21",
+        "environment": "claude_code_local"
+      },
+      {
+        "title": "Video rendering model selection",
+        "created": "2026-12-22",
+        "environment": "claude_code_local"
+      },
+      {
+        "title": "HANDOFF new chat continuation",
+        "created": "2026-12-22",
+        "environment": "claude_code_cloud"
+      },
+      {
+        "title": "Video tutorial with Higgsfield connector",
+        "created": "2026-12-20 14:30 UTC",
+        "environment": "claude_code_local"
+      },
+      {
+        "title": "Video tutorial with Higgsfield connector",
+        "created": "2026-12-20 07:23 UTC",
+        "environment": "claude_code_cloud"
+      },
+      {
+        "title": "Higgsfield clone for video generation",
+        "created": "2026-12-20",
+        "environment": "claude_code_local"
+      },
+      {
+        "title": "Making It Out of the Hood animation engine",
+        "created": "2026-12-20",
+        "environment": "claude_code_cloud"
+      },
+      {
+        "title": "Open-skydive repo clone",
+        "created": "2026-12-20",
+        "environment": "claude_code_cloud"
+      },
+      {
+        "title": "Open Skydive video creation",
+        "created": "2026-12-21",
+        "environment": "claude_code_local"
+      },
+      {
+        "title": "AI voice creation app",
+        "created": "2026-12-22",
+        "environment": "claude_code_local"
+      }
+    ]
+  }
+}
