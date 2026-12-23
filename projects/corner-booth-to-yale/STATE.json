@@ -11,10 +11,10 @@
   },
   "working_on": null,
   "next_action": {
-    "episode": "ep06",
-    "stage": "motion",
-    "do": "Episode 6: finish the last shots, render, build the film and review it as a whole. It should be ready before Christmas Day.",
-    "then": "Episode 5 version 3 with the four new lines, up to 50 s."
+    "episode": "ep05",
+    "stage": "finals",
+    "do": "Episode 5 version 3: finish the new frames, build the film and review it as a whole. Promised by 9 AM New York on 2026-12-24.",
+    "then": "The user listens to Episode 6 and uploads it before Christmas is over. Move the 60 GB work folder to drive D."
   },
   "episodes": [
     {
@@ -104,13 +104,13 @@
         "script": {"status": "approved", "approval": "A-ep06-script"},
         "voices": {"status": "in_progress", "note": "Made and measured. The user has not heard them."},
         "stills": {"status": "done", "note": "First sample sheet shown on the PC, 2026-12-23."},
-        "motion": {"status": "in_progress", "note": "16 of 21 shots passed review at 5:25 PM New York."},
-        "finals": {"status": "in_progress", "note": "Passed shots render on the PC and the Mac."},
+        "motion": {"status": "done", "note": "All 21 shots passed review."},
+        "finals": {"status": "done", "note": "1,080 frames. Reported from the PC, 2026-12-23."},
         "sound": {"status": "in_progress", "note": "Mix built, 45.0 s, automatic checks passed. The user has not heard it."},
-        "captions": {"status": "not_started"},
-        "assembly": {"status": "not_started"},
-        "review": {"status": "not_started"},
-        "publish": {"status": "not_started"}
+        "captions": {"status": "done", "note": "Leo's scream is white, because red was hard to read on the red lid."},
+        "assembly": {"status": "done", "note": "45.0 s."},
+        "review": {"status": "done", "note": "Whole film: 8 in every part by a reviewer who had not seen it before, after one repair round. The user has not watched it."},
+        "publish": {"status": "in_progress", "note": "Film, phone copy and cover are on the PC in samples/morning_review_2026-12-23. Title and caption drafted. The user listens, then uploads."}
       }
     },
     {
