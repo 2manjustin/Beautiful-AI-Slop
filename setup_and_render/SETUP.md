@@ -17,13 +17,33 @@ Words used here: **measured** = we timed or compared it. **Read** = taken from l
 
 ## Prepare a new computer
 
+Only want the shortest way? Follow [FIRST_DAY.md](FIRST_DAY.md). On a Mac read [MAC.md](MAC.md) too.
+Plan about 5 GB of free space for the start (repository 1.4 GB, Python packages 0.9 GB), and at least 12 GB more before you render.
+
 **Step 1. Programs.**
-- Windows: Python 3.13, the NVIDIA driver, Git (brings Git Bash), and ffmpeg: `winget install Gyan.FFmpeg`. Open a new window afterwards.
-- Mac: Python 3.13 and ffmpeg (`brew install python@3.13 ffmpeg`). For rendering only, the Blender 5.3.1 app is enough.
 
-**Step 2. A separate Python for this project.** It must be Python 3.13. Version 3.12 is refused by `bpy`. Choose a drive with space.
+Windows: open PowerShell (Start menu, type `powershell`) and write:
 
-Windows (PowerShell), in the folder of this repository:
+    winget install -e --id Git.Git
+    winget install -e --id Python.Python.3.13
+    winget install -e --id Gyan.FFmpeg
+
+Also install the driver of your NVIDIA card (nvidia.com, Drivers). Then **close the window and open a new one**, or the programs are not found.
+Git also brings **Git Bash**, a second kind of command window. Some guides need it; they say so.
+
+Mac: see [MAC.md](MAC.md), part 1.
+
+**Step 2. Get this repository.** Go to a drive with space first (`cd D:\` or `cd C:\`).
+
+    git clone https://github.com/2manjustin/Beautiful-AI-Slop
+    cd Beautiful-AI-Slop
+
+A window may ask you to log in to GitHub.
+You have the right version when `TOOLBOX.md` is there.
+
+**Step 3. A separate Python for this project.** It must be Python 3.13. Version 3.12 is refused by `bpy` (that is Blender as a Python package).
+
+Windows (PowerShell), in the folder of this repository. No drive D? Write `C:\brick\venv` everywhere:
 
     py -3.13 -m venv D:\brick\venv
     D:\brick\venv\Scripts\python.exe -m pip install -r setup_and_render\requirements.txt
@@ -33,37 +53,75 @@ Mac:
     python3.13 -m venv ~/brick/venv
     ~/brick/venv/bin/python -m pip install -r setup_and_render/requirements.txt
 
-This install was not tried on an empty computer. The versions are the ones that work here. If pip cannot find `bpy`, use the Blender 5.3.1 app (see "With the Blender app").
+This install was not tried on an empty computer. The versions are the ones that work here.
+If pip cannot find `bpy`, add this at the end of the same line (Blender's own package page, not tried either):
+`--extra-index-url https://download.blender.org/pypi/`
 
-**Step 3. Check.** From now on `python` means the one from step 2.
+**Step 4. Make `python` mean this Python.** Do this in **every new window**. All guides rely on it.
+
+| Window | Command |
+|---|---|
+| PowerShell | `$env:Path = "D:\brick\venv\Scripts;$env:Path"` |
+| Git Bash | `export PATH="/d/brick/venv/Scripts:$PATH"` |
+| Mac Terminal | `source ~/brick/venv/bin/activate` |
+
+Test: `python -c "import sys; print(sys.executable)"` must show the `brick` folder.
+Do not use `Activate.ps1`: a new Windows refuses to run it. Some guides write `PY` instead of `python`; it is the same program.
+
+**Step 5. Check.**
 
     python setup_and_render/check_setup.py
 
-`MISSING` has to be repaired. `NOTE` is only information.
+The last line must be `READY`. `MISSING` has to be repaired. `NOTE` is only information.
 
-**Step 4. Look into a scene.** This does not render.
+**Step 6. Look into a scene.** This does not render.
 
     python setup_and_render/render_one_frame.py blender-kit/scenes/places/restaurant_room.blend --check
 
-**Step 5. One small test picture, then one at full quality.**
+**Step 7. Choose the work folder.** Everything big goes there. Write the file `paths.local.json` in the folder `pipeline` with your own folder, using `/`:
+
+    {"work": "D:/video_work"}
+
+`python pipeline/paths.py` shows the result. Without this file it is the folder `work` inside `pipeline`.
+
+**Step 8. Build the example shot.** This does not render. It takes about half a minute.
+
+    python -X utf8 pipeline/scenes/build_scene.py pipeline/scenes/examples/leo_alone.json D:/video_work/first_shot
+
+It must say `CHECK RESULT: PASS`.
+
+**Step 9. One small test picture, then one at full quality.** This uses the graphics card. Skip it while production is paused.
 
     python setup_and_render/render_one_frame.py blender-kit/scenes/finished_shots/episode4_h2.blend test.png --frame 20 --low
     python setup_and_render/render_one_frame.py blender-kit/scenes/finished_shots/episode4_h2.blend full.png --frame 20 --samples 48
 
 The render part of this script has **not been run yet**, because rendering was paused when it was written. `--check` was tested on all nine scenes. The picture is raw: the final colour finish is a separate step (`blender-kit/scripts/beauty`).
 
-**Step 6. Only for `studio.py`** (`blender-kit/E4/shots/kit/studio.py`):
-- Copy the folder `setup_and_render/studio_farm` into `blender-kit/E4/shots/kit/`. Without it `studio.py` does not start rendering jobs.
-- In that copy, save `config.example.json` as `config.json` and fill it in.
-- A shot with a `clip` entry also needs `ep1_clips.py`. It is in `blender-kit/scripts/shot_examples/episode2_modules/`; copy it beside `studio.py`.
+**Step 10. A Python that listens** (only when you get to voices). The free program Whisper finds the time of every word. Give it its own Python:
 
-**Step 7. Fixed paths.** Much code still names folders of the old PC. Look up the file you want to run in `PATHS.md`.
+    py -3.13 -m venv D:\brick\words
+    D:\brick\words\Scripts\python.exe -m pip install openai-whisper==20250625 numpy
+
+Then add it to `paths.local.json` in the folder `pipeline`:
+
+    {"work": "D:/video_work", "words_python": "D:/brick/words/Scripts/python.exe"}
+
+Not tried on an empty computer. Making new voices needs more: `../voice/MODELS.md`.
+
+**What next?** `../new_episode/README.md` for the order of work, `../pipeline/README.md` for the programs.
+
+### Only for the old programs
+
+You do not need this for a new episode.
+- **`studio.py`** (`blender-kit/E4/shots/kit/studio.py`): copy the folder `setup_and_render/studio_farm` into `blender-kit/E4/shots/kit/`. Without it `studio.py` does not start rendering jobs. In that copy, save `config.example.json` as `config.json` and fill it in. A shot with a `clip` entry also needs `ep1_clips.py` from `blender-kit/scripts/shot_examples/episode2_modules/`, beside `studio.py`.
+- **Fixed paths.** Much old code still names folders of the old PC. Look up the file you want to run in `PATHS.md`.
 
 ### With the Blender app (no Python packages needed)
 
     /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup -P setup_and_render/render_one_frame.py -- SCENE.blend --check
 
 This is how the Mac rendered the episodes. `render_one_frame.py` itself was only tested on Windows.
+The app is enough for looking and rendering. **Building** a shot needs the Python of step 3, because the app has no Pillow (assumed).
 
 ### Scenes that can be rendered as they are
 
@@ -140,7 +198,8 @@ The background trick is in `studio_farm/layers.py`. It is used for a still camer
 Both computers give the same picture: the difference was 0.15 of 255 (measured). Each new look must still pass a comparison first. `final3.py` allows an average difference under 1.0.
 
 **Which code?**
-- `setup_and_render/studio_farm/`: the current worker. `farm.py` shares jobs, `worker.py` renders, `layers.py` does the background trick, `portable.py` packs a shot.
+- **`pipeline/render/`: use this for new episodes.** Its README has a part "A second computer". It has only been tested with stand-in pictures.
+- `setup_and_render/studio_farm/`: the worker the pipeline was made from. Its `farm.py` runs only on Windows. `farm.py` shares jobs, `worker.py` renders, `layers.py` does the background trick, `portable.py` packs a shot.
 - `blender-kit/scripts/render_farm3/`: the service for whole episodes. `final3.py` is the command, `farm3.py` talks to the computers, `workers.json` lists them. **It does not run from this repository alone.** It needs `studio_farm`, the look files and the folders of Episodes 2 to 4. Use it as a model.
 - `blender-kit/scripts/render_farm/`: the first, older version.
 
@@ -148,7 +207,7 @@ Both computers give the same picture: the difference was 0.15 of 255 (measured).
 1. Install Blender 5.3.1 in Applications. It must be the same version as on the PC.
 2. Turn on Remote Login in the Mac's settings (General, Sharing).
 3. On the PC make a login key (`ssh-keygen -t ed25519`). Put the line from the `.pub` file into `~/.ssh/authorized_keys` on the Mac. Never write a password into a file.
-4. Write the address only into your own `config.json`: `<REDACTED:MAC_USER>@<REDACTED:MAC_ADDRESS>`. Do not put that file into the repository.
+4. Write the address only into your own `farm.local.json` in the folder `pipeline/render` (for the old `studio_farm`: `config.json`): `<REDACTED:MAC_USER>@<REDACTED:MAC_ADDRESS>`. Do not put that file into the repository.
 5. Test: `ssh <REDACTED:MAC_USER>@<REDACTED:MAC_ADDRESS> "/Applications/Blender.app/Contents/MacOS/Blender --version"`
 
 **How work is shared.** The PC sends a packed shot, the Mac renders a batch, the PC fetches the pictures. In `final3.py` the PC takes 8 frames at a time and the Mac 12. One works from the front of a shot, the other from the back. Missing or damaged frames are done again.
@@ -160,7 +219,9 @@ Both computers give the same picture: the difference was 0.15 of 255 (measured).
 
 ## Waiting lines: `gpu.sh` and `cpu.sh`
 
-They stop many jobs from fighting over one computer. Windows with Git Bash only; they will not run on a Mac.
+**New episodes do not need them:** the pipeline has its own line, `python pipeline/render/card.py`, on Windows and Mac. The two do not know each other. Never use both at the same time.
+
+They stop many jobs from fighting over one computer. Run them in Git Bash on Windows; they will not run on a Mac.
 
     bash gpu.sh COMMAND               one heavy card job at a time
     GPU_TEST=1 bash gpu.sh COMMAND    a small test, goes before the finals
@@ -173,7 +234,7 @@ They stop many jobs from fighting over one computer. Windows with Git Bash only;
 
 **Change before use** (they are unchanged copies):
 - `gpu.sh`, line 4: set the variable `GPU_DIR` to your own folder. Otherwise it uses an old folder on drive C.
-- Both, line 2: the folder for temporary files.
+- Both, line 2: the folder for temporary files. It is fixed to a folder of the old PC.
 - Both: `df -Pk /d` measures drive D. Change `/d` if you work on another drive.
 
 ## Memory limits

@@ -1,7 +1,7 @@
 # Fixed paths in the code
 
-Much of the code was written on one PC and names its folders directly. This list shows every place: 506 places in 150 files.
-Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup_and_render`, `sound_and_captions`, `story_and_publishing`, `voice`. Made by `python find_paths.py`; run it again after changes.
+Much of the code was written on one PC and names its folders directly. This list shows every place: 576 places in 186 files.
+Folders searched: `.claude`, `blender-kit`, `characters_and_sets`, `code_review`, `docs`, `knowledge`, `new_episode`, `pipeline`, `providers`, `quality`, `setup_and_render`, `sound_and_captions`, `story_and_publishing`, `studio`, `tests`, `voice`. Made by `python find_paths.py`; run it again after changes.
 
 ## How to use this list
 
@@ -14,21 +14,21 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 
 | Key | Places | Points to | Change it to |
 |---|---|---|---|
-| VENV | 38 | The Python with Blender inside, on the old PC | The Python of your own venv (SETUP.md step 2). In Python code: `sys.executable` |
+| VENV | 39 | The Python with Blender inside, on the old PC | The Python of your own venv (SETUP.md step 3). In Python code: `sys.executable` |
 | MODELS | 11 | Folder of voice or listening models. Not in this repository | Where you keep the models. Kokoro: set the environment variable `BRICK_MODELS`. Not needed for pictures |
-| EXAMPLE | 5 | Only an example in the instructions | Your own folder |
-| TEMP | 38 | Old work folder in the temporary folder of drive C. Windows may delete it; a new computer does not have it | Your own work folder. For kit files: `blender-kit/E4/shots/kit`; for `gpu.sh`/`cpu.sh`: `setup_and_render/queue`; for `studio_farm`: `setup_and_render/studio_farm` |
-| FONT | 43 | A Windows or Mac system font | On Windows leave it. On a Mac: `/System/Library/Fonts/Supplemental/` (`Arial Bold.ttf`, `Georgia Bold.ttf`, `Times New Roman Bold.ttf`, `Comic Sans MS Bold.ttf`). Microsoft YaHei and Segoe UI are not on a Mac: choose another font and look at the result |
+| EXAMPLE | 7 | Only an example in the instructions | Your own folder |
+| TEMP | 46 | Old work folder in the temporary folder of drive C. Windows may delete it; a new computer does not have it | Your own work folder. For kit files: `blender-kit/E4/shots/kit`; for `gpu.sh`/`cpu.sh`: `setup_and_render/queue`; for `studio_farm`: `setup_and_render/studio_farm` |
+| FONT | 55 | A Windows or Mac system font | On Windows leave it. On a Mac first run `setup_and_render/mac_fonts.py`; it solves this for most files. Otherwise: `/System/Library/Fonts/Supplemental/` (`Arial Bold.ttf`, `Georgia Bold.ttf`, `Times New Roman Bold.ttf`, `Comic Sans MS Bold.ttf`). Microsoft YaHei and Segoe UI are not on a Mac: choose another font and look at the result |
 | FRAMES | 149 | Finished pictures of an old episode. Not in this repository on purpose | The `finals/SHOT/graded` folder of your own new episode |
-| VOICE | 65 | A voice file of an old episode. Not in this repository on purpose | The voice files of your own new episode |
+| VOICE | 72 | A voice file of an old episode. Not in this repository on purpose | The voice files of your own new episode |
 | BENCH | 6 | The minimum-quality picture | `blender-kit/quality_benchmark` in this repository |
-| WORK | 126 | Work folder of an old episode on drive D | Your own work folder. The matching code is in `blender-kit/scripts/beauty`, `render_farm3` or `shot_examples` |
-| PROJECT | 7 | The old project folder | The folder of this repository, or your own project folder |
-| PROGRAM | 7 | A program at its normal Windows place | Leave it if the program is there, otherwise its place on your computer |
-| MACBLENDER | 3 | The Blender app at its normal Mac place | Leave it (version 5.3.1) |
-| SSHKEY | 2 | The normal place of a login key. Only a text, no key is in the repository | Leave it |
-| DRIVE | 4 | Only the drive, used to measure free space | The drive you work on |
-| OTHER | 2 | Something else | Look at the line and choose your own folder |
+| WORK | 136 | Work folder of an old episode on drive D | Your own work folder. The matching code is in `blender-kit/scripts/beauty`, `render_farm3` or `shot_examples` |
+| PROJECT | 14 | The old project folder | The folder of this repository, or your own project folder |
+| PROGRAM | 12 | A program at its normal Windows place | Leave it if the program is there, otherwise its place on your computer |
+| MACBLENDER | 7 | The Blender app at its normal Mac place | Leave it (version 5.3.1) |
+| SSHKEY | 3 | The normal place of a login key. Only a text, no key is in the repository | Leave it |
+| DRIVE | 5 | Only the drive, used to measure free space | The drive you work on |
+| OTHER | 14 | Something else | Look at the line and choose your own folder |
 
 ## Which files matter first
 
@@ -39,12 +39,15 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 | `sound_and_captions/examples/ep02.json` | 48 |
 | `blender-kit/scripts/studio/config/ep03.json` | 35 |
 | `blender-kit/E4/shots/kit/skill/scripts/set_ep5.py` | 6 |
+| `studio/pipeline/machine.example.json` | 5 |
+| `studio/render/tools/still_mac.sh` | 5 |
 | `voice/originals/voicestudio/check_acted.py` | 5 |
 | `blender-kit/E4/shots/kit/skill/scripts/cast_outfits.py` | 4 |
 | `blender-kit/scripts/render_farm3/final3.py` | 4 |
 | `blender-kit/scripts/render_farm3/final3_before_turn.py` | 4 |
 | `blender-kit/scripts/studio/scripts/build_audio.py` | 4 |
 | `sound_and_captions/scripts/build_audio.py` | 4 |
+| `studio/render/tools/final3.py` | 4 |
 | `voice/originals/voicestudio/check2.py` | 4 |
 | `blender-kit/E4/cast/all.sh` | 3 |
 | `blender-kit/E4/cast/go.sh` | 3 |
@@ -57,9 +60,14 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 | `blender-kit/scripts/render_farm3/workers.json` | 3 |
 | `blender-kit/scripts/studio/scripts/lib/finish_kit.py` | 3 |
 | `new_episode/shot_template.py` | 3 |
+| `quality/originals/second_reviewer_example.sh` | 3 |
+| `quality/originals/six_frames_sheet.py` | 3 |
 | `setup_and_render/queue/gpu.sh` | 3 |
 | `setup_and_render/studio_farm/config.example.json` | 3 |
 | `sound_and_captions/scripts/lib/finish_kit.py` | 3 |
+| `studio/render/kits/finish_kit.py` | 3 |
+| `studio/render/tools/farm.py` | 3 |
+| `studio/render/tools/gpu.sh` | 3 |
 | `voice/originals/REJECTED_high_pitched_shouting/clone.py` | 3 |
 | `voice/originals/shouting_ep3/ownvc3.py` | 3 |
 | `voice/originals/shouting_ep3/ownvc4.py` | 3 |
@@ -78,9 +86,22 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 | `blender-kit/scripts/render_farm3/restart3.sh` | 2 |
 | `blender-kit/scripts/render_farm3/restart4.sh` | 2 |
 | `blender-kit/scripts/render_farm3/serve3.sh` | 2 |
+| `new_episode/look_template.py` | 2 |
 | `new_episode/motion_template.py` | 2 |
+| `pipeline/render/farm.local.example.json` | 2 |
+| `quality/originals/captions_on_stills.py` | 2 |
+| `quality/originals/lip_shut_frames.py` | 2 |
+| `quality/originals/sound_words_ep2.py` | 2 |
+| `quality/originals/voice_takes_words.py` | 2 |
 | `setup_and_render/queue/cpu.sh` | 2 |
 | `story_and_publishing/covers/code/cover_first_style.py` | 2 |
+| `studio/pipeline/lib/finish_kit.py` | 2 |
+| `studio/render/base_older/brick_engine.py` | 2 |
+| `studio/render/covers/cover.py` | 2 |
+| `studio/render/kits/texb.py` | 2 |
+| `studio/render/tools/cpu.sh` | 2 |
+| `studio/render/tools/to_d.py` | 2 |
+| `studio/voice/tests/run_tests.py` | 2 |
 | `voice/originals/REJECTED_high_pitched_shouting/angry_refs.py` | 2 |
 | `voice/originals/REJECTED_high_pitched_shouting/design.py` | 2 |
 | `voice/originals/REJECTED_high_pitched_shouting/fast.py` | 2 |
@@ -126,9 +147,24 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 | `blender-kit/scripts/studio/scripts/_import_ep02.py` | 1 |
 | `blender-kit/scripts/studio/scripts/bank.py` | 1 |
 | `blender-kit/scripts/studio/scripts/lib/tts_local.py` | 1 |
+| `pipeline/tests/render/test_parts.py` | 1 |
+| `quality/originals/cmp_hide.py` | 1 |
+| `quality/originals/final_beside_test.py` | 1 |
+| `quality/originals/listen_angry_or_calm.py` | 1 |
+| `quality/originals/second_reviewer_check.py` | 1 |
+| `quality/originals/sound_words_ep3.py` | 1 |
+| `quality/originals/verify_assembly_ep1.py` | 1 |
 | `sound_and_captions/scripts/lib/tts_local.py` | 1 |
 | `story_and_publishing/covers/code/cover_scene2.py` | 1 |
 | `story_and_publishing/covers/code/text.py` | 1 |
+| `studio/pipeline/lib/machine.py` | 1 |
+| `studio/pipeline/tests/run_tests.py` | 1 |
+| `studio/render/covers/crop.py` | 1 |
+| `studio/render/kits/props_kit.py` | 1 |
+| `studio/render/kits/set_tex.py` | 1 |
+| `studio/render/look/ep3.py` | 1 |
+| `studio/voice/act_line.py` | 1 |
+| `studio/voice/voicelib.py` | 1 |
 | `voice/originals/listen.py` | 1 |
 | `voice/originals/tts_local.py` | 1 |
 | `voice/originals/shouting_ep3/clar.py` | 1 |
@@ -507,11 +543,36 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 | `blender-kit/scripts/studio/scripts/lib/finish_kit.py` | 76 | `C:/Windows/Fonts/` | FONT |
 | `blender-kit/scripts/studio/scripts/lib/finish_kit.py` | 76 | `/System/Library/Fonts/Supplemental/` | FONT |
 | `blender-kit/scripts/studio/scripts/lib/tts_local.py` | 3 | `D:/AI slop for claude/VoiceStudio/scripts` | VOICE |
-| `new_episode/motion_template.py` | 2 | `D:/my_episode/s1` | EXAMPLE |
-| `new_episode/motion_template.py` | 3 | `D:/my_episode/s1/s1_motion.blend` | EXAMPLE |
-| `new_episode/shot_template.py` | 2 | `D:/my_episode/s1` | EXAMPLE |
-| `new_episode/shot_template.py` | 2 | `D:/my_episode/s1/s1_staged.blend` | EXAMPLE |
+| `new_episode/look_template.py` | 2 | `D:/my_episode/s3/s3_motion.blend` | EXAMPLE |
+| `new_episode/look_template.py` | 2 | `D:/my_episode/s3/look_a` | EXAMPLE |
+| `new_episode/motion_template.py` | 2 | `D:/my_episode/s3` | EXAMPLE |
+| `new_episode/motion_template.py` | 3 | `D:/my_episode/s3/s3_motion.blend` | EXAMPLE |
+| `new_episode/shot_template.py` | 2 | `D:/my_episode/s3` | EXAMPLE |
+| `new_episode/shot_template.py` | 2 | `D:/my_episode/s3/s3_staged.blend` | EXAMPLE |
 | `new_episode/shot_template.py` | 8 | `C:/Windows/Fonts` | FONT |
+| `pipeline/render/farm.local.example.json` | 2 | `~/.ssh/authorized_keys` | SSHKEY |
+| `pipeline/render/farm.local.example.json` | 9 | `/Applications/Blender.app/Contents/MacOS/Blender` | MACBLENDER |
+| `pipeline/tests/render/test_parts.py` | 165 | `/Applications/Blender.app/x` | MACBLENDER |
+| `quality/originals/captions_on_stills.py` | 2 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4` | TEMP |
+| `quality/originals/captions_on_stills.py` | 5 | `D:/AI slop for claude/samples/ep2_stills/clip_{k}.png` | PROJECT |
+| `quality/originals/cmp_hide.py` | 2 | `D:/AI slop for claude/render_work/swarm/look4/E4_v3/` | WORK |
+| `quality/originals/final_beside_test.py` | 5 | `D:/AI slop for claude/render_work/` | WORK |
+| `quality/originals/lip_shut_frames.py` | 1 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/S5/skill/scripts` | TEMP |
+| `quality/originals/lip_shut_frames.py` | 3 | `D:/AI slop for claude/VoiceStudio/out/ep2/` | VOICE |
+| `quality/originals/listen_angry_or_calm.py` | 4 | `D:/AI slop for claude/render_work/tools` | WORK |
+| `quality/originals/second_reviewer_check.py` | 177 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/S5` | TEMP |
+| `quality/originals/second_reviewer_example.sh` | 2 | `D:/AI slop for claude` | PROJECT |
+| `quality/originals/second_reviewer_example.sh` | 2 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4` | TEMP |
+| `quality/originals/second_reviewer_example.sh` | 2 | `/c/Users/justi/AppData/Local/Programs/Python/Python313/python.exe` | VENV |
+| `quality/originals/six_frames_sheet.py` | 6 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final` | TEMP |
+| `quality/originals/six_frames_sheet.py` | 6 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/final_B` | TEMP |
+| `quality/originals/six_frames_sheet.py` | 12 | `C:/Windows/Fonts/segoeuib.ttf` | FONT |
+| `quality/originals/sound_words_ep2.py` | 29 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/S7/v2/ep1_full_mix.wav` | TEMP |
+| `quality/originals/sound_words_ep2.py` | 29 | `C:/Users/justi/AppData/Local/Temp/claude/s/005653541762/scratchpad/swarm/look4/S7/v2/ep1_music_sfx.wav` | TEMP |
+| `quality/originals/sound_words_ep3.py` | 3 | `D:/AI slop for claude/studio/build/ep03/audio/` | PROJECT |
+| `quality/originals/verify_assembly_ep1.py` | 4 | `D:/AI slop for claude/samples/ep1_clips_v3` | PROJECT |
+| `quality/originals/voice_takes_words.py` | 4 | `D:/AI slop for claude/VoiceStudio/out/` | VOICE |
+| `quality/originals/voice_takes_words.py` | 4 | `D:/AI slop for claude/VoiceStudio/cache/whisper` | VOICE |
 | `setup_and_render/queue/cpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
 | `setup_and_render/queue/cpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
 | `setup_and_render/queue/gpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
@@ -580,6 +641,51 @@ Folders searched: `blender-kit`, `code_review`, `new_episode`, `quality`, `setup
 | `story_and_publishing/covers/code/cover_first_style.py` | 4 | `C:/Windows/Fonts/impact.ttf` | FONT |
 | `story_and_publishing/covers/code/cover_scene2.py` | 3 | `D:/AI slop for claude/render_work/swarm/look4` | WORK |
 | `story_and_publishing/covers/code/text.py` | 3 | `C:/Windows/Fonts/impact.ttf` | FONT |
+| `studio/pipeline/machine.example.json` | 13 | `D:/AI slop for claude` | PROJECT |
+| `studio/pipeline/machine.example.json` | 13 | `D:/AI slop for claude` | PROJECT |
+| `studio/pipeline/machine.example.json` | 25 | `D:/AI slop for claude/VoiceStudio` | VOICE |
+| `studio/pipeline/machine.example.json` | 26 | `D:/AI slop for claude/VoiceStudio/venv/Scripts/python.exe` | VOICE |
+| `studio/pipeline/machine.example.json` | 29 | `C:/Program Files/Git/bin/bash.exe` | PROGRAM |
+| `studio/pipeline/lib/finish_kit.py` | 76 | `C:/Windows/Fonts/` | FONT |
+| `studio/pipeline/lib/finish_kit.py` | 76 | `/System/Library/Fonts/Supplemental/` | FONT |
+| `studio/pipeline/lib/machine.py` | 40 | `D:/old` | OTHER |
+| `studio/pipeline/tests/run_tests.py` | 153 | `D:/AI slop for claude` | PROJECT |
+| `studio/render/base_older/brick_engine.py` | 722 | `C:/Windows/Fonts/georgiab.ttf` | FONT |
+| `studio/render/base_older/brick_engine.py` | 722 | `C:/Windows/Fonts/timesbd.ttf` | FONT |
+| `studio/render/covers/cover.py` | 3 | `C:/Users/` | OTHER |
+| `studio/render/covers/cover.py` | 4 | `C:/Windows/Fonts/impact.ttf` | FONT |
+| `studio/render/covers/crop.py` | 3 | `C:/Users/` | OTHER |
+| `studio/render/kits/finish_kit.py` | 24 | `C:/Users/` | OTHER |
+| `studio/render/kits/finish_kit.py` | 76 | `C:/Windows/Fonts/` | FONT |
+| `studio/render/kits/finish_kit.py` | 76 | `/System/Library/Fonts/Supplemental/` | FONT |
+| `studio/render/kits/props_kit.py` | 15 | `C:/Windows/Fonts/` | FONT |
+| `studio/render/kits/set_tex.py` | 5 | `C:/Windows/Fonts/` | FONT |
+| `studio/render/kits/texb.py` | 10 | `C:/Windows/Fonts/` | FONT |
+| `studio/render/kits/texb.py` | 160 | `C:/Windows/Fonts/comicbd.ttf` | FONT |
+| `studio/render/look/ep3.py` | 3 | `C:/Users/` | OTHER |
+| `studio/render/tools/cpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
+| `studio/render/tools/cpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
+| `studio/render/tools/farm.py` | 4 | `C:/Users/` | OTHER |
+| `studio/render/tools/farm.py` | 4 | `C:/Windows/System32/OpenSSH/` | PROGRAM |
+| `studio/render/tools/farm.py` | 17 | `/Applications/Blender.app/Contents/MacOS/Blender` | MACBLENDER |
+| `studio/render/tools/final3.py` | 7 | `C:/Users/` | OTHER |
+| `studio/render/tools/final3.py` | 8 | `D:/AI slop for claude/render_work/tmp` | WORK |
+| `studio/render/tools/final3.py` | 57 | `D:/` | DRIVE |
+| `studio/render/tools/final3.py` | 146 | `C:/Program Files/Git/bin/bash.exe` | PROGRAM |
+| `studio/render/tools/gpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
+| `studio/render/tools/gpu.sh` | 2 | `D:/AI slop for claude/render_work/tmp` | WORK |
+| `studio/render/tools/gpu.sh` | 4 | `C:/Users/` | OTHER |
+| `studio/render/tools/still_mac.sh` | 4 | `/c/Users/` | OTHER |
+| `studio/render/tools/still_mac.sh` | 4 | `/c/Windows/System32/OpenSSH` | PROGRAM |
+| `studio/render/tools/still_mac.sh` | 8 | `/Applications/Blender.app/Contents/MacOS/Blender` | MACBLENDER |
+| `studio/render/tools/still_mac.sh` | 8 | `$HOME/$W/$id.blend` | OTHER |
+| `studio/render/tools/still_mac.sh` | 8 | `$HOME/$W/$id.png` | OTHER |
+| `studio/render/tools/to_d.py` | 5 | `C:/Users/` | OTHER |
+| `studio/render/tools/to_d.py` | 5 | `D:/AI slop for claude/render_work/swarm` | WORK |
+| `studio/voice/act_line.py` | 4 | `D:/private/angry.wav` | VOICE |
+| `studio/voice/voicelib.py` | 193 | `C:/Program Files/Git/bin/bash.exe` | PROGRAM |
+| `studio/voice/tests/run_tests.py` | 141 | `D:/AI slop for claude/VoiceStudio/scripts` | VOICE |
+| `studio/voice/tests/run_tests.py` | 141 | `D:/AI slop for claude/render_work/swarm/look4/E3_v3/scream` | WORK |
 | `voice/originals/listen.py` | 4 | `D:/AI slop for claude/render_work/tools` | WORK |
 | `voice/originals/tts_local.py` | 3 | `D:/AI slop for claude/VoiceStudio/scripts` | VOICE |
 | `voice/originals/REJECTED_high_pitched_shouting/angry_refs.py` | 2 | `D:/AI slop for claude/VoiceStudio/scripts` | VOICE |

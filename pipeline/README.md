@@ -34,7 +34,7 @@ All programs that use the graphics card must use the same work folder, because t
 1. **Settings file.** Write `WORK/episodes/ep05/episode.json`. It needs a list `shots`; each has an `id` and `frames` (24 for each second).
    `new_episode/` and `sound_and_checks/README.md` explain the rest.
 2. **Scenes.** Build each shot (see "Moves and scenes"). Look at the moving test film.
-3. **Release.** This freezes a copy of a scene that you have looked at:
+3. **Release.** This freezes a copy of a scene that you have looked at. Its number of frames must equal the settings file, or it is refused:
    `python render/farm.py 5 release s1 "FOLDER OF THE SCENE" "seen by me, 24 Dec"`
 4. **Render.** `python render/farm.py 5 serve go` works until every shot is final. The word `go` is your yes to use the graphics card.
    Shots may be released later, while it runs. Only some shots: `python render/farm.py 5 run s1,s3 go`.

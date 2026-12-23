@@ -24,7 +24,7 @@ def run(cmd, t=60):
 
 def python():
     v = platform.python_version(); (ok if sys.version_info[:2] == (3, 13) else miss)("Python 3.13", f"this is {v} at {sys.executable}")
-    if sys.prefix == sys.base_prefix: note("own environment (venv)", "you are using the system Python; SETUP.md step 2 makes a separate one")
+    if sys.prefix == sys.base_prefix: note("own environment (venv)", "you are using the system Python; SETUP.md step 3 makes a separate one")
 
 
 def packages():
@@ -83,8 +83,8 @@ def kit():
     else: ok("kit files", f"all {n} are there")
     if other: note("changed kit files", f"{len(other)} differ from the saved list, first: {', '.join(other[:4])}")
     elif not gone: ok("kit content", "every file has the saved " + ("content" if "--exact" in sys.argv else "size (use --exact to compare content)"))
-    if not os.path.isfile(os.path.join(KIT, "studio_farm", "portable.py")): note("kit/studio_farm", "not in the kit; studio.py needs it (SETUP.md, step 6)")
-    if not any(os.path.isfile(os.path.join(KIT, *d, "ep1_clips.py")) for d in ((), ("skill", "scripts"))): note("kit/ep1_clips.py", "not in the kit; studio_build.py uses it (SETUP.md, step 6)")
+    if not os.path.isfile(os.path.join(KIT, "studio_farm", "portable.py")): note("kit/studio_farm", "only the old studio.py needs it (SETUP.md, 'Only for the old programs')")
+    if not any(os.path.isfile(os.path.join(KIT, *d, "ep1_clips.py")) for d in ((), ("skill", "scripts"))): note("kit/ep1_clips.py", "only the old studio_build.py uses it (SETUP.md, 'Only for the old programs')")
 
 
 def scenes():
@@ -99,7 +99,9 @@ def rest():
     free = shutil.disk_usage(ROOT).free / 2**30; (ok if free >= 12 else note)("free disk space", f"{free:.0f} GB" + ("" if free >= 12 else "; the queue scripts wait below 12 GB"))
     f = "/System/Library/Fonts/Supplemental/Arial Bold.ttf" if MAC else os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts", "arialbd.ttf")
     (ok if os.path.isfile(f) else note)("Arial Bold font", f)
-    if MAC: note("Windows fonts", "some scripts ask for C:/Windows/Fonts; see PATHS.md")
+    if MAC:
+        have = {n for d in ("/Library/Fonts", os.path.expanduser("~/Library/Fonts")) for _, _, c in os.walk(d) for n in c}; gone = [n for n in ("cambria.ttc", "cambriab.ttf", "arialbd.ttf", "georgiab.ttf") if n not in have]
+        (miss if gone else ok)("fonts for the kit", "run  python setup_and_render/mac_fonts.py" if gone else "")
 
 
 print(f"Checking {platform.system()} {platform.release()} {platform.machine()}, repository {ROOT}\n")

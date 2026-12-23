@@ -7,7 +7,9 @@ Finished videos are **not** in here on purpose. This is for making new ones and 
 
 | I want to... | Go to |
 |---|---|
-| Set up a computer | [setup_and_render](setup_and_render/README.md) |
+| Start on a new computer, one page | [FIRST_DAY](setup_and_render/FIRST_DAY.md) |
+| Set up everything in detail | [SETUP](setup_and_render/SETUP.md) |
+| Use a Mac | [MAC](setup_and_render/MAC.md) (not tested on a Mac) |
 | Make a new episode, step by step | [new_episode](new_episode/README.md) |
 | Write a script and post a video | [story_and_publishing](story_and_publishing/README.md) |
 | Make or change a character, outfit, place or prop | [characters_and_sets](characters_and_sets/README.md) |
@@ -16,6 +18,20 @@ Finished videos are **not** in here on purpose. This is for making new ones and 
 | Check and grade a video | [quality](quality/README.md) |
 | Use the repaired video program | [pipeline](pipeline/README.md) |
 | See how good the program is, and what to improve | [code_review](code_review/README.md) |
+
+## One episode, in this order
+
+1. Set up the computer once: [FIRST_DAY](setup_and_render/FIRST_DAY.md).
+2. Script: [story_and_publishing](story_and_publishing/README.md).
+3. Settings file: copy `new_episode/episode_template.json` to `WORK/episodes/ep05/episode.json` and fill it in. `WORK` is your work folder ([SETUP](setup_and_render/SETUP.md), step 7).
+4. Voices **before** movement, because the mouth needs the real times: [voice](voice/README.md), then [pipeline/sound_and_checks](pipeline/sound_and_checks/README.md).
+5. Build each shot: [pipeline/scenes](pipeline/scenes/README.md). A shot must have exactly as many frames as the settings file says.
+6. Small sample pictures. Look at them, show them, repair.
+7. Release, render, sound, film, check: [pipeline](pipeline/README.md).
+8. Grade it: [quality](quality/README.md). Then post it.
+
+**Two routes exist.** `new_episode` also describes an older route with its own settings file in `sound_and_captions/config`. Do not mix them: one episode, one settings file. For something new, use the pipeline.
+**Which window?** Commands with `export`, `mkdir -p` or `$PY` are for Git Bash. The others also work in PowerShell. First do step 4 of [SETUP](setup_and_render/SETUP.md) in every new window.
 
 ## Learn from real shots
 

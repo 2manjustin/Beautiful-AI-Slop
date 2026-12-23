@@ -146,6 +146,7 @@ def script(md):
     return o
 def ocr(files, out):
     if not files: return {}
+    if os.name != "nt": print("  NOT CHECKED  captions cannot be read here: ocr.ps1 needs Windows. Ignore caption problems below and read them yourself.", flush=True); return {}
     ap = lambda p: os.path.abspath(p).replace("/", "\\"); open(out + "/ocr.txt", "w", encoding="utf-8").write("\n".join(ap(p) for p in files)); run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", HERE + "/ocr.ps1", out + "/ocr.txt", out + "/ocr_out.txt"]); r = {}
     if os.path.exists(out + "/ocr_out.txt"):
         for l in open(out + "/ocr_out.txt", encoding="utf-8-sig"): a, _, b = l.rstrip("\n").partition("\t"); r[os.path.basename(a)] = b

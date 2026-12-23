@@ -22,7 +22,7 @@ The two scene programs were tried on 23 December 2026: they build a real scene a
 1. Set up the computer: `../setup_and_render/SETUP.md`. `check_setup.py` must say READY.
 2. Open Git Bash in this folder and write (change the paths to yours):
 
-       PY="C:/Users/justi/.cache/brick-sitcom/venv/Scripts/python.exe -X utf8"
+       PY="python -X utf8"          # the Python environment you made and switched on in SETUP, step 4
        WORK="D:/video_work/ep05"
        mkdir -p "$WORK" D:/video_work/tmp
        export TMP=D:/video_work/tmp TEMP=D:/video_work/tmp
@@ -32,7 +32,7 @@ The programs find `blender-kit` by themselves. If it is somewhere else: `export 
 
 ## The route
 
-If there is a folder `../pipeline`, read its README too. A repaired version of the sound and render programs was being made there when this was written.
+**For a new episode use the repaired programs in `../pipeline`** (read its README). Steps 1, 4 to 7 below are used with it. Steps 2, 3, 8 and 9 here describe the older route.
 
 ### 1. Script
 Write it with `../story_and_publishing/script_template.md` and the rules beside it.

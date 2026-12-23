@@ -12,7 +12,7 @@ Date: 2026-12-23. Nothing in the program was changed. These are notes and propos
 
 **What was looked at:** `blender-kit/scripts/` (`studio`, `render_farm3`, `beauty`, `shot_examples`), `E4/shots/kit`, `E4/cast`, `E4/places`, plus the real logs and some finished pictures of Episodes 2, 3 and 4. The pipeline files were read closely. The large figure, set and prop libraries were imported and skimmed, not read line by line.
 
-The small test programs are in `D:/AI slop for claude/render_work/tmp/kit_agents/code_review` (`sim.py` for the farm, `t1_floor.py` for the quality floor, `t3.py` for finished shots and captions).
+The small test programs are not in this repository. They are on the original PC (folder `render_work/tmp/kit_agents/code_review`: `sim.py` for the farm, `t1_floor.py` for the quality floor, `t3.py` for finished shots and captions).
 
 **What was not done:** no rendering, no voice making, no connection to the MacBook, no finished film watched, no sound listened to.
 

@@ -21,8 +21,7 @@ It works without a graphics card. Only making new voices needs one.
 
 ## Before you start
 
-- Python with `numpy` and `Pillow`, and `ffmpeg`. On this PC:
-  `C:/Users/justi/.cache/brick-sitcom/venv/Scripts/python.exe -X utf8` (called `PY` below).
+- Python with `numpy` and `Pillow`, and `ffmpeg`. `PY` below means `python -X utf8` with the Python from `../setup_and_render/SETUP.md`, step 4.
 - The program keeps finished sounds in the computer's temp folder, which is on drive C. To use drive D, set this first in the same window:
   - PowerShell: `$env:TMP="D:/kit_tmp"; $env:TEMP="D:/kit_tmp"` (the folder must exist)
   - Git Bash: `export TMP=D:/kit_tmp TEMP=D:/kit_tmp`

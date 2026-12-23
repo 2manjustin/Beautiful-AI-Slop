@@ -24,7 +24,7 @@ Everything runs on your own computer with free models. This folder holds the thr
 
 ## Before the first line
 1. Do the setup in [MODELS.md](MODELS.md). You need a Windows PC with an NVIDIA card (8 GB is enough) and `ffmpeg`.
-2. Use Git Bash. Go into `voice/tools` and set the places. On the PC this was made on:
+2. Use Git Bash. Go into `voice/tools` and set the places. On the PC this was made on (on another computer change only the first line and `VOICE` to your own folders):
 ```bash
 VS="D:/AI slop for claude/VoiceStudio"
 export VOICE_MODELS="$VS/models" WHISPER_DIR="$VS/cache/whisper" PYTHONUTF8=1

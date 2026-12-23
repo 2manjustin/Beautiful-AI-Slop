@@ -33,7 +33,7 @@ Episode 5 is the example. WORK is your work folder (see `pipeline/README.md`).
 
        PY -X utf8 sound_and_checks/captions.py 5 --sheet captions.jpg
 
-5. **Preview.** Works before the pictures are finished. Missing shots are shown as a card:
+5. **Preview.** Needs all voices first. Works before the pictures are finished. Missing shots are shown as a card:
 
        PY -X utf8 sound_and_checks/make_film.py 5 --preview
 
@@ -114,7 +114,7 @@ Write them into `paths.local.json` in the `pipeline` folder. It is never committ
 
 | Name | What for |
 |---|---|
-| `words_python` | the Python that has Whisper, for the word times |
+| `words_python` | the Python that has Whisper, for the word times. See `../../setup_and_render/SETUP.md`, step 10 |
 | `voice_studio` | the folder of VoiceStudio, only for `--make-voices` and `--reroll` |
 
 Own effects go into `WORK/assets/sfx_own` as `NAME.wav`. This folder is made by itself.

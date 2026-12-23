@@ -29,9 +29,9 @@ These rules come from `rubric_sources/WOULD_JUSTIN_WANT_IT.md`, which the user a
 
 ## Before you start
 
-You need Python with `numpy` and `Pillow`, and `ffmpeg`. The elbow and cuff checks also need Blender's Python package `bpy`. On this PC that is:
+You need Python with `numpy` and `Pillow`, and `ffmpeg`. The elbow and cuff checks also need Blender's Python package `bpy`. `PY` below means the Python from `../setup_and_render/SETUP.md`, step 4:
 
-    PY = C:/Users/justi/.cache/brick-sitcom/venv/Scripts/python.exe -X utf8
+    PY = python -X utf8
 
 Run the commands below from this `quality` folder. Put quotation marks round a path that has spaces. Every check ends with a line that says OK or FAIL. FAULT must be repaired. "look" means: open that frame and decide.
 
