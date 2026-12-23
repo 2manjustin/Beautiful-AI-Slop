@@ -1,0 +1,1447 @@
+{
+ "_": "Episode 2 V3, owned by E2_v3/sound. Times are seconds from the start of the shot, frames at 24 fps, first_frame counts from 0 in the film. A line may run over several shots (part): each shot lists only its own words; vo true = heard, mouth not in the picture. Sounds hang on the beats: write to the sound helper before moving one. silence = everything stops, .2 s before the punchline or Mom's interruption.",
+ "status": "MEASURED, final takes",
+ "estimated": false,
+ "provisional": false,
+ "fps": 24,
+ "order": [
+  "s1",
+  "s2",
+  "s3",
+  "s4a",
+  "s4b",
+  "s4c",
+  "s5a",
+  "s5b",
+  "s5c",
+  "s6",
+  "s7a",
+  "s7b",
+  "s7c",
+  "s8",
+  "s9a",
+  "s9b"
+ ],
+ "frames": 1036,
+ "length": 43.1667,
+ "voices": [
+  {
+   "id": "1_mom",
+   "english_from": 1.8,
+   "start": 1.8,
+   "end": 2.84,
+   "file": "voices/1_mom_5e0741.wav",
+   "lead": 0.04
+  },
+  {
+   "id": "2_leo",
+   "english_from": 3.7183,
+   "start": 3.7083,
+   "end": 5.7583,
+   "file": "voices/2_leo_0d4219.wav",
+   "lead": 0.04
+  },
+  {
+   "id": "3_mom",
+   "english_from": 9.285,
+   "start": 9.275,
+   "end": 10.645,
+   "file": "voices/3_mom_c28c47.wav",
+   "lead": 0.04
+  },
+  {
+   "id": "4_mom",
+   "english_from": 12.6017,
+   "start": 11.9417,
+   "end": 18.6517,
+   "file": "voices/4_mom_fcc99f.wav",
+   "lead": 0.03
+  },
+  {
+   "id": "5_leo",
+   "english_from": 20.4683,
+   "start": 20.4583,
+   "end": 23.4183,
+   "file": "voices/5_leo_e98cce.wav",
+   "lead": 0.04
+  },
+  {
+   "id": "6_mom",
+   "english_from": 38.1767,
+   "start": 38.1667,
+   "end": 39.6167,
+   "file": "voices/6_mom_298963.wav",
+   "lead": 0.04
+  }
+ ],
+ "clips": {
+  "s1": {
+   "length": 1.5,
+   "frames": 36,
+   "first_frame": 0,
+   "start": 0.0,
+   "beats": {
+    "slap": 0.375
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s2": {
+   "length": 1.7083333333333333,
+   "frames": 41,
+   "first_frame": 36,
+   "start": 1.5,
+   "beats": {
+    "whip": 0.0,
+    "whip_end": 0.25,
+    "boom": 1.37
+   },
+   "lines": [
+    {
+     "id": "1_mom",
+     "part": "1 of 1",
+     "who": "MOM",
+     "vo": false,
+     "text": "Dishes. Now.",
+     "t0": 0.3,
+     "t1": 1.34,
+     "words": [
+      [
+       "Dishes",
+       0.3,
+       0.72
+      ],
+      [
+       "Now",
+       0.88,
+       1.33
+      ]
+     ],
+     "talking": [
+      [
+       0.3,
+       0.72
+      ],
+      [
+       0.88,
+       1.33
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/mom_1_t3.wav",
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/1_mom_5e0741.wav",
+     "file_starts_at": 0.26,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.92,
+      1.0,
+      0.56,
+      0.46,
+      0.46,
+      0.65,
+      0.54,
+      0.29,
+      0.01,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.94,
+      0.97,
+      0.92,
+      0.86,
+      0.83,
+      0.79,
+      0.71,
+      0.58,
+      0.5,
+      0.41,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s3": {
+   "length": 3.0,
+   "frames": 72,
+   "first_frame": 77,
+   "start": 3.2083,
+   "beats": {
+    "grab": 0.0,
+    "twist": 0.08,
+    "twist_end": 0.5,
+    "slam": 1.19
+   },
+   "lines": [
+    {
+     "id": "2_leo",
+     "part": "1 of 1",
+     "who": "TEEN",
+     "vo": false,
+     "text": "Ten minutes. Eight words left.",
+     "t0": 0.5,
+     "t1": 2.55,
+     "words": [
+      [
+       "Ten",
+       0.51,
+       0.74
+      ],
+      [
+       "minutes",
+       0.74,
+       1.14
+      ],
+      [
+       "Eight",
+       1.67,
+       1.8
+      ],
+      [
+       "words",
+       1.8,
+       2.06
+      ],
+      [
+       "left",
+       2.06,
+       2.42
+      ]
+     ],
+     "talking": [
+      [
+       0.51,
+       1.14
+      ],
+      [
+       1.67,
+       2.42
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/leo_1_t4.wav",
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/2_leo_0d4219.wav",
+     "file_starts_at": 0.46,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.02,
+      0.1,
+      0.33,
+      0.8,
+      0.94,
+      0.82,
+      0.81,
+      0.8,
+      0.97,
+      0.97,
+      0.77,
+      0.68,
+      0.43,
+      0.0,
+      0.37,
+      0.28,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.55,
+      0.94,
+      0.86,
+      0.75,
+      0.12,
+      0.0,
+      0.45,
+      0.97,
+      1.0,
+      1.0,
+      0.83,
+      0.38,
+      0.5,
+      0.59,
+      0.91,
+      0.98,
+      0.91,
+      0.61,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s4a": {
+   "length": 1.8333333333333333,
+   "frames": 44,
+   "first_frame": 149,
+   "start": 6.2083,
+   "beats": {
+    "nod": 0.06,
+    "walk": 0.42,
+    "steps": 1.21,
+    "step1": 1.21,
+    "step2": 1.56
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s4b": {
+   "length": 0.8333333333333334,
+   "frames": 20,
+   "first_frame": 193,
+   "start": 8.0417,
+   "beats": {
+    "word1": 0.1,
+    "word2": 0.42
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s4c": {
+   "length": 2.4166666666666665,
+   "frames": 58,
+   "first_frame": 213,
+   "start": 8.875,
+   "beats": {
+    "silence": 0.0,
+    "pop": 0.2,
+    "freeze": 0.28
+   },
+   "lines": [
+    {
+     "id": "3_mom",
+     "part": "1 of 1",
+     "who": "MOM",
+     "vo": false,
+     "text": "So… you're not doing the dishes?",
+     "t0": 0.4,
+     "t1": 1.77,
+     "words": [
+      [
+       "So",
+       0.41,
+       0.54
+      ],
+      [
+       "you're",
+       0.54,
+       0.74
+      ],
+      [
+       "not",
+       0.74,
+       0.88
+      ],
+      [
+       "doing",
+       0.88,
+       1.1
+      ],
+      [
+       "the",
+       1.1,
+       1.26
+      ],
+      [
+       "dishes",
+       1.26,
+       1.76
+      ]
+     ],
+     "talking": [
+      [
+       0.41,
+       1.76
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/mom_2_t4.wav",
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/3_mom_c28c47.wav",
+     "file_starts_at": 0.36,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.07,
+      0.16,
+      0.85,
+      1.0,
+      0.99,
+      0.86,
+      0.96,
+      0.95,
+      1.0,
+      0.99,
+      0.97,
+      0.89,
+      0.45,
+      0.0,
+      0.79,
+      0.91,
+      0.91,
+      0.93,
+      0.99,
+      0.92,
+      0.8,
+      0.41,
+      0.77,
+      0.88,
+      0.57,
+      0.48,
+      0.25,
+      0.7,
+      0.7,
+      0.68,
+      0.25,
+      0.15,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s5a": {
+   "length": 3.9583333333333335,
+   "frames": 95,
+   "first_frame": 271,
+   "start": 11.2917,
+   "beats": {
+    "point": 0.12,
+    "violin": 0.3
+   },
+   "lines": [
+    {
+     "id": "4_mom",
+     "part": "1 of 3",
+     "who": "MOM",
+     "vo": false,
+     "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?",
+     "t0": 0.65,
+     "t1": 3.958,
+     "words": [
+      [
+       "Am",
+       1.31,
+       1.4
+      ],
+      [
+       "I",
+       1.4,
+       1.56
+      ],
+      [
+       "annoying",
+       1.56,
+       2.2
+      ],
+      [
+       "Be",
+       2.2,
+       2.28
+      ],
+      [
+       "honest",
+       2.28,
+       2.8
+      ],
+      [
+       "I",
+       2.8,
+       2.86
+      ],
+      [
+       "work",
+       2.86,
+       3.04
+      ],
+      [
+       "twelve",
+       3.04,
+       3.34
+      ],
+      [
+       "hours",
+       3.34,
+       3.94
+      ]
+     ],
+     "talking": [
+      [
+       0.66,
+       1.08
+      ],
+      [
+       1.31,
+       3.94
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/mom_3_MANDARIN_t7.wav",
+     "say_words": [
+      [
+       "āi",
+       0.66,
+       0.87
+      ],
+      [
+       "yā",
+       0.87,
+       1.08
+      ],
+      [
+       "Am",
+       1.31,
+       1.4
+      ],
+      [
+       "I",
+       1.4,
+       1.56
+      ],
+      [
+       "annoying",
+       1.56,
+       2.2
+      ],
+      [
+       "Be",
+       2.2,
+       2.28
+      ],
+      [
+       "honest",
+       2.28,
+       2.8
+      ],
+      [
+       "I",
+       2.8,
+       2.86
+      ],
+      [
+       "work",
+       2.86,
+       3.04
+      ],
+      [
+       "twelve",
+       3.04,
+       3.34
+      ],
+      [
+       "hours",
+       3.34,
+       3.94
+      ]
+     ],
+     "mandarin": [
+      [
+       0.66,
+       1.08
+      ]
+     ],
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/4_mom_fcc99f.wav",
+     "file_starts_at": 0.62,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.68,
+      0.91,
+      0.97,
+      0.97,
+      1.0,
+      0.95,
+      0.77,
+      0.6,
+      0.44,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.85,
+      0.95,
+      1.0,
+      1.0,
+      1.0,
+      0.93,
+      0.79,
+      0.83,
+      0.96,
+      1.0,
+      1.0,
+      0.98,
+      0.94,
+      0.94,
+      0.91,
+      0.87,
+      0.88,
+      0.87,
+      0.91,
+      0.91,
+      0.52,
+      0.85,
+      0.92,
+      0.79,
+      0.34,
+      0.69,
+      0.82,
+      0.85,
+      0.85,
+      0.87,
+      0.85,
+      0.56,
+      0.26,
+      0.0,
+      0.0,
+      0.46,
+      0.89,
+      0.94,
+      0.85,
+      0.93,
+      0.91,
+      0.85,
+      0.55,
+      0.0,
+      0.38,
+      0.09,
+      0.46,
+      0.96,
+      1.0,
+      0.99,
+      0.82,
+      0.45,
+      0.4,
+      0.65,
+      0.89,
+      0.92,
+      0.87,
+      0.77,
+      0.76,
+      0.73,
+      0.74,
+      0.42,
+      0.01
+     ]
+    }
+   ]
+  },
+  "s5b": {
+   "length": 1.75,
+   "frames": 42,
+   "first_frame": 366,
+   "start": 15.25,
+   "beats": {
+    "raise_cup": 0.0,
+    "lips": 0.72,
+    "slurp": 0.77,
+    "eyes_hidden": 1.27
+   },
+   "lines": [
+    {
+     "id": "4_mom",
+     "part": "2 of 3",
+     "who": "MOM",
+     "vo": true,
+     "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?",
+     "t0": 0,
+     "t1": 1.75,
+     "words": [
+      [
+       "I",
+       0.082,
+       0.202
+      ],
+      [
+       "ask",
+       0.202,
+       0.462
+      ],
+      [
+       "one",
+       0.462,
+       0.722
+      ],
+      [
+       "tiny",
+       0.722,
+       1.022
+      ],
+      [
+       "thing",
+       1.022,
+       1.532
+      ],
+      [
+       "and",
+       1.622,
+       1.722
+      ]
+     ],
+     "talking": [
+      [
+       0.082,
+       1.162
+      ],
+      [
+       1.252,
+       1.532
+      ],
+      [
+       1.622,
+       1.75
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/mom_3_MANDARIN_t7.wav",
+     "say_words": [
+      [
+       "I",
+       0.082,
+       0.202
+      ],
+      [
+       "ask",
+       0.202,
+       0.462
+      ],
+      [
+       "one",
+       0.462,
+       0.722
+      ],
+      [
+       "tiny",
+       0.722,
+       1.022
+      ],
+      [
+       "thing",
+       1.022,
+       1.532
+      ],
+      [
+       "and",
+       1.622,
+       1.722
+      ]
+     ],
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/4_mom_fcc99f.wav",
+     "file_starts_at": -3.3383,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s5c": {
+   "length": 2.4583333333333335,
+   "frames": 59,
+   "first_frame": 408,
+   "start": 17.0,
+   "beats": {
+    "silence": 0.492
+   },
+   "lines": [
+    {
+     "id": "4_mom",
+     "part": "3 of 3",
+     "who": "MOM",
+     "vo": false,
+     "text": "Am I annoying? Be honest. I work twelve hours, I ask one tiny thing—and you set a timer on your own mother?",
+     "t0": 0,
+     "t1": 1.652,
+     "words": [
+      [
+       "you",
+       0,
+       0.092
+      ],
+      [
+       "set",
+       0.092,
+       0.272
+      ],
+      [
+       "a",
+       0.272,
+       0.392
+      ],
+      [
+       "timer",
+       0.392,
+       0.692
+      ],
+      [
+       "on",
+       0.692,
+       0.872
+      ],
+      [
+       "your",
+       0.872,
+       0.992
+      ],
+      [
+       "own",
+       0.992,
+       1.192
+      ],
+      [
+       "mother",
+       1.192,
+       1.632
+      ]
+     ],
+     "talking": [
+      [
+       0,
+       1.632
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/mom_3_MANDARIN_t7.wav",
+     "say_words": [
+      [
+       "you",
+       0,
+       0.092
+      ],
+      [
+       "set",
+       0.092,
+       0.272
+      ],
+      [
+       "a",
+       0.272,
+       0.392
+      ],
+      [
+       "timer",
+       0.392,
+       0.692
+      ],
+      [
+       "on",
+       0.692,
+       0.872
+      ],
+      [
+       "your",
+       0.872,
+       0.992
+      ],
+      [
+       "own",
+       0.992,
+       1.192
+      ],
+      [
+       "mother",
+       1.192,
+       1.632
+      ]
+     ],
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/4_mom_fcc99f.wav",
+     "file_starts_at": -5.0883,
+     "mouth_open_per_frame": [
+      0.99,
+      1.0,
+      1.0,
+      0.57,
+      0.29,
+      0.64,
+      0.89,
+      0.65,
+      0.83,
+      0.73,
+      0.0,
+      0.08,
+      0.61,
+      0.79,
+      0.78,
+      0.76,
+      0.83,
+      0.81,
+      0.8,
+      0.78,
+      0.77,
+      0.73,
+      0.71,
+      0.67,
+      0.47,
+      0.27,
+      0.66,
+      0.8,
+      0.81,
+      0.84,
+      0.79,
+      0.75,
+      0.7,
+      0.71,
+      0.47,
+      0.77,
+      0.73,
+      0.7,
+      0.5,
+      0.12,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s6": {
+   "length": 5.458333333333333,
+   "frames": 131,
+   "first_frame": 467,
+   "start": 19.4583,
+   "beats": {
+    "turn": 0.12,
+    "turn_end": 0.6,
+    "tap": 1.41,
+    "type": 4.06,
+    "type_end": 5.458
+   },
+   "lines": [
+    {
+     "id": "5_leo",
+     "part": "1 of 1",
+     "who": "TEEN",
+     "vo": false,
+     "text": "Eight minutes fifty-five. Then I'm all yours.",
+     "t0": 1.0,
+     "t1": 3.96,
+     "words": [
+      [
+       "Eight",
+       1.01,
+       1.18
+      ],
+      [
+       "minutes",
+       1.18,
+       1.46
+      ],
+      [
+       "fifty-five",
+       1.46,
+       2.3
+      ],
+      [
+       "Then",
+       2.7,
+       2.8
+      ],
+      [
+       "I'm",
+       2.8,
+       3.18
+      ],
+      [
+       "all",
+       3.18,
+       3.42
+      ],
+      [
+       "yours",
+       3.42,
+       3.94
+      ]
+     ],
+     "talking": [
+      [
+       1.01,
+       2.3
+      ],
+      [
+       2.7,
+       3.94
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/leo_2_t1.wav",
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/5_leo_e98cce.wav",
+     "file_starts_at": 0.96,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.72,
+      0.95,
+      0.76,
+      0.26,
+      0.0,
+      0.25,
+      0.8,
+      1.0,
+      0.8,
+      0.91,
+      0.8,
+      0.0,
+      0.53,
+      0.5,
+      0.04,
+      0.03,
+      1.0,
+      0.68,
+      0.0,
+      0.08,
+      0.72,
+      0.53,
+      0.01,
+      0.0,
+      0.97,
+      0.95,
+      0.91,
+      0.88,
+      0.86,
+      0.85,
+      0.17,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.72,
+      0.98,
+      0.81,
+      0.55,
+      0.0,
+      0.5,
+      0.85,
+      0.94,
+      0.96,
+      1.0,
+      0.8,
+      0.65,
+      0.0,
+      0.02,
+      1.0,
+      1.0,
+      1.0,
+      0.99,
+      0.8,
+      0.44,
+      0.5,
+      0.97,
+      0.97,
+      0.92,
+      0.84,
+      0.72,
+      0.59,
+      0.28,
+      0.48,
+      0.39,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s7a": {
+   "length": 1.0,
+   "frames": 24,
+   "first_frame": 598,
+   "start": 24.9167,
+   "beats": {
+    "type": 0.0,
+    "saved": 0.62
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s7b": {
+   "length": 1.25,
+   "frames": 30,
+   "first_frame": 622,
+   "start": 25.9167,
+   "beats": {
+    "close": 0.04,
+    "click": 0.3,
+    "tick": 0.5,
+    "grab": 0.75,
+    "rush": 0.81
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s7c": {
+   "length": 5.5,
+   "frames": 132,
+   "first_frame": 652,
+   "start": 27.1667,
+   "beats": {
+    "cut1": 1.8,
+    "cut2": 3.7,
+    "count12": 0.3,
+    "count28": 1.8,
+    "count40": 4.8
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s8": {
+   "length": 5.0,
+   "frames": 120,
+   "first_frame": 784,
+   "start": 32.6667,
+   "beats": {
+    "drop": 0.8,
+    "silence": 0.9,
+    "ring": 1.1,
+    "ring_end": 2.1,
+    "sit": 2.2,
+    "chime": 2.3,
+    "piano": 2.5,
+    "music_out": 4.8
+   },
+   "lines": [],
+   "fixed": true
+  },
+  "s9a": {
+   "length": 3.0,
+   "frames": 72,
+   "first_frame": 904,
+   "start": 37.6667,
+   "beats": {
+    "scratch": 0.05,
+    "peek": 0.05,
+    "twist": 0.98,
+    "twist_end": 1.48,
+    "set": 2.05
+   },
+   "lines": [
+    {
+     "id": "6_mom",
+     "part": "1 of 1",
+     "who": "MOM",
+     "vo": false,
+     "text": "Trash. Ten minutes.",
+     "t0": 0.5,
+     "t1": 1.95,
+     "words": [
+      [
+       "Trash",
+       0.51,
+       0.95
+      ],
+      [
+       "Ten",
+       1.32,
+       1.5
+      ],
+      [
+       "minutes",
+       1.5,
+       1.94
+      ]
+     ],
+     "talking": [
+      [
+       0.51,
+       0.95
+      ],
+      [
+       1.32,
+       1.94
+      ]
+     ],
+     "estimated": false,
+     "take": "D:/AI slop for claude/VoiceStudio/out/ep2_v3/mom_4_t8.wav",
+     "wav": "D:/AI slop for claude/render_work/swarm/look4/E2_v3/sound/voices/6_mom_298963.wav",
+     "file_starts_at": 0.46,
+     "mouth_open_per_frame": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.39,
+      0.98,
+      1.0,
+      0.94,
+      0.81,
+      0.57,
+      0.45,
+      0.24,
+      0.18,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.49,
+      0.73,
+      1.0,
+      0.91,
+      0.94,
+      0.97,
+      1.0,
+      0.95,
+      0.93,
+      0.85,
+      0.69,
+      0.17,
+      0.0,
+      0.19,
+      0.29,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "s9b": {
+   "length": 2.5,
+   "frames": 60,
+   "first_frame": 976,
+   "start": 40.6667,
+   "beats": {
+    "shutdown": 0.45,
+    "blink": 1.2,
+    "tick1": 0.75,
+    "tick2": 1.75
+   },
+   "lines": [],
+   "fixed": true
+  }
+ }
+}

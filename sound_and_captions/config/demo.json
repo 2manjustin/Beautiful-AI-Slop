@@ -1,0 +1,37 @@
+{
+ "_": "Smallest complete settings file. Copy it to config/epXX.json for a new episode. Pictures are left out: this file only makes sound, captions and boxes.",
+ "episode": 0, "title": "Demo", "fps": 24, "size": [1080, 1920], "max_seconds": 45.0,
+ "loudness": {"lufs": -14.0, "true_peak": -1.0},
+ "open_loop": {"question": "What is the essay about?", "opens": "s1", "second_loop": "s2", "answered": "s3", "hidden": ["dumpling"], "hidden_until": "s3"},
+ "props": [{"name": "kitchen timer", "planted": "s1.slam", "returns": "s3.ring"}],
+ "shots": [
+  {"id": "s1", "frames": 84, "visual": "Leo at the laptop, a timer lands on the table", "beats": {"slam": 0.3}, "pictures": {}},
+  {"id": "s2", "frames": 96, "visual": "Mom pops up", "beats": {"pop": 0.4}, "pictures": {}},
+  {"id": "s3", "frames": 144, "visual": "The answer", "beats": {"scratch": 0.1, "ring": 5.2}, "pictures": {}}
+ ],
+ "vo_lines": [
+  {"id": "1_leo", "character": "leo", "text": "One hour left. This essay is my whole life.", "at": "s1+0.5"},
+  {"id": "2_mom", "character": "mom", "text": "Still not finished? Dishes. Now.", "at": "s2+0.7"},
+  {"id": "3_leo", "character": "leo", "text": "It is about ONE GIANT DUMPLING!", "yell_from": "ONE", "at": "s3+0.5"},
+  {"id": "4_grandpa", "character": "grandpa", "text": "He writes like his father.", "say": "他写得像他爸爸。", "at": "s3+3.0"}
+ ],
+ "sfx": [
+  {"sound": "timer_slam", "at": "s1.slam", "gain": 2, "bus": "front"},
+  {"sound": "timer_tick", "at": "s1.slam+0.2", "gain": -12, "until": "s2", "fill": true},
+  {"sound": "cartoon_pop", "at": "s2.pop", "gain": 3},
+  {"sound": "vine_boom", "at": "s2.pop+0.02", "gain": 3, "bus": "front"},
+  {"sound": "record_scratch", "at": "s3.scratch", "gain": 2},
+  {"sound": "timer_ring", "at": "s3.ring", "gain": 0, "bus": "free", "until": "s3.end", "opts": {"length": 0.8, "on": 0.6}}
+ ],
+ "music": [
+  {"style": "lofi", "from": "s1", "until": "s2.pop", "gain": -4, "fade_in": 0.3},
+  {"style": "piano", "from": "s3+2.6", "until": "s3.end", "gain": -4, "opts": {"peak": 0}}
+ ],
+ "music_mute_windows": [{"before": "s2.pop", "seconds": 0.2, "why": "Mom pops up"}],
+ "hud_states": [
+  {"title": "TIMER: 60:00", "color": "cyan", "from": "s1.slam", "to": "s1.end"},
+  {"title": "MOM AGGRO: 80%", "color": "orange", "bar": 0.8, "from": "s2.pop", "to": "s2.end"},
+  {"title": "ESSAY: DUMPLING", "color": "green", "from": "3_leo:DUMPLING", "to": "s3.end"}
+ ],
+ "captions": {"strict": true, "overrides": []}
+}

@@ -1,0 +1,9 @@
+# recordings, takes and models stay on the computer; only the locked voices belong in the repository
+*.wav
+*.mp3
+*.m4a
+*.mp4
+!voices/*/voice.wav
+out/
+models/
+__pycache__/

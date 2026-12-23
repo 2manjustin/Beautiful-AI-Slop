@@ -1,0 +1,28 @@
+Last Stop, Lost Time
+Timed pilot script  |  33 seconds  |  Wordless suspense | Route 9 terminus, after dark
+Cast  Mara, a night bus driver. A battered shelter clock. A shadow with no person attached.
+Time
+Visual action
+Dialogue / sound
+0:00–0:03
+Through the open bus door, Mara sleeps at the wheel. The shelter clock reads 11:59. A loose strap clicks against the door. On the curb, a human-shaped shadow moves without anyone there.
+SFX: One strap click. One clock tick.
+0:03–0:07
+The clock hits midnight. A paper cup rolls off the curb. SNAP: the cup is back upright, the clock is back at 11:59, and the shadow is one step closer. Mara hasn't moved.
+SFX: A paper scrape, then the same dry click.
+0:07–0:12
+It happens again. Same cup, same click. This time a flat black hand reaches up from the bottom step. Its fingers touch the lit edge of Mara's boot. The clock's second hand ticks toward twelve.
+SFX: Two ticks, spaced out. No voice.
+0:12–0:18
+Inside the clock face, the second hand shudders against the last notch. It bends instead of clicking over. The shadow freezes. The strap, no longer snapping back into place, swings all the way in and hits Mara's boot.
+SFX: A small metal crack. Then the strap lands.
+0:18–0:23
+Mara jolts awake. She sees the black fingers on the step and slaps the door switch. The doors squeeze shut. The shadow falls flat on the pavement and stays there as the bus pulls away.
+SFX: Door hiss; the first full rumble of the engine.
+0:23–0:29
+The next night: Mara opens the shelter clock and replaces its dead battery. She sets it from the bus dash, then starts back toward the bus.
+SFX: Battery cover clicks shut.
+0:29–0:33
+The bus dash changes from 11:59 to 12:00. Behind her, the shelter clock holds at 11:59. Its bent hand starts ticking again. This time the cup rolls off the curb and stays down. Cut.
+SFX: One unbroken tick, then the cup settles.
+Timing note  Read the reset through the cup before the reach. The bus moves only after the doors shut. On the last beat, briefly hold the two different times and end on the cup staying down.
