@@ -1,0 +1,40 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "leo_pillar",
+   "sec": 5,
+   "action": "The camera starts wide on the busy counter by the pennant. The teenage boy with messy black hair and a blue jacket rocks back on his heels as a wind-up, then lunges over a paper napkin and scribbles, the pencil scratching loudly on the wood. One warm bright spot rests on him, the rest of the room twice as dark. He mutters in an energetic young male voice: \"Carry the two... x equals six.\" He taps the pencil against his chin, and the camera eases in to his squinting face."
+  },
+  {
+   "part": 1,
+   "start": "gary_door",
+   "sec": 6,
+   "action": "The camera starts wide on the restaurant door, rain dripping from the hem of the tired bald man in a tan raincoat. He trudges to the counter and says in a flat tired man's voice: \"My order is number forty-seven.\" From off-screen, an energetic young male voice calls: \"Order up!\" A hand in a blue jacket sleeve slides a paper bag along the wood, and it stops against his palm with a soft crinkle. He leans back, pulls out a napkin covered in equations and squints at it. Half a second of silence, then he says: \"This is math.\" The camera arrives close on his baffled face."
+  },
+  {
+   "part": 2,
+   "start": "mom_window",
+   "sec": 5,
+   "action": "The camera starts wide on the steamy kitchen window. The mother in the red apron ducks down, then pops up and thrusts a flashcard at the room, saying in a brisk warm woman's voice: \"SAT pop quiz! Ubiquitous.\" The teenage boy with messy black hair and a blue jacket hurries into frame carrying a wobbling tray and answers in an energetic young male voice: \"Found everywhere! Like your opinions.\" She raises one eyebrow as the tray rattles to a stop, the light on her face, and the camera eases closer."
+  },
+  {
+   "part": 2,
+   "start": "last",
+   "sec": 6,
+   "action": "The camera holds on the kitchen window as the mother in the red apron taps the flashcard on the sill and says in a brisk warm woman's voice: \"Correct. Table nine!\" The teenage boy with messy black hair and a blue jacket strides off with the tray, stops short, and the tray wobbles. He spins back, mouth open, and says in an energetic young male voice: \"That was an insult!\" She flips the card over with a grin and answers: \"That was vocabulary!\" The camera glides in and ends close on her smug face."
+  },
+  {
+   "part": 3,
+   "start": "leo_laptop",
+   "sec": 5,
+   "action": "The camera starts wide on the booth where the teenage boy with messy black hair and a blue jacket has pushed the laptop aside and hunches over a thick open book, his chin on his fist. The small grandmother with gray curls, round glasses and a green cardigan walks in and slides a plate of steaming dumplings in front of him; it stops with a soft wooden tap. She says in a raspy loving old woman's voice: \"Brain food. Eat.\" He looks up, grinning, and says in an energetic young male voice: \"Thanks, Nai Nai.\" The camera eases in on his face."
+  },
+  {
+   "part": 3,
+   "start": "servo_floor",
+   "sec": 6,
+   "action": "The camera starts wide on the restaurant floor. The small white robot on wheels with blue dot eyes and a crooked bow tie rolls back a few inches, then lurches forward and blinks its eyes hopefully. It says in a flat robotic voice: \"Beep. I also want a brain.\" The small grandmother with gray curls, round glasses and a green cardigan walks in and pats its head with a soft metallic tap, and the bow tie spins. A light shifts onto the robot. Half a second of silence. She says in a raspy loving old woman's voice: \"You want batteries.\" The camera arrives close on the robot's blue dot eyes."
+  }
+ ]
+}

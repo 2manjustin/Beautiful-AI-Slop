@@ -1,0 +1,52 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "mom_window",
+   "sec": 3,
+   "action": "The shot starts wide on the steamy kitchen window during the dinner rush, one warm spotlight on the mother in the red apron while the rest of the room stays twice as dark. She leans back, then snaps forward and slaps a paper bill against the glass. In a brisk warm woman's voice she says: \"Twenty percent tip. Go!\" Steam puffs around her hair as the camera drifts closer and settles on her face just after she finishes."
+  },
+  {
+   "part": 1,
+   "start": "leo_pillar",
+   "sec": 6,
+   "action": "The shot starts wide on the dinner-rush floor, the teenage boy with messy black hair and a blue jacket balancing a tall stack of plates beside the pennant, one bright spot on him and the rest twice as dark. He squints at the ceiling, lips moving, then answers in an energetic young male voice: \"Nine seventy-two!\" From the kitchen window, a brisk warm woman's voice answers: \"Correct. Now carry the plates.\" He asks hopefully, in the same energetic voice: \"What do I win?\" The plates wobble and settle late, a faint clatter on the last wobble, as the camera eases in on his face."
+  },
+  {
+   "part": 1,
+   "start": "mom_window",
+   "sec": 3,
+   "action": "Wide on the steamy kitchen window, the mother in the red apron leans out with a small pull-back, then shoves one more plate onto the tall stack on the sill, the light shifting onto her hand first. The plate clatters exactly on contact. After half a second of silence she says in a brisk warm woman's voice: \"More plates.\" The camera eases closer and ends on her smirking face."
+  },
+  {
+   "part": 2,
+   "start": null,
+   "sec": 5,
+   "action": "The shot starts wide on a school gym with rows of cartoon students at wooden desks, a big wall clock ticking loudly above them. One bright spot falls on the small white robot on wheels with blue dot eyes and a crooked bow tie, who rolls down the aisle as exam monitor while the rest of the gym stays twice as dark. It eases to a stop beside a desk, its bow tie swaying, and says in a flat robotic voice: \"Beep. Five minutes left in the SAT. No pressure. Some pressure.\" The camera drifts in to its blue dot eyes."
+  },
+  {
+   "part": 2,
+   "start": "leo_gym",
+   "sec": 5,
+   "action": "The shot starts wide on the school gym, the teenage boy with messy black hair and a blue jacket at an exam desk under one bright spot, the clock ticking loudly and the rest of the gym twice as dark. He pulls back slightly, then bends over his exam paper and scribbles fast, sweat on his forehead, whispering in an energetic young male voice: \"Ubiquitous. Tenacious. Nine seventy-two. I've got this.\" The camera eases in and arrives on his determined face just after he finishes."
+  },
+  {
+   "part": 3,
+   "start": "leo_closeup",
+   "sec": 4,
+   "action": "The shot starts close on the worried face of the teenage boy with messy black hair and a blue jacket, staring at his phone, one bright spot on him and the rest of the room twice as dark. From the kitchen window, a brisk warm woman's voice asks: \"Your SAT score! Well?\" His eyes widen. After half a second of silence he ducks down, then springs up, sneakers thumping on the floor, and shouts in an energetic young male voice: \"I did it!\" The camera pulls back slightly, then settles on his beaming face."
+  },
+  {
+   "part": 3,
+   "start": "mom_window",
+   "sec": 3,
+   "action": "Wide on the steamy kitchen window, one warm spotlight on the mother in the red apron while the rest stays twice as dark. A hand in a blue jacket sleeve swings in from the edge of the frame, and she pulls back, then slaps it in a high-five with a loud crack on contact. In a brisk warm woman's voice she says: \"Of course you did!\" The camera drifts in and settles on her proud smiling face just after the line."
+  },
+  {
+   "part": 3,
+   "start": "bao_window",
+   "sec": 4,
+   "action": "The shot starts wide on the kitchen window, one bright spot on the huge chef with a big black mustache and tiny white hat, who leans out, pulls back a little, then swings forward grandly with his arms spread. In a booming dramatic man's voice he declares: \"Free soup for everyone!\" Instantly, from off-screen, a brisk warm woman's voice snaps: \"Half-price soup!\" His mustache droops as the camera eases in and ends on his stunned face."
+  }
+ ]
+}

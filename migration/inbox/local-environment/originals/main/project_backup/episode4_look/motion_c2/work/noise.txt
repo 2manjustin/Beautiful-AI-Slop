@@ -1,0 +1,12 @@
+00:01.438  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+NOISE 7 a 3.2 s
+NOISE 7 b 2.8 s
+NOISE 7 ref 7.3 s
+00:01.515  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+NOISE 122 a 3.3 s
+NOISE 122 b 2.8 s
+NOISE 122 ref 7.3 s
+00:01.485  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+NOISE 160 a 3.3 s
+NOISE 160 b 2.8 s
+NOISE 160 ref 7.4 s

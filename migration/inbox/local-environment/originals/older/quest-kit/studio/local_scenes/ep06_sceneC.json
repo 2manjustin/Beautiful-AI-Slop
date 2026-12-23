@@ -1,0 +1,52 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": null,
+   "sec": 4,
+   "action": "The camera starts wide on a snowy restaurant doorway, warm light spilling out. The teenage boy with messy black hair, a blue denim jacket and a red bow tie pulls back a half step, then bursts in dragging a suitcase, arms opening, and calls in an energetic young male voice: \"I'm home for winter break!\" The door bell jingles exactly as he crosses the threshold, snow shaking off his shoulders late. One bright spot stays on him, everything else twice as dark. The camera eases in and ends close on his grin."
+  },
+  {
+   "part": 1,
+   "start": "family_booth",
+   "sec": 6,
+   "action": "The camera starts wide on the booth. The light rests on the small grandmother with gray curls, round glasses and a green cardigan, who plants her hands on her hips, smiles and says in a raspy, loving old woman's voice: \"You are late. The dumplings are hot.\" The light eases to the mother in the red apron, who pulls a paper bag from beneath the table, its paper crinkling in her hand, and says in a brisk warm woman's voice: \"Order forty-seven!\" The camera eases in and ends close on the mother's proud face."
+  },
+  {
+   "part": 1,
+   "start": "gary_door",
+   "sec": 3,
+   "action": "The camera starts wide on the restaurant door, snow falling behind. A paper bag is passed into frame from the side. The tired bald man in a tan raincoat pulls back slightly, then hugs the bag to his chest with a soft crinkle, his raincoat settling late. His flat tired voice cracks with joy as he says: \"It's beautiful.\" One bright spot on him, the rest of the room twice as dark. The camera eases in just after he hugs the bag and ends close on his glowing face."
+  },
+  {
+   "part": 2,
+   "start": "family_booth",
+   "sec": 5,
+   "action": "The camera starts wide on the booth, everyone seated close. The light rests on the elderly man with the white mustache and tweed jacket, who pulls his cup back slightly, then raises it high and says in a deep warm old man's voice: \"To four tables and one wok.\" The light slides to the mother in the red apron, who smiles and adds in a brisk warm woman's voice: \"And one Leo.\" Teacups clink with a soft chime. The camera eases in and ends close on the mother's glowing face."
+  },
+  {
+   "part": 2,
+   "start": "servo_floor",
+   "sec": 4,
+   "action": "The camera starts wide on the restaurant floor. The small white robot on wheels with blue dot eyes and a crooked bow tie rocks back slightly, then rolls forward and lifts a tiny teacup with both claws, saying in a flat robotic voice: \"Beep. And one Servo.\" Then, from off-screen, a happy chorus of voices cheers together: \"Cheers!\" The robot's cup clinks against a cup reaching in from the edge exactly on contact, steam settling late. The camera eases in and ends close on the robot's blue eyes."
+  },
+  {
+   "part": 3,
+   "start": "mia_table",
+   "sec": 4,
+   "action": "The camera starts wide on the table of dumplings. The light rests on the tiny girl with pigtails and a yellow sweater, who tilts her head back slightly, then looks up past the camera, chin lifted, and says in a bossy little girl's voice: \"I want a quest too.\" Everything else stays twice as dark, her pigtails settling late. The camera eases in just after she looks up and ends close on her determined face."
+  },
+  {
+   "part": 3,
+   "start": "leo_pillar",
+   "sec": 3,
+   "action": "The camera starts medium on the wooden pillar with the pennant. The light rests on the teenage boy with messy black hair and a blue jacket, who reaches up and straightens the pennant, a soft tap sounding on contact. He turns, smiles warmly and holds out a roll of tape, saying in an energetic young male voice: \"Then yours starts now.\" The camera eases in and ends close on his smiling face."
+  },
+  {
+   "part": 3,
+   "start": "mia_table",
+   "sec": 5,
+   "action": "The camera starts wide on the tiny girl with pigtails and a yellow sweater, who grabs a roll of tape with both hands. She leans back slightly, then forward, and asks in a bossy little girl's voice: \"Do I get a robot?\" Half a second of silence. The small white robot on wheels with blue dot eyes and a crooked bow tie rolls into frame beside her, stops with a gentle bump, and answers in a flat robotic voice: \"Beep. Yes.\" The camera eases in, ending close on her delighted face."
+  }
+ ]
+}

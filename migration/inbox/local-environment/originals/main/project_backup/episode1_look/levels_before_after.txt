@@ -1,0 +1,62 @@
+lofi  old B HF -29.3 dB  2-4k -21.6  flat 0.15  noise-like share -37.6 dB
+lofi  old A HF -20.6 dB  2-4k -19.7  flat 0.20  noise-like share -27.5 dB
+lofi  new A HF -27.0 dB  2-4k -23.7  flat 0.20  noise-like share -34.1 dB
+boss  old B HF -17.0 dB  2-4k -15.1  flat 0.40  noise-like share -20.9 dB
+boss  old A HF -16.7 dB  2-4k -15.5  flat 0.44  noise-like share -20.3 dB
+boss  new A HF -22.5 dB  2-4k -16.9  flat 0.21  noise-like share -29.3 dB
+piano old B HF -33.2 dB  2-4k -18.2  flat 0.03  noise-like share -49.0 dB
+piano old A HF -32.7 dB  2-4k -17.5  flat 0.02  noise-like share -49.5 dB
+piano new A HF -32.7 dB  2-4k -17.5  flat 0.02  noise-like share -49.5 dB
+{'path': 'ep1_music_sfx.wav', 'lufs': -20.7, 'peak': -1.3, 'missing': [], 'warnings': [], 'gain': 4.5, 'levels': [(0, 'music:lofi', -17.2), (19.5, 'music:boss', -18.6), (34.5, 'music:piano', -15.1), (0, 'sizzle', -40.5), (0, 'hum', -38.2), (13.0, 'room', -32.8), (55.5, 'room', -36.9), (5.5, 'pencil', -25.5), (7.3, 'tick', -28.5), (11.0, 'tick', -28.5), (13.5, 'chime', -16.5), (13.5, 'phone', -26.5), (15.0, 'phone', -20.5), (18.9, 'alarm', -21.5), (26.2, 'bleep', -18.5), (27.5, 'printer', -20.1), (30.95, 'register', -17.3), (37.5, 'plate', -21.9), (48.5, 'levelup', -19.5), (50.0, 'scratch', -12.5), (52.0, 'thwap', -11.5), (52.0, 'boom', -8.5), (54.0, 'slurp', -11.5), (58.8, 'boom', -12.5)]}
+before (LUFS .1s, no duck):
+    0.0 music:lofi    -11.0  2-5k peak   -9.8
+   19.5 music:boss    -10.8  2-5k peak  -13.5
+   34.5 music:piano    -7.8  2-5k peak  -14.2
+    0.0 room          -28.8  2-5k peak  -38.6
+   13.0 room          -23.4  2-5k peak  -26.3
+   34.5 room          -31.5  2-5k peak  -41.3
+   55.5 room          -31.6  2-5k peak  -41.7
+    0.0 sizzle        -31.8  2-5k peak  -27.4
+    0.0 hum           -29.1  2-5k peak  -34.4
+    5.5 pencil        -18.2  2-5k peak   -8.9
+    7.3 tick          -25.2  2-5k peak  -20.8
+   11.0 tick          -24.2  2-5k peak  -22.6
+   13.5 chime         -11.2  2-5k peak  -17.7
+   13.5 phone         -15.2  2-5k peak  -13.5
+   18.2 alarm         -17.2  2-5k peak  -20.2
+   26.2 bleep         -13.2  2-5k peak  -36.7
+   27.5 printer       -17.2  2-5k peak  -12.9
+   27.7 tick          -22.2  2-5k peak  -30.6
+   30.9 register      -10.2  2-5k peak  -10.2
+   37.5 plate         -16.2  2-5k peak   -9.9
+   48.5 levelup       -13.2  2-5k peak  -11.4
+   50.0 scratch        -8.2  2-5k peak   -8.0
+   52.0 thwap          -7.2  2-5k peak    1.3
+   52.0 boom           -7.2  2-5k peak  -28.1
+   54.0 slurp          -8.2  2-5k peak   -5.3
+   58.8 boom          -10.2  2-5k peak  -33.7
+after:
+    0.0 music:lofi    -17.2  2-5k peak  -21.0
+   19.5 music:boss    -18.6  2-5k peak  -22.5
+   34.5 music:piano   -15.1  2-5k peak  -21.5
+    0.0 sizzle        -40.5  2-5k peak  -34.6
+    0.0 hum           -38.2  2-5k peak  -43.3
+   13.0 room          -32.8  2-5k peak  -37.4
+   55.5 room          -36.9  2-5k peak  -47.0
+    5.5 pencil        -25.5  2-5k peak  -16.2
+    7.3 tick          -28.5  2-5k peak  -24.1
+   11.0 tick          -28.5  2-5k peak  -26.9
+   13.5 chime         -16.5  2-5k peak  -27.7
+   13.5 phone         -26.5  2-5k peak  -27.3
+   15.0 phone         -20.5  2-5k peak  -20.7
+   18.9 alarm         -21.5  2-5k peak  -27.1
+   26.2 bleep         -18.5  2-5k peak  -42.0
+   27.5 printer       -20.1  2-5k peak  -17.0
+   30.9 register      -17.3  2-5k peak  -17.3
+   37.5 plate         -21.9  2-5k peak  -15.6
+   48.5 levelup       -19.5  2-5k peak  -17.7
+   50.0 scratch       -12.5  2-5k peak  -15.2
+   52.0 thwap         -11.5  2-5k peak   -5.5
+   52.0 boom           -8.5  2-5k peak  -29.9
+   54.0 slurp         -11.5  2-5k peak   -8.6
+   58.8 boom          -12.5  2-5k peak  -36.1

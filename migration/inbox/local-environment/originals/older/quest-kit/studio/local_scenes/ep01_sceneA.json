@@ -1,0 +1,52 @@
+{
+ "shots": [
+  {
+   "part": 1,
+   "start": "mom_window",
+   "sec": 4,
+   "action": "Wide on the steamy kitchen window, one warm bright spot on the mother in the red apron while the dining room stays twice as dark. She wipes her hands on her apron, pulls back an inch, then leans out of the window and cups a hand beside her mouth, the camera drifting in just after her. In a brisk warm woman's voice she calls: \"Leo! Table six needs water!\" Steam curls past her cheek as her face fills the frame."
+  },
+  {
+   "part": 1,
+   "start": "leo_pillar",
+   "sec": 3,
+   "action": "Medium shot of the teenage boy with messy black hair and a blue jacket beside the wooden pillar, the light snapping to him first. He rocks back a half step, spins around and snatches the metal pitcher, which clanks loudly on contact as ice clinks inside. In an energetic young male voice he answers with a salute: \"On it!\" The camera closes in on his cocky grin."
+  },
+  {
+   "part": 1,
+   "start": "gary_door",
+   "sec": 5,
+   "action": "Wide on the tired bald man in a tan raincoat holding a crumpled order ticket at the restaurant door, one bright spot on him, the room behind twice as dark. He sighs, shoulders sagging, and in a flat tired man's voice says: \"I ordered takeout forty minutes ago.\" From the right, the teenage boy with messy black hair and a blue jacket, carrying a metal pitcher, skids into view and sloshes water, calling in an energetic young male voice: \"Also on it!\" The camera eases in on the tired man's blank stare."
+  },
+  {
+   "part": 2,
+   "start": "whitfield_leo_tea",
+   "sec": 6,
+   "action": "Wide on the elderly man with a white mustache and tweed jacket seated left, the teenage boy in the blue jacket standing at right with a metal pitcher. The light moves first onto the boy, who leans back slightly, then tips the pitcher with a flourish; ice clinks in the glass. In an energetic young male voice he announces: \"Table six, one ice water!\" The elderly man lifts the glass, sips, raises his bushy eyebrows and, in a deep warm old man's voice, says: \"Fastest service in town, son.\" The camera eases closer."
+  },
+  {
+   "part": 2,
+   "start": "last",
+   "sec": 4,
+   "action": "Continuing, the teenage boy with messy black hair straightens after a small pull-back, puffs out his chest and taps it, saying proudly in an energetic young male voice: \"I'm grinding XP.\" The light shifts to the elderly man with the white mustache and tweed jacket, who stares at him, then slowly leans back in his chair, clutching the glass. In a deep warm old man's voice, worried, he asks: \"Is that contagious?\" The camera eases in on his face."
+  },
+  {
+   "part": 3,
+   "start": "leo_pillar",
+   "sec": 3,
+   "action": "Medium shot of the teenage boy with messy black hair and a blue jacket stepping away from the wooden pillar, balancing a dumpling tray on one hand and squinting at a flashcard in the other, one bright spot following him. He slows with a small pull-back, lips moving, and mutters in an energetic young male voice: \"SAT words. Ubiquitous... ubiquitous...\" The camera eases closer on his crossed-eyed focus."
+  },
+  {
+   "part": 3,
+   "start": "servo_floor",
+   "sec": 5,
+   "action": "Wide on the small white robot on wheels with blue dot eyes and a crooked bow tie alone on the dim restaurant floor, the light on it first. From the left, the teenage boy in the blue jacket walks in carrying a dumpling tray. The robot rolls up beside him, its eyes blinking, and in a flat robotic voice says: \"Beep. You dropped a noodle.\" The boy stops short and, in an energetic young male voice, says: \"Found everywhere.\" The camera eases in on the robot's eyes."
+  },
+  {
+   "part": 3,
+   "start": "last",
+   "sec": 4,
+   "action": "The small white robot on wheels tilts its head after a tiny pull-back and asks in a flat robotic voice: \"The noodle?\" Then half a second of total silence. The teenage boy with messy black hair and a blue jacket spins to face the camera, the single bright spot on him, and exclaims in an energetic young male voice: \"The word!\" He throws his free arm up in triumph as the camera eases in and ends on his beaming face."
+  }
+ ]
+}

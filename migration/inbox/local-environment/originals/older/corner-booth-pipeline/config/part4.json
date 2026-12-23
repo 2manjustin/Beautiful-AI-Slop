@@ -1,0 +1,254 @@
+{
+  "episode": 4,
+  "title": "Decision Day",
+  "style_prefix": "Stylized low-poly 3D animation,",
+  "continuity_suffix": "warm glowing red lanterns, dark wood paneling, red vinyl booths, cozy family Chinese restaurant, soft cinematic depth of field",
+  "music_bed": "bgm_lofi.wav",
+  "clips": [
+    {
+      "id": "p4_c1",
+      "time_range": "0-6.5s",
+      "voiceover": "Part four. March. Decisions drop at seven PM. On a Friday. During the rush.",
+      "sfx": [
+        {
+          "file": "heartbeat.wav",
+          "at": 0.4
+        },
+        {
+          "file": "door_chime.wav",
+          "at": 3.8
+        }
+      ],
+      "hud": {
+        "quest_text": "MAIN QUEST: GET INTO YALE",
+        "quest_percent": 90,
+        "stamina_percent": 80,
+        "orders": 15,
+        "alert_banner": "DECISION RELEASE: 7:00 PM",
+        "alert_at": 2.0
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, close-up of a round wall clock between glowing red lanterns, the minute hand ticks toward the top of the hour, lanterns sway, tense slow push-in",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, wide shot of a packed Chinese restaurant dining room, every table full, the young adult character in a blue jacket and white shirt with black hair hurries between tables with a tray, red lanterns glowing, camera tracks alongside"
+      ],
+      "alt_inits": [
+        "kf_dining_rush"
+      ],
+      "init": "kf_wall_clock"
+    },
+    {
+      "id": "p4_c2",
+      "time_range": "6.5-13.5s",
+      "voiceover": "So I do what I always do. Serve. Refill. Ring up. Check the clock. Serve again.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 1.6
+        },
+        {
+          "file": "cash_register_ding.wav",
+          "at": 4.6
+        }
+      ],
+      "hud": {
+        "objective": "SIDE QUEST: SURVIVE UNTIL 7:00",
+        "orders": 11,
+        "stamina_percent": 70
+      },
+      "vertical_focus_x": 0.45,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair sets steaming bowls on a wooden table for seated customers, refills their tea, smiles, then glances anxiously over his shoulder, red lanterns, quick motion",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair behind the front counter rings up a customer on the cash register, hands over a takeout bag, then glances up at the wall nervously, warm lantern light"
+      ],
+      "alt_inits": [
+        "kf_register_counter"
+      ],
+      "init": "kf_table_serving"
+    },
+    {
+      "id": "p4_c3",
+      "time_range": "13.5-20s",
+      "voiceover": "Six fifty-nine. Mom takes the tray right out of my hands. Go.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 4.4
+        }
+      ],
+      "hud": {
+        "objective": "",
+        "orders": 11
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, in the busy dining room, a middle-aged woman in an apron steps in front of the young adult character in a blue jacket and white shirt with black hair, takes the loaded tray out of his hands and points firmly toward the corner booth, warm lantern light",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair rushes through the crowded dining room toward the red vinyl corner booth, customers turning to watch, red lanterns swaying, camera tracking behind him"
+      ],
+      "alt_inits": [
+        "kf_dining_rush"
+      ],
+      "init": "kf_dining_rush"
+    },
+    {
+      "id": "p4_c4",
+      "time_range": "20-28s",
+      "voiceover": "By the time I sit down, the whole restaurant is around this booth. Dad didn't even turn off the wok.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 4.0
+        }
+      ],
+      "hud": {
+        "orders": 11,
+        "stamina_percent": 70
+      },
+      "vertical_focus_x": 0.45,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair sits at the laptop in the red vinyl booth as family and customers crowd in behind him, leaning over his shoulders, the navy blue triangular wall banner on the wooden pillar, slow push-in",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, an older man cooking at a wok sets down his spatula mid-flame, wipes his hands on his apron and hurries out of the kitchen toward the dining room, flames still flickering behind him"
+      ],
+      "alt_inits": [
+        "kf_kitchen_wok"
+      ],
+      "init": "kf_family_crowd_booth"
+    },
+    {
+      "id": "p4_c5",
+      "time_range": "28-34s",
+      "voiceover": "Portal open. Mouse on the button. Heartbeat: maximum.",
+      "sfx": [
+        {
+          "file": "heartbeat.wav",
+          "at": 0.2
+        },
+        {
+          "file": "mouse_click.wav",
+          "at": 4.4
+        }
+      ],
+      "hud": {
+        "stamina_percent": 70,
+        "stamina_warning": false
+      },
+      "vertical_focus_x": 0.4,
+      "video_prompt": "Stylized low-poly 3D animation, close-up of the young adult character in a blue jacket and white shirt with black hair's hand on the laptop trackpad, trembling slightly, family and customers blurred behind leaning in, cool screen glow, very slow push-in",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, extreme close-up of the young adult character in a blue jacket and white shirt with black hair's face lit by the laptop, swallowing hard, eyes wide, crowd silhouettes leaning in behind, warm lanterns blurred, slow push-in"
+      ],
+      "alt_inits": [
+        "kf_family_crowd_booth"
+      ],
+      "init": "kf_family_crowd_booth"
+    },
+    {
+      "id": "p4_c6",
+      "time_range": "34-40s",
+      "voiceover": "It says congratulations. I got into Yale.",
+      "sfx": [
+        {
+          "file": "quest_complete_fanfare.wav",
+          "at": 2.8
+        }
+      ],
+      "hud": {
+        "quest_percent": 100,
+        "alert_banner": "QUEST COMPLETE: ACCEPTED",
+        "alert_at": 3.0
+      },
+      "vertical_focus_x": 0.4,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair stares at the laptop and freezes, eyes widening, mouth slowly opening in disbelief, the people behind him leaning closer, warm lantern light, slow push-in",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair slowly turns from the laptop to face the crowd behind him with a trembling, growing smile, family and customers gasping, warm red lanterns"
+      ],
+      "alt_inits": [
+        "p4_c6"
+      ],
+      "init": "kf_family_crowd_booth"
+    },
+    {
+      "id": "p4_c7",
+      "time_range": "40-46.5s",
+      "voiceover": "And the restaurant goes absolutely insane. Customers I've served for years are cheering.",
+      "sfx": [
+        {
+          "file": "crowd_cheer.wav",
+          "at": 0.2
+        },
+        {
+          "file": "level_up_cut_short.wav",
+          "at": 0.9
+        }
+      ],
+      "hud": {
+        "popup": "+10000 XP",
+        "popup_at": 1.0
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, wide shot, the whole restaurant erupts, the young adult character in a blue jacket and white shirt with black hair stands up in the booth with both arms raised, family and customers cheering and throwing napkins in the air, red lanterns swinging",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, a middle-aged woman in an apron pulls the young adult character in a blue jacket and white shirt with black hair into a tight hug as customers clap and cheer around them, napkins falling through the air, warm lantern light"
+      ],
+      "alt_inits": [
+        "kf_celebration"
+      ],
+      "init": "kf_celebration"
+    },
+    {
+      "id": "p4_c8",
+      "time_range": "46.5-53s",
+      "voiceover": "Mom's crying. Dad's pretending he isn't. And table nine finally got their dumplings.",
+      "sfx": [
+        {
+          "file": "crowd_cheer.wav",
+          "at": 4.6
+        }
+      ],
+      "hud": {
+        "objective": "SIDE QUEST: TABLE 9'S DUMPLINGS - DONE",
+        "orders": 0,
+        "popup": "+1 HAPPY TABLE",
+        "popup_at": 5.2
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, an older man in a white apron stands at the edge of the cheering crowd, turns away and wipes his eyes with a kitchen towel, smiling proudly, warm red lanterns",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair sets a plate of steaming dumplings on a wooden table, the seated customers laugh and applaud, he takes a playful bow, red lanterns glowing"
+      ],
+      "alt_inits": [
+        "kf_table_serving"
+      ],
+      "init": "kf_celebration"
+    },
+    {
+      "id": "p4_c9",
+      "time_range": "53-59.5s",
+      "voiceover": "From a corner booth to New Haven. Next quest: loading.",
+      "sfx": [
+        {
+          "file": "inspiring_chime.wav",
+          "at": 0.3
+        },
+        {
+          "file": "level_up_cut_short.wav",
+          "at": 3.4
+        }
+      ],
+      "hud": {
+        "alert_banner": "NEXT QUEST: LOADING...",
+        "alert_at": 3.4,
+        "objective": ""
+      },
+      "vertical_focus_x": 0.4,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair presses the navy blue triangular wall banner flat against the dark wood pillar above the red booth, then turns toward the camera with a quiet proud smile, warm red lanterns glowing",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, slow pull-back to a wide shot of the whole restaurant celebrating, red lanterns glowing, customers and family raising teacups around the corner booth, warm golden light"
+      ],
+      "alt_inits": [
+        "kf_celebration"
+      ],
+      "init": "ref_frame"
+    }
+  ]
+}

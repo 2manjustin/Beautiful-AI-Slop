@@ -1,0 +1,202 @@
+{
+  "failure_patterns": [
+    {
+      "failure_id": "X001",
+      "name": "Unrelated reversal",
+      "evidence_type": "Weakness indicated by one creative cluster",
+      "observation": "Two high subviral Jangpa scenarios return the original action; the lower classroom example introduces a new fantastical creature.",
+      "support_reference": "P001 P002",
+      "observed_frequency": "Contrast only, with shared comparison; not repeated independent tests",
+      "potential_risk": "Viewers may have to learn a new ending mechanism instead of recognizing a payoff.",
+      "problem_example": "The lead is humiliated by a broken umbrella; a new superpower wins the argument.",
+      "correction": "Use an earlier prop or behavior to cause the final consequence.",
+      "original_improvement": "The same queue buzzer that cut a character off calls them back right when the inspector comes.",
+      "confidence": "Medium for contrast, low for causal explanation",
+      "exception": "A genre break can work if the first scene already promises it.",
+      "severity": "High",
+      "prevention": "At the payoff, name the exact earlier image this turns.",
+      "support_video_ids": [
+        "V0011",
+        "V0012",
+        "V0010"
+      ],
+      "related_hook_ids": [
+        "H009"
+      ]
+    },
+    {
+      "failure_id": "X002",
+      "name": "Complaint without a visible new action",
+      "evidence_type": "Observed contrast; plausible retention risk",
+      "observation": "The lower Liro episode names the load; the higher one shows people facing a changed boundary.",
+      "support_reference": "P003",
+      "observed_frequency": "One adjacent creator pair, serial/distribution effects unknown",
+      "potential_risk": "Naming the problem can close the emotional loop only partway.",
+      "problem_example": "Script ends with a speech about needing rest, after three scenes of that person doing chores.",
+      "correction": "Add a concrete refusal or redistribution and show its response.",
+      "original_improvement": "She turns the shift request into a shared signup sheet and leaves for rehearsal.",
+      "confidence": "Medium for script contrast, low for cause",
+      "exception": "An episode can end on decision when the decision itself is costly and legible.",
+      "severity": "High",
+      "prevention": "Show a before-and-after action if the hook promises change.",
+      "support_video_ids": [
+        "V0019",
+        "V0024"
+      ],
+      "related_hook_ids": [
+        "H014"
+      ]
+    },
+    {
+      "failure_id": "X003",
+      "name": "Repetition without consequence",
+      "evidence_type": "Plausible weakness",
+      "observation": "The care story's prop acquires meaning; the lower bathroom list mostly adds examples.",
+      "support_reference": "P005",
+      "observed_frequency": "One cross-genre same-creator comparison; humor can rely on pattern",
+      "potential_risk": "New information, not more instances, usually gives a beat a purpose.",
+      "problem_example": "The same roommate leaves three nearly identical cups out.",
+      "correction": "Make the second cup cause a new deadline or social cost.",
+      "original_improvement": "A third forgotten cup is the one that was supposed to hold the band's bus money.",
+      "confidence": "Low",
+      "exception": "An intentional loop can make sameness the actual punch line.",
+      "severity": "Medium",
+      "prevention": "Require a new cost, clue or relationship shift at each repeated beat.",
+      "support_video_ids": [
+        "V0016",
+        "V0017"
+      ],
+      "related_hook_ids": [
+        "H007",
+        "H004"
+      ]
+    },
+    {
+      "failure_id": "X004",
+      "name": "Episode only makes sense to returning viewers",
+      "evidence_type": "Plausible serial risk",
+      "observation": "Two same-day action episodes show different opening dependence on existing context.",
+      "support_reference": "P006",
+      "observed_frequency": "One descriptive serial pair; doesn't show retention",
+      "potential_risk": "New viewers may not know what success looks like for this scene.",
+      "problem_example": "Part five opens on a five-name recap before the new problem.",
+      "correction": "Establish a current visible goal first, then let an action carry the one needed fact.",
+      "original_improvement": "The gym doors lock while a player is still inside; the coach chooses which of two keys to lose.",
+      "confidence": "Low",
+      "exception": "Deep continuity is fine for later acts when the immediate goal is readable.",
+      "severity": "High",
+      "prevention": "A stranger should be able to name who wants what by the end of the opening beat.",
+      "support_video_ids": [
+        "V0014",
+        "V0013"
+      ],
+      "related_hook_ids": [
+        "H011",
+        "H010"
+      ]
+    },
+    {
+      "failure_id": "X005",
+      "name": "Mood without a readable object",
+      "evidence_type": "Creative hypothesis",
+      "observation": "Two 35-second Ernur pieces share a protector structure but differ dramatically in views and visual cues.",
+      "support_reference": "P004",
+      "observed_frequency": "One strong format match, but actor and distribution confounded",
+      "potential_risk": "At a glance, the relationship between threatened person and guardian can be hard to see.",
+      "problem_example": "Dark hallway and eerie music before any threat or stake has an object.",
+      "correction": "Show one disturbed object and who could be affected.",
+      "original_improvement": "A bus clock restarts while the same passenger stays asleep.",
+      "confidence": "Low",
+      "exception": "Deliberate ambiguity can work if sound creates a precise question.",
+      "severity": "Medium",
+      "prevention": "Cover the title and explain the first frame without inventing context.",
+      "support_video_ids": [
+        "V0009",
+        "V0025"
+      ],
+      "related_hook_ids": [
+        "H008"
+      ]
+    },
+    {
+      "failure_id": "X006",
+      "name": "Defer every payoff to a vote",
+      "evidence_type": "Design risk; not an observed low performer",
+      "observation": "The reviewed interactive suspense episode poses a vote late; no verified native outcome for that clip.",
+      "support_reference": "F015",
+      "observed_frequency": "Content-only reference, no comparative performance data",
+      "potential_risk": "If nothing has changed by the end, the ask can feel like a prompt for comments rather than a story decision.",
+      "problem_example": "Vote A/B on exactly the same outcome, then resolve all action in a distant part two.",
+      "correction": "Pay off one mystery and make both choices meaningful before asking.",
+      "original_improvement": "Explain why a closed radio booth got a call, then offer two streets with different costs.",
+      "confidence": "Low",
+      "exception": "An episode fragment can serve an existing audience if its promise is explicitly a fragment.",
+      "severity": "High",
+      "prevention": "Never ask for a vote without publishing the promised consequence promptly.",
+      "support_video_ids": [
+        "V0026"
+      ],
+      "related_hook_ids": [
+        "H019"
+      ]
+    },
+    {
+      "failure_id": "X007",
+      "name": "Use reach as a proxy for story",
+      "evidence_type": "Observed source/screening failure",
+      "observation": "Merch, production CTA, quote loops and craft demos appeared among native tracked sources; they're not lower-performing narratives.",
+      "support_reference": "F009",
+      "observed_frequency": "Several actual exclusions; no script-performance claim",
+      "potential_risk": "Including non-stories shifts genre and comparison results in ways unrelated to narrative.",
+      "problem_example": "Rank a merch CTA next to a 45-second story and attribute the gap to the first line.",
+      "correction": "Screen the full scene and exclude when the content objective differs.",
+      "original_improvement": "Compare the series' two narrative episodes and log promotions as controls only.",
+      "confidence": "High for screening rule",
+      "exception": "A story can include a late CTA and still qualify if narrative is the primary objective.",
+      "severity": "High",
+      "prevention": "Check duration, objective, presence of conflict and native metric provenance before ranking.",
+      "support_video_ids": [
+        "V0018",
+        "V0027",
+        "V0302",
+        "V0337",
+        "V0320",
+        "V0032"
+      ],
+      "related_hook_ids": [
+        "H013"
+      ]
+    },
+    {
+      "failure_id": "X008",
+      "name": "Inflate a hook with a generic shock line",
+      "evidence_type": "Creative checklist; no outcome claim",
+      "observation": "The reviewed secondary tags show openings built around an object, rule or social action; the study did not sample standardized generic openers.",
+      "support_reference": "F001 F002 F003",
+      "observed_frequency": "Not independently tested",
+      "potential_risk": "A broad claim may fail to let the viewer predict what payoff they're waiting for.",
+      "problem_example": "This changed everything. You won't believe the result.",
+      "correction": "Start with a measurable hardship, anomalous object or affected person.",
+      "original_improvement": "Her name was on every bus ticket except the one for tomorrow.",
+      "confidence": "Low",
+      "exception": "A repeated series audience may already understand an otherwise generic line.",
+      "severity": "Medium",
+      "prevention": "Swap the first line between projects. If it still works unchanged, add evidence specific to this story.",
+      "support_video_ids": [
+        "V0016",
+        "V0008",
+        "V0010",
+        "V0011",
+        "V0012",
+        "V0009",
+        "V0025"
+      ],
+      "related_hook_ids": [
+        "H007",
+        "H009",
+        "H008"
+      ]
+    }
+  ],
+  "evidence_policy": "A comparison is not proof of cause. Design risks, observed contrasts and exclusions are distinct."
+}

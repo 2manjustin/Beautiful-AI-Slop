@@ -1,0 +1,250 @@
+{
+ "ep01_shot02": {
+  "src": "ep01_shot02",
+  "a": 0,
+  "frames": 193,
+  "bed": "bed_up",
+  "huds": [
+   {
+    "t0": 4.9,
+    "t1": 7.9,
+    "x": 0.79,
+    "y": 0.17,
+    "w": 560,
+    "title": "SIDE QUEST",
+    "lines": [
+     "REFILL TABLE 6"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "t": 1.6,
+    "e": 3.8,
+    "text": "Leo! Table six needs water!"
+   },
+   {
+    "t": 5.6,
+    "e": 7,
+    "text": "On it!"
+   }
+  ],
+  "sfx": [
+   [
+    4.9,
+    "pop"
+   ]
+  ]
+ },
+ "ep05_shot03": {
+  "src": "ep05_shot03",
+  "a": 0,
+  "frames": 193,
+  "bed": "bed_up",
+  "huds": [
+   {
+    "t0": 5.2,
+    "t1": 7.9,
+    "x": 0.5,
+    "y": 0.13,
+    "w": 700,
+    "color": "#ffd95a",
+    "title": "ACCEPTED",
+    "lines": [
+     "WELCOME TO YALE"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "t": 3.9,
+    "e": 5.6,
+    "text": "I got in!"
+   }
+  ],
+  "sfx": [
+   [
+    4.2,
+    "cheer"
+   ],
+   [
+    5.2,
+    "victory"
+   ]
+  ]
+ },
+ "ep04_shot01": {
+  "src": "ep04_sceneA",
+  "a": 0,
+  "frames": 243,
+  "bed": "bed_up",
+  "subs": [
+   {
+    "t": 5.9,
+    "e": 8.75,
+    "text": "Yale, eh? Class of '78."
+   }
+  ],
+  "sfx": []
+ },
+ "ep04_shot02": {
+  "src": "ep04_sceneA",
+  "a": 243,
+  "frames": 165,
+  "bed": "bed_up",
+  "huds": [
+   {
+    "t0": 0.3,
+    "t1": 3.6,
+    "x": 0.5,
+    "y": 0.15,
+    "w": 600,
+    "title": "NEW PARTY MEMBER",
+    "lines": [
+     "MR. WHITFIELD",
+     "ABILITY: INTERVIEW MASTER"
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "t": 2.5,
+    "e": 5.2,
+    "text": "Sit down, son. Let's practice."
+   }
+  ],
+  "sfx": [
+   [
+    0.3,
+    "levelup"
+   ]
+  ]
+ },
+ "ep04_shot02b": {
+  "src": "ep04_sceneA",
+  "a": 408,
+  "frames": 241,
+  "bed": "bed_up",
+  "huds": [
+   {
+    "t0": 7.4,
+    "t1": 9.9,
+    "x": 0.5,
+    "y": 0.13,
+    "w": 560,
+    "title": "PARTY BOND +10",
+    "barT": [
+     7.6,
+     8.6
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "t": 2.1,
+    "e": 5,
+    "text": "Coaching fee. Six dumplings."
+   },
+   {
+    "t": 5.5,
+    "e": 8.2,
+    "text": "Madam, I'd have done it for three."
+   },
+   {
+    "t": 9.2,
+    "e": 10,
+    "text": "Deal!"
+   }
+  ],
+  "sfx": [
+   [
+    7.4,
+    "chime"
+   ]
+  ]
+ },
+ "ep01_sceneA": {
+  "src": "ep01_sceneA",
+  "a": 0,
+  "frames": 721,
+  "bed": "bed_up",
+  "huds": [
+   {
+    "t0": 6.199999999999999,
+    "t1": 9.6,
+    "x": 0.5,
+    "y": 0.14,
+    "w": 680,
+    "title": "SIDE QUEST",
+    "lines": [
+     "REFILL TABLE 6"
+    ]
+   },
+   {
+    "t0": 16.200000000000003,
+    "t1": 19.6,
+    "x": 0.5,
+    "y": 0.14,
+    "w": 680,
+    "title": "SIDE QUEST COMPLETE",
+    "lines": [
+     "+5 XP"
+    ]
+   }
+  ],
+  "subs": [],
+  "sfx": [
+   [
+    6.2,
+    "chime"
+   ],
+   [
+    16.2,
+    "chime"
+   ]
+  ]
+ },
+ "ep01_sceneB": {
+  "src": "ep01_sceneB",
+  "a": 0,
+  "frames": 673,
+  "bed": "bed_up",
+  "huds": [
+   {
+    "t0": 12.2,
+    "t1": 15.6,
+    "x": 0.5,
+    "y": 0.14,
+    "w": 680,
+    "title": "VOCAB COMBO x3",
+    "lines": [
+     "+5 MULTITASKING"
+    ]
+   },
+   {
+    "t0": 24.200000000000003,
+    "t1": 27.6,
+    "x": 0.5,
+    "y": 0.14,
+    "w": 680,
+    "title": "QUEST LOG",
+    "lines": [
+     "1. ACE THE SAT",
+     "2. WRITE THE ESSAY",
+     "3. GET RECRUITED"
+    ]
+   }
+  ],
+  "subs": [],
+  "sfx": [
+   [
+    12.2,
+    "chime"
+   ],
+   [
+    24.2,
+    "chime"
+   ]
+  ]
+ }
+}

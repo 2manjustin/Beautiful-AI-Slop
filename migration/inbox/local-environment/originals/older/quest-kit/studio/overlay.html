@@ -1,0 +1,10 @@
+<!doctype html><script type="importmap">{}</script><script type="module">
+import { hud, drawHud } from './engine.js';
+const q=Object.fromEntries(new URLSearchParams(location.search)); const S=(await (await fetch('ai_shots.json')).json())[q.id];
+const c=document.createElement('canvas');c.width=1920;c.height=1080;const x=c.getContext('2d');
+const H=(S.huds||[]).map(h=>{const o=hud(h);if(h.barT)o.bar=t=>(t-h.barT[0])/(h.barT[1]-h.barT[0]);return o});
+try{ for(let f=0;f<S.frames;f++){const t=f/24;x.clearRect(0,0,1920,1080);H.forEach(h=>drawHud(x,h,t));
+ const s=(S.subs||[]).find(s=>t>=s.t&&t<s.e);if(s){x.font='600 50px "Segoe UI",Arial';x.textAlign='center';x.lineWidth=10;x.lineJoin='round';x.strokeStyle='rgba(0,0,0,.85)';x.fillStyle='#fff';x.strokeText(s.text,960,1010,1760);x.fillText(s.text,960,1010,1760);}
+ const b=await new Promise(r=>c.toBlob(r,'image/png'));const r=await fetch('/frame',{method:'POST',body:b});if(!r.ok)throw Error('post');}
+ await fetch('/done',{method:'POST'});}catch(e){await fetch('/err',{method:'POST',body:String(e.stack||e)})}
+</script>

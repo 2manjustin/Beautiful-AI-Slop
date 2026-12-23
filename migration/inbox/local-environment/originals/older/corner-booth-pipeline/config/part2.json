@@ -1,0 +1,242 @@
+{
+  "episode": 2,
+  "title": "Boss Wave: Friday Rush",
+  "style_prefix": "Stylized low-poly 3D animation,",
+  "continuity_suffix": "warm glowing red lanterns, dark wood paneling, red vinyl booths, cozy family Chinese restaurant, soft cinematic depth of field",
+  "music_bed": "bgm_lofi.wav",
+  "clips": [
+    {
+      "id": "p2_c1",
+      "time_range": "0-7s",
+      "voiceover": "Part two. Friday, six-oh-five. Every table full. Twelve open orders. My books? Still at the booth.",
+      "sfx": [
+        {
+          "file": "boss_wave_music.wav",
+          "at": 0.0
+        },
+        {
+          "file": "door_chime.wav",
+          "at": 2.0
+        }
+      ],
+      "hud": {
+        "quest_text": "MAIN QUEST: GET INTO YALE",
+        "quest_percent": 10,
+        "stamina_percent": 70,
+        "objective": "BOSS WAVE: FRIDAY RUSH",
+        "orders": 12,
+        "alert_banner": "WAVE 1",
+        "alert_at": 0.4
+      },
+      "vertical_focus_x": 0.45,
+      "video_prompt": "Stylized low-poly 3D animation, wide shot of a packed Chinese restaurant dining room, every table full of chatting customers, the young adult character in a blue jacket and white shirt with black hair weaves between tables carrying a round tray of steaming bowls, red lanterns glowing, camera tracks alongside",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, an empty red vinyl corner booth with a closed laptop, a stack of notebooks and a backpack, customers rushing past in the blurred foreground, the navy blue triangular wall banner on the wooden pillar above, slow push-in"
+      ],
+      "alt_inits": [
+        "kf_booth_abandoned"
+      ],
+      "init": "kf_dining_rush"
+    },
+    {
+      "id": "p2_c2",
+      "time_range": "7-14.5s",
+      "voiceover": "Table two: dumplings. Table five: two noodle soups. Table nine just wants to know where their dumplings are.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 2.8
+        },
+        {
+          "file": "cash_register_ding.wav",
+          "at": 5.6
+        }
+      ],
+      "hud": {
+        "objective": "SIDE QUEST: FIND TABLE 9'S DUMPLINGS",
+        "orders": 14,
+        "stamina_percent": 62,
+        "popup": "+10 XP",
+        "popup_at": 2.4
+      },
+      "vertical_focus_x": 0.45,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair sets two steaming bowls of noodle soup on a wooden table in front of seated customers, smiles quickly, then spins away with the empty tray, red lanterns, busy background",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, at the steel kitchen pass window, hands slap a new paper order ticket onto the crowded ticket rail, plates of dumplings slide under the heat lamps, an older man cooking at a wok behind in a burst of flame"
+      ],
+      "alt_inits": [
+        "kf_kitchen_pass"
+      ],
+      "init": "kf_table_serving"
+    },
+    {
+      "id": "p2_c3",
+      "time_range": "14.5-22s",
+      "voiceover": "In the kitchen, Dad's wok never stops. Mom runs the register and three phone orders at once.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 0.5
+        },
+        {
+          "file": "cash_register_ding.wav",
+          "at": 5.2
+        }
+      ],
+      "hud": {
+        "orders": 17,
+        "stamina_percent": 55
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, close-up of an older man cooking at a wok, he flips noodles high into the air as tall flames roar, sweat on his brow, steam and orange glow, fast energetic motion",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, a middle-aged woman in an apron at the front counter cradles a phone on her shoulder while bagging takeout boxes and tapping the cash register, a line of customers waiting, warm lantern light"
+      ],
+      "alt_inits": [
+        "kf_mom_register"
+      ],
+      "init": "kf_kitchen_wok"
+    },
+    {
+      "id": "p2_c4",
+      "time_range": "22-29s",
+      "voiceover": "Stamina's draining. My feet hurt. And somewhere in my backpack, a problem set is due Monday.",
+      "sfx": [
+        {
+          "file": "low_stamina_beep.wav",
+          "at": 1.6
+        },
+        {
+          "file": "low_stamina_beep.wav",
+          "at": 4.2
+        }
+      ],
+      "hud": {
+        "orders": 19,
+        "stamina_percent": 35,
+        "stamina_warning": true
+      },
+      "vertical_focus_x": 0.45,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair carries a tall stack of dirty plates through the crowded dining room, stumbles slightly, catches his balance and blows hair off his forehead, customers chatting around him, red lanterns",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair leans both hands on the steel kitchen pass counter, head dropping, exhales slowly for a moment of exhaustion, heat lamps glowing, kitchen steam behind him"
+      ],
+      "alt_inits": [
+        "kf_kitchen_pass"
+      ],
+      "init": "kf_dining_rush"
+    },
+    {
+      "id": "p2_c5",
+      "time_range": "29-37s",
+      "voiceover": "Then, a gap. Ten seconds. Worksheet out of my pocket. Problem seven, right on the kitchen counter.",
+      "sfx": [
+        {
+          "file": "heartbeat.wav",
+          "at": 0.3
+        },
+        {
+          "file": "page_flip.wav",
+          "at": 2.4
+        }
+      ],
+      "hud": {
+        "objective": "BONUS: SOLVE #7 IN 10 SEC",
+        "orders": 19,
+        "stamina_percent": 33,
+        "stamina_warning": true
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, at the kitchen pass, the young adult character in a blue jacket and white shirt with black hair glances left and right, quickly pulls a folded sheet of paper from his jacket pocket, flattens it on the steel counter and starts writing with a pen, heat lamps glowing",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, close-up of hands scribbling fast on a folded sheet of paper on a steel kitchen counter, the pen racing, steam drifting past, plates under heat lamps in the background, shallow depth of field"
+      ],
+      "alt_inits": [
+        "p2_c5"
+      ],
+      "init": "kf_pass_scribble"
+    },
+    {
+      "id": "p2_c6",
+      "time_range": "37-43s",
+      "voiceover": "Solved. Best ten seconds of my whole night.",
+      "sfx": [
+        {
+          "file": "level_up_cut_short.wav",
+          "at": 0.8
+        }
+      ],
+      "hud": {
+        "objective": "BONUS COMPLETE",
+        "popup": "+50 INT",
+        "popup_at": 0.9,
+        "quest_percent": 12
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair at the kitchen pass finishes writing, pumps a fist with a huge grin, then a plate of steaming dumplings slides onto the counter and he grabs it and spins toward the dining room",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, the young adult character in a blue jacket and white shirt with black hair carries a plate of steaming dumplings through the dining room with a proud grin, slipping between tables, warm red lanterns, camera tracking"
+      ],
+      "alt_inits": [
+        "kf_dining_rush"
+      ],
+      "init": "kf_pass_scribble"
+    },
+    {
+      "id": "p2_c7",
+      "time_range": "43-49.5s",
+      "voiceover": "Then the door chimes again. A party of twelve. Mom just looks at me.",
+      "sfx": [
+        {
+          "file": "door_chime.wav",
+          "at": 0.3
+        }
+      ],
+      "hud": {
+        "orders": 26,
+        "stamina_percent": 28,
+        "stamina_warning": true
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, view toward the glass front door as a large group of customers crowds in, the bell above swings, people laughing and pointing at tables, red lanterns, camera slowly pushes in",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, a middle-aged woman in an apron at the front counter looks up from the register toward the camera with a calm knowing look, then gives a small firm nod, warm lantern light, slow push-in"
+      ],
+      "alt_inits": [
+        "kf_mom_register"
+      ],
+      "init": "kf_front_door"
+    },
+    {
+      "id": "p2_c8",
+      "time_range": "49.5-57.5s",
+      "voiceover": "Worksheet folded. Books stay closed. Wave two. And my application essay? Due in nine days.",
+      "sfx": [
+        {
+          "file": "whoosh.wav",
+          "at": 2.6
+        },
+        {
+          "file": "boss_wave_music.wav",
+          "at": 3.6
+        }
+      ],
+      "hud": {
+        "orders": 26,
+        "stamina_percent": 22,
+        "stamina_warning": true,
+        "alert_banner": "WAVE 2: PARTY OF 12  |  ESSAY DUE: 9 DAYS",
+        "alert_at": 3.8
+      },
+      "vertical_focus_x": 0.5,
+      "video_prompt": "Stylized low-poly 3D animation, close-up as the young adult character in a blue jacket and white shirt with black hair folds a sheet of paper and tucks it into his jacket pocket, takes a deep breath, then grabs two loaded trays from the steel kitchen pass, heat lamps glowing",
+      "alt_prompts": [
+        "Stylized low-poly 3D animation, wide shot of the packed dining room, the young adult character in a blue jacket and white shirt with black hair pushes into the crowd balancing two trays of steaming food, customers waving him over from every table, red lanterns swaying, camera pulls back"
+      ],
+      "alt_inits": [
+        "kf_dining_rush"
+      ],
+      "init": "kf_pass_scribble"
+    }
+  ]
+}
