@@ -1,0 +1,64 @@
+1_leo_t1 7.04 s | 'Three hours two words since birth I have the worst writers block in human history and my brain is completely fried'
+1_leo_t2 7.31 s | 'Three hours, two words, since birth. I have the worst writers block in human history, and my brain is completely fried.'
+1_leo_t3 7.46 s | 'Three hours, two words, since birth, I have the worst writers block in human history and my brain is completely fried.'
+1_leo_t4 7.45 s | "Three hours, two words, since birth. I have the worst writers' block in human history, and my brain is completely fried."
+1_leo_t5 6.97 s | 'Three hours, two words since birth. I have the worst writers block in human history, and my brain is completely fried.'
+1_leo_t6 7.67 s | 'Three hours two words since birth I have the worst writers block in human history and my brain is completely fried'
+2_leo_t1 7.65 s | "So I snuck into the kitchen to clear my head. Just one tiny sip of grandpa's tea, strictly for academic purposes."
+2_leo_t2 7.92 s | "So I snuck into the kitchen to clear my head. Just one tiny sip of grandpa's tea, strictly for academic purposes."
+2_leo_t3 7.73 s | "So I snuck into the kitchen to clear my head, just one tiny sip of grandpa's tea, strictly for academic purposes."
+2_leo_t4 7.20 s | "So I snuck into the kitchen to clear my head. Just one tiny sip of grandpa's tea, strictly for academic purposes."
+2_leo_t5 8.46 s | 'So I snuck into the kitchen to clear my head. Just one tiny sip of grandpuzz tea, strictly for academic purposes.'
+2_leo_t6 7.50 s | "So I snuck into the kitchen to clear my head, just one tiny sip of grandpa's tea, strictly for academic purposes."
+3_leo_t1 6.92 s | 'I walked back into booth four and suddenly I could hear colors. Then I looked down at a leftover crab rangoon and it hit me.'
+3_leo_t2 7.11 s | 'I walked back into Booth 4 and suddenly I could hear colors. Then I looked down at a leftover crab rangoon and it hit me.'
+3_leo_t3 7.16 s | 'I walked back into booth 4 and suddenly I could hear colors. Then I looked down at a leftover crab rangoon and it hit me.'
+3_leo_t4 7.26 s | 'I walked back into booth four and suddenly I could hear colors. Then I looked down at a leftover crab rangoon and it hit me.'
+3_leo_t5 7.06 s | 'I walked back into Booth 4 and suddenly I could hear colors. Then I looked down at a leftover crab rangoon and it hit me.'
+3_leo_t6 6.79 s | 'I walked back into Booth 4 and suddenly I could hear colors. Then I looked down at a leftover crab rangoon and it hit me.'
+4_leo_t1 10.63 s | 'Wait a minute. I am the crab rangoon. Crispy and guarded on the outside, soft and cheesy on the inside, waiting to be dipped in the sweet and sour sauce of Yale.'
+4_leo_t2 10.34 s | 'Wait a minute, I am the crab-rangoon. Crispy and guarded on the outside, soft and cheesy on the inside, waiting to be dipped in the sweet and sour sauce of Yale.'
+4_leo_t3 9.90 s | 'Wait a minute. I am the crab rangoon crispy and guarded on the outside soft and cheesy on the inside Waiting to be dipped in the sweet and sour sauce of Yale'
+4_leo_t4 9.99 s | "Wait a minute. I'm the crab rangoon, crispy and guarded on the outside, soft and cheesy on the inside, waiting to be dipped in the sweet and sour sauce of Yale."
+4_leo_t5 10.39 s | "Wait a minute. I'm the crab rangoon. Crispy and guarded on the outside, soft and cheesy on the inside, waiting to be dipped in the sweet and sour sauce of Yale."
+4_leo_t6 10.57 s | "Wait a minute, I'm the crab rangoon. Crispy and guarded on the outside, soft and cheesy on the inside, waiting to be dipped in the sweet and sour sauce of Yale."
+5_leo_t1 9.50 s | 'Bro, I was literally Shakespeare, Plato, Socrates, 650 words in 12 minutes, no backspace, pure, unfiltered fucking genius.'
+5_leo_t2 9.57 s | 'Bro, I was literally Shakespeare. Plato, Socrates, 650 words in 12 minutes, no backspace. Pure, unfiltered fucking genius.'
+5_leo_t3 9.85 s | 'Bro, I was literally Shakespeare, Plato, Socrates, 650 words in 12 minutes, no backspace, pure, unfiltered fucking genius.'
+5_leo_t4 9.00 s | 'Bro, I was literally Shakespeare. Played O, Socrates, 650 words in 12 minutes. No backspace. Pure, unfiltered fucking genius.'
+5_leo_t5 9.88 s | 'Bro, I was literally Shakespeare, Plato, Socrates, 650 words in 12 minutes, no backspace, pure, unfiltered fucking genius.'
+5_leo_t6 9.39 s | 'Bro, I was literally Shakespeare, Plato, Socrates, 650 words in 12 minutes, no backspace, pure unfiltered fucking genius.'
+6_leo_t1 4.08 s | "Pack it up, New Haven. They're gonna build a statue of me. Time for bed."
+6_leo_t2 3.91 s | "Pack it up, New Haven. They're gonna build a statue of me. Time for bed."
+6_leo_t3 4.53 s | "Pack it up, New Haven. They're gonna build a statue of me. Time for bed."
+6_leo_t4 4.23 s | "Pack it up new Haven. They're gonna build a statue of me time for bed"
+6_leo_t5 4.62 s | "Pack it up. New Haven. They're gonna build a statue of me. Time for bed."
+6_leo_t6 4.81 s | "Pack it up, New Haven. They're gonna build a statue of me. Time for bed."
+7_leo_t1 4.79 s | 'Next morning, D-Caff, ready to read the greatest college essay ever written.'
+7_leo_t2 4.78 s | 'Next morning, D-Caff, ready to read the greatest college essay ever written.'
+7_leo_t3 4.63 s | 'Next morning, DeCaf, ready to read the greatest college essay ever written.'
+7_leo_t4 4.62 s | 'Next morning, D-Caff, ready to read the greatest college essay ever written.'
+7_leo_t5 4.61 s | 'Next morning, DeCaf, ready to read the greatest college essay ever written.'
+7_leo_t6 4.37 s | 'Next morning, D-Caff, ready to read the greatest college essay ever written.'
+8_leo_t1 5.81 s | 'What the hell? Why did I write three paragraphs about being deep fried at 375 degrees?'
+8_leo_t2 6.00 s | 'What the hell? Why did I write three paragraphs about being deep-fried at 375 degrees?'
+8_leo_t3 6.25 s | 'What the hell? Why did I write three paragraphs about being deep fried at 375 degrees?'
+8_leo_t4 6.17 s | 'What the hell? Why did I write three paragraphs about being deep-fried at 375 degrees?'
+8_leo_t5 5.48 s | 'What the hell? Why did I write three paragraphs about being deep fried at 375 degrees?'
+8_leo_t6 6.25 s | 'What the hell? Why did I write three paragraphs about being deep-fried at 375 degrees?'
+9_mom_t1 4.98 s | "Why are you telling Yale you're a crab-brain-goon and who drank grandpa's tea? Go do the dishes."
+9_mom_t2 4.54 s | "Why are you telling Yale you're a crab-ring-goon? And who drank grandpa's tea go do the dishes?"
+9_mom_t3 4.60 s | "Why are you telling Yale you're a crab-rangoon and who drank grandpa's tea? Go do the dishes."
+9_mom_t4 4.95 s | "Why are you telling Yale you're a crab-brangoon and who drank grandpa's tea? Go do the dishes."
+9_mom_t5 4.82 s | "Why are you telling Yale you're a crab-ringoon and who drank grandpa's tea? Go do the dishes."
+9_mom_t6 4.84 s | "Why are you telling Yale you're a crab rangoon? And who drank grandpa's tea? Go do the dishes."
+9_mom_t7 4.37 s | "Why are you telling Yale your crab rangoon and who drank grandpa's tea go do the dishes?"
+9_mom_t8 4.28 s | "Why are you telling Yale you're a crab-rangoon and who drank grandpa's tea? Go do the dishes."
+9_mom_z1_t1 5.02 s | "Aya, why are you telling Yale you're a crab rangoon and who drank grandpa's tea? Quite you see one."
+9_mom_z1_t2 5.57 s | "Ayah, why are you telling Yale you're a crab rangoon? And who drank grandpa's tea? Quite you see one."
+9_mom_z1_t3 5.44 s | "Ayah, why are you telling Yale you're a crab-brain-goon and who drank grandpa's tea? Quite you see went."
+9_mom_z1_t4 5.29 s | "Aya, why are you telling Yale you're a crab rangoon and who drank grandpa's tea? Quite you see one."
+9_mom_z2_t1 6.00 s | "Why are you telling Yale you're a crab ringoon? And who drank grandpa's tea? Quite you see went. Go do the dishes."
+9_mom_z2_t2 5.82 s | "Why are you telling Yale you're a crab rangoon? And who drank grandpa's tea? Quite you see went. Go do the dishes."
+9_mom_z2_t3 5.51 s | "Why are you telling Yale your crab-brangoon and who drank grandpa's tea? Quite you see went. Go do the dishes."
+9_mom_z2_t4 5.74 s | "Why are you telling Yale you're a crab-brain-goon? And who drank grandpa's tea quite you see want? Go do the dishes!"

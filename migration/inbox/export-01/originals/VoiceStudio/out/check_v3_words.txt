@@ -1,0 +1,56 @@
+leo_1_t1 1.71 s | '10 minutes, 8 words left.'
+leo_1_t2 1.84 s | '10 minutes, 8 words left.'
+leo_1_t3 1.87 s | '10 minutes, 8 words left.'
+leo_1_t4 2.03 s | '10 minutes, 8 words left.'
+leo_1_t5 1.71 s | '10 minutes, eight words left.'
+leo_1_t6 1.73 s | '10 minutes, 8 words left.'
+leo_1_t7 1.87 s | '10 minutes, 8 words left.'
+leo_1_t8 2.36 s | '10 minutes, eight words left.'
+leo_2_t1 2.93 s | "8 minutes 55 then I'm all yours."
+leo_2_t2 2.41 s | "8 minutes 55, then I'm all yours."
+leo_2_t3 3.06 s | "8 minutes 55 then I'm all yours."
+leo_2_t4 2.74 s | "8 minutes 55 then I'm all yours."
+leo_2_t5 2.78 s | "8 minutes 55 then I'm all yours."
+leo_2_t6 2.74 s | "8 minutes 55 then I'm all yours."
+leo_2_t7 3.32 s | "8 minutes 55, then I'm all yours."
+leo_2_t8 2.22 s | "8 minutes 55 then I'm all yours"
+mom_1_t1 1.02 s | 'Dishes, now.'
+mom_1_t2 0.93 s | 'Dishes now.'
+mom_1_t3 1.02 s | 'Dishes. Now.'
+mom_1_t4 0.77 s | 'Dishes now.'
+mom_1_t5 0.65 s | 'Dishes now.'
+mom_1_t6 0.77 s | 'dishes now.'
+mom_1_t7 0.73 s | 'Dishes now.'
+mom_1_t8 0.66 s | 'Dishes now.'
+mom_2_t1 1.44 s | "So you're not doing the dishes."
+mom_2_t2 1.41 s | "So you're not doing the dishes."
+mom_2_t3 1.41 s | "So you're not doing the dishes."
+mom_2_t4 1.35 s | "So you're not doing the dishes?"
+mom_2_t5 1.25 s | "So you're not doing the dishes."
+mom_2_t6 1.38 s | "So you're not doing the dishes."
+mom_2_t7 1.45 s | "So you're not doing the dishes."
+mom_2_t8 1.31 s | "So you're not doing the dishes?"
+mom_3_MANDARIN_t1 6.15 s | 'Aya, am I annoying? Be honest. I work 12 hours I ask one tiny thing and you set a timer on your own mother.'
+mom_3_MANDARIN_t2 6.56 s | 'Ayah, am I annoying? Be honest. I work 12 hours. I ask one tiny thing and you set a timer on your own mother.'
+mom_3_MANDARIN_t3 6.20 s | 'Ayah, am I annoying? Be honest, I work 12 hours, I ask one tiny thing and you set a timer on your own mother.'
+mom_3_MANDARIN_t4 6.36 s | 'Ayah, am I annoying? Be honest. I work 12 hours I ask one tiny thing and you set a timer on your own mother.'
+mom_3_MANDARIN_t5 5.99 s | 'Aya, am I annoying? Be honest? I work 12 hours I ask one tiny thing. And you set a timer on your own mother?'
+mom_3_MANDARIN_t6 6.50 s | 'Aya, am I annoying? Be honest, I work 12 hours I ask one tiny thing, and you set a timer on your own mother.'
+mom_3_MANDARIN_t7 6.68 s | 'Ayah, am I annoying, be honest, I work 12 hours, I ask one tiny thing, and you set a timer on your own mother?'
+mom_3_MANDARIN_t8 6.06 s | 'Ayah, am I annoying? Be honest. I work 12 hours. I ask one tiny thing and you set a timer on your own mother.'
+mom_3_t1 5.72 s | 'Am I annoying? Be honest? I work 12 hours. I ask one tiny thing and you set a timer on your own mother.'
+mom_3_t2 6.05 s | 'Am I annoying, be honest? I work 12 hours, I ask one tiny thing, and you set a timer on your own mother.'
+mom_3_t3 6.18 s | 'Am I annoying? Be honest, I work 12 hours I ask one tiny thing and you set a timer on your own mother.'
+mom_3_t4 5.95 s | 'Am I annoying? Be honest, I work 12 hours I ask one tiny thing and you set a timer on your own mother?'
+mom_3_t5 5.99 s | 'Am I annoying, be honest? I work 12 hours, I ask one tiny thing, and you set a timer on your own mother.'
+mom_3_t6 6.94 s | 'Am I annoying? Be honest. I work 12 hours, I ask one tiny thing. And you set a timer on your own mother.'
+mom_3_t7 6.37 s | 'Am I annoying? Be honest, I work 12 hours, I ask one tiny thing and you set a timer on your own mother.'
+mom_3_t8 6.09 s | 'Am I annoying? Be honest, I work 12 hours, I ask one tiny thing and you set a timer on your own mother.'
+mom_4_t1 1.07 s | 'Trash 10 minutes.'
+mom_4_t2 1.28 s | 'Trash 10 minutes.'
+mom_4_t3 1.25 s | 'Trash 10 minutes.'
+mom_4_t4 1.05 s | 'Trash 10 minutes.'
+mom_4_t5 1.22 s | 'Trash 10 minutes.'
+mom_4_t6 1.36 s | 'Trash 10 minutes.'
+mom_4_t7 1.16 s | 'Trash 10 minutes.'
+mom_4_t8 1.42 s | 'Trash 10 minutes.'
