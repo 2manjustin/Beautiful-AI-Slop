@@ -7,7 +7,7 @@ Updated 2026-12-23 after the first verification. Short summary of `REGISTRY.json
 **Phase:** consolidated on 2026-12-23, on the user's order, from exports 01 to 08, the local package and the recovered chats. The table below shows the state of the exports before that.
 Where every entry went: [ledger/LEDGER.csv](ledger/LEDGER.csv). Result, gaps and rollback: [CONSOLIDATION_REPORT.md](CONSOLIDATION_REPORT.md).
 
-**Still to come:** the Blender kit, branch `kit/blender-video-kit`. Its own chat is still repairing and testing it. Exports 09 and 10 were never used.
+**Added after the consolidation, same day:** the Blender kit (`TOOLBOX.md`) and the records of the MacBook render folder. Exports 09 and 10 were never used.
 
 | Export | Source | Status | Class |
 |---|---|---|---|
