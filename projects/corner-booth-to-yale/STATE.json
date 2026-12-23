@@ -5,16 +5,16 @@
   "active": true,
   "updated": "2026-12-23",
   "pause": {
-    "paused": true,
+    "paused": false,
     "resume_word": "continue",
-    "evidence": "User, 2026-12-23: \"pause the task\", \"dont stop them jsut pause\" (EXP-02-D-028, EXP-02-S-014). No \"continue\" up to 2026-12-23 06:32 UTC (CHAT-VIDEO-01). 2026-12-23: the user is fine with resuming, voice work included, but still has things to wait for on the PC. Stay paused until the user says the PC is ready"
+    "evidence": "Paused by the user on 2026-12-23 (EXP-02-D-028). Resumed 2026-12-23, 07:57 UTC: \"Alright lets just run it sart rendering episode 4 and 5 for me now\". Voice work included (\"Yea those are all fine\", same day)"
   },
-  "working_on": null,
+  "working_on": "ep04",
   "next_action": {
-    "episode": "ep03",
-    "stage": "captions",
-    "do": "Finish Episode 3: look at the caption frames of the newer film, decide on \"DEGREES?!\" standing alone for 1 second, make the phone copy again, send film, phone copy, cover and text to the user.",
-    "then": "Episode 4: make one Leo voice sample and let the user hear it before making more takes."
+    "episode": "ep04",
+    "stage": "finals",
+    "do": "Episode 4 on the PC: check what is running, take stock of finished frames and Leo takes, finish shots without speech, send the user one Leo line to hear.",
+    "then": "Episode 5: build the new places and figures and show samples. Then finish Episode 3 (caption frames, phone copy)."
   },
   "episodes": [
     {
