@@ -42,6 +42,8 @@ Proposed in the handoff. Dropped by the other session because both ran on one PC
 
 Decided by the other session at 13:58 after a blind review scored clips 6-7.5. Reason: Mom's arms, Grandpa's hair and Nai Nai's skin were off-model, so more rendering would be wasted. The user later said "pause for a newlook" (relayed).
 
+In between, the other session reported that the user had it restart Episode 2 (line 819), then stopped it on "pause for a newlook" (line 914).
+
 ### EXP-03-D-004: Likeness fixes, board of 16:13
 - source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
 - topic: likeness fixes

@@ -23,7 +23,7 @@ Evidence image: `originals/qa/images/lk2_board_1613_REJECTED_as_seen_by_user.jpg
 - authority: user_approved
 - behavior: desired
 - confidence: medium
-- evidence: opening brief (transcript line 5, written by an earlier Claude session, not typed by the user); project memory samples-before-renders
+- evidence: opening brief (transcript line 5, written by an earlier Claude session, not typed by the user); project memory samples-before-renders; no direct user quote in this conversation
 - limitations: project memory later lets Claude approve clips itself at 8+ for Episodes 1 and 2
 
 "Send the user stills to approve BEFORE any full render of them; the user asked to approve samples before full renders."
@@ -36,7 +36,7 @@ Evidence image: `originals/qa/images/lk2_board_1613_REJECTED_as_seen_by_user.jpg
 - authority: user_approved
 - behavior: desired
 - confidence: medium
-- evidence: opening brief (transcript line 5, written by an earlier Claude session, not typed by the user); project memory frame-qa-loop
+- evidence: opening brief (transcript line 5, written by an earlier Claude session, not typed by the user); project memory frame-qa-loop; no direct user quote in this conversation
 - related_files: originals/qa/QA.md
 
 Grade every finished clip on 6 frames spread across the shot against the character reference sheets. "Any off-model detail (hair, face, outfit, glasses, proportions) caps a frame at 7." Rubric: `originals/qa/QA.md`.
@@ -61,7 +61,7 @@ Grade every finished clip on 6 frames spread across the shot against the charact
 - authority: user_approved
 - behavior: desired
 - confidence: medium
-- evidence: section 6 'Rules (from the user)' of originals/briefs/HANDOFF_render_split.md
+- evidence: section 'Rules (from the user)' of originals/briefs/HANDOFF_render_split.md; no direct user quote in this conversation
 
 "Never spend Higgsfield credits; never enter passwords; no downloads without asking the user." "Don't delete anything outside your own output folders."
 
@@ -85,9 +85,9 @@ The user asked twice for the chats in this project folder to work together. Meth
 - authority: user_approved
 - behavior: desired
 - confidence: high
-- evidence: user wrote "push eveyrthing yourself let me jsut merge etc" and "for fuiture refrence i need to merge" (2026-12-23)
+- evidence: user wrote "push eveyrthing yourself let me jsut merge etc" and "for fuiture refrence i need to merge, bgut for this just push everythihng and optimize to how you want" (2026-12-23)
 
-Claude commits and pushes its own work branch without asking about layout details. Merging into `main` is always done by the user.
+For this export the user left pushing and layout to Claude. For future work they said that they need to do the merging themselves. Freedom over layout was given for this task only.
 
 ### EXP-03-K-010: One continuous style, HUD boxes kept, original audio kept
 - source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
@@ -169,6 +169,8 @@ Tan plaster above dark-wood wainscot, low cream tiled ceiling, red-brown wood co
 
 Original F1: Grandpa's lit skin (251,191,147); wall (144,87,45); booth (140,51,31); table (164,104,58). F2: Nai Nai's skin in shade (207,147,103). Frame means for F1/F2/F3: (123,83,63), (116,83,64), (131,87,61).
 
+Also measured: F1 hair (205,190,172), F1 jacket (48,90,159), F2 wall (146,71,29), F2 ceiling (134,87,54).
+
 ### EXP-03-K-020: Light the cast separately from the room
 - source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
 - topic: cast light
@@ -181,7 +183,12 @@ Original F1: Grandpa's lit skin (251,191,147); wall (144,87,45); booth (140,51,3
 - dependencies: Blender Cycles light linking
 - limitations: not tested in motion
 
-A soft SUN (angle 50 degrees, colour 1,.93,.90) parented to the camera, with Cycles light linking (`light_linking.receiver_collection`) limited to the cast. Skin goes neutral while the room keeps its warm light. Orange key light, lanterns and world colour had turned the skin orange-brown. Code: `frames.py`, `patches/director.patch`.
+A soft SUN (angle 50 degrees) parented to the camera, with Cycles light linking (`light_linking.receiver_collection`) limited to the cast. Skin goes neutral while the room keeps its warm light.
+
+- Design C (`frames.py`): colour 1,.93,.90, energy 1.2.
+- Old room (`patches/director.patch`): colour 1,.93,.92, energy .42.
+
+Suspected cause of the orange-brown skin: key colour 1,.83,.64, orange lanterns and an orange world.
 
 ### EXP-03-K-021: A close area key burns out nearby faces
 - source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
@@ -263,15 +270,18 @@ The sheet projection carries painted hair and broken glasses onto the head. Clea
 
 Design C: three 480x270/16 spp frames in about 10 s including a 3 s build; 960x540 about 4 s at 24 spp and 5 s at 48 spp; F1 at 1920x1080/24 spp 11.7 s including post. Old engine: 9-20 s per 1080p frame. The project later measured about 3 s per frame with GPU denoising (project handoff; not measured here).
 
+Ranges measured for design C: 960x540 at 48 spp 4.9 to 5.9 s per frame; scene build 3.0 to 5.1 s.
+
 ### EXP-03-K-027: One GPU: a second render only slows both
 - source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
 - topic: one GPU
 - stage: infrastructure
 - scope: shared_infrastructure
-- authority: implemented_verified
+- authority: implemented_unverified
 - behavior: observed
-- confidence: high
+- confidence: medium
 - evidence: single-job lock used for all design renders, originals/ops/gpu_old.sh; split dropped, EXP-03-D-002
+- limitations: the slowdown was expected, not measured in isolation; the later lock script lets small tests run beside a render
 
 Use one shared lock for all GPU jobs (`originals/ops/gpu_old.sh` is the simple version). Splitting a render between two sessions on one PC was dropped for this reason.
 
@@ -341,3 +351,39 @@ Signs: no new files, idle GPU. Write notes after every round so work can resume.
 - Expressions were once missing from `timing.json`, which gave Ep 5 shot 5 a neutral face (found and fixed by the other session).
 - Scores sit in separate files with no common format: `final/qa/grades.json`, `final_B/qa/grades_B.json`, `review.json`.
 - User decisions given in one chat reach another chat only as relayed quotes. A shared decision log is proposed, not built.
+
+### EXP-03-K-035: Independent grades for designs A to E, by character
+- source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
+- topic: grades by character
+- stage: quality_review
+- scope: project_specific:brick-sitcom
+- authority: implemented_verified
+- behavior: observed
+- confidence: high
+- evidence: messages to the other session, lines 1434, 1516 and 1562
+- limitations: graded by eye; the grader built design C; D and E were interim versions, later reviews scored lower
+
+| Design | F1 | F2 | F3 | Grandpa F1/F2 | Leo F1/F2 | Nai Nai F2/F3 | Mom | Mei |
+|---|---|---|---|---|---|---|---|---|
+| A | 7 | 7 | 7 | | | | | |
+| B | 6.5 | 6.5 | 7 | 7.5 (best) | | 7 | | 7 |
+| C | 6 | 6 | 6 | | | | | |
+| D interim | 7 | 7 | 7.5 | 6 / 6.5 | 7 / 7.5 | 6 / 7 | 7.5 | 7.5 |
+| E interim | 6.5 | 7.5 | 7 | 6.5 / 6.5 | 6.5 / 7 | 7.5 / 7 | 6.5 | 7 |
+
+Best parts of A to C: A for room, light, lanterns, pennant, bao and arm shape; B for faces and arm poses; C for Leo's top hair with A's sides; A for Mom's hair and bun. The user then chose B, and C's dumplings (EXP-03-D-007).
+
+Repeated faults: hair as a helmet, icing drips or separate ropes; hands too big or floating; elbows raised; sleeves puffing at the shoulder; Grandpa's eyes open where the original has them nearly closed; scalloped hairlines on Mom and Mei.
+
+### EXP-03-K-036: Hair styles that failed in the 17:33 round
+- source: conversation "Continue brick sitcom renders", 2026-12-21 to 2026-12-23
+- topic: rejected hair round
+- stage: character_design
+- scope: project_specific:brick-sitcom
+- authority: rejected
+- behavior: not_applicable
+- confidence: high
+- evidence: message at line 688
+- reason: judged worse than the version before it by this session; the user had not seen it
+
+Grandpa read as a powdered wig (stacked rolls and side curls), Nai Nai as a judge's wig (ringlets to the jaw, boxy forehead notch). Hands were stubby blocks, and the cable knit was lost.
