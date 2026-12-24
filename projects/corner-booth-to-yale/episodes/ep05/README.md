@@ -4,7 +4,7 @@
 
 **Now: version 3 with four new lines, up to 50 s** (user, 2026-12-23, see `script.md`). Finished on 2026-12-23: 49.75 s, 8 or higher in every part from a reviewer who had not seen it. File on the PC: `ep5_full_film_v3.mp4`. Not heard by the user. Version 2 stays saved.
 
-**Do not post version 3.** On 2026-12-23, 7:06 PM New York, the user chose to post the Episode 5 cut of their "Roblox Series" project (it opens with the baby being kicked). Version 3 stays saved, no more work on it or its cover.
+**Do not post version 3.** On 2026-12-23, 7:06 PM New York, the user chose to post the Episode 5 cut of their "Roblox Series" project (it opens with the baby being kicked). Version 3 stays saved, no more work on it or its cover. The Roblox Series cut (`leo_ep5_kicked_baby_with_essay_line.mp4`, 49.83 s) is scheduled in Buffer for 2026-12-24T21:00Z on TikTok and Instagram ("Alright episode 5 at that time sounds good to me").
 
 | File | What |
 |---|---|

@@ -1,6 +1,6 @@
 # Episode 4: Projectile Motion
 
-**Uploaded by the user, told on 2026-12-23 at 5:22 PM New York ("episode 4 is now uploaded").** YouTube 2026-12-23T20:55Z, taken down by the user the same day because it did not perform well (no numbers known). Not on TikTok. Instagram 2026-12-23T21:00Z: https://www.instagram.com/reel/DhTixnPTgS2/. Version and cover are not known yet. Numbers are due after 24 hours, 7 days and 30 days. Length 45.0 s (1080 frames). Comes after Episode 3.
+**Uploaded by the user, told on 2026-12-23 at 5:22 PM New York ("episode 4 is now uploaded").** YouTube 2026-12-23T20:55Z, taken down by the user the same day because it did not perform well (no numbers known). Version 4 (45.9 s) is scheduled on TikTok in Buffer for 2026-12-24T01:30Z. Instagram 2026-12-23T21:00Z: https://www.instagram.com/reel/DhTixnPTgS2/. Version and cover are not known yet. Numbers are due after 24 hours, 7 days and 30 days. Length 45.0 s (1080 frames). Comes after Episode 3.
 
 | File | What |
 |---|---|
