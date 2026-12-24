@@ -20,7 +20,7 @@ The script runs 43.0 s and should fit. Only the first line is tight: 9 words nee
 
 **On hold: the user wrote on 2026-12-24 "Episode 8 however lets hold on off on that for now". Do not start it until they say so.**
 
-**Made in Roblox Studio, not Blender (2026-12-24, see `../../DECISIONS.md`).** The ending of Episode 7 leads into it: Devon pays the $600 paint bill if Leo survives one wing.
+**Built in Blender, filmed in Roblox Studio (2026-12-24, see `../../DECISIONS.md`).** The ending of Episode 7 leads into it: Devon pays the $600 paint bill if Leo survives one wing.
 
 ## Points for the user
 - A title is missing.
