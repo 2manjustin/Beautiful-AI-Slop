@@ -23,3 +23,8 @@ On the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: `ep5_ful
 3. Open: Dad or Grandpa behind Mom. Grandpa was built, as Claude's pick.
 4. Done: cell, interrogation room, lobby, police car, cellmate, officer.
 5. It continues straight from the end of Episode 4.
+
+## Posts
+Live since 2026-12-24, about 4:03 PM New York (Roblox Series cut, 49.8 s, cover at 13.8 s):
+- TikTok: https://tiktok.com/@leonightshifttoyale/video/7722978674701552909
+- Instagram: https://www.instagram.com/reel/DhWH2gwoUXd/

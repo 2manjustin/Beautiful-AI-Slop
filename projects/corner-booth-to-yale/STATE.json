@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep07",
     "stage": "publish",
-    "do": "The user watches version 2 of Episode 7 and answers the card about posting it. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 5 on 2026-12-24 and Episode 6 on 2026-12-25, both 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
+    "do": "The user watched or will watch version 2 of Episode 7 and wants a change before posting (card, 2026-12-24); ask which. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
     "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
   },
   "episodes": [
@@ -94,7 +94,7 @@
         "captions": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
         "assembly": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 2, 45.0 s."},
         "review": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
-        "publish": {"status": "in_progress", "note": "Title and caption drafted. The user chose to post the Roblox Series cut instead (2026-12-23). Do not post version 3."}
+        "publish": {"status": "done", "note": "Roblox Series cut live on TikTok and Instagram since 2026-12-24, 4:03 PM New York. Links in episodes/ep05/README.md. Not on YouTube as far as known."}
       }
     },
     {
