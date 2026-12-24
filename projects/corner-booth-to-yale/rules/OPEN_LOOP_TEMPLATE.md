@@ -21,6 +21,13 @@ Under 150 spoken words in total. Fill in first: number, title, Leo's Yale goal, 
 2. **Mom and customer jokes open question 3.** They are not filler between beats.
 3. **End on a threat happening now**, not on "follow to see if Leo gets into Yale".
 
+## Extra checks from the user's Roblox Series project (2026-12-23)
+Shared at the user's wish. The places where viewers leave are likely, not confirmed by retention graphs.
+- The craziest moment is on the very first frame. Keep making the problem worse, and save the answer for the end.
+- No picture stays still for more than 2.5 s (Episode 1 stood still for almost 7 s).
+- No stretch without speech over about 4 s unless the script wants quiet (Episode 2 has none from 0:23 to 0:38).
+- Something new happens just before 0:09 (TikTok) and 0:22 (Instagram), where viewers of the first episodes left on average.
+
 ## Changed against the older rules
 - The first question may be answered by 0:12, as long as a bigger one is open by then. Before: not before the final third.
 - Length up to 50 s. Before: never over 45 s.
