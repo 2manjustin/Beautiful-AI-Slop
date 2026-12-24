@@ -14,7 +14,7 @@
     "episode": "ep04",
     "stage": "assembly",
     "do": "Episode 4 version 4 for YouTube and TikTok: new lines, countdown, sirens ending (episodes/ep04/script.md, top).",
-    "then": "The user listens to Episode 5 version 3 and Episode 6, picks the Episode 5 cover and uploads. Move the 60 GB work folder to drive D."
+    "then": "The user listens to Episode 6 and uploads it. Episode 5 is posted from the Roblox Series project (user, 2026-12-23), so version 3 here gets no more work. Move the 60 GB work folder to drive D."
   },
   "episodes": [
     {
@@ -94,7 +94,7 @@
         "captions": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
         "assembly": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 2, 45.0 s."},
         "review": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
-        "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A (mugshot), B (cellmate) and C (Mom) wait for the user's choice. The user uploads."}
+        "publish": {"status": "in_progress", "note": "Title and caption drafted. The user chose to post the Roblox Series cut instead (2026-12-23). Do not post version 3."}
       }
     },
     {
