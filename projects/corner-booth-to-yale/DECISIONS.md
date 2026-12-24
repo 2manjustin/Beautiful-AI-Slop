@@ -28,6 +28,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
 | Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
 | Episode 7 ends on a $600 paint bill and Devon's offer to pay if Leo survives one wing; Devon wears an orange puffer jacket and has brown curls | user left both to Claude: "You can suggest both ideas I trust your own opimion" | `episodes/ep07/README.md`, `characters/DEVON/dna.json` |
+| Sample pictures may go to the private GitHub repo without asking each time, so they can be shown in the chat. Not films | confirmed (user tapped "Yes, and future samples too", 2026-12-24) | card, 15:24 UTC |
 | Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
 | Production resumed for Episodes 4 and 5: "lets just run it sart rendering episode 4 and 5 for me now" | confirmed, 2026-12-23 | replaces the pause of EXP-02-D-028 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
