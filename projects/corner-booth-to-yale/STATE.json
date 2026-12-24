@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep04",
     "stage": "publish",
-    "do": "The user listens to Episode 4 version 4 and Episode 6 and uploads them. Episode 5 is posted from the Roblox Series project (user, 2026-12-23).",
+    "do": "Check the scheduled posts: Episode 5 on 2026-12-24 and Episode 6 on 2026-12-25, both 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
     "then": "Build the one-command shot tool. Episode 7 needs a title, Devon's look and a new problem at the end."
   },
   "episodes": [
@@ -110,7 +110,7 @@
         "captions": {"status": "done", "note": "Leo's scream is white, because red was hard to read on the red lid."},
         "assembly": {"status": "done", "note": "45.0 s."},
         "review": {"status": "done", "note": "Whole film: 8 in every part by a reviewer who had not seen it before, after one repair round. The user has not watched it."},
-        "publish": {"status": "in_progress", "note": "Post ep6_final_v2_soft_end.mp4 (softer last boom). Film, phone copy and cover are on the PC in samples/morning_review_2026-12-23. Title and caption drafted. The user listens, then uploads."}
+        "publish": {"status": "in_progress", "note": "Post ep6_final_v2_soft_end.mp4 (softer last boom). Film, phone copy and cover are on the PC in samples/morning_review_2026-12-23. Title and caption drafted. The user watched the sample and approved the post (2026-12-24 UTC: \"Episoded 6 is good lets do that on christmas day at 4pm\"). Scheduled in Buffer for 2026-12-25, 4:00 PM New York time, TikTok and Instagram."}
       }
     },
     {

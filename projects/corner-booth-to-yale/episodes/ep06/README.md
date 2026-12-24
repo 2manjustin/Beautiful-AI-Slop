@@ -31,3 +31,10 @@ Read from the script. Check it again on the sample stills.
 - Panel "DEC 25 // OPEN" is short and adds to the spoken line.
 - The spoken line has 13 words for 1.8 s and runs over the cut to the essay. Keep the words; the picture has to work alone.
 - Post texts are a draft in `publishing/`. They do not mention the new side of the sign.
+
+## Posts
+Scheduled in Buffer for 2026-12-25, 4:00 PM New York time, after the user watched the sample: "Episoded 6 is good lets do that on christmas day at 4pm".
+- TikTok: Buffer post `6b2c8c8f2880381f192e4d30`
+- Instagram: Buffer post `6b2c8c9003970872cc97e512`
+
+File: `ep6_final_v2_soft_end.mp4`, 45.0 s. Cover: first frame, because Buffer cannot use a separate picture. AI label on.
