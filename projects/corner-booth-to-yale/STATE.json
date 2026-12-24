@@ -12,8 +12,8 @@
   "working_on": null,
   "next_action": {
     "episode": "ep07",
-    "stage": "publish",
-    "do": "The user watches and hears Episode 7 and picks a cover, then caption and schedule. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 5 on 2026-12-24 and Episode 6 on 2026-12-25, both 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
+    "stage": "finals",
+    "do": "Build version 2 of Episode 7, show the user, then cover, caption and schedule. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 5 on 2026-12-24 and Episode 6 on 2026-12-25, both 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
     "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
   },
   "episodes": [
@@ -121,12 +121,12 @@
         "voices": {"status": "in_progress", "note": "All twelve lines recorded, Devon has a new voice at a lower pitch than Leo. The user has not said if it sounds right. Two spare voices are saved on the PC."},
         "stills": {"status": "approved", "approval": "A-ep07-pictures", "note": "20 shots, sheet in look/ep7_look."},
         "motion": {"status": "done", "note": "Preview ep07_preview_v2.mp4, 49.3 s. Review: 16 of 20 shots at 8 or higher in every part, opening 8, muted 8, pace 8, ending 9. Four small faults fixed after the review, not scored again."},
-        "finals": {"status": "done", "note": "1080x1920. One shot rendered again after the review (key tag now red), not scored again."},
+        "finals": {"status": "in_progress", "note": "Version 1 done. Version 2 adds a flashback and a deeper ending (README)."},
         "sound": {"status": "in_progress", "note": "Mix built and measured. Nobody has listened to it yet."},
         "captions": {"status": "done", "note": "In the film."},
-        "assembly": {"status": "done", "note": "49 s, samples/ep07_2026-12-24/ep7_full_film.mp4 on the PC, phone copy beside it."},
-        "review": {"status": "done", "note": "Judged from still pictures: opening, pace, ending and muted 8 each."},
-        "publish": {"status": "in_progress", "note": "Two covers made, A (shock at the wheel) recommended. Posting on 2026-12-26 at 4 PM New York suggested, not approved. Caption not written."}
+        "assembly": {"status": "in_progress", "note": "Version 1 done, 49 s, ep7_full_film.mp4. Version 2 about 55 s in work."},
+        "review": {"status": "in_progress", "note": "Version 1: 8 each for opening, pace, ending and muted. The new parts of version 2 need a review."},
+        "publish": {"status": "in_progress", "note": "Waits for version 2. Cover A recommended. Posting on 2026-12-26 at 4 PM New York suggested, not approved. Caption not written."}
       }
     },
     {

@@ -2,6 +2,12 @@
 
 **Script pasted by the user on 2026-12-23. In production since 2026-12-23, 11:11 PM New York.** Asked for an ending and for Devon's look and voice, the user wrote: "You can suggest both ideas I trust your own opimion". Title, new ending and Devon are therefore Claude's picks. The user can change them before the final render.
 
+## Version 2 (2026-12-24, about 55 s, wins over the ending below)
+Version 1 (49 s) is finished and stays saved. The user watched it: "Episode 7 lookms good lets just make a deeper clligg hanger on that endign so we can retain the audience attention foer the next sepisdoe and alsdo make a short flashback like we did for episode 5 to episdoe 4". The words are Claude's.
+- **Flashback, about 2 s, after the opening bump:** the rewind overshoots into finished Episode 6 pictures. LEO VO: "I survived Christmas for this." Panel: LAST NIGHT: 300 RANGOONS.
+- **Ending:** MOM: "Six hundred dollars. By Friday. Or I take your Yale money." DEVON: "I'll pay it... if you survive one wing." LEO: "You first." Devon bites, silence, his face turns red. DEVON (tiny squeak): "Leo... call my mom." The tray slides to Leo, panel YOUR TURN, cut to black.
+- Leo never bites here. Episode 8 starts after Devon's bite.
+
 ## New ending (0:42.0 to about 0:46.5), added after the pasted script
 Nothing in the pasted script changes. Only the shutdown sound moves to the last cut.
 | Picture | Words | Panel |
