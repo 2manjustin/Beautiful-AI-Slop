@@ -18,6 +18,8 @@ The script runs 43.0 s and should fit. Only the first line is tight: 9 words nee
 - Wings and foil tray, milk cartons, dark soy sauce bottle, wok ladle, cartoon fuse, smoke from the ears, crimson face for Leo.
 - Reuse: the kitchen of Episode 6, Mom, Grandpa's tea.
 
+**Made in Roblox Studio, not Blender (2026-12-24, see `../../DECISIONS.md`).** The ending of Episode 7 leads into it: Devon pays the $600 paint bill if Leo survives one wing.
+
 ## Points for the user
 - A title is missing.
 - Devon's look is set with Episode 7, whose ending also leads into this challenge.
