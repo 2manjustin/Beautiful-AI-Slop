@@ -42,14 +42,15 @@ easily, so look at seconds too.
 | Video | Known |
 |---|---|
 | Episode 1, 70 s, YouTube Shorts, after about 1.5 h | 462 views, 144 engaged, 5 likes, 27.96% stayed, 29.38% average viewed, about 20 s |
-| Episodes 1 and 2, Instagram, under 1 day old | 23.3 s of 70 s (33%) against 21.8 s of 43 s (51%). The shorter film raised the share, not the seconds watched. Shares: 19 against 2 |
-| Episodes 1 and 2, TikTok, under 200 views each | 14.9 s (21%) against 8.8 s (21%) |
+| Episodes 1 to 4, Instagram, 19 to 43 h old | 23.4 s (33%), 21.3 s (50%), 19.1 s (47%), 16.7 s (37%). Seconds watched fell with every episode. Shares: 19, 3, 34, 0 |
+| TikTok, 154 to 197 views each | Benny restaurant 23.7 s of 49 s (48%), Episode 1 15.3 s (22%), Episode 2 8.9 s (21%). Episodes 3 and 4 have 60 views or fewer |
+| Instagram skip rate, told by the user on 2026-12-24 | Benny toy store 37%, Leo reels 24 to 34%. Episode 3 is the 24%: panicked face close up and "Getting geeked..." on frame 1 |
 | Slow spots timed on the films | Episode 1: first cut at 6.8 s. Episode 2: no speech from 0:23 to 0:38. Probable causes, no retention curve seen yet |
 
 Very early and one video only, so it is a starting point, not proof. The user's brief also says "about 500 views across
 platforms". That has no split by app or time, so it is not in the log. The analytics tool advised starting in the
 middle of the action and shorter episodes (45 to 55 s). The user chose 35 to 45 s.
-**The new format holds a larger share on Instagram, but not more seconds, in these early numbers.**
+**The shorter Leo format holds a larger share on Instagram than Episode 1, but not more seconds, in these early numbers.**
 
 ## Compare fairly
 
