@@ -2,6 +2,9 @@
 
 **Script pasted by the user on 2026-12-23. In production since 2026-12-23, 11:11 PM New York.** Asked for an ending and for Devon's look and voice, the user wrote: "You can suggest both ideas I trust your own opimion". Title, new ending and Devon are therefore Claude's picks. The user can change them before the final render.
 
+## Version 3 (2026-12-24, in work)
+The user on version 2: "I think episode 7 is great do some final rendering and a little changes in mroe detailed and it looks great". Story, words, voices, sound and cuts stay. Details picked by Claude: slightly wet street with reflections, Christmas string lights, car details (plates DUMPL1NG and D3VON, rust, dent, shine), finer cloth, steam and sauce on the wings.
+
 ## Version 2 (2026-12-24, about 55 s, wins over the ending below)
 Version 1 (49 s) is finished and stays saved. The user watched it: "Episode 7 lookms good lets just make a deeper clligg hanger on that endign so we can retain the audience attention foer the next sepisdoe and alsdo make a short flashback like we did for episode 5 to episdoe 4". The words are Claude's.
 - **Flashback, about 2 s, after the opening bump:** the rewind overshoots into finished Episode 6 pictures. LEO VO: "I survived Christmas for this." Panel: LAST NIGHT: 300 RANGOONS.
