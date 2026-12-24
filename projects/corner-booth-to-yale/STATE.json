@@ -11,10 +11,10 @@
   },
   "working_on": null,
   "next_action": {
-    "episode": "ep05",
-    "stage": "finals",
-    "do": "Episode 5 version 3: finish the new frames, build the film and review it as a whole. Promised by 9 AM New York on 2026-12-24.",
-    "then": "Episode 4 version 4 for YouTube and TikTok (episodes/ep04/script.md, top). The user listens to Episode 6 and uploads it before Christmas is over. Move the 60 GB work folder to drive D."
+    "episode": "ep04",
+    "stage": "assembly",
+    "do": "Episode 4 version 4 for YouTube and TikTok: new lines, countdown, sirens ending (episodes/ep04/script.md, top).",
+    "then": "The user listens to Episode 5 version 3 and Episode 6, picks the Episode 5 cover and uploads. Move the 60 GB work folder to drive D."
   },
   "episodes": [
     {
@@ -87,13 +87,13 @@
       "stages": {
         "script": {"status": "approved", "approval": "A-ep05-v3-words", "note": "Version 3 words, see script.md. The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
         "voices": {"status": "in_progress", "note": "All lines picked by measuring. The user has not heard them."},
-        "stills": {"status": "in_progress", "note": "Version 3 is being made. Version 2: Grandpa stands behind Mom: Claude's pick, Q-ep05-dad is open."},
-        "motion": {"status": "in_progress", "note": "Version 3 is being made. Version 2: 21 of 22 shots 8 or more in every part. Below standard: Grandpa pinning the mugshot, movement 7 after three repairs, a sliver of skin at the cuff."},
-        "finals": {"status": "in_progress", "note": "Version 3 is being made. Version 2: 1,080 frames. Reported from the PC, 2026-12-23."},
+        "stills": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Grandpa stands behind Mom: Claude's pick, Q-ep05-dad is open."},
+        "motion": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: 21 of 22 shots 8 or more in every part. Below standard: Grandpa pinning the mugshot, movement 7 after three repairs, a sliver of skin at the cuff."},
+        "finals": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: 1,080 frames. Reported from the PC, 2026-12-23."},
         "sound": {"status": "in_progress", "note": "Mix built and measured. The user has not heard it."},
-        "captions": {"status": "in_progress", "note": "Version 3 is being made. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
-        "assembly": {"status": "in_progress", "note": "Version 3 is being made. Version 2: Version 2, 45.0 s."},
-        "review": {"status": "in_progress", "note": "Version 3 is being made. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
+        "captions": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
+        "assembly": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 2, 45.0 s."},
+        "review": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
         "publish": {"status": "in_progress", "note": "Title and caption drafted. Covers A (mugshot), B (cellmate) and C (Mom) wait for the user's choice. The user uploads."}
       }
     },
@@ -110,7 +110,7 @@
         "captions": {"status": "done", "note": "Leo's scream is white, because red was hard to read on the red lid."},
         "assembly": {"status": "done", "note": "45.0 s."},
         "review": {"status": "done", "note": "Whole film: 8 in every part by a reviewer who had not seen it before, after one repair round. The user has not watched it."},
-        "publish": {"status": "in_progress", "note": "Film, phone copy and cover are on the PC in samples/morning_review_2026-12-23. Title and caption drafted. The user listens, then uploads."}
+        "publish": {"status": "in_progress", "note": "Post ep6_final_v2_soft_end.mp4 (softer last boom). Film, phone copy and cover are on the PC in samples/morning_review_2026-12-23. Title and caption drafted. The user listens, then uploads."}
       }
     },
     {

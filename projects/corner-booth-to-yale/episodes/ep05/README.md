@@ -2,7 +2,7 @@
 
 **Script final (user, 2026-12-23), film version 2 built and reviewed at 8 on 2026-12-23.** 45.0 s. The user has not watched or heard it.
 
-**Now: version 3 with four new lines, up to 50 s** (user, 2026-12-23, see `script.md`). It is built after Episode 6. Version 2 stays saved.
+**Now: version 3 with four new lines, up to 50 s** (user, 2026-12-23, see `script.md`). Finished on 2026-12-23: 49.75 s, 8 or higher in every part from a reviewer who had not seen it. File on the PC: `ep5_full_film_v3.mp4`. Not heard by the user. Version 2 stays saved.
 
 | File | What |
 |---|---|
