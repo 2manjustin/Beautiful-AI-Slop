@@ -14,7 +14,7 @@
     "episode": "ep04",
     "stage": "publish",
     "do": "The user listens to Episode 4 version 4 and Episode 6 and uploads them. Episode 5 is posted from the Roblox Series project (user, 2026-12-23).",
-    "then": "Finish moving the work folder to drive D, then build the one-command shot tool. Episode 7 needs a title, Devon's look and a new problem at the end."
+    "then": "Build the one-command shot tool. Episode 7 needs a title, Devon's look and a new problem at the end."
   },
   "episodes": [
     {
@@ -187,7 +187,6 @@
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
     {"id": "Q-self-approval", "question": "May Claude approve single shots itself at 8 or more, as in Episodes 1 and 2, for all later episodes?", "until_answered": "See projects/USER_RULES.md: look, voice sample and cover go to the user (EXP-03-C-004)."},
     {"id": "Q-numbers", "question": "What are the numbers for Episodes 1 and 2 now (stayed to watch, average viewed, views)?", "until_answered": "Nobody knows yet if the shorter format works better (EXP-02-C-012)."},
-    {"id": "Q-temp-folder", "question": "When may the 60 GB Blender work folder be copied out of the Windows temporary folder?", "until_answered": "User said \"Not now\" (CHAT-VOICE-01), later \"not now\" to 369 old scenes (CHAT-RENDERS-02). Run no cleanup tool on that PC. Ask again before Episode 4 work."},
     {"id": "Q-name", "question": "Should the restaurant be called Golden Lantern? It is already on the counter sign.", "until_answered": "Keep the sign as it is (EXP-02-S-011)."},
     {"id": "Q-profile", "question": "Which profile picture do you want: red, lanterns or phone panic?", "until_answered": "None is approved (EXP-02-A-021)."},
     {"id": "Q-stickers", "question": "Are the laptop stickers and the poster fine?", "until_answered": "Keep them. The odds sticker must not give an ending away (EXP-02-S-011, EXP-02-D-030)."},

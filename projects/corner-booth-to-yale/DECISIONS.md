@@ -116,4 +116,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Older voices (Edge, Windows) | Never reuse | LOC-C-007 |
 | Two sets of YouTube numbers | **Open.** Different uploads; the account was not checked | LOC-C-002 |
 | Origin of the first pennant clip | **Open**, matters only for rights | EXP-05-C-007, EXP-06-C-003 |
-| Copy the 60 GB work folder | "Not now" | LOC-D-014 |
+| Copy the 60 GB work folder | Done on 2026-12-23 at the user's request ("move everythign to my D drive"): it is `D:/AI slop for claude/render_work/look4_from_C`, the old place on C is a link. Do not rename or move it | replaces LOC-D-014 |
