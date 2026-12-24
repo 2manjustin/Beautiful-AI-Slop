@@ -26,6 +26,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Two computers share rendering | confirmed | EXP-02-D-004 |
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
 | Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
+| Episode 5 to post is the 49.83 s cut that opens on the kicked baby and ends on "I actually survived… until my Yale essay popped up. Six days left." File: `leo_ep5_kicked_baby_with_essay_line.mp4` in the Roblox Series project files. Posting time not given yet | confirmed (user, 2026-12-23: "this loosk great") | Roblox Series project, retention thread |
 | Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
 | All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
