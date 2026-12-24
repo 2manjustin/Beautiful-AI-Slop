@@ -118,7 +118,7 @@
       "files": {"folder": "episodes/ep07", "script": "episodes/ep07/script.md"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep07-picks", "note": "Pasted script plus a 4.5 s ending picked by Claude."},
-        "voices": {"status": "in_progress"},
+        "voices": {"status": "in_progress", "note": "Devon gets a new designed voice. Work order sent to the PC."},
         "stills": {"status": "not_started"},
         "motion": {"status": "not_started"},
         "finals": {"status": "not_started"},
