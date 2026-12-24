@@ -14,7 +14,7 @@
     "episode": "ep07",
     "stage": "publish",
     "do": "Version 3 of Episode 7 (more detail) renders on the PC. Then show it and ask for the posting time. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
-    "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
+    "then": "Episode 8 is in production in its own thread since 2026-12-24 (episodes/ep08/plan.md): voices, then stills, then a moving sample, then the full film."
   },
   "episodes": [
     {
@@ -130,11 +130,11 @@
       }
     },
     {
-      "id": "ep08", "title": "Spicy wing challenge (working title)", "status": "planned",
-      "files": {"folder": "episodes/ep08", "script": "episodes/ep08/script.md"},
+      "id": "ep08", "title": "Spicy wing challenge (working title)", "status": "in_progress",
+      "files": {"folder": "episodes/ep08", "script": "episodes/ep08/script.md", "plan": "episodes/ep08/plan.md"},
       "stages": {
-        "script": {"status": "needs_user", "question": "Q-ep07-08", "note": "Pasted by the user on 2026-12-23 without a title."},
-        "voices": {"status": "not_started"},
+        "script": {"status": "approved", "approval": "A-ep08-script", "note": "Title is still Claude's working title (Q-ep07-08)."},
+        "voices": {"status": "in_progress", "note": "First takes are being made on the PC, E8/voice. The user has not heard them."},
         "stills": {"status": "not_started"},
         "motion": {"status": "not_started"},
         "finals": {"status": "not_started"},
@@ -147,6 +147,7 @@
     }
   ],
   "approvals": [
+    {"id": "A-ep08-script", "what": "Episode 8: the pasted script, plus the flashback line and the cliffhanger lines", "strength": "confirmed", "evidence": "User, 2026-12-24: \"Lets start on episode 8\"; chose \"Add both\" on the card with the exact words"},
     {"id": "A-format", "what": "Vertical video", "strength": "confirmed", "evidence": "User: \"Vertical\" (EXP-02-D-003)"},
     {"id": "A-v2-brief", "what": "V2 brief: 35 to 45 s, story rules, Episode 2 script", "strength": "confirmed", "evidence": "Pasted by the user as the brief to follow; the finished Episode 2 was uploaded. No line-by-line yes (CHAT-RENDERS-05) (EXP-02-K-020, EXP-02-P-032)"},
     {"id": "A-open-loop", "what": "Open loop rule", "strength": "confirmed", "evidence": "Review pasted by the user (EXP-02-K-021)"},
@@ -185,7 +186,7 @@
     {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
     {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
     {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "Grandpa for now, Claude's pick, easy to swap. Do not design a Dad unasked."},
-    {"id": "Q-ep07-08", "episode": "ep08", "question": "Title for Episode 8 (spicy wings)?", "until_answered": "Planned after Episode 7. Do not build it."},
+    {"id": "Q-ep07-08", "episode": "ep08", "question": "Title for Episode 8 (spicy wings)?", "until_answered": "Working title: How to Ragebait Your Friend at a Spicy Wing Challenge."},
     {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
     {"id": "Q-self-approval", "question": "May Claude approve single shots itself at 8 or more, as in Episodes 1 and 2, for all later episodes?", "until_answered": "See projects/USER_RULES.md: look, voice sample and cover go to the user (EXP-03-C-004)."},

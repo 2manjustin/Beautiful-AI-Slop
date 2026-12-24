@@ -1,6 +1,6 @@
 # Episode 8: spicy wing challenge (working title)
 
-**Script pasted by the user on 2026-12-23, without a title. Planned: build it after Episodes 6 and 7, and only when the user says so.**
+**Script pasted by the user on 2026-12-23, without a title. **
 `script.md` holds the pasted table word for word. The user's audio notes for Episodes 7 and 8 are in `../ep07/README.md`.
 
 | Beat | Question or answer |
@@ -18,12 +18,21 @@ The script runs 43.0 s and should fit. Only the first line is tight: 9 words nee
 - Wings and foil tray, milk cartons, dark soy sauce bottle, wok ladle, cartoon fuse, smoke from the ears, crimson face for Leo.
 - Reuse: the kitchen of Episode 6, Mom, Grandpa's tea.
 
-**On hold: the user wrote on 2026-12-24 "Episode 8 however lets hold on off on that for now". Do not start it until they say so.**
+**In production since 2026-12-24.** The user: "Lets start on episode 8". This ends the hold of the same morning.
 
-**Built in Blender, filmed in Roblox Studio (2026-12-24, see `../../DECISIONS.md`).** The ending of Episode 7 leads into it: Devon pays the $600 paint bill if Leo survives one wing.
+## Added lines (approved 2026-12-24)
+Decision card "Add a flashback and a cliffhanger to Episode 8?": the user chose "Add both". The words are Claude's draft as shown on that card; every word of `script.md` stays.
+| Where | Words |
+|---|---|
+| after the opening line, over Episode 7 pictures | LEO VO: "One wing, and Devon pays for Mom's paint." |
+| after "…Call an ambulance." | MOM: "Six hundred... and twenty." |
+| | DEVON, reading Leo's phone: "Yale interview. Tomorrow. Nine AM. Say something." |
+| | LEO, numb tongue: "...Yaow." Cut to black |
+
+**Built in Blender, filmed in Roblox Studio (2026-12-24, see `../../DECISIONS.md`).** Shot plan: `plan.md`. The ending of Episode 7 leads into it: Devon pays the $600 paint bill if Leo survives one wing.
 
 ## Points for the user
-- A title is missing.
+- Title is Claude's working title, see `plan.md`.
 - Devon's look is set with Episode 7, whose ending also leads into this challenge.
 - Leo's "high-pitched squeak": the user rejected high-pitched shouting before (EXP-02-D-020). Make a short natural voice crack at his own pitch and let the user hear it.
 - Chugging soy sauce is dangerous in real life, and apps may limit videos of dangerous challenges. Not checked against current platform rules. The user decides.
