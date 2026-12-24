@@ -73,11 +73,11 @@
         "voices": {"status": "in_progress", "note": "All 10 lines picked by measuring. The user has not heard them. Picks and alternates: episodes/ep04/README.md."},
         "stills": {"status": "done"},
         "motion": {"status": "done"},
-        "finals": {"status": "done", "note": "23 shots, 1,080 frames. Reported from the PC, 2026-12-23."},
+        "finals": {"status": "in_progress", "note": "Version 4 is being made. Earlier versions: 23 shots, 1,080 frames. Reported from the PC, 2026-12-23."},
         "sound": {"status": "in_progress", "note": "Full mix built and measured. The user has not heard it. It must be better than Episode 3's."},
-        "captions": {"status": "done"},
-        "assembly": {"status": "done", "note": "45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
-        "review": {"status": "done", "note": "Version 2 as a whole: 8 in every area; the reviewer knew the old scores. The user has not watched it."},
+        "captions": {"status": "in_progress", "note": "Version 4 is being made. Done for the earlier versions."},
+        "assembly": {"status": "in_progress", "note": "Version 4 is being made. Earlier versions: 45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
+        "review": {"status": "in_progress", "note": "Version 4 is being made. Earlier versions: Version 2 as a whole: 8 in every area; the reviewer knew the old scores. The user has not watched it."},
         "publish": {"status": "in_progress", "note": "Uploaded by the user (2026-12-23: \"episode 4 is now uploaded\"). Instagram 4:00 PM New York time, link in episodes/ep04/README.md. Not on YouTube or TikTok (user, 2026-12-23, 7:03 PM). Version 4 for those two is approved (A-ep04-v4-words) and comes after Episode 5. Version, cover and numbers are not known yet."}
       }
     },
