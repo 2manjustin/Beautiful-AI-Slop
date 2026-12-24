@@ -1,6 +1,17 @@
-# Episode 7: parallel parking (working title)
+# Episode 7: How to Ragebait Your Friend at Parallel Parking
 
-**Script pasted by the user on 2026-12-23, without a title. Planned: build it after Episode 6, and only when the user says so.**
+**Script pasted by the user on 2026-12-23. In production since 2026-12-23, 11:11 PM New York.** Asked for an ending and for Devon's look and voice, the user wrote: "You can suggest both ideas I trust your own opimion". Title, new ending and Devon are therefore Claude's picks. The user can change them before the final render.
+
+## New ending (0:42.0 to about 0:46.5), added after the pasted script
+Nothing in the pasted script changes. Only the shutdown sound moves to the last cut.
+| Picture | Words | Panel |
+|---|---|---|
+| Mom slaps a paint bill on the red bumper. Leo's relief dies | MOM (flat): "Six hundred dollars. By Friday." | PAINT: $600 // DUE FRIDAY |
+| Devon's orange sleeve slides a foil tray into frame. It glows red and lights Leo's face from below. Devon grins | DEVON: "I'll pay it... if you survive one wing." | none |
+| Leo's eyes go from the tray to us. Hard cut to black, shutdown sound | none | none |
+
+Why: a new problem that happens now, and the reason Leo sits at the wing challenge in Episode 8. It does not show how that ends.
+
 `script.md` holds the pasted table word for word. The number comes from the user's audio notes below, which name the curb picture for Episode 7.
 
 | Beat | Question or answer |
@@ -15,7 +26,7 @@ The script runs 42.0 s.
 - The line at 0:02 has 15 words for 4.0 s, also tight.
 
 ## New things to build
-- **Devon** (also in Episode 8): figure, faces and a voice. No look has been given.
+- **Devon** (also in Episode 8): figure, faces and a voice. Facts: `../../characters/DEVON/dna.json`.
 - Street with a curb, parked cars and the restaurant front (the front exists from Episode 4).
 - Three cars: beat-up silver sedan, shiny red car, big SUV with a sensor screen. Car insides for Leo and Devon, wheels that turn, a clean reverse park.
 - Car keys, spare keys on a lanyard, folding chair, napkin with "9.5 / 10".
@@ -27,5 +38,5 @@ The script runs 42.0 s.
 - The notes speak of ElevenLabs lines. That is a paid service and is not allowed without the user's word, so the voices stay with the free local tools.
 
 ## Points for the user
-- A title, and what Devon should look like.
+- Title, ending, Devon's picture and voice: shown to the user before the final render.
 - Opening check: the bump and Mom's stare work without sound, and the panel is short. Only the long spoken line is a problem. Suggestion, not approved: end the first line after "parallel parking".

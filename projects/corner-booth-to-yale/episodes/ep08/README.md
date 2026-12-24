@@ -20,7 +20,7 @@ The script runs 43.0 s and should fit. Only the first line is tight: 9 words nee
 
 ## Points for the user
 - A title is missing.
-- What should Devon look like?
+- Devon's look is set with Episode 7, whose ending also leads into this challenge.
 - Leo's "high-pitched squeak": the user rejected high-pitched shouting before (EXP-02-D-020). Make a short natural voice crack at his own pitch and let the user hear it.
 - Chugging soy sauce is dangerous in real life, and apps may limit videos of dangerous challenges. Not checked against current platform rules. The user decides.
 - "T-S" is spoken as two letters. The swear words are fully bleeped.
