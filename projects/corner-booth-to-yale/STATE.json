@@ -14,7 +14,7 @@
     "episode": "ep05",
     "stage": "finals",
     "do": "Episode 5 version 3: finish the new frames, build the film and review it as a whole. Promised by 9 AM New York on 2026-12-24.",
-    "then": "The user listens to Episode 6 and uploads it before Christmas is over. Move the 60 GB work folder to drive D."
+    "then": "Episode 4 version 4 for YouTube and TikTok (episodes/ep04/script.md, top). The user listens to Episode 6 and uploads it before Christmas is over. Move the 60 GB work folder to drive D."
   },
   "episodes": [
     {
@@ -78,7 +78,7 @@
         "captions": {"status": "done"},
         "assembly": {"status": "done", "note": "45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
         "review": {"status": "done", "note": "Version 2 as a whole: 8 in every area; the reviewer knew the old scores. The user has not watched it."},
-        "publish": {"status": "done", "note": "Uploaded by the user (2026-12-23: \"episode 4 is now uploaded\"). Instagram 4:00 PM New York time, link in episodes/ep04/README.md. Not on YouTube or TikTok (user, 2026-12-23, 7:03 PM). A new version for those two is proposed. Version, cover and numbers are not known yet."}
+        "publish": {"status": "in_progress", "note": "Uploaded by the user (2026-12-23: \"episode 4 is now uploaded\"). Instagram 4:00 PM New York time, link in episodes/ep04/README.md. Not on YouTube or TikTok (user, 2026-12-23, 7:03 PM). Version 4 for those two is approved (A-ep04-v4-words) and comes after Episode 5. Version, cover and numbers are not known yet."}
       }
     },
     {
@@ -171,6 +171,7 @@
     {"id": "A-ep06-script", "what": "Episode 6 script", "strength": "confirmed", "evidence": "The user offered it and pasted it for production on 2026-12-23: \"I can give u episode 6 script if you need\""},
     {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"},
     {"id": "A-ep04-length", "what": "Episode 4 may run 45 seconds instead of 43", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep04-v4-words", "what": "Episode 4, new version for YouTube and TikTok: new opening lines and a sirens ending", "strength": "confirmed", "evidence": "User chose \"Make the new version\" on a card, 2026-12-24, 00:04 UTC"},
     {"id": "A-ep05-v3-words", "what": "Episode 5, four new Leo lines and a cliffhanger, up to 50 s", "strength": "confirmed", "evidence": "User chose \"Use all the new words\" on a card, 2026-12-23, 22:26 UTC"},
     {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
     {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"}
