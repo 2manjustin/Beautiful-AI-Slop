@@ -734,8 +734,8 @@
    "to": "b2b.end",
    "bar": 0.99,
    "xy": [
-    0.76,
-    0.22
+    0.5,
+    0.675
    ]
   },
   {
@@ -994,22 +994,6 @@
      "NO EDITS. NO REFUNDS."
     ],
     "size": 1.05,
-    "w": 0.76
-   },
-   {
-    "line": "05_leo",
-    "text": [
-     "I'M F—[BLEEP]—ING DONE."
-    ],
-    "size": 1.0,
-    "w": 0.76
-   },
-   {
-    "line": "06_mom",
-    "text": [
-     "FORTY CASES DUCK SAUCE."
-    ],
-    "size": 1.0,
     "w": 0.76
    },
    {
