@@ -152,12 +152,12 @@
         "script": {"status": "approved", "approval": "A-ep09-script"},
         "voices": {"status": "in_progress", "note": "Nine lines made and picked by measurement on 2026-12-25. In the preview; the user has not commented on them, so keep them easy to change."},
         "stills": {"status": "in_progress", "note": "Seen by the user in the preview on 2026-12-25, no comment on single pictures."},
-        "motion": {"status": "in_progress", "note": "14 room shots are being converted for Roblox Studio."},
-        "finals": {"status": "in_progress", "approval": "A-ep09-final", "note": "Filming waits for the graphics card: Episode 7, Box One and Episode 8 go first."},
+        "motion": {"status": "done", "note": "14 room shots filmed in Roblox Studio at full size on 2026-12-25; six of them filmed twice after grading."},
+        "finals": {"status": "in_progress", "approval": "A-ep09-final", "note": "Finished film built 2026-12-25 (41.0 s, 1080x1920, automatic check 0 faults) and shown to the user; not approved yet, nothing posted."},
         "sound": {"status": "in_progress", "note": "Preview mix. Ten new sounds, made by ourselves."},
         "captions": {"status": "in_progress", "note": "Texts exactly as in the user's order."},
-        "assembly": {"status": "in_progress", "note": "Preview shown on 2026-12-25. The user said yes to the final."},
-        "review": {"status": "not_started"},
+        "assembly": {"status": "in_progress", "note": "Finished film built on 2026-12-25. The user has to see it before anything is posted."},
+        "review": {"status": "in_progress", "note": "Two gradings by a reviewer who did not build it. Second one: look 8, laptop screens 8, opening, acting, staging, consistency and ending 7, movement and captions 6. Caption position, blur, face brightness and laptop size were repaired after that and not graded again."},
         "publish": {"status": "not_started"}
       }
     }
