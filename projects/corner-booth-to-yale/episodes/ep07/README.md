@@ -54,3 +54,7 @@ The script runs 42.0 s.
 String lights at 36 to 38 s spaced out (48 frames rendered again), film rebuilt, automatic check 0 faults. The repaired shot was not scored again by an outside reviewer. The user has not watched version 3 yet.
 - PC: `samples/ep07_v3_2026-12-25/ep7_full_film_v3.mp4`, 56.1 s, 90,666,945 bytes, SHA-256 `06fb3b8115a60e29055bf175fb3d9b08e76f15cfd91b5df774da2594a3a539b6`
 - Phone copy beside it, `ep7_full_film_v3_phone.mp4`, 19,260,326 bytes. The film before the light repair is in `before_light_fix`.
+
+## Posting
+Scheduled on 2026-12-25 for 2026-12-26, 4 PM New York (approval A-daily-4pm). Cover: Leo's shocked face at 27.145 s. Buffer asset `6b2ea3ddc7a957245202915a`.
+- TikTok post `6b2ea5203b7750b7eaa2bc2a`, Instagram reel `6b2ea521b153ef714d3fb151`, both marked as AI-made.

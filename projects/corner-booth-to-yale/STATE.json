@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep07",
     "stage": "publish",
-    "do": "Episode 7 version 3 is finished with the light repair. The user watches it, then gives the posting yes and time. Nothing goes out before that. Google Colab was tested, see providers/google-colab.md. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
+    "do": "Episode 7 version 3 is finished with the light repair. It is scheduled in Buffer for 2026-12-26, 4:00 PM New York time; check that it went out. Google Colab was tested, see providers/google-colab.md. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
     "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
   },
   "episodes": [
@@ -126,7 +126,7 @@
         "captions": {"status": "done", "note": "In the film."},
         "assembly": {"status": "done", "note": "Version 3, 56 s: samples/ep07_v3_2026-12-25 on the PC. Versions 1 and 2 stay saved."},
         "review": {"status": "done", "note": "Version 3 from still pictures: look, characters, story and ending 8, steadiness 9, new details 7.5 because of the string lights at 36 to 38 s. That shot was repaired afterwards and looked at by the builder only, not scored again."},
-        "publish": {"status": "in_progress", "note": "Waits for the user to watch version 3. Suggested: TikTok and Instagram, 2026-12-26, 4 PM New York. Time not approved."}
+        "publish": {"status": "in_progress", "note": "Scheduled in Buffer: TikTok and Instagram, 2026-12-26, 4 PM New York. Post ids in episodes/ep07/README.md."}
       }
     },
     {
@@ -175,6 +175,7 @@
     {"id": "A-ep05-v3-words", "what": "Episode 5, four new Leo lines and a cliffhanger, up to 50 s", "strength": "confirmed", "evidence": "User chose \"Use all the new words\" on a card, 2026-12-23, 22:26 UTC"},
     {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
     {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-daily-4pm", "what": "All Leo episodes go out in order through Buffer, one a day at 4 PM New York, until they run out", "strength": "confirmed", "evidence": "User, 2026-12-25 17:11 UTC, project chat: \"LEs schedule all the leo episodesin ordeer for however logn on buffer at 4pm every single day untilw e run out\""},
     {"id": "A-ep07-v2", "what": "Episode 7 version 2: story, voices and ending are good. Add small details, then final render", "strength": "confirmed", "evidence": "User, 2026-12-24 22:04 UTC: \"I think episode 7 is great do some final rendering and a little changes in mroe detailed and it looks great\""},
     {"id": "A-ep07-pictures", "what": "Episode 7: all 20 shots and Devon's look, final render may start. Sound not mentioned", "strength": "confirmed", "evidence": "User, 2026-12-24 15:31 UTC, answering the picture sheet and the note that the final render needs a yes: \"These all look good to me\""},
     {"id": "A-ep07-picks", "what": "Claude picks the ending of Episode 7 and Devon's look and voice", "strength": "confirmed", "evidence": "User, 2026-12-24 04:11 UTC, asked for the cliffhanger and for Devon's look and sound: \"You can suggest both ideas I trust your own opimion\""}
