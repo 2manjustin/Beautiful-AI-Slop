@@ -153,16 +153,17 @@
         "voices": {"status": "in_progress", "note": "Nine lines made and picked by measurement on 2026-12-25. In the preview; the user has not commented on them, so keep them easy to change."},
         "stills": {"status": "in_progress", "note": "Seen by the user in the preview on 2026-12-25, no comment on single pictures."},
         "motion": {"status": "done", "note": "14 room shots filmed in Roblox Studio at full size on 2026-12-25; six of them filmed twice after grading."},
-        "finals": {"status": "in_progress", "approval": "A-ep09-final", "note": "Finished film built 2026-12-25 (41.0 s, 1080x1920, automatic check 0 faults) and shown to the user; not approved yet, nothing posted."},
+        "finals": {"status": "approved", "approval": "A-ep09-film", "note": "Finished film built 2026-12-25 (41.0 s, 1080x1920, automatic check 0 faults) and approved by the user the same day; nothing posted."},
         "sound": {"status": "in_progress", "note": "Preview mix. Ten new sounds, made by ourselves."},
         "captions": {"status": "in_progress", "note": "Texts exactly as in the user's order."},
-        "assembly": {"status": "in_progress", "note": "Finished film built on 2026-12-25. The user has to see it before anything is posted."},
+        "assembly": {"status": "approved", "approval": "A-ep09-film", "note": "Posting needs its own yes."},
         "review": {"status": "in_progress", "note": "Two gradings by a reviewer who did not build it. Second one: look 8, laptop screens 8, opening, acting, staging, consistency and ending 7, movement and captions 6. Caption position, blur, face brightness and laptop size were repaired after that and not graded again."},
         "publish": {"status": "not_started"}
       }
     }
   ],
   "approvals": [
+    {"id": "A-ep09-film", "what": "The finished Episode 9 film (41.0 s, built 2026-12-25). Posting and posting time not mentioned", "strength": "confirmed", "evidence": "User, 2026-12-25 17:11 UTC, after getting the film: \"Episode 9 looks good\""},
     {"id": "A-ep09-final", "what": "Make the Episode 9 final from the preview. No word about voices or story order, and posting is not included", "strength": "confirmed", "evidence": "User, 2026-12-25 06:29 UTC, asked whether to make the final or change something first: \"Yes just do what you want\""},
     {"id": "A-ep09-script", "what": "Episode 9 script, texts and order of work, locked word for word", "strength": "confirmed", "evidence": "User, 2026-12-25: \"Episode 9 lets produce it\" and \"Do not rewrite or pad the script\""},
     {"id": "A-format", "what": "Vertical video", "strength": "confirmed", "evidence": "User: \"Vertical\" (EXP-02-D-003)"},
