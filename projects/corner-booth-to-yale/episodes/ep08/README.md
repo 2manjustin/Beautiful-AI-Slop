@@ -43,4 +43,7 @@ Decision card "Add a flashback and a cliffhanger to Episode 8?": the user chose 
 Film plan 53.67 s, 22 shots (`E8/PLAN_TIMES.md` on the PC; `E8` = `render_work/swarm/look4/E8`). Roblox tools: `E8/roblox`.
 - Measured: Studio about 0.6 s per picture plus 0.7 s grading. The sprint uses 8 pictures per frame for motion blur.
 - Before the full film: more movement for Devon in b5 after he offers the wing, caption off the wings label (b5), heat panel off the shop sign (b6b), skin tone even between shots, and Episode 7 version 3 frames for the flashback.
-- Waiting for the user: Roblox Studio or Blender, and the voices.
+- Filming in Roblox Studio: confirmed (user tapped "Roblox Studio", 2026-12-24, 11:08 PM New York time, after the look test).
+- Flashback uses the version 3 frames of Episode 7. All 22 shots are animated; the small film check shows 0 faults.
+- Full-size filming waits for the graphics card (after Box One of the Roblox series).
+- Waiting for the user: the voices, and a yes to upload the film to the private GitHub.
