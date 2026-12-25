@@ -10,6 +10,7 @@ From a finished film to a better next idea. **The user uploads everything. Claud
 | `knowledge/publishing/analytics.md` | Which numbers to note, how to read them, what to change next |
 | `knowledge/publishing/performance-log.csv` | One row per video, app and moment. All series share this log |
 | `knowledge/publishing/log_report.py` | Checks the log, shows what is missing, compares videos fairly |
+| `knowledge/publishing/content-skills.md` | Outside checklists for hooks, captions and Reels that the user asked for, and their limits |
 | `knowledge/publishing/open-tests.md` | Questions we want to answer, and how to test an opening |
 
 The skill for this work: `.claude/skills/publish-and-learn/SKILL.md`.

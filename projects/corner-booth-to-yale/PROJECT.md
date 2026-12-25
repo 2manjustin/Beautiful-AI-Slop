@@ -1,12 +1,12 @@
 # Corner Booth to Yale
 
-**Status, results and next step: `python3 projects/check_state.py --summary corner-booth-to-yale`** (reads `projects/corner-booth-to-yale/STATE.json`). Production is paused until the user says "continue".
+**Status, results and next step: `python3 projects/check_state.py --summary corner-booth-to-yale`** (reads `projects/corner-booth-to-yale/STATE.json`). Production resumed on 2026-12-23.
 
 ## The series
 Short vertical animated comedy. Leo studies in Booth Four of his family's Chinese takeout restaurant and tries to get into Yale. The dinner rush, the dishes and his family keep getting in the way. Everyone is a blocky plastic toy figure.
 
 - For YouTube Shorts, TikTok and Instagram Reels. The user's brief plans 100 episodes.
-- 1080x1920, 24 fps, 35 to 45 seconds, 45 is a hard limit.
+- 1080x1920, 24 fps, 35 to 45 seconds; new episodes up to 50 (`rules/OPEN_LOOP_TEMPLATE.md`).
 - The user writes the scripts. Everything else is made with free, local tools.
 - The series is one project on top of general tools. The user may change the direction or the name.
 
@@ -29,6 +29,9 @@ Leo's age is an open question: 17 in the brief, 18 in the user's later words.
 | 3 | The Crab Rangoon Manifesto | `projects/corner-booth-to-yale/episodes/ep03/` |
 | 4 | Projectile Motion | `projects/corner-booth-to-yale/episodes/ep04/` |
 | 5 | County Booth Four | `projects/corner-booth-to-yale/episodes/ep05/` |
+| 6 | Silent Night, Violent Wok | `projects/corner-booth-to-yale/episodes/ep06/` |
+| 7 | Parallel parking (working title) | `projects/corner-booth-to-yale/episodes/ep07/` |
+| 8 | Spicy wing challenge (working title) | `projects/corner-booth-to-yale/episodes/ep08/` |
 
 Each folder has a README with what is approved and what remains.
 

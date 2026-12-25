@@ -34,6 +34,13 @@ Run `python studio/pipeline/handoff.py SERIES/EP` before step 6 and after every 
 - One owner per render queue. One graphics card job at a time. Processor work can run beside it.
 - A passed folder is never overwritten. Each new build gets a new folder.
 - Few helpers, short rounds, notes after each round: usage limits stop helpers without a message.
+- Save Claude usage, never quality. Measured on Episodes 4 and 5 (2026-12-23): about 30% went into helpers that waited for renders and then loaded their whole conversation again. So:
+  - No helper waits for a render. It starts the script, writes a short note and ends. A fresh helper goes on from the note.
+    Result: Episode 6 used 43% less than the first Episode 5. A third of that was still waiting; the new Episode 4 had none.
+  - Scripts check a shot before any reviewer sees it. A fault found by a script never costs a review.
+  - One reviewer takes a group of related shots: one contact sheet each, plus full-size crops of risky spots. The whole-film review stays full size.
+  - A smaller model may do measuring and file work. Never reviews.
+  - Report results and problems, not hourly progress.
 - Voice too long for its shot? Move the cut. Never speed it up. If the film passes 45 seconds, ask the user.
 - Under 8 goes back. Builders score themselves too high.
 

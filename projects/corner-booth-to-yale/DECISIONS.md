@@ -10,6 +10,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Vertical, 1080x1920 | confirmed | EXP-02-D-003 |
 | 24 fps | user called the old 12 fps motion choppy; the number is Claude's answer | EXP-02-K-033 |
 | 35 to 45 s, after Episode 1 lost viewers at 70 s | confirmed (user's V2 brief) | EXP-02-D-011, K-020 |
+| 50-second open-loop template for Episode 5 and later. Up to 50 s instead of 45 s is Claude's reading of it | template confirmed (user, 2026-12-23) | `rules/OPEN_LOOP_TEMPLATE.md` |
 | V2 brief wins over older story rules | confirmed | EXP-02-C-010 |
 | People and faces from design B, dumplings from design C | confirmed | EXP-04-D-014, EXP-03-D-007 |
 | Design E as base, with D's jacket blue and hair white | notes | EXP-04-D-015, EXP-02-D-002 |
@@ -26,8 +27,11 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Two computers share rendering | confirmed | EXP-02-D-004 |
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
 | Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
+| Episode 7 ends on a $600 paint bill and Devon's offer to pay if Leo survives one wing; Devon wears an orange puffer jacket and has brown curls | user left both to Claude: "You can suggest both ideas I trust your own opimion" | `episodes/ep07/README.md`, `characters/DEVON/dna.json` |
+| Sample pictures may go to the private GitHub repo without asking each time, so they can be shown in the chat. Not films | confirmed (user tapped "Yes, and future samples too", 2026-12-24) | card, 15:24 UTC |
+| **After Episode 7: build in Blender, film in Roblox Studio, with more detail.** Episode 7 is finished fully in Blender. Replaces "Whole film from our own Blender renderer" for new episodes | confirmed (user, 2026-12-24, 15:51 UTC: "yea lets keep building in blender and film in roblox"; Episode 7: chose "Finish it in Blender", 15:45 UTC) | An earlier message the same day said Blender is no longer used; the newer one counts |
 | Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
-| All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
+| Production resumed for Episodes 4 and 5: "lets just run it sart rendering episode 4 and 5 for me now" | confirmed, 2026-12-23 | replaces the pause of EXP-02-D-028 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 
 ### Per episode
@@ -115,4 +119,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Older voices (Edge, Windows) | Never reuse | LOC-C-007 |
 | Two sets of YouTube numbers | **Open.** Different uploads; the account was not checked | LOC-C-002 |
 | Origin of the first pennant clip | **Open**, matters only for rights | EXP-05-C-007, EXP-06-C-003 |
-| Copy the 60 GB work folder | "Not now" | LOC-D-014 |
+| Copy the 60 GB work folder | Done on 2026-12-23 at the user's request ("move everythign to my D drive"): it is `D:/AI slop for claude/render_work/look4_from_C`, the old place on C is a link. Do not rename or move it | replaces LOC-D-014 |

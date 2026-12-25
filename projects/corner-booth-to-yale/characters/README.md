@@ -15,6 +15,7 @@ All pictures named here were opened and compared on 2026-12-23. General method f
 | **Mei** (`GIRL`) | Child body, adult-size head. Two high pigtails with **yellow** ties, mustard knit sweater, navy shorts, white shoes. | `../look/ep1_approved_stills/clip_6.png`, `../look/quality_benchmark/original_F3.png` |
 | **Chef** (`CHEF`) | Tall white toque, bald top with black sides, black handlebar moustache, all white. | `CHEF/refs/hero.png` |
 | **Bao-Bot** (`ROBOT`) | White robot on wheels, black screen face, two cyan eyes, red bow tie, silver tray. No mouth, no lights on the chest. | `ROBOT/refs/hero.png` |
+| **Devon** (`DEVON`) | Big brown curls, open orange puffer jacket over a grey hoodie. | Pictures only on the PC (`samples/ep07_2026-12-24`), facts in `DEVON/dna.json` |
 | **Mr. Wu** (`MR_WU`) | Bald top with brown side tufts, tired droopy eyes, beige closed suit jacket with real sleeves, no tie. | `MR_WU/refs/hero.png` |
 
 Chef, Bao-Bot and Mr. Wu have only been built in the old, replaced look. No figure in the current look is recorded for them.
