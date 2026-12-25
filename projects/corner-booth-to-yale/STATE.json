@@ -142,7 +142,7 @@
         "captions": {"status": "done", "note": "In the film."},
         "assembly": {"status": "done", "note": "Version 1, 53.7 s: samples/ep08_2026-12-25 on the PC. Film check 0 faults. Phone copy on branch claude/project-thread-v0ywvc."},
         "review": {"status": "in_progress", "note": "One fresh reviewer, still pictures only: 11 of 22 shots at 8, 11 below; story, characters, look, captions 8 each. The 11 were repaired once and not scored again."},
-        "publish": {"status": "not_started", "note": "Waits for the user to see version 1. No posting without their word."}
+        "publish": {"status": "in_progress", "note": "Scheduled in Buffer for 2026-12-27, 4:00 PM New York time, TikTok and Instagram (details in the episode README). User, 2026-12-25: \"LEs schedule all the leo episodesin ordeer for however logn on buffer at 4pm every single day untilw e run out\". Phone copy; cover is the frame at 2.0 s."}
       }
     }
   ],

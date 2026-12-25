@@ -49,3 +49,10 @@ Film plan 53.67 s, 22 shots (`E8/PLAN_TIMES.md` on the PC; `E8` = `render_work/s
 - Review by one fresh reviewer, still pictures only: 11 of 22 shots scored 8. The other 11 (b1, h2, b5, k1, k3, p1, p4, e2 at 7; b3, e1 at 6; b4a at 5) were repaired once and not scored again.
 - Upload to the private GitHub: user typed "yes, upload the Episode 8 voices, samples and finished film to my private GitHub" (2026-12-25, 2:13 AM New York time).
 - Waiting for the user: the voices, the title, a cover and the posting time.
+
+## Post
+Scheduled in Buffer for 2026-12-27, 4:00 PM New York time. The user, 2026-12-25: "LEs schedule all the leo episodesin ordeer for however logn on buffer at 4pm every single day untilw e run out".
+- TikTok: Buffer post `6b2ea42c73b72b98a4c1bf6f`
+- Instagram: Buffer post `6b2ea42c20526577bb6cb3be`
+
+File: `ep8_v1_phone.mp4`, 1080x1920, 53.7 s. Cover: the frame at 2.0 s (Leo with the soy sauce bottle), picked by Claude. AI label on. Title and caption are Claude's draft, not yet commented on by the user. The voices have no comment from the user either.
