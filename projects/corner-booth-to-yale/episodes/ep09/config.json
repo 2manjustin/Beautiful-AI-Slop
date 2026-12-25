@@ -1,0 +1,1033 @@
+{
+ "episode": 9,
+ "id": "ep09",
+ "title": "Tab Two",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_seconds": 41.0,
+ "max_seconds": 45.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.0
+ },
+ "open_loop": {
+  "question": "Did Mom really submit Leo's unfinished Yale application?",
+  "opens": "h1a",
+  "second_loop": "b6a",
+  "answered": "b7b.click"
+ },
+ "props": [
+  {
+   "name": "YALE tab",
+   "planted": "h1a",
+   "returns": "b8c.sent"
+  }
+ ],
+ "shots": [
+  {
+   "id": "h1a",
+   "beat": "01 Hook",
+   "frames": 24,
+   "visual": "Close-up on Mom's C-shaped plastic hand clicking a black mouse; the laptop flashes a green SUBMITTED! ✓ pop-up with a YALE tab peeking behind it; Leo horrified in the background.",
+   "prompt": "Close-up on Mom's C-shaped plastic hand clicking a black mouse; the laptop flashes a green SUBMITTED! ✓ pop-up with a YALE tab peeking behind it; Leo horrified in the background. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "click": 0.08,
+    "ding": 0.17
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/h1a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/h1a"
+    ]
+   }
+  },
+  {
+   "id": "h1b",
+   "beat": "01 Hook",
+   "frames": 28,
+   "visual": "Whip-pan to Leo behind the counter dropping two takeout bags in terror.",
+   "prompt": "Whip-pan to Leo behind the counter dropping two takeout bags in terror. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "drop": 0.42
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/h1b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/h1b"
+    ]
+   }
+  },
+  {
+   "id": "b2a",
+   "beat": "02 The Freakout",
+   "frames": 44,
+   "visual": "Leo vaults over the front counter toward Booth Four.",
+   "prompt": "Leo vaults over the front counter toward Booth Four. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "land": 1.18
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b2a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b2a"
+    ]
+   }
+  },
+  {
+   "id": "b2b",
+   "beat": "02 The Freakout",
+   "frames": 36,
+   "visual": "Mom calmly wipes her hands on her red apron, walking away.",
+   "prompt": "Mom calmly wipes her hands on her red apron, walking away. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b2b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b2b"
+    ]
+   }
+  },
+  {
+   "id": "b3a",
+   "beat": "03 False Hope",
+   "frames": 60,
+   "visual": "Leo slides into Booth Four slamming CTRL+Z on the keyboard.",
+   "prompt": "Leo slides into Booth Four slamming CTRL+Z on the keyboard. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b3a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b3a"
+    ]
+   }
+  },
+  {
+   "id": "b3b",
+   "beat": "03 False Hope",
+   "frames": 60,
+   "visual": "Extreme close-up on the screen: cursor furiously clicking a greyed-out CANCEL button that shakes red.",
+   "prompt": "Extreme close-up on the screen: cursor furiously clicking a greyed-out CANCEL button that shakes red. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "c1": 0.12,
+    "c2": 0.7,
+    "c3": 1.15,
+    "c4": 1.55
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b3b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b3b"
+    ]
+   }
+  },
+  {
+   "id": "b4a",
+   "beat": "04 Banner of Doom",
+   "frames": 54,
+   "visual": "Zoom in on the laptop screen: giant green modal LOCKED & SUBMITTED — NO EDITS. NO REFUNDS. with tiny ORDER #409 in the corner.",
+   "prompt": "Zoom in on the laptop screen: giant green modal LOCKED & SUBMITTED — NO EDITS. NO REFUNDS. with tiny ORDER #409 in the corner. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "lock": 0.1
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b4a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b4a"
+    ]
+   }
+  },
+  {
+   "id": "b4b",
+   "beat": "04 Banner of Doom",
+   "frames": 55,
+   "visual": "Punch-in on NO EDITS. NO REFUNDS. and the tiny ORDER #409.",
+   "prompt": "Punch-in on NO EDITS. NO REFUNDS. and the tiny ORDER #409. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b4b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b4b"
+    ]
+   }
+  },
+  {
+   "id": "b5a",
+   "beat": "05 Total Meltdown",
+   "frames": 75,
+   "visual": "Wide shot of Booth Four: Leo drops to his knees staring up at the YALE pennant on the wood wall.",
+   "prompt": "Wide shot of Booth Four: Leo drops to his knees staring up at the YALE pennant on the wood wall. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "knees": 0.4
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b5a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b5a"
+    ]
+   }
+  },
+  {
+   "id": "b5b",
+   "beat": "05 Total Meltdown",
+   "frames": 56,
+   "visual": "Close on Leo on his knees, hands on his head, tears.",
+   "prompt": "Close on Leo on his knees, hands on his head, tears. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b5b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b5b"
+    ]
+   }
+  },
+  {
+   "id": "b6a",
+   "beat": "06 Mom's Reveal",
+   "frames": 51,
+   "visual": "Hard cut: Mom stands over Booth Four holding a clipboard, looking at Leo crying on the floor with zero sympathy.",
+   "prompt": "Hard cut: Mom stands over Booth Four holding a clipboard, looking at Leo crying on the floor with zero sympathy. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b6a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b6a"
+    ]
+   }
+  },
+  {
+   "id": "b6b",
+   "beat": "06 Mom's Reveal",
+   "frames": 74,
+   "visual": "Close on Mom, flat face, clipboard with the duck sauce order.",
+   "prompt": "Close on Mom, flat face, clipboard with the duck sauce order. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b6b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b6b"
+    ]
+   }
+  },
+  {
+   "id": "b7a",
+   "beat": "07 The Realization",
+   "frames": 37,
+   "visual": "Leo pops up from the floor and blinks at the laptop.",
+   "prompt": "Leo pops up from the floor and blinks at the laptop. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b7a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b7a"
+    ]
+   }
+  },
+  {
+   "id": "b7b",
+   "beat": "07 The Realization",
+   "frames": 36,
+   "visual": "He clicks X on TAB 2: WHOLESALE DUCK SAUCE, revealing the untouched TAB 1: YALE PORTAL (DRAFT SAVED).",
+   "prompt": "He clicks X on TAB 2: WHOLESALE DUCK SAUCE, revealing the untouched TAB 1: YALE PORTAL (DRAFT SAVED). Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "click": 0.68
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b7b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b7b"
+    ]
+   }
+  },
+  {
+   "id": "b8a",
+   "beat": "08 True Submission",
+   "frames": 57,
+   "visual": "Warm glow: Leo smoothly types the final sentence, YALE pennant behind him.",
+   "prompt": "Warm glow: Leo smoothly types the final sentence, YALE pennant behind him. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b8a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b8a"
+    ]
+   }
+  },
+  {
+   "id": "b8b",
+   "beat": "08 True Submission",
+   "frames": 24,
+   "visual": "Leo's C-shaped finger clicks the glowing blue SUBMIT TO YALE button.",
+   "prompt": "Leo's C-shaped finger clicks the glowing blue SUBMIT TO YALE button. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "click": 0.88
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b8b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b8b"
+    ]
+   }
+  },
+  {
+   "id": "b8c",
+   "beat": "08 True Submission",
+   "frames": 42,
+   "visual": "Full screen: SUBMIT TO YALE is clicked, APPLICATION SENT ✓ pops up.",
+   "prompt": "Full screen: SUBMIT TO YALE is clicked, APPLICATION SENT ✓ pops up. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "sent": 0.1
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b8c/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b8c"
+    ]
+   }
+  },
+  {
+   "id": "b9a",
+   "beat": "09 Boxes",
+   "frames": 58,
+   "visual": "Outside: an avalanche of 400 brown duck sauce boxes walls off the restaurant's front door and windows.",
+   "prompt": "Outside: an avalanche of 400 brown duck sauce boxes walls off the restaurant's front door and windows. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {
+    "crash": 0.35
+   },
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b9a/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b9a"
+    ]
+   }
+  },
+  {
+   "id": "b9g",
+   "beat": "09 Boxes",
+   "frames": 20,
+   "visual": "Grandpa calmly slurps tea in Booth Four (existing clip grandpa_tea_slurp_2s.mp4).",
+   "prompt": "Grandpa calmly slurps tea in Booth Four (existing clip grandpa_tea_slurp_2s.mp4). Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b9g/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b9g"
+    ]
+   }
+  },
+  {
+   "id": "b9b",
+   "beat": "09 Boxes",
+   "frames": 46,
+   "visual": "Mom squinting at Tab Two on the laptop: QTY: 400.",
+   "prompt": "Mom squinting at Tab Two on the laptop: QTY: 400. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/b9b/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/b9b"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beat": "End card",
+   "frames": 48,
+   "visual": "End card: freeze-frame on the blocked door. 400 BOXES. DOOR BLOCKED. / DIG OUT OR EAT IT? / Follow Leo. Hard cut to silence.",
+   "prompt": "End card: freeze-frame on the blocked door. 400 BOXES. DOOR BLOCKED. / DIG OUT OR EAT IT? / Follow Leo. Hard cut to silence. Stylized 3D blocky plastic toy-figure animation, glossy-matte ABS vinyl texture, blocky torsos and arms, C-shaped hands, expressive dot eyes, warm cinematic tungsten lighting, shallow depth of field, cozy family Chinese restaurant interior with wood-paneled walls, red vinyl booths, glowing red paper lanterns, and a navy blue \"YALE\" pennant hanging on the wall.",
+   "beats": {},
+   "pictures": {
+    "final": "D:/AI slop for claude/render_work/swarm/look4/E9/film/end/graded",
+    "tests": [
+     "D:/AI slop for claude/render_work/swarm/look4/E9/film/end"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "01_leo",
+   "character": "leo",
+   "text": "Mom just submitted my unfinished Yale app!",
+   "delivery": "voice over, urgent",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/01_leo_yd.wav",
+   "at": "h1a+0.05"
+  },
+  {
+   "id": "02_leo",
+   "character": "leo",
+   "text": "WAIT—DON'T TOUCH THE MOUSE! I had one paragraph left!",
+   "delivery": "screaming",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/02_leo_ya.wav",
+   "at": "b2a+0.06"
+  },
+  {
+   "id": "03_leo",
+   "character": "leo",
+   "text": "Control-Z! Undo! Refresh! Why won't it let me cancel?!",
+   "delivery": "panicking",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/03_leo_sb.wav",
+   "at": "b3a+0.3"
+  },
+  {
+   "id": "04_leo",
+   "character": "leo",
+   "text": "Giant green banner: LOCKED AND SUBMITTED. No edits. No refunds.",
+   "delivery": "voice over, horrified",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/04_leo_sb.wav",
+   "at": "b4a+0.35"
+  },
+  {
+   "id": "05_leo",
+   "character": "leo",
+   "text": "Four years of APs. Fifteen-sixty SAT. Cooked in one click. I'm f—[BLEEP]—ing finished.",
+   "delivery": "broken",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/05_leo_sd.wav",
+   "say": "Four years of APs. Fifteen-sixty SAT. Cooked in one click. I'm fucking finished.",
+   "at": "b5a+0.15"
+  },
+  {
+   "id": "06_mom",
+   "character": "mom",
+   "text": "Why are you crying on the floor? I just ordered forty cases of duck sauce on Tab Two.",
+   "delivery": "flat, confused, crisp",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/06_mom_ma.wav",
+   "at": "b6a+0.4"
+  },
+  {
+   "id": "07_leo",
+   "character": "leo",
+   "text": "…Wait. Tab Two? My Yale portal is still open?!",
+   "delivery": "blinking, voice cracking",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/07_leo_sc.wav",
+   "at": "b7a+0.26"
+  },
+  {
+   "id": "08_leo",
+   "character": "leo",
+   "text": "Deep breath. Last paragraph typed. Four years of Booth Four… officially sent to Yale.",
+   "delivery": "voice over, sincere",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/08_leo_sd.wav",
+   "at": "b8a+0.2"
+  },
+  {
+   "id": "09_mom",
+   "character": "mom",
+   "text": "Wait… why are there four hundred boxes blocking our door? Oops. I hit an extra zero.",
+   "delivery": "deadpan",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "import_from": "D:/AI slop for claude/samples/ep09_voices_2026-12-25/09_mom_ma.wav",
+   "at": "b9a+0.2"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "mouse_click",
+   "at": "h1a.click",
+   "gain": 2,
+   "bus": "front"
+  },
+  {
+   "sound": "confirm_ding",
+   "at": "h1a.ding",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "h1b+0.02",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "h1a.end-0.12",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "cardboard_thud",
+   "at": "h1b.drop",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "record_scratch",
+   "at": "b2a+0.0",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "footsteps",
+   "at": "b2a.land",
+   "gain": -6,
+   "bus": "sfx"
+  },
+  {
+   "sound": "footsteps",
+   "at": "b2a.land+0.2",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "tension_pulse",
+   "at": "b2a+0.2",
+   "gain": -3,
+   "bus": "music",
+   "until": "b4a-0.05"
+  },
+  {
+   "sound": "keys",
+   "at": "b3a+0.55",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "whoosh",
+   "at": "b3a+0.02",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "mouse_click",
+   "at": "b3b.c1",
+   "gain": -4,
+   "bus": "sfx"
+  },
+  {
+   "sound": "error_buzzer",
+   "at": "b3b.c1+0.03",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "mouse_click",
+   "at": "b3b.c2",
+   "gain": -6,
+   "bus": "sfx"
+  },
+  {
+   "sound": "mouse_click",
+   "at": "b3b.c3",
+   "gain": -4,
+   "bus": "sfx"
+  },
+  {
+   "sound": "error_buzzer",
+   "at": "b3b.c3+0.03",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "mouse_click",
+   "at": "b3b.c4",
+   "gain": -6,
+   "bus": "sfx"
+  },
+  {
+   "sound": "lock_clang",
+   "at": "b4a.lock",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "b4a.lock+0.06",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "thunderclap",
+   "at": "b5a+0.0",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "bleep_1khz",
+   "at": "05_leo:f—[BLEEP]—ing+0.03",
+   "gain": 0,
+   "bus": "front",
+   "opts": {
+    "length": 0.2
+   }
+  },
+  {
+   "sound": "vine_boom",
+   "at": "06_mom:Two",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "b7a+0.12",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "mouse_click",
+   "at": "b7b.click",
+   "gain": -2,
+   "bus": "sfx"
+  },
+  {
+   "sound": "popup_whoosh",
+   "at": "b7b.click+0.02",
+   "gain": -5,
+   "bus": "sfx"
+  },
+  {
+   "sound": "angel_choir",
+   "at": "b7b.click+0.12",
+   "gain": -6,
+   "bus": "sfx",
+   "until": "b7b.end"
+  },
+  {
+   "sound": "warm_chord",
+   "at": "b8a+0.05",
+   "gain": -4,
+   "bus": "music",
+   "until": "b8c.end-0.2"
+  },
+  {
+   "sound": "keys",
+   "at": "b8a+0.1",
+   "gain": -13,
+   "bus": "sfx"
+  },
+  {
+   "sound": "mouse_click",
+   "at": "b8b.click",
+   "gain": 2,
+   "bus": "front"
+  },
+  {
+   "sound": "victory_chime",
+   "at": "b8c.sent",
+   "gain": -6,
+   "bus": "sfx",
+   "until": "b8c.end-0.2"
+  },
+  {
+   "sound": "truck_horn",
+   "at": "b9a+0.0",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "box_crash",
+   "at": "b9a.crash",
+   "gain": -4,
+   "bus": "sfx"
+  },
+  {
+   "sound": "tea_slurp_clean",
+   "at": "09_mom:door.end-0.10",
+   "gain": -4,
+   "bus": "front",
+   "until": "b9g.end+0.05"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "end+0.10",
+   "gain": -7,
+   "bus": "sfx"
+  }
+ ],
+ "music": [
+  {
+   "style": "violin",
+   "from": "b4a+0.1",
+   "until": "b5b.end-0.2",
+   "gain": 0,
+   "climb_under_voice": true
+  }
+ ],
+ "music_mute_windows": [
+  {
+   "before": "b2a",
+   "seconds": 2.166,
+   "why": "hook has no music"
+  },
+  {
+   "before": "b7a",
+   "seconds": 5.408,
+   "why": "dead silence under Mom's reveal"
+  },
+  {
+   "before": "end.end",
+   "seconds": 7.366,
+   "why": "dead silence under the boxes"
+  }
+ ],
+ "end_fade": 0.15,
+ "hud_states": [
+  {
+   "title": "STATUS: SUBMITTED?!",
+   "color": "red",
+   "from": "h1a+0.15",
+   "to": "h1b.end",
+   "xy": [
+    0.72,
+    0.213
+   ]
+  },
+  {
+   "title": "YALE APP: 99%",
+   "color": "orange",
+   "from": "b2a+0.1",
+   "to": "b2b.end",
+   "bar": 0.99,
+   "xy": [
+    0.76,
+    0.22
+   ]
+  },
+  {
+   "title": "⚠️ UNDO FAILED",
+   "color": "red",
+   "from": "b3a+0.9",
+   "to": "b3a.end"
+  },
+  {
+   "title": "⚠️ UNDO FAILED",
+   "color": "red",
+   "from": "b3b",
+   "to": "b3b.end",
+   "xy": [
+    0.5,
+    0.688
+   ]
+  },
+  {
+   "title": "YALE ODDS: -999%",
+   "color": "red",
+   "from": "b4a+0.4",
+   "to": "b4b.end",
+   "xy": [
+    0.5,
+    0.688
+   ]
+  },
+  {
+   "title": "SOUL: DEPARTED",
+   "color": "cyan",
+   "from": "b5a+0.4",
+   "to": "b5b.end"
+  },
+  {
+   "title": "TAB 2: DUCK SAUCE",
+   "color": "orange",
+   "from": "06_mom:Tab",
+   "to": "b6b.end"
+  },
+  {
+   "title": "YALE APP: SAFE ✓",
+   "color": "green",
+   "from": "b7b.click+0.15",
+   "to": "b7b.end",
+   "xy": [
+    0.5,
+    0.688
+   ]
+  },
+  {
+   "title": "YALE: SENT ✓",
+   "color": "green",
+   "from": "b8c.sent",
+   "to": "b8c.end",
+   "xy": [
+    0.5,
+    0.688
+   ]
+  },
+  {
+   "title": "QTY: 400 // BLOCKED",
+   "color": "red",
+   "from": "b9a+0.7",
+   "to": "b9b.end"
+  }
+ ],
+ "graphics": [
+  {
+   "file": "D:/AI slop for claude/studio/assets/ep09/headline.png",
+   "from": 0.0,
+   "to": 4.0,
+   "xy": [
+    0.5,
+    0.122
+   ],
+   "w": 0.92
+  }
+ ],
+ "end_card": {
+  "shot": "end",
+  "seconds": 2.0,
+  "lines": [
+   "400 BOXES. DOOR BLOCKED.",
+   "DIG OUT OR EAT IT?"
+  ],
+  "follow": "Follow Leo",
+  "background": "freeze-frame of the last picture of b9a",
+  "cut": "hard"
+ },
+ "headline": "MOM SUBMITTED MY YALE APP?!",
+ "cover": {
+  "picture": "D:/AI slop for claude/studio/assets/ep09/cover.png",
+  "badge": "YALE — EP. 9"
+ },
+ "captions": {
+  "style": "templates/captions.json",
+  "fixed": [
+   {
+    "line": "01_leo",
+    "text": "MOM SUBMITTED MY",
+    "from": "01_leo.start-0.03",
+    "to": "01_leo:unfinished-0.04"
+   },
+   {
+    "line": "01_leo",
+    "text": "UNFINISHED YALE APP!",
+    "from": "01_leo:unfinished-0.04",
+    "to": "h1b.end"
+   },
+   {
+    "line": "02_leo",
+    "text": "DON'T TOUCH IT!",
+    "from": "02_leo.start-0.03",
+    "to": "02_leo:I-0.04",
+    "color": "yell"
+   },
+   {
+    "line": "02_leo",
+    "text": "ONE PARAGRAPH LEFT!",
+    "from": "02_leo:I-0.04",
+    "to": "b2b.end",
+    "color": "yell"
+   },
+   {
+    "line": "03_leo",
+    "text": "CONTROL-Z! UNDO!",
+    "from": "03_leo.start-0.03",
+    "to": "03_leo:Why-0.04"
+   },
+   {
+    "line": "03_leo",
+    "text": "WON'T LET ME CANCEL!",
+    "from": "03_leo:Why-0.04",
+    "to": "b3b.end",
+    "color": "yell"
+   },
+   {
+    "line": "04_leo",
+    "text": "LOCKED AND SUBMITTED.",
+    "from": "04_leo:LOCKED-0.04",
+    "to": "04_leo:No-0.04"
+   },
+   {
+    "line": "04_leo",
+    "text": "NO EDITS. NO REFUNDS.",
+    "from": "04_leo:No-0.04",
+    "to": "b4b.end"
+   },
+   {
+    "line": "05_leo",
+    "text": "1560 SAT. COOKED.",
+    "from": "05_leo:Fifteen-sixty-0.04",
+    "to": "05_leo:I'm-0.04"
+   },
+   {
+    "line": "05_leo",
+    "text": "I'M F—[BLEEP]—ING DONE.",
+    "from": "05_leo:I'm-0.04",
+    "to": "b5b.end",
+    "color": "yell"
+   },
+   {
+    "line": "06_mom",
+    "text": "FORTY CASES DUCK SAUCE.",
+    "from": "06_mom:forty-0.04",
+    "to": "06_mom:Tab-0.04"
+   },
+   {
+    "line": "06_mom",
+    "text": "TAB TWO.",
+    "from": "06_mom:Tab-0.04",
+    "to": "b6b.end"
+   },
+   {
+    "line": "07_leo",
+    "text": "WAIT… TAB TWO?!",
+    "from": "07_leo.start-0.03",
+    "to": "07_leo:My-0.04"
+   },
+   {
+    "line": "07_leo",
+    "text": "PORTAL'S STILL OPEN?!",
+    "from": "07_leo:My-0.04",
+    "to": "b7b.end"
+   },
+   {
+    "line": "08_leo",
+    "text": "DEEP BREATH.",
+    "from": "08_leo.start-0.03",
+    "to": "08_leo:breath.end+0.35"
+   },
+   {
+    "line": "08_leo",
+    "text": "SENT TO YALE. ✓",
+    "from": "08_leo:officially-0.04",
+    "to": "b8c.end"
+   },
+   {
+    "line": "09_mom",
+    "text": "400 BOXES OUTSIDE.",
+    "from": "09_mom:why-0.04",
+    "to": "09_mom:Oops-0.04"
+   },
+   {
+    "line": "09_mom",
+    "text": "DIG OUT OR EAT IT?",
+    "from": "09_mom:Oops-0.04",
+    "to": "b9b.end"
+   }
+  ],
+  "overrides": [
+   {
+    "line": "01_leo",
+    "text": [
+     "MOM SUBMITTED MY"
+    ],
+    "size": 1.2,
+    "w": 0.76
+   },
+   {
+    "line": "01_leo",
+    "text": [
+     "UNFINISHED YALE APP!"
+    ],
+    "size": 1.1,
+    "w": 0.76
+   },
+   {
+    "line": "02_leo",
+    "text": [
+     "ONE PARAGRAPH LEFT!"
+    ],
+    "size": 1.1,
+    "w": 0.76
+   },
+   {
+    "line": "03_leo",
+    "text": [
+     "WON'T LET ME CANCEL!"
+    ],
+    "size": 1.05,
+    "w": 0.76
+   },
+   {
+    "line": "04_leo",
+    "text": [
+     "LOCKED AND SUBMITTED."
+    ],
+    "size": 1.0,
+    "w": 0.76
+   },
+   {
+    "line": "04_leo",
+    "text": [
+     "NO EDITS. NO REFUNDS."
+    ],
+    "size": 1.05,
+    "w": 0.76
+   },
+   {
+    "line": "05_leo",
+    "text": [
+     "I'M F—[BLEEP]—ING DONE."
+    ],
+    "size": 1.0,
+    "w": 0.76
+   },
+   {
+    "line": "06_mom",
+    "text": [
+     "FORTY CASES DUCK SAUCE."
+    ],
+    "size": 1.0,
+    "w": 0.76
+   },
+   {
+    "line": "07_leo",
+    "text": [
+     "PORTAL'S STILL OPEN?!"
+    ],
+    "size": 1.1,
+    "w": 0.76
+   },
+   {
+    "line": "09_mom",
+    "text": [
+     "400 BOXES OUTSIDE."
+    ],
+    "size": 1.2,
+    "w": 0.76
+   }
+  ]
+ }
+}
