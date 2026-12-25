@@ -134,9 +134,9 @@
       "files": {"folder": "episodes/ep08", "script": "episodes/ep08/script.md", "plan": "episodes/ep08/plan.md"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep08-script", "note": "Title is still Claude's working title (Q-ep07-08)."},
-        "voices": {"status": "in_progress", "note": "First takes are being made on the PC, E8/voice. The user has not heard them."},
-        "stills": {"status": "not_started"},
-        "motion": {"status": "not_started"},
+        "voices": {"status": "in_progress", "note": "All 15 lines picked by measuring (E8/voice/PICKS.md on the PC, 40.4 s of speech). The user has not approved them."},
+        "stills": {"status": "in_progress", "note": "All 22 shots exist as rough scenes on the PC (E8). Look test of 3 shots, Blender against Roblox Studio, shown to the user 2026-12-24; answer open."},
+        "motion": {"status": "in_progress", "note": "Moving sample of 10.8 s (b5, b6a, b6b, b6c) filmed in Roblox Studio, samples/ep08_moving_sample. Waits for the user."},
         "finals": {"status": "not_started"},
         "sound": {"status": "not_started"},
         "captions": {"status": "not_started"},
