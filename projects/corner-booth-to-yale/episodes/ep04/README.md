@@ -51,3 +51,5 @@ Speed that night: PC 7 to 9 s a frame, Mac 11 to 13 s for most shots; h3b 20 to 
 **Story limits:** before 0:18 nothing hints at the kick or the sun except the word "felony". The baby stays a hard toy. See `projects/corner-booth-to-yale/rules/STORY_RULES.md`.
 **Questions for the user:** baby shaking strength, second look, real app names in the lines. All in `projects/corner-booth-to-yale/STATE.json`.
 Older drafts stay in `migration/inbox/export-02/originals/scripts_and_rules/`.
+
+Also on YouTube since 2026-12-23, 10:09 PM New York, uploaded outside Buffer (version not checked): https://www.youtube.com/shorts/tWMl9UdIitQ

@@ -39,3 +39,5 @@ Both went live on 2026-12-25 at 4:03 PM New York time.
 - Instagram: https://www.instagram.com/reel/DhYsqgqTmwF/ (Buffer post `6b2c8c9003970872cc97e512`)
 
 File: `ep6_final_v2_soft_end.mp4`, 45.0 s. Cover: first frame, because Buffer cannot use a separate picture. AI label on.
+
+Also on YouTube since 2026-12-25, 12:27 PM New York, uploaded outside Buffer: https://www.youtube.com/shorts/q7wOpLa2o4w

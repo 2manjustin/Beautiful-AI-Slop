@@ -28,3 +28,5 @@ On the PC in `D:/AI slop for claude/samples/morning_review_2026-12-23`: `ep5_ful
 Live since 2026-12-24, about 4:03 PM New York (Roblox Series cut, 49.8 s, cover at 13.8 s):
 - TikTok: https://tiktok.com/@leonightshifttoyale/video/7722978674701552909
 - Instagram: https://www.instagram.com/reel/DhWH2gwoUXd/
+
+Also on YouTube since 2026-12-24, 3:30 PM New York, uploaded outside Buffer: https://www.youtube.com/shorts/meAPl_Odrv4

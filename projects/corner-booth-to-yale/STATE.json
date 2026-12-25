@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep07",
     "stage": "publish",
-    "do": "Episode 7 version 3 is finished with the light repair. It is scheduled in Buffer for 2026-12-26, 4:00 PM New York time; check that it went out. Google Colab was tested, see providers/google-colab.md. Episode 4 version 4 is still meant for YouTube; ask for a time.",
+    "do": "Episode 7 version 3 is finished with the light repair. It is scheduled in Buffer: YouTube 2026-12-25, 8:00 PM, TikTok and Instagram 2026-12-26, 4:00 PM New York time; check that both went out. Google Colab was tested, see providers/google-colab.md.",
     "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
   },
   "episodes": [
@@ -94,7 +94,7 @@
         "captions": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
         "assembly": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 2, 45.0 s."},
         "review": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
-        "publish": {"status": "done", "note": "Roblox Series cut live on TikTok and Instagram since 2026-12-24, 4:03 PM New York. Links in episodes/ep05/README.md. Not on YouTube as far as known."}
+        "publish": {"status": "done", "note": "Roblox Series cut live on TikTok and Instagram since 2026-12-24, 4:03 PM New York. Links in episodes/ep05/README.md. Also on YouTube since 2026-12-24, uploaded outside Buffer."}
       }
     },
     {
@@ -126,7 +126,7 @@
         "captions": {"status": "done", "note": "In the film."},
         "assembly": {"status": "done", "note": "Version 3, 56 s: samples/ep07_v3_2026-12-25 on the PC. Versions 1 and 2 stay saved."},
         "review": {"status": "done", "note": "Version 3 from still pictures: look, characters, story and ending 8, steadiness 9, new details 7.5 because of the string lights at 36 to 38 s. That shot was repaired afterwards and looked at by the builder only, not scored again."},
-        "publish": {"status": "in_progress", "note": "Scheduled in Buffer: TikTok and Instagram, 2026-12-26, 4 PM New York. Post ids in episodes/ep07/README.md."}
+        "publish": {"status": "in_progress", "note": "Scheduled in Buffer: YouTube, 2026-12-25, 8 PM New York (user, 2026-12-25 23:19 UTC: \"Lets schedule episode 7 for 8pm today on YOutube then\"). TikTok and Instagram, 2026-12-26, 4 PM New York. Post ids in episodes/ep07/README.md."}
       }
     },
     {
