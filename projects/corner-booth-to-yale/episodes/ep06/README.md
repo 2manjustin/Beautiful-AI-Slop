@@ -34,7 +34,8 @@ Read from the script. Check it again on the sample stills.
 
 ## Posts
 Scheduled in Buffer for 2026-12-25, 4:00 PM New York time, after the user watched the sample: "Episoded 6 is good lets do that on christmas day at 4pm".
-- TikTok: Buffer post `6b2c8c8f2880381f192e4d30`
-- Instagram: Buffer post `6b2c8c9003970872cc97e512`
+Both went live on 2026-12-25 at 4:03 PM New York time.
+- TikTok: https://tiktok.com/@leonightshifttoyale/video/7723349825105825037 (Buffer post `6b2c8c8f2880381f192e4d30`)
+- Instagram: https://www.instagram.com/reel/DhYsqgqTmwF/ (Buffer post `6b2c8c9003970872cc97e512`)
 
 File: `ep6_final_v2_soft_end.mp4`, 45.0 s. Cover: first frame, because Buffer cannot use a separate picture. AI label on.
