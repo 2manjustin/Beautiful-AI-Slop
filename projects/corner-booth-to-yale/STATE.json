@@ -150,19 +150,20 @@
       "files": {"folder": "episodes/ep09", "script": "episodes/ep09/script.md"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep09-script"},
-        "voices": {"status": "in_progress", "note": "Nine lines made and picked by measurement on 2026-12-25. Not heard by the user yet."},
-        "stills": {"status": "in_progress", "note": "Draft pictures for the preview, not shown yet."},
-        "motion": {"status": "in_progress", "note": "Draft motion for the preview, not shown yet."},
-        "finals": {"status": "not_started"},
+        "voices": {"status": "in_progress", "note": "Nine lines made and picked by measurement on 2026-12-25. In the preview; the user has not commented on them, so keep them easy to change."},
+        "stills": {"status": "in_progress", "note": "Seen by the user in the preview on 2026-12-25, no comment on single pictures."},
+        "motion": {"status": "in_progress", "note": "14 room shots are being converted for Roblox Studio."},
+        "finals": {"status": "in_progress", "approval": "A-ep09-final", "note": "Filming waits for the graphics card: Episode 7, Box One and Episode 8 go first."},
         "sound": {"status": "in_progress", "note": "Preview mix. Ten new sounds, made by ourselves."},
         "captions": {"status": "in_progress", "note": "Texts exactly as in the user's order."},
-        "assembly": {"status": "in_progress", "note": "Preview only. No final before the user's yes."},
+        "assembly": {"status": "in_progress", "note": "Preview shown on 2026-12-25. The user said yes to the final."},
         "review": {"status": "not_started"},
         "publish": {"status": "not_started"}
       }
     }
   ],
   "approvals": [
+    {"id": "A-ep09-final", "what": "Make the Episode 9 final from the preview. No word about voices or story order, and posting is not included", "strength": "confirmed", "evidence": "User, 2026-12-25 06:29 UTC, asked whether to make the final or change something first: \"Yes just do what you want\""},
     {"id": "A-ep09-script", "what": "Episode 9 script, texts and order of work, locked word for word", "strength": "confirmed", "evidence": "User, 2026-12-25: \"Episode 9 lets produce it\" and \"Do not rewrite or pad the script\""},
     {"id": "A-format", "what": "Vertical video", "strength": "confirmed", "evidence": "User: \"Vertical\" (EXP-02-D-003)"},
     {"id": "A-v2-brief", "what": "V2 brief: 35 to 45 s, story rules, Episode 2 script", "strength": "confirmed", "evidence": "Pasted by the user as the brief to follow; the finished Episode 2 was uploaded. No line-by-line yes (CHAT-RENDERS-05) (EXP-02-K-020, EXP-02-P-032)"},
