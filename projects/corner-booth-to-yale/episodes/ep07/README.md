@@ -49,3 +49,8 @@ The script runs 42.0 s.
 ## Points for the user
 - Title, ending, Devon's picture and voice: shown to the user before the final render.
 - Opening check: the bump and Mom's stare work without sound, and the panel is short. Only the long spoken line is a problem. Suggestion, not approved: end the first line after "parallel parking".
+
+## Version 3, finished 2026-12-25
+String lights at 36 to 38 s spaced out (48 frames rendered again), film rebuilt, automatic check 0 faults. The repaired shot was not scored again by an outside reviewer. The user has not watched version 3 yet.
+- PC: `samples/ep07_v3_2026-12-25/ep7_full_film_v3.mp4`, 56.1 s, 90,666,945 bytes, SHA-256 `06fb3b8115a60e29055bf175fb3d9b08e76f15cfd91b5df774da2594a3a539b6`
+- Phone copy beside it, `ep7_full_film_v3_phone.mp4`, 19,260,326 bytes. The film before the light repair is in `before_light_fix`.

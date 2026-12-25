@@ -13,7 +13,7 @@
   "next_action": {
     "episode": "ep07",
     "stage": "publish",
-    "do": "Repair one shot of Episode 7 version 3 and rebuild, then ask the user for the posting time. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
+    "do": "Episode 7 version 3 is finished with the light repair. The user watches it, then gives the posting yes and time. Nothing goes out before that. Google Colab was tested, see providers/google-colab.md. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
     "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
   },
   "episodes": [
@@ -121,12 +121,12 @@
         "voices": {"status": "approved", "approval": "A-ep07-v2", "note": "Twelve lines plus the new lines of version 2."},
         "stills": {"status": "approved", "approval": "A-ep07-pictures", "note": "20 shots, sheet in look/ep7_look."},
         "motion": {"status": "done", "note": "Preview ep07_preview_v2.mp4, 49.3 s. Review: 16 of 20 shots at 8 or higher in every part, opening 8, muted 8, pace 8, ending 9. Four small faults fixed after the review, not scored again."},
-        "finals": {"status": "in_progress", "note": "Version 3 rendered. One shot (36 to 38 s) gets its string lights spaced out, about 10 min, after another project frees the card."},
+        "finals": {"status": "done", "note": "Version 3 rendered. String lights at 36 to 38 s spaced out and rendered again, 48 frames."},
         "sound": {"status": "in_progress", "note": "Mix built and measured. Nobody has listened to it yet."},
         "captions": {"status": "done", "note": "In the film."},
         "assembly": {"status": "done", "note": "Version 3, 56 s: samples/ep07_v3_2026-12-25 on the PC. Versions 1 and 2 stay saved."},
-        "review": {"status": "done", "note": "Version 3 from still pictures: look, characters, story and ending 8, steadiness 9, new details 7.5 because of that one shot."},
-        "publish": {"status": "in_progress", "note": "Waits for version 3. Suggested: TikTok and Instagram, 2026-12-26, 4 PM New York. Time not approved."}
+        "review": {"status": "done", "note": "Version 3 from still pictures: look, characters, story and ending 8, steadiness 9, new details 7.5 because of the string lights at 36 to 38 s. That shot was repaired afterwards and looked at by the builder only, not scored again."},
+        "publish": {"status": "in_progress", "note": "Waits for the user to watch version 3. Suggested: TikTok and Instagram, 2026-12-26, 4 PM New York. Time not approved."}
       }
     },
     {
