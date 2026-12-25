@@ -14,7 +14,7 @@
     "episode": "ep07",
     "stage": "publish",
     "do": "Repair one shot of Episode 7 version 3 and rebuild, then ask the user for the posting time. Colab test waits for the zip. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
-    "then": "Episode 8 is in production in its own thread since 2026-12-24 (episodes/ep08/plan.md): voices, then stills, then a moving sample, then the full film."
+    "then": "Episode 8 version 1 is finished (2026-12-25): show it, ask about voices, title and cover, then the posting time."
   },
   "episodes": [
     {
@@ -134,15 +134,15 @@
       "files": {"folder": "episodes/ep08", "script": "episodes/ep08/script.md", "plan": "episodes/ep08/plan.md"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep08-script", "note": "Title is still Claude's working title (Q-ep07-08)."},
-        "voices": {"status": "in_progress", "note": "All 15 lines picked by measuring (E8/voice/PICKS.md on the PC, 40.4 s of speech). The user has not approved them."},
-        "stills": {"status": "in_progress", "note": "All 22 shots exist as rough scenes on the PC (E8). Look test of 3 shots, Blender against Roblox Studio, shown to the user 2026-12-24; answer open."},
-        "motion": {"status": "in_progress", "note": "Moving sample of 10.8 s (b5, b6a, b6b, b6c) filmed in Roblox Studio, samples/ep08_moving_sample. Waits for the user."},
-        "finals": {"status": "not_started"},
-        "sound": {"status": "not_started"},
-        "captions": {"status": "not_started"},
-        "assembly": {"status": "not_started"},
-        "review": {"status": "not_started"},
-        "publish": {"status": "not_started"}
+        "voices": {"status": "in_progress", "note": "All 15 lines picked by measuring (E8/voice/PICKS.md on the PC). In film version 1. The user has not approved them."},
+        "stills": {"status": "done", "note": "All 22 shots. Look test shown; user tapped \"Roblox Studio\", 2026-12-24, 11:08 PM New York time."},
+        "motion": {"status": "done", "note": "All 22 shots animated. Small test film shown to the user 2026-12-25."},
+        "finals": {"status": "done", "note": "Filmed full size in Roblox Studio, 2026-12-25; flashback from Episode 7 version 3."},
+        "sound": {"status": "in_progress", "note": "Mix measured: -14.0 LUFS, peak -1.2 dBFS (phone copy). Nobody has listened to it yet."},
+        "captions": {"status": "done", "note": "In the film."},
+        "assembly": {"status": "done", "note": "Version 1, 53.7 s: samples/ep08_2026-12-25 on the PC. Film check 0 faults. Phone copy on branch claude/project-thread-v0ywvc."},
+        "review": {"status": "in_progress", "note": "One fresh reviewer, still pictures only: 11 of 22 shots at 8, 11 below; story, characters, look, captions 8 each. The 11 were repaired once and not scored again."},
+        "publish": {"status": "not_started", "note": "Waits for the user to see version 1. No posting without their word."}
       }
     }
   ],

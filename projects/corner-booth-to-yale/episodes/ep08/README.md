@@ -45,5 +45,7 @@ Film plan 53.67 s, 22 shots (`E8/PLAN_TIMES.md` on the PC; `E8` = `render_work/s
 - Before the full film: more movement for Devon in b5 after he offers the wing, caption off the wings label (b5), heat panel off the shop sign (b6b), skin tone even between shots, and Episode 7 version 3 frames for the flashback.
 - Filming in Roblox Studio: confirmed (user tapped "Roblox Studio", 2026-12-24, 11:08 PM New York time, after the look test).
 - Flashback uses the version 3 frames of Episode 7. All 22 shots are animated; the small film check shows 0 faults.
-- Full-size filming waits for the graphics card (after Box One of the Roblox series).
-- Waiting for the user: the voices, and a yes to upload the film to the private GitHub.
+- Version 1 finished 2026-12-25: 53.7 s, film check 0 faults, `samples/ep08_2026-12-25` on the PC.
+- Review by one fresh reviewer, still pictures only: 11 of 22 shots scored 8. The other 11 (b1, h2, b5, k1, k3, p1, p4, e2 at 7; b3, e1 at 6; b4a at 5) were repaired once and not scored again.
+- Upload to the private GitHub: user typed "yes, upload the Episode 8 voices, samples and finished film to my private GitHub" (2026-12-25, 2:13 AM New York time).
+- Waiting for the user: the voices, the title, a cover and the posting time.
