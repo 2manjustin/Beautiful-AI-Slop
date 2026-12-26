@@ -462,3 +462,20 @@ def swayers(s, G, a=1., v=6.):
 def arc(name, R_, w=.05, span=70, col="#2FA8FF"):
     """one Wi-Fi wave: part of a ring that opens towards +x"""
     m = own("s15_wifi", col, 1.3, col); g = SK.empty(name, (0, 0, 0)); PA.tube(name + "_t", [(R_ * math.cos(rad(a)), 0, R_ * math.sin(rad(a))) for a in np.linspace(-span, span, 25)], [w] * 25, m, g, 60, 10); return g
+
+
+# ---------------------------------------------------------------- made for The Unpaid Translator (Episode 15 of the user's numbering)
+def rays(s, src, n=3, col="#FF4A3D", R1=1.0, on=lambda t: True, name="ry", w=.05):
+    """angry sound waves to both sides"""
+    m = own("ut_" + name, col, 1.2, col); O = [(SK.empty(f"{name}{i}{q}", (0, 0, -60)), i, q) for i in range(n) for q in (0, 180)]
+    for g, i, q in O: PA.tube(g.name + "_t", [(math.cos(rad(a)), 0, math.sin(rad(a))) for a in np.linspace(-38, 38, 15)], [w] * 15, m, g, 40, 8)
+    def go(t):
+        for g, i, q in O: u = (t / .42 + i / n) % 1; k = mix(.55, R1, u); g.location = src(t) if on(t) else V(0, 0, -60); g.scale = (k * (1 - .0 * u),) * 3; g.rotation_euler = RD(0, q, 0); [setattr(c, "hide_render", u > .92) for c in g.children]
+    s.hooks.append(go)
+def rattle(o, at, rot=0, a=.03, on=lambda t: True):
+    """a thing that jumps on the table while it rings or shouts (nearest picture, see studio/scenes/README.md)"""
+    def go(t): t = qt(t); q = on(t); o.location = V(*at) + (V(a * math.sin(t * 47), 0, a * 1.6 * abs(math.sin(t * 31))) if q else V(0, 0, 0)); o.rotation_euler = RD(0, 60 * a * math.sin(t * 41) if q else 0, rot)
+    return go
+def ear(f, q, p, fwd, up, kind="mitt"):
+    """a hand up at the head or higher: the elbow points outwards, not across the chest"""
+    x = 1 if q == "R" else -1; hand(f, q, p, None, up, kind); f.reach(q, p, (x, -.35, -.55)); f.orient_hand(q, fwd, up)

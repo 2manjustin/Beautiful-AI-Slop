@@ -101,3 +101,34 @@ def bathroom():
     wh = pmat("sc_china", "#F6F3EA", .18, .5); block("sc_cnt", (6.4, 1.5, .24), (0, -1.55, 2.02), pmat("sc_ctop", "#7A4A2E", .4, .2), g, .05); block("sc_cnf", (6.4, .12, .6), (0, -.86, 1.7), pmat("sc_ctop", "#7A4A2E", .4, .2), g, .03)
     for x in (-1.5, 1.5): block("sc_sink", (1.5, .95, .16), (x, -1.55, 2.20), wh, g, .07); block("sc_basin", (1.15, .62, .04), (x, -1.55, 2.285), pmat("sc_bas", "#D5D2C6", .2, .4), g, .02); block("sc_tap", (.12, .12, .46), (x, -2.05, 2.48), sl, g, .04); block("sc_tap", (.12, .46, .12), (x, -1.85, 2.68), sl, g, .04)
     lamps(g, [(0, 1, H - .3)], 260); S["marks"]["sink"] = dict(pos=(0, .1, 0), rot=0, seated=False); return S
+
+
+# ---------------------------------------------------------------- the classroom, made for What Page Are We On? and Question One (Episodes 17 and 18)
+DESK_TOP = 1.84; DESK_Y = -1.18      # height of a desk; middle of the desk in front of the person who sits at it
+def desk(name, x, y, parent=None, rot=0, w=2.0, d=1.25, chair=True):
+    """school desk with a chair for somebody who sits at (x, y): mark dict(pos=(x, y, 0), rot, seated=True, seat=1.31, table=1.84)"""
+    g = empty(name, (x, y, 0), parent); g.rotation_euler.z = rad(rot); wd = pmat("sc_desk", "#C58A4E", .35, .25, mottle=.08); st = pmat("sc_steel", "#C9C2B4", .28, .3, metallic=.7); sh = pmat("sc_seat", "#2F6FB5", .45, .2)
+    block(name + "_top", (w, d, .12), (0, DESK_Y, DESK_TOP - .06), wd, g, .05); block(name + "_box", (w - .3, d - .25, .22), (0, DESK_Y, DESK_TOP - .25), pmat("sc_desk2", "#8F6136", .5, .1), g, .03)
+    for sx in (-1, 1): [block(name + "_l", (.09, .09, 1.6), (sx * (w / 2 - .16), DESK_Y + sy * (d / 2 - .14), .80), st, g, .02) for sy in (-1, 1)]
+    if not chair: return g
+    block(name + "_seat", (1.25, 1.1, .12), (0, .06, 1.24), sh, g, .05); block(name + "_back", (1.25, .12, .95), (0, .68, 2.05), sh, g, .05); [block(name + "_cl", (.08, .08, 1.95), (sx * .50, .68, .98), st, g, .02) for sx in (-1, 1)]; [block(name + "_cf", (.08, .08, 1.2), (sx * .50, -.40, .60), st, g, .02) for sx in (-1, 1)]; return g
+def mark(x, y, rot=0): return dict(pos=(x, y, 0), rot=rot, seated=True, seat=1.31, table=DESK_TOP)
+def classroom(front=False, subject="AP ENGLISH", room="ROOM 104"):
+    """x -6.2..6.2, looks along +y. front=False: the back of the room behind the students, posters and the door (S["doors_room"], hinge right, opens away with rotation_euler.z 0 .. rad(100)) at x 2.0..4.7.
+    front=True: the front wall behind the teacher, a whiteboard 8.2 x 3.5 with its middle at S["board"]. Nobody sits here yet: desk() and mark()"""
+    g = empty("class", (0, 0, 0)); world((.86, .80, .70), .50); X, Y, H = 6.2, 6.4, 7.6; S = dict(mood="day", obj=g, marks={}, shell=shell(g, X, -12., Y, H, "#CDB58C")); tr = pmat("sc_trim", "#7A4A2E", .5, .1)
+    block("sc_cw", (2 * X, .2, H), (0, Y + .1, H / 2), pmat("sc_wall", "#E9D3A6", .8, 0, mottle=.05), g, 0); block("sc_cl", (2 * X, .06, 2.9), (0, Y - .02, 1.45), pmat("sc_low", "#C98F5A", .7, .05, mottle=.05), g, 0); block("sc_cr", (2 * X, .12, .16), (0, Y - .05, 2.95), tr, g, .02)
+    for y in (-7, -1.8, 3.2):
+        for x in (-2.9, 2.9): block("sc_lf", (2.5, 1.35, .10), (x, y, H - .05), pmat("sc_lfr", "#CDB88F", .5, .1), g, .03); block("sc_lamp", (2.25, 1.12, .06), (x, y, H - .11), glowing("sc_lamp", "#FFF0CC", 1.5), g, .02)
+    for y in (-4.6, -.6, 3.4):      # windows, left
+        block("sc_wi", (.05, 2.7, 2.9), (-X + .03, y, 4.9), glowing("sc_day", "#FFE9B8", 1.1), g, 0); [block("sc_wf", (.16, .14, 3.1), (-X + .08, y + q, 4.9), tr, g, .02) for q in (-1.4, 0, 1.4)]; [block("sc_wf", (.16, 2.94, .14), (-X + .08, y, z), tr, g, .02) for z in (3.4, 6.4)]
+    if front:
+        S["board"] = (0, Y - .16, 4.75); block("sc_bf", (8.5, .10, 3.8), (0, Y - .06, 4.75), pmat("sc_steel", "#C9C2B4", .28, .3, metallic=.7), g, .04); block("sc_bb", (8.2, .04, 3.5), (0, Y - .13, 4.75), pmat("sc_white", "#F7F6F0", .25, .3), g, .01); block("sc_bt", (8.2, .28, .10), (0, Y - .22, 2.92), pmat("sc_steel", "#C9C2B4", .28, .3, metallic=.7), g, .02)
+        [block("sc_mk", (.42, .08, .08), (x, Y - .28, 3.01), pmat("sc_mk" + c, c, .4, .2), g, .03) for x, c in ((-2.6, "#C01019"), (-2.0, "#2F6FB5"), (-1.4, "#12843F"))]
+    else:
+        d = wood_door("dr_class", g); d.location = (4.7, Y - .16, 0); d.rotation_euler.z = rad(180); d["prop"] = "door"; S["doors_room"] = d; hole = pmat("sc_hole", "#5A3A28", .9, 0); block("sc_dh", (2.7, .06, 5.7), (3.35, Y - .04, 2.85), glowing("sc_hall", "#FFDFA0", .9), g, 0)
+        [block("sc_dfr", (.22, .34, 5.95), (x, Y - .05, 2.97), tr, g, .03) for x in (1.89, 4.81)]; block("sc_dfr", (3.14, .34, .24), (3.35, Y - .05, 5.86), tr, g, .03); sign("sc_rm", room, 1.9, .58, "#2F6B4B", "#FFFFFF", (3.35, Y - .14, 6.42), 0, g, .5)
+        block("sc_cork", (4.7, .10, 2.3), (-1.6, Y - .06, 4.85), pmat("sc_corkf", "#7A4A2E", .5, .1), g, .04); block("sc_corki", (4.45, .04, 2.05), (-1.6, Y - .13, 4.85), pmat("sc_corkm", "#C99A5E", .9, 0, mottle=.15), g, .01); sign("sc_sub", subject, 3.0, .62, "#26315A", "#F2C94C", (-1.6, Y - .20, 5.45), 0, g, .4)
+        r = random.Random(5)
+        for i in range(7): c = ("#F6F1E4", "#F2C94C", "#7FB26A", "#5FA7B8", "#E2712B")[i % 5]; block("sc_pin", (.44, .02, .56), (-3.4 + i * .60, Y - .17, 4.55 + r.uniform(-.10, .10)), pmat("sc_note" + c, c, .7, 0), g, .004).rotation_euler.y = rad(r.uniform(-9, 9))
+    lamps(g, [(0, y, H - .3) for y in (-7., -1., 4.)], 150); return S
