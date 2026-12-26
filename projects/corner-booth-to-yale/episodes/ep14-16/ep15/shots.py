@@ -49,7 +49,9 @@ def buzz(s, f, t0=0, t1=99, amp=.045, seed=1):
     """he trembles: head, torso and place change with every picture"""
     r = random.Random(seed); Q = [(r.uniform(-1, 1), r.uniform(-1, 1), r.uniform(-1, 1)) for _ in range(199)]
     def go(t):
-        if t0 <= t < t1: a = Q[int(t * 30) % 199]; f.root.location = f.root.location + V(a[0], a[1] * .4, 0) * amp; f.head.rotation_euler.y += a[2] * amp * 1.2; f.torso.rotation_euler.y += a[1] * amp * .5
+        if t0 <= t < t1:
+            a = Q[round(t * 30) % 199]      # one position for the whole picture: its two moments lie a quarter picture beside it, int() put them in different positions (doubled face)
+            f.root.location = f.root.location + V(a[0], a[1] * .4, 0) * amp; f.head.rotation_euler.y += a[2] * amp * 1.2; f.torso.rotation_euler.y += a[1] * amp * .5
     s.hooks.append(go)
 def broom():
     g = SK.empty("broom", (0, 0, 0)); E.cyl("br_s", .07, 4.4, (0, 0, 0), FS.pmat("s12_wood", "#B07A42", .6, .05), g, seg=16); SK.block("br_h", (.95, .30, .34), (0, 0, 2.3), FS.pmat("s12_red", "#D3141C", .35, .3), g, .05); SK.block("br_b", (1.0, .30, .62), (0, 0, 2.75), FS.pmat("s15_bris", "#D9B45A", .85, 0, bump=.3, bscale=20), g, .04); return g
@@ -200,7 +202,8 @@ def h2(s):      # the glow in all five cans runs out
         C.append((a, b, T + i * .11, x, -.10 + .12 * (i % 2)))
     def go(t):
         for i, (a, b, t0, x, y) in enumerate(C):
-            off = t >= t0; k = min(1, max(0, (t - t0 - .30 - .05 * i) / .28)); lean = 88 * k * k * (1 if i != 2 else -1); a.location.z = -60 if off else TZ; b.location = V(x + .28 * k * (1 if i != 2 else -1), y - .1 * k, TZ + (.27 * k if off else -60 - TZ)); b.rotation_euler = RD(0, lean if i in (0, 2, 4) else 0, 0); b.scale = (1.15, 1.15, 1.15 * (1 - .42 * k * (i in (1, 3))))
+            off = t >= t0; k = min(1, max(0, (t - t0 - .30 - .05 * i) / .28)); fall = i in (0, 2, 4); a.location.z = -60 if off else TZ      # 1, 3 and 5 topple towards us, 2 and 4 sink in: no can falls through another
+            b.location = V(x, y - (.30 * k if fall else -.10 * k), TZ + (.29 * math.sin(1.5708 * k * k) * fall if off else -60 - TZ)); b.rotation_euler = RD(90 * k * k * fall, 0, (9, 0, 4, 0, -9)[i] * k * fall); b.scale = (1.15, 1.15, 1.15 * (1 - .42 * k * (not fall)))
     s.hooks.append(go); eye = (.2, -4.6, 3.6); s.light(eye, (.14, 0, 2.3), [(.14, 0, 2.4)]); s.camk(0, (.35, -5.6, 3.45), (.14, .1, 2.42), 38); s.camk(2.2, (.2, -5.1, 3.25), (.14, .1, 2.38), 38)
 def down(s, f, t, z=0): A.zero(f); f.torso.rotation_euler = RD(63, 0, 0); f.head.rotation_euler = RD(-30, 52, 6 + z); A.upd(); hand(f, "R", V(1.55, .25, TZ + .22), (-.1, -1, 0), (0, 0, 1), "flat"); hand(f, "L", V(-1.60, .95, TZ + .22), (.1, -1, 0), (0, 0, 1), "flat"); s.pose(f, t)
 def h3(s):      # face first onto the G key
