@@ -3,7 +3,7 @@ import json, os, sys
 sys.dont_write_bytecode = True; H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(H).replace("\\", "/"); sys.path[:0] = [H, H + "/lib"]; import manifest as M
 FPS = 30; pl = lambda x: "".join(c for c in x.lower() if c.isalnum())
 sx = lambda s, a, g, b="sfx", **k: dict(sound=s, at=a, gain=g, bus=b, **k); hud = lambda t, c, a, b: {"title": t, "color": c, "from": a, "to": b, "xy": [.5, .16]}
-CHAR = dict(cus="other", aun="other", gpa="grandpa", yal="other", drv="other", tea="other", cru="other")
+CHAR = dict(cus="other", aun="other", gpa="grandpa", yal="other", drv="other", tea="other", cru="other", lan="other")
 def build(ep, K):
     n_ = f"ep{ep}"; PIC = os.environ.get("EP_PICTURES", f"/tmp/e{ep}/film")
     Q = {i: dict(id=i, character=i[3:], text=t, delivery=d, voice_settings=dict(engine="Qwen3-TTS local", voice="VoiceStudio/voices/" + i[3:], language="English", speed="natural")) for i, t, d in K.LINES}; W = {}
