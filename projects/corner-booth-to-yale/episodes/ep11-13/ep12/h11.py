@@ -30,7 +30,7 @@ def shake(f,s,t0,t1,amp=.03,step=1/12,seed=1):
     """trembling: small random offsets of the whole figure"""
     r=random.Random(seed); K_=[(r.uniform(-amp,amp),r.uniform(-amp,amp)) for _ in range(99)]
     def go(t):
-        if t0<=t<t1: a=K_[int((t-t0)/step)]; f.root.location=f.root.location+V(a[0],a[1],0)
+        if t0<=t<t1: k=(t-t0)/step; i=int(k)%98; u=(1-math.cos(math.pi*(k-int(k))))/2; a=[x+(y-x)*u for x,y in zip(K_[i],K_[i+1])]; f.root.location=f.root.location+V(a[0],a[1],0)      # glides, never jumps: a jump inside one picture doubles the face
     s.hooks.append(go)
 # ---------------------------------------------------------------- props
 def own(n,c,e,base): return P7.own_glow(n,c,e,base)
