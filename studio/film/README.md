@@ -2,7 +2,7 @@
 
 Takes shots that were built in Blender, films them in Roblox Studio on the user's PC and hands back finished frames. Free and local, nothing is published. Lamps, colours, blur and picture size are those of Episode 10, unchanged.
 
-**Tested:** packing (same bytes as the older tool), resuming, noticing out-of-date files, joining; all with stand-ins (`python studio/film/tests/run_tests.py`). **Not tested yet:** several shots in one real Studio session. Until that has finished one full episode, the tools of Episodes 8 to 13 stay in `projects/corner-booth-to-yale/tools_backup/`.
+**Tested:** with stand-ins (`python studio/film/tests/run_tests.py`), and on the PC on December 26, 2026 with five Episode 10 shots: several shots in one Studio start, lights from scratch (about 30 s a shot), stop and continue. No visible difference to the old films. About 3 minutes instead of 10 for the five shots, without waiting for the card. **Not used for a whole episode yet:** until then the tools of Episodes 8 to 13 stay in `projects/corner-booth-to-yale/tools_backup/`.
 
 ## Steps for one episode
 WORK = one folder per episode, for example `film_root/ep11` (settings: `studio/pipeline/machine.local.json`). ID = shot.
@@ -22,6 +22,7 @@ Start step 5 or 6 again after any interruption: it goes on at the first missing 
 - **One Studio start for several shots.** `run_film.py` puts as many shots into one place file as fit into a turn. A mesh or picture that several shots share is copied and loaded once.
 - **Nothing twice.** Checksums decide what is done. Only a changed shot, light picture, look or correction is filmed again, and `raw_old` keeps the version before.
 - **Mistakes first.** Preflight finds a light reference picture that is out of date and sleeves coloured from a stretched arm. Both cost a filming round in Episode 10.
+- **A repaired shot keeps what did not change.** Baked colours are kept in `WORK/bake_cache` (`bakecache.py`), hands and guests by `studio/scenes/fastkit.py`. After a new export `run_film.py` keeps the fitted lights and every picture that would come out the same (`same.py`); if the set, a colour or a lamp changed, it films the whole shot. Measured on one close-up on the PC: about 35 s instead of 90. Pack the repaired export with `pack.py add` and keep the older bundles, they are what it compares with. The first repair of a shot filmed before December 26, 2026 is still a full refilm.
 - `film_log.jsonl` holds the time of every start, light fit and shot. The next plan uses these numbers.
 
 ## Files

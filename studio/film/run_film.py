@@ -47,6 +47,10 @@ def main(a):
     if len(a) < 2 or a[1] not in ("test", "full"): sys.exit(__doc__)
     W = machine.slash(os.path.abspath(a[0])); mode = a[1]; pack.unpack(W); S = pack.Store(W); order = a[2:] or list(S.shots); bad = [s for s in order if s not in S.shots]
     if bad: sys.exit(f"STOP: not in the bundles: {' '.join(bad)}")
+    for s in order:      # exported again with a small change: keep the lights and every picture that would come out the same
+        if state.keep_look(W, s): print("KEPT the lights of", s, flush=True)
+        k = state.start_raw(W, s) if mode == "full" and state.look_ok(W, s) and os.path.isdir(f"{W}/shots/{s}/raw") else 0
+        if k: print(f"KEPT {k} pictures of {s}, {state.missing(W, s)} to film", flush=True)
     t0 = time.time(); stuck = 0; n = 0; names = {}
     left = lambda: sum(state.missing(W, s) if mode == "full" else not state.done(W, s, mode) for s in order) + sum(not state.look_ok(W, s) for s in order)
     while True:

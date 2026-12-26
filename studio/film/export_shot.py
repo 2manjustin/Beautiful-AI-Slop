@@ -5,10 +5,11 @@ OUT/key.png (light reference), OUT/scene.json + OUT/blob.bin: meshes, baked colo
 import bpy,sys,os,json,math,time,glob,re,hashlib
 import numpy as np
 from mathutils import Matrix,Vector
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from unwrap import unwrap
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from unwrap import unwrap;import bakecache
 T0=time.time();src,out=sys.argv[1],os.path.abspath(sys.argv[2]);os.makedirs(out,exist_ok=True)
 sys.path.insert(0,os.path.abspath(os.environ.get('FILM_SCENES') or os.getcwd()));os.chdir(sys.path[0]);import shots as SH
-sid,nf_,off_=src.split(':');SHOT=SH.Shot();SHOT.off=float(off_);SHOT.b=__import__("plan").info(sid)[2];SH.ALL[sid](SHOT);SHOT.sc.frame_start,SHOT.sc.frame_end=1,int(nf_);SHOT.at(0);FACE={}
+sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'scenes'));import fastkit;fastkit.on()      # hands and light guests come from disk when they were made before
+sid,nf_,off_=src.split(':');SHOT=SH.Shot(SH.KIND.get(sid,'room')) if hasattr(SH,'KIND') else SH.Shot();SHOT.len=int(nf_)/24;SHOT.off=float(off_);SHOT.b=__import__("plan").info(sid)[2];SH.ALL[sid](SHOT);SHOT.sc.frame_start,SHOT.sc.frame_end=1,int(nf_);SHOT.at(0);FACE={}
 def facepic(o):
     m=o.data.materials[0] if o.data.materials else None;n=next((n for n in m.node_tree.nodes if n.type=='TEX_IMAGE'),None) if m and m.use_nodes else None
     return bpy.path.abspath(n.image.filepath) if n and n.image else None
@@ -195,7 +196,7 @@ FS(F0);nb=0;cm=cams[0];groups={}
 for q in queue:
     if q['i']['kind']=='bake': groups.setdefault(q['o'].name,[]).append(q)
 dg=bpy.context.evaluated_depsgraph_get();MESH={k:MESHR[k] if k in MESHR else bpy.data.meshes.new_from_object(Q[0]['o'].evaluated_get(dg),preserve_all_data_layers=True,depsgraph=dg) for k,Q in groups.items()}
-say('meshes',len(MESH),'empty',[k for k,m in MESH.items() if not len(m.polygons)][:5]);bpy.context.window.scene=SC
+CACHE=bakecache.Cache(os.environ.get('BAKE_CACHE') or os.path.join(os.path.dirname(os.path.dirname(out)),'bake_cache'));say('meshes',len(MESH),'empty',[k for k,m in MESH.items() if not len(m.polygons)][:5]);bpy.context.window.scene=SC
 for name,Q in groups.items():
     me=MESH[name]
     if not len(me.polygons): continue
@@ -205,6 +206,17 @@ for name,Q in groups.items():
         except Exception: pass
     c=sum((b.matrix_world@Vector(x) for x in b.bound_box),Vector())/8;r=max((b.matrix_world@Vector(x)-c).length for x in b.bound_box);z=max(.5,-(cm.inverted()@c).z);px=r/z/math.tan(H)*1920;sz=1024 if px>420 else 512 if px>150 else 256 if px>50 else 128
     for x in SC.objects: x.select_set(False)
+    if not any(q['i'].get('lit') for q in Q):      # baked light depends on the whole scene and is always made new
+        for m in {x for x in me.materials if x and x.use_nodes}:      # the same change the bake makes below
+            p=next((x for x in m.node_tree.nodes if x.type=='BSDF_PRINCIPLED'),None)
+            if p and not p.inputs['Metallic'].is_linked: p.inputs['Metallic'].default_value=0
+    kc=CACHE.key(b,me,sz,[q['i'] for q in Q],cm if any(q['i'].get('view') for q in Q) else None,S.camera.data);hit=CACHE.get(kc)
+    if hit:
+        k=addimg(hit[0])
+        for q in Q:
+            if len(hit[1])==len(q['UV']): q['UV']=hit[1];q['img']=k
+            else: say('UV MISMATCH',name)
+        bpy.data.objects.remove(b);bpy.data.meshes.remove(me);nb+=1;continue
     b.select_set(True);SC.view_layers[0].objects.active=b;old=me.uv_layers.active.name if me.uv_layers.active else None;nu=me.uv_layers.new(name='RBX')
     for x in me.uv_layers: x.active_render=(x.name==old) if old else x.name=='RBX'
     me.uv_layers.active=me.uv_layers['RBX']
@@ -241,12 +253,13 @@ for name,Q in groups.items():
     elif all(q['i'].get('puff') for q in Q):
         c=np.array(Q[0]['i']['rgb']);y=np.where(a<=.04045,a/12.92,((np.maximum(a,0)+.055)/1.055)**2.4).max(-1)/max(c.max(),1e-3);e=np.where(c<=.0031308,c*12.92,1.055*np.maximum(c,1e-9)**(1/2.4)-.055);raw=np.dstack([np.broadcast_to(e*255+.5,(sz,sz,3)),np.clip(y,0,1)*255+.5]).astype(np.uint8)
     uv=np.empty(len(me.loops)*2,np.float32);me.uv_layers['RBX'].data.foreach_get('uv',uv);uv=uv.reshape(-1,2);k=addimg(raw)
+    if ok: CACHE.put(kc,raw,uv)
     for q in Q:
         if len(uv)==len(q['UV']): q['UV']=uv;q['img']=k
         else: say('UV MISMATCH',name)
     for m,n in undo: m.node_tree.nodes.remove(n)
     bpy.data.images.remove(im);bpy.data.objects.remove(b);bpy.data.meshes.remove(me);nb+=1
-bpy.context.window.scene=S;say('baked',nb,'images',len(imgs))
+bpy.context.window.scene=S;say('baked',nb,'images',len(imgs),'|',CACHE.report())
 # ---- parts
 parts=[];static={}
 for q in queue:

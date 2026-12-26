@@ -124,3 +124,7 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Same picture, sound, panels and captions | Kept: Episode 9 built again with the new finish program is identical in sound and in all 985 pictures of the full-size film (79 s instead of 115 s) | measured 2026-12-25 |
 | Old tools | Stay in `tools_backup/` until the new way has finished one full episode | plan the user approved |
 | Several shots per Roblox Studio start | Built and tested with stand-ins (`studio/film/README.md`). Not yet tried on the PC | Claude, 2026-12-25 |
+| Faulty memory in the PC | Keep working: "Alrighjt jsut run it tho i dont cvar e". So look for damaged pictures after every run | user, 2026-12-25, optimisation thread |
+| Film factory | Asked for: "Lets create a film factory workflow that we can run multiple reels at the same time". First version in `studio/FACTORY.md`; not yet used for a real episode | user, 2026-12-25, project chat |
+| Faster building of scenes and repairs | Asked for: "make it so building scnenes and fixingf shots can be faster without losing any quality". This includes the shared library. Built in `studio/scenes/`; the kit and approved figures are unchanged | user, 2026-12-25, optimisation thread |
+| Several shots per Studio start | Now tried on the PC, no visible difference (replaces the line above) | measured 2026-12-26 |

@@ -145,4 +145,31 @@ class Preflight(Base):
         self.assertIn("overlap", run(l("1", 0, ok), l("2", .5, ok))[1][0])
 
 
+class Same(unittest.TestCase):
+    """after a small fix only the changed pictures are filmed again"""
+    def setUp(self):
+        self.W = tempfile.mkdtemp().replace("\\", "/"); self.d = shot(self.W, "a", 6); self.edit(lambda J, B: [J.update(focus=[5.] * 6)] + [p.update(nv=6, center=[0., 0., 0.]) for p in J["parts"]] + [p["df"].__setitem__(1, p["df"][0]) for p in J["parts"] if "df" in p]); self.send()
+        for n in ("look", "tint"): state.save(f"{self.d}/{n}.json", {})
+        state.look_made(self.W, "a"); state.start_raw(self.W, "a")
+        for k in range(6): Image.new("RGB", (4, 4), (k, 0, 0)).save(f"{self.d}/raw/{k + 1:04d}.png")
+    def tearDown(self): shutil.rmtree(self.W, ignore_errors=True)
+    def edit(self, f):
+        J = state.load(self.d + "/scene.json"); B = bytearray(open(self.d + "/blob.bin", "rb").read()); f(J, B); state.save(self.d + "/scene.json", J); open(self.d + "/blob.bin", "wb").write(B); self.full = (json.dumps(J), bytes(B))
+    def again(self, f): state.save(self.d + "/scene.json", json.loads(self.full[0])); open(self.d + "/blob.bin", "wb").write(self.full[1]); self.edit(f); self.send()
+    def send(self):
+        with redirect_stdout(StringIO()): pack.add(self.W, ["a"]); pack.unpack(self.W)
+    def left(self): return [k + 1 for k in range(6) if not os.path.exists(f"{self.d}/raw/{k + 1:04d}.png")]
+    def test_one_moment_changed(self):
+        def f(J, B): o = next(p for p in J["parts"] if "cf" in p)["cf"][0] + 3 * 48; B[o:o + 4] = np.float32(9).tobytes()
+        self.again(f); self.assertFalse(state.look_ok(self.W, "a")); self.assertTrue(state.keep_look(self.W, "a")); self.assertEqual(state.start_raw(self.W, "a"), 5); self.assertEqual(self.left(), [4]); self.assertEqual(state.missing(self.W, "a"), 1)
+    def test_moving_shape_changed(self):
+        def f(J, B): o = next(p for p in J["parts"] if "df" in p)["df"][4][0][0]; B[o:o + 4] = np.float32(.01).tobytes()
+        self.again(f); self.assertTrue(state.keep_look(self.W, "a")); state.start_raw(self.W, "a"); self.assertEqual(self.left(), [5])
+    def test_lamp_or_picture_changed(self):
+        self.again(lambda J, B: J["lights"].append(dict(name="new"))); self.assertFalse(state.keep_look(self.W, "a"))
+        self.again(lambda J, B: B.__setitem__(J["images"][0]["data"][0], B[J["images"][0]["data"][0]] ^ 255)); self.assertFalse(state.keep_look(self.W, "a"))
+    def test_correction_changed(self):
+        state.save(self.d + "/fix.json", {"p": [1, [1, 1, 1]]}); self.assertEqual(state.start_raw(self.W, "a"), 0); self.assertEqual(len(self.left()), 6)
+
+
 if __name__ == "__main__": unittest.main()

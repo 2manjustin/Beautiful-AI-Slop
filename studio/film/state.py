@@ -38,7 +38,38 @@ def source(W, s): d = f"{W}/shots/{s}/"; return sha(d + "scene.json", d + "refs.
 def look_ok(W, s): d = f"{W}/shots/{s}/"; return os.path.exists(d + "look.json") and os.path.exists(d + "tint.json") and read(d + "look_for.json").get("source") == source(W, s)
 
 
-def look_made(W, s): save(f"{W}/shots/{s}/look_for.json", dict(source=source(W, s)))
+def snap(W, s, d):
+    """remembers in folder d which export something was made from"""
+    os.makedirs(d, exist_ok=True)
+    for n in ("scene.json", "refs.json", "key.png"): shutil.copyfile(f"{W}/shots/{s}/{n}", f"{d}/{n}")
+
+
+def look_made(W, s): snap(W, s, f"{W}/shots/{s}/look_from"); save(f"{W}/shots/{s}/look_for.json", dict(source=source(W, s)))
+
+
+def compared(W, s, d):
+    """same.pairs between the export remembered in d and the present one; None = another scene or unknown"""
+    import pack, same
+    if not os.path.exists(d + "/refs.json") or not os.path.exists(d + "/scene.json"): return None
+    S = pack.Store(W)
+    try: return same.pairs(*(same.Export(S, json.loads(S_(S, r)), r) for r in (load(d + "/refs.json"), load(f"{W}/shots/{s}/refs.json"))))
+    except (KeyError, ValueError, IndexError): return None      # a block of the older export is gone
+    finally: S.close()
+
+
+def S_(S, r):
+    """the full scene text as Studio gets it"""
+    import base64, zstandard
+    return zstandard.ZstdDecompressor().decompress(base64.b64decode(S.get(r["scene"])), max_output_size=2 ** 31)
+
+
+def keep_look(W, s):
+    """the shot was exported again, but its set, clothes and lamps are the same: the fitted lights stay right"""
+    d = f"{W}/shots/{s}/"; o = d + "look_from"
+    if look_ok(W, s) or not (os.path.exists(d + "look.json") and os.path.exists(d + "tint.json") and os.path.exists(o + "/key.png")): return False
+    import same
+    if compared(W, s, o) is None or not same.light_same(o + "/key.png", d + "key.png"): return False
+    look_made(W, s); return True
 
 
 def fixes(W, s): return [f for f in (f"{W}/fix.json", f"{W}/shots/{s}/fix.json") if os.path.exists(f)]
@@ -49,12 +80,19 @@ def stamp(W, s):
     d = f"{W}/shots/{s}/"; lua = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build.lua"); return source(W, s) + sha(d + "look.json", d + "tint.json", lua, *fixes(W, s))
 
 
+def style(W, s): return stamp(W, s)[16:]      # look, corrections and builder, without the shot itself
+
+
 def start_raw(W, s):
-    """pictures of an older version of the shot are set aside (one older version is kept), pictures of this version stay"""
-    d = f"{W}/shots/{s}/raw"; now = stamp(W, s)
-    if os.path.isdir(d) and read(d + "/for.json").get("stamp") != now and os.listdir(d):
-        shutil.rmtree(d + "_old", ignore_errors=True); os.replace(d, d + "_old")
-    save(d + "/for.json", dict(stamp=now))
+    """pictures of an older version of the shot are set aside (one older version is kept). Pictures of this version stay, and so do those of the older one that would come out the same. Returns how many were taken over"""
+    d = f"{W}/shots/{s}/raw"; now = stamp(W, s); was = read(d + "/for.json"); n = 0
+    if was.get("stamp") == now: return 0
+    if os.path.isdir(d) and os.listdir(d):
+        P = compared(W, s, d + "/from") if was.get("style") == style(W, s) else None
+        shutil.rmtree(d + "_old", ignore_errors=True); os.replace(d, d + "_old"); os.makedirs(d)
+        for new, old in (P or {}).items():
+            if os.path.exists(f"{d}_old/{old + 1:04d}.png"): shutil.copyfile(f"{d}_old/{old + 1:04d}.png", f"{d}/{new + 1:04d}.png"); n += 1
+    snap(W, s, d + "/from"); save(d + "/for.json", dict(stamp=now, style=style(W, s), taken_over=n)); return n
 
 
 def missing(W, s):
