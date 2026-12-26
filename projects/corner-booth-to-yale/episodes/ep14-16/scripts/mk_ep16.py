@@ -1,7 +1,7 @@
 """mk_ep16.py -> config/ep16.json. Words, captions and HUD are the user's, word for word (script file of Episodes 1 to 19)."""
 import mkkit as Z; from mkkit import sx, hud
-TITLE = "The Free Haircut"; HEADLINE = "MOM'S FREE KITCHEN HAIRCUT."
-HEAD = ("MOM'S FREE", 'KITCHEN HAIRCUT.'); import headline; GRAPHICS = [dict(file=headline.draw("16", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
+TITLE = "The Free Haircut"; HEADLINE = "FREE HAIRCUT. SCHOOL TODAY."
+HEAD = ("FREE HAIRCUT.", "SCHOOL TODAY."); import headline; GRAPHICS = [dict(file=headline.draw("16", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
 LINES = [("01_leo", "Never let Mom save thirty bucks on haircuts…", "voice over, fast, horrified"), ("02_leo", "…right before seeing your crush at school. Every guy got a fresh fade. You got a crooked kitchen-scissor bowl cut.", "voice over, dry, panicked"),
          ("03_leo", "Nobody can see this. Especially not the huzz. You zip your hoodie tight and hug the lockers.", "voice over, whispering"), ("04_tea", "Hey! No hoods inside the building! Take it off right now!", "loud, sharp"),
          ("05_leo", "You sprint to the bathroom to fix it yourself with safety scissors. Huge mistake—now it's a barcode.", "voice over, panicking"), ("06_cru", "Oh, hey Leo! Wait—why are you balancing an AP Calc textbook on your head?", "curious, laughing"),

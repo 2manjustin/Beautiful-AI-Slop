@@ -1,7 +1,7 @@
 """mk_ep15.py -> config/ep15.json. Words, captions and HUD are the user's, word for word (script file of Episodes 1 to 19)."""
 import mkkit as Z; from mkkit import sx, hud
-TITLE = "Four Monsters, Zero Sleep"; HEADLINE = "4 ENERGY DRINKS. SEEING WI-FI."
-HEAD = ('4 ENERGY DRINKS.', 'SEEING WI-FI.'); import headline; GRAPHICS = [dict(file=headline.draw("15", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
+TITLE = "Four Monsters, Zero Sleep"; HEADLINE = "4 ENERGY DRINKS. 0 SLEEP."
+HEAD = ("4 ENERGY DRINKS.", "0 SLEEP."); import headline; GRAPHICS = [dict(file=headline.draw("15", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
 LINES = [("01_leo", "Four energy drinks lets you see Wi-Fi…", "voice over, hyper fast"), ("02_leo", "…and your AP Chem final opens at noon. Classmates got eight hours of sleep. You're vibrating through forty lunch orders.", "voice over, dry, frantic"),
          ("03_leo", "Heart rate hits two-ten. You bag forty orders in twenty seconds—vibrating straight through Booth Four.", "voice over, manic"), ("04_drv", "Uh, kid… you just handed me six staplers and no lo mein.", "deadpan"),
          ("05_leo", "Your eyelids drop mid-rush. Genius fix: crack a fifth energy drink to stay awake.", "voice over, frantic"), ("06_mom", "Stop shaking! Take your exam before you explode!", "sharp"),
