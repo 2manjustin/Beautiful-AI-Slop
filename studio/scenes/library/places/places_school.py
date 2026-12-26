@@ -4,7 +4,7 @@
     S = PS.hallway()      x -5.4..5.4, floor z 0, looks along +y to the double doors at y 24 (S["doors"][0/1].rotation_euler.z, PS.swing(S, k) opens them away from the camera)
     S = PS.bathroom()     Leo stands behind the sink at S["marks"]["sink"]; the camera is the mirror
 World: figures face -Y at rot 0, like in every other room. People are lit by SK.light(S, eye, at)."""
-import math, os, random
+import zlib, math, os, random
 import bpy
 from PIL import Image, ImageDraw
 from mathutils import Vector
@@ -20,7 +20,8 @@ def world(c, e):
     w = bpy.context.scene.world or bpy.data.worlds.new("w"); bpy.context.scene.world = w; w.use_nodes = True; b = w.node_tree.nodes.get("Background"); b.inputs[0].default_value = (*c, 1); b.inputs[1].default_value = e
 def sign(name, text, w, h, bg, fg, at, rot=0, parent=None, glow=.35, sub=None, border=None):
     """flat sign, painted at 400 pixels per unit, readable from local -Y"""
-    p = f"{TX}/{name}.png"; W, H = int(w * 400), int(h * 400); im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
+    p = f"{TX}/{name}_{zlib.crc32(repr((text, sub, bg, fg, border, w, h)).encode()):08x}.png"      # one file per wording: two episodes built at once must not swap their signs
+    W, H = int(w * 400), int(h * 400); im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
     if border: d.rectangle([H * .05, H * .05, W - H * .05, H * .95], outline=border, width=max(3, int(H * .035)))
     L = [text] + ([sub] if sub else [])
     for i, t in enumerate(L):
