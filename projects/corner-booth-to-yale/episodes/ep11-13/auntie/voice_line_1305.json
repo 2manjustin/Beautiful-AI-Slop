@@ -1,0 +1,80 @@
+{
+ "1305_aun_qd": {
+  "wav": "D:/AI slop for claude/render_work/swarm/look4/E13/voice/takes/1305_aun_qd.wav",
+  "text": "Wait—why is there a frozen brick of red envelopes in the dumpling freezer?!",
+  "lead": 0.033,
+  "end": 4.239,
+  "words": [
+   [
+    "Wait",
+    0.0,
+    0.37
+   ],
+   [
+    "why",
+    0.518,
+    0.628
+   ],
+   [
+    "is",
+    0.628,
+    0.788
+   ],
+   [
+    "there",
+    0.848,
+    0.928
+   ],
+   [
+    "a",
+    0.928,
+    1.048
+   ],
+   [
+    "frozen",
+    1.188,
+    1.408
+   ],
+   [
+    "brick",
+    1.408,
+    1.708
+   ],
+   [
+    "of",
+    1.708,
+    1.888
+   ],
+   [
+    "red",
+    1.888,
+    2.148
+   ],
+   [
+    "envelopes",
+    2.148,
+    2.888
+   ],
+   [
+    "in",
+    2.888,
+    2.988
+   ],
+   [
+    "the",
+    2.988,
+    3.108
+   ],
+   [
+    "dumpling",
+    3.108,
+    3.408
+   ],
+   [
+    "freezer",
+    3.408,
+    4.208
+   ]
+  ]
+ }
+}
