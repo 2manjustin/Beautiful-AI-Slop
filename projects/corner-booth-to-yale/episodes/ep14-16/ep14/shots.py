@@ -9,7 +9,11 @@ base.place = _place14
 class Shot(base.Shot):
     def __init__(s, kind="room"):
         super().__init__(kind)
-        if kind == "day": s.kind = "room"      # same booth, morning light
+        s.day = kind == "day"
+        if s.day: s.kind = "room"      # same booth, morning light
+    def light(s, eye, at, faces=(), keep=()):
+        super().light(eye, at, faces, keep)
+        if s.day: P5.lamp("morning", "AREA", (-5.5, -4.5, 8.5), 1500, (1, .95, .82), 1.2, (.1, 1.4, 3.2)); P5.lamp("morning2", "AREA", (4, -6, 5), 260, (.80, .90, 1), 3, (.1, 1.4, 3.4))      # sun through the front window, sky from the other side
 
 
 def seat(s, who="leo"): f = red(CK.make("leo") if who == "leo" else blazer()); A.place(f, s.S["marks"]["booth4_leo"]); return f
@@ -40,18 +44,18 @@ def cake(name="cake", half=0):
 def lantern(name, k=.7):
     g = SK.empty(name, (0, 0, 0)); m = own("s13_lan", "#D8201C", .55, "#FF3A20"); o = E.sphere(name + "_l", 1, (0, 0, 0), m, g, seg=20); o.scale = (.55 * k, .55 * k, .46 * k); gd = FS.pmat("s13_gold", "#E8B63A"); [E.cyl(name + "_c", .26 * k, .10 * k, (0, 0, q * .45 * k), gd, g, seg=16, bevel=.01) for q in (1, -1)]; E.cyl(name + "_t", .03 * k, .55 * k, (0, 0, -.75 * k), gd, g, seg=8); return g
 def fcookie(name="fc", s=1.):
-    """fortune cookie: smooth crescent with a thin folded lip along its outer edge, both tips down, the paper slip peeks out"""
-    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("s14_cookie", "#EDB868", .5, .2, bump=.05, bscale=8); n, k = 31, 18; vs = []
+    """fortune cookie: two puffed wings folded round a deep notch, tips together at the bottom, a long paper slip with red print sticks out of the left wing"""
+    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("s14_cookie", "#E9A64A", .5, .2, bump=.05, bscale=8); n, k = 41, 20; vs = []; mid = []
     for i in range(n):
-        q = 2 * i / (n - 1) - 1; a = rad(112) * q; r = (.255 * (1 - abs(q) ** 2.6) ** .75 + .004); c = V(.36 * math.sin(a), 0, .30 + .34 * math.cos(a) - .10)
-        for j in range(k): b = 2 * math.pi * j / k; vs.append((c.x + math.sin(a) * r * math.cos(b), .86 * r * math.sin(b), c.z + math.cos(a) * r * math.cos(b)))
+        q = 2 * i / (n - 1) - 1; a = rad(126) * q; r = .285 * max(0, 1 - abs(q) ** 2.2) ** .62 * (1 - .30 * math.exp(-(q / .10) ** 2)) + .003; R_ = .36 + .08 * abs(q); c = V(R_ * math.sin(a) * 1.12, 0, R_ * math.cos(a)); mid.append((a, r, c))
+        for j in range(k): b = 2 * math.pi * j / k; vs.append((c.x + math.sin(a) * r * math.cos(b), .95 * r * math.sin(b), c.z + math.cos(a) * r * math.cos(b)))
     F = [(i * k + j, i * k + (j + 1) % k, (i + 1) * k + (j + 1) % k, (i + 1) * k + j) for i in range(n - 1) for j in range(k)]; o = SK._mesh(name + "_b", vs, F, m, g); [setattr(p, "use_smooth", True) for p in o.data.polygons]
-    vs = []
-    for i in range(n):
-        q = 2 * i / (n - 1) - 1; a = rad(108) * q; r = .255 * (1 - abs(q) ** 2.6) ** .75 + .004; w = .085 * (1 - abs(q) ** 4) + .01
-        for rr, y in ((r * .85, -.03), (r + w, -.035 - .02 * math.sin(q * 5)), (r + w, .0 - .02 * math.sin(q * 5)), (r * .85, .03)): vs.append(((.36 + rr) * math.sin(a), y, .20 + (.34 + rr) * math.cos(a)))
-    F = [(i * 4 + j, i * 4 + (j + 1) % 4, (i + 1) * 4 + (j + 1) % 4, (i + 1) * 4 + j) for i in range(n - 1) for j in range(4)] + [(0, 3, 2, 1), tuple((n - 1) * 4 + j for j in range(4))]; SK._mesh(name + "_r", vs, F, FS.pmat("s14_cookie2", "#D99A45", .55, .15), g)
-    q = SK.block(name + "_p", (.17, .016, .44), (.52, -.04, .02), FS.pmat("s14_slip", "#FBFAF4", .8, 0), g, .003); q.rotation_euler.y = rad(-22); g.scale = (s,) * 3; return g
+    vs = []      # the folded rim: a thin darker edge along the back of the fold
+    for a, r, c in mid:
+        for rr, y in ((r - .02, -.035), (r + .035, -.022), (r + .035, .022), (r - .02, .035)): vs.append((c.x + math.sin(a) * rr, y, c.z + math.cos(a) * rr))
+    F = [(i * 4 + j, i * 4 + (j + 1) % 4, (i + 1) * 4 + (j + 1) % 4, (i + 1) * 4 + j) for i in range(n - 1) for j in range(4)]; SK._mesh(name + "_r", vs, F, FS.pmat("s14_cookie2", "#B8742A", .55, .15), g)
+    e = SK.empty(name + "_pe", (-.50, -.16, -.22), g); e.rotation_euler = RD(0, -34, 0); SK.block(name + "_p", (.62, .014, .19), (-.30, 0, 0), FS.pmat("s14_slip", "#FBFAF4", .8, 0), e, .003); [SK.block(name + "_l", (w, .006, .026), (-.33, -.010, z), FS.pmat("s14_ink", "#D3202A", .8, 0), e, 0) for w, z in ((.44, .04), (.34, -.035))]
+    g.scale = (s,) * 3; return g
 def ricesack(at_, rot=0):
     g = SK.empty("sack", at_); g.rotation_euler.z = rad(rot); w = FS.pmat("s14_sack", "#EFE8D6", .85, 0, bump=.15, bscale=12); SK.block("sack_b", (1.35, .85, 1.55), (0, 0, .78), w, g, .20); SK.block("sack_t", (1.15, .30, .28), (0, 0, 1.60), w, g, .08); card("sack_l", .95, .95, "ricelab", g, .5, -.435).location.z = .30; return g
 def grains(s, src, t0, n=50, seed=5, sp=2.6, every=.02, floor=TZ + .03):
@@ -79,9 +83,9 @@ def a1(s):      # extreme close-up of the foil parcel, then the camera whips awa
     s.hooks.append(lambda t: setattr(g, "location", V(.10, -.10, TZ + .10 * abs(math.sin(t * 16)) * math.exp(-t * 7)))); eye = (.3, -3.2, 3.6); s.light(eye, (.1, -.1, 2.0), [(.1, -.1, 2.1)])
     s.camk(0, (.40, -3.5, 4.3), (.10, -.22, 2.12), 46); s.camk(T, (.30, -3.0, 3.95), (.10, -.22, 2.14), 46); s.camk(T + .12, (.6, -2.7, 3.7), (3.2, .6, 3.2), 44)
 def a2(s):      # mid-bite, the eyes go red, the interview flashes
-    f = seat(s); T = s.b.get("red", .42); g, sp = desk(s, "yi1000a", ("yi1000b",), (-.34, -.55, TZ), 12, 100); blink(s, sp, "yi1000b", "yi1000a", .36, .20); fo = foil("foil", .78, 1., half=2, tape=False); fo.location = (1.20, .10, TZ); c = cake("bite", 1); c.scale = (.95,) * 3
+    f = seat(s); T = s.b.get("red", .42); g, sp = desk(s, "yi1000a", ("yi1000b",), (-.80, .28, TZ), 14, 100); blink(s, sp, "yi1000b", "yi1000a", .36, .20); fo = foil("foil", .78, 1., half=2, tape=False); fo.location = (1.20, .10, TZ); c = cake("bite", 1); c.scale = (.95,) * 3
     for t, l, h, k in ((0, 8, 6, 0), (.14, 12, 10, 1), (T - .05, 8, 0, 1), (T + .10, -6, -8, 0), (T + .45, -2, 0, 0), (2.2, 0, 2, 0)):
-        A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 4); A.upd(); M = f.head.matrix_world; p = M @ V(.02, -.86, .20) if t < T else V(1.15, .60, 2.65); hand(f, "R", p + V(.62, .02, -.22), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", V(-1.05, 1.05, 2.10), (.3, -1, 0), (0, 0, 1), "flat"); s.pose(f, t)
+        A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 4); A.upd(); M = f.head.matrix_world; p = M @ V(.02, -.86, .20) if t < T else V(1.15, .60, 2.65); hand(f, "R", p + V(.62, .02, -.22), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", loc(f, -1.10, -.10, 1.75), (0, -.5, -.8)); s.pose(f, t)
     s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.52, -.04, .02)), setattr(c, "rotation_euler", RD(-24, 0, 6))))
     s.face(f, -9, "satisfied"); s.face(f, T - .10, "uhoh"); s.face(f, T, "red_terrified"); shake(f, s, T + .05, 9, .02); eye = (.2, -6, 4.2); s.light(eye, (.1, 1, 3.3), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -4.9, 4.25), (.02, .9, 3.38), 40); s.camk(T, (.30, -4.5, 4.2), (.02, .9, 3.42), 40); s.camk(T + .12, (.22, -4.0, 4.15), (.02, 1.0, 3.48), 42); s.camk(2.2, (.2, -3.6, 4.1), (.02, 1.0, 3.48), 42)
 # ---------------------------------------------------------------- stakes
@@ -92,7 +96,7 @@ def b1(s):      # the countdown, the bitten brownie beside it
 def b2(s):      # classmates with a private coach on the phone in his hand
     f = seat(s); p = K.get("phone", id="ph", picture=SCR % "coach"); p.scale = (1.6,) * 3; f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4)
     for t, z in ((0, .0), (1.8, .05), (3, .06)): hand(f, "R", V(.70, .64, 2.20 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
-    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .36, 1.84 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.1, 3.5), (.15, 1, 3.35), 46); s.camk(2.0, (.2, -2.4, 3.35), (.15, 1, 3.2), 46)
+    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .36, 1.84 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.1, 3.5), (.15, 1, 3.08), 44); s.camk(2.0, (.2, -2.4, 3.35), (.15, 1, 2.92), 44)
 def b3(s):      # the booth sways; the walls themselves are bent in the finished picture (warp14.py)
     f = seat(s); lt = [lantern(f"lb{i}", k) for i, k in enumerate((.9, .8))]; P = [(-1.75, 1.9, 5.2), (2.15, 2.0, 5.3)]; cp = [P7.tea_cup(f"c{i}") for i in range(2)]
     def go(t):
@@ -101,10 +105,10 @@ def b3(s):      # the booth sways; the walls themselves are bent in the finished
     s.hooks.append(go)
     for i in range(9):
         t = i * .36; a = 1 if i % 2 else -1; A.zero(f); f.torso.rotation_euler = RD(7, 6 * a, 0); f.head.rotation_euler = RD(-4, -7 * a, 16 * a); A.upd(); [hand(f, q, V(.15 + x * 1.0, .85, TZ + .20), (-x * .2, -1, 0), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
-    s.face(f, -9, "red_uhoh"); s.face(f, .9, "red_terrified"); eye = (.3, -7, 4.2); s.light(eye, (.15, 1.5, 3.8), [(.15, 1.8, 3.9)]); s.camk(0, (.35, -6.6, 4.0), (.15, 1.6, 3.95), 34); s.camk(3.0, (.05, -5.6, 3.9), (.15, 1.6, 3.95), 34)
+    s.face(f, -9, "redder_uhoh"); s.face(f, .9, "redder_terrified"); eye = (.3, -7, 4.2); s.light(eye, (.15, 1.5, 3.8), [(.15, 1.8, 3.9)]); s.camk(0, (.35, -6.6, 4.0), (.15, 1.6, 3.95), 34); s.camk(3.0, (.05, -5.6, 3.9), (.15, 1.6, 3.95), 34)
 # ---------------------------------------------------------------- the fix
 def c1(s):      # five teacups, one after the other, the empty ones fly
-    f = seat(s); D = s.b.get("cup", .35); C = [P7.tea_cup(f"c{i}") for i in range(5)]; X = [(-.95, .35), (-.45, .05), (.15, -.05), (.75, .05), (1.25, .35)]; order = [3, 1, 4, 0, 2]; r = random.Random(3); fly = [V(r.uniform(-1, 1), 0, 0) for _ in C]; mouth = lambda: f.head.matrix_world @ V(0, -.80, .34)
+    f = seat(s); D = s.b.get("cup", .35); C = [P7.tea_cup(f"c{i}") for i in range(5)]; X = [(-.45, -.35), (.10, -.45), (.62, -.40), (1.12, -.20), (1.55, .10)]; order = [3, 1, 4, 0, 2]; r = random.Random(3); fly = [V(r.uniform(-1, 1), 0, 0) for _ in C]; mouth = lambda: f.head.matrix_world @ V(0, -.80, .34)
     for n in range(6):
         t = n * D; q = "R" if n % 2 == 0 else "L"; x = 1 if q == "R" else -1
         for dt, h, k in ((.0, 10, 0), (.40 * D, -16, 1), (.80 * D, -20, 1)):
@@ -112,10 +116,10 @@ def c1(s):      # five teacups, one after the other, the empty ones fly
     def go(t):
         A.upd()
         for n, i in enumerate(order):
-            o = C[i]; t0 = n * D; u = t - t0; x = 1 if n % 2 == 0 else -1
+            o = C[i]; t0 = n * D; u = t - t0; x = 1 if n % 2 == 0 else -1; h_ = V(-x * -.55, .55, 3.3)
             if u < .10 * D: o.location = (*X[i], TZ); o.rotation_euler = (0, 0, 0)
-            elif u < D: h = f.props["hand" + "RL"[n % 2]].matrix_world.translation; w = sm((u / D - .10) / .3); o.location = V(*X[i], TZ).lerp(h + V(-x * .50, -.10, -.18), w); o.rotation_euler = RD(62 * sm((u / D - .30) / .3), 0, 0)
-            else: v = u - D; o.location = V(x * .5, .9, 3.9) + V(x * 3.6 * v, 1.0 * v * 0, 5.0 * v - 11 * v * v); o.rotation_euler = (v * 12, v * 9 * x, 0); [setattr(k, "hide_render", v > .8) for k in o.children_recursive]
+            elif u < D: h = f.props["hand" + "RL"[n % 2]].matrix_world.translation; w = sm((u / D - .10) / .3); o.location = V(*X[i], TZ).lerp(h + V(-x * .50, -.10, -.22), w); o.rotation_euler = RD(-58 * sm((u / D - .30) / .3), 0, 0)
+            else: v = min(1, (u - D) / .22); o.location = h_.lerp(V(-.86, -.30, TZ + .42 + .27 * n), v) + V(0, 0, 1.1 * math.sin(math.pi * v) * (1 - v * .5)); o.rotation_euler = RD(180 * v, 0, 20 * n * v)      # empty: it joins the tower, upside down
     s.hooks.append(go); s.face(f, -9, "red_frantic"); [s.face(f, n * D + .36 * D, "red_squint" if n % 2 else "red_frantic", "OH") for n in range(5)]; [s.face(f, n * D, "red_frantic") for n in range(1, 5)]
     eye = (.2, -6, 4.2); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -5.2, 4.15), (.15, 1.2, 3.30), 40); s.camk(2.0, (.2, -4.4, 4.05), (.15, 1.2, 3.42), 40)
 def c2(s):      # dry white rice, straight into the mouth
@@ -130,7 +134,7 @@ def c3(s):      # it only got worse
     f = seat(s); T = s.b.get("red", .25); M_ = FS.pmat("s14_rice", "#FFFDF4", .45, .2); A.zero(f); f.torso.rotation_euler.x = rad(6); f.head.rotation_euler = RD(-2, 0, 0); A.upd(); [hand(f, q, V(.15 + x * .95, .85, TZ + .20), (-x * .2, -1, 0), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, 0); f.head.rotation_euler = RD(-4, 4, 0); s.pose(f, 1.6)
     r = random.Random(4)
     for i in range(9): o = SK.block("ricef", (.05, .04, .11), (r.uniform(-.34, .34), -f.hd / 2 - .02, f.CH + r.uniform(.02, .20)), M_, f.head, .015); o.rotation_euler.y = r.uniform(0, 3)
-    s.face(f, -9, "red_deadpan"); s.face(f, T, "red_dazed"); s.face(f, T + .30, "red_terrified"); eye = (.2, -4, 4); s.light(eye, (.15, 1.8, 3.9), [(.15, 1.7, 3.9)]); s.camk(0, (.20, -2.4, 4.0), (.15, 1.8, 3.92), 46); s.camk(T, (.18, -1.6, 4.0), (.15, 1.8, 3.92), 46); s.camk(1.4, (.16, -1.2, 4.0), (.15, 1.8, 3.92), 46)
+    s.face(f, -9, "red_deadpan"); s.face(f, T, "redder_dazed"); s.face(f, T + .30, "redder_terrified"); eye = (.2, -4, 4); s.light(eye, (.15, 1.8, 3.9), [(.15, 1.7, 3.9)]); s.camk(0, (.20, -2.4, 4.0), (.15, 1.8, 3.92), 46); s.camk(T, (.18, -1.6, 4.0), (.15, 1.8, 3.92), 46); s.camk(1.4, (.16, -1.2, 4.0), (.15, 1.8, 3.92), 46)
 # ---------------------------------------------------------------- Mom
 def d1(s):      # the navy blazer lands on his shoulders
     a = red(CK.make("leo")); b = red(blazer()); m = CK.make("mom"); T = s.b.get("throw", .45); c = coat(); H = T + .17
@@ -145,9 +149,9 @@ def d1(s):      # the navy blazer lands on his shoulders
         a.root.location.z += -60 if t >= H else 0; b.root.location.z += -60 if t < H else 0; u = max(0, min(1, (t - T) / .17)); q = p0.lerp(p1, u); q.z += .55 * math.sin(math.pi * u); c.location = q if t < H else V(0, 0, -60); c.rotation_euler = RD(-20 * u, 25 * math.sin(math.pi * u), 50 - 60 * u)
     s.hooks.append(go); talk(s, m, "shouting", "1404"); eye = (-4.6, -12, 4); s.light(eye, (-4.6, -4.4, 3.4), [(-3.55, -4.6, 3.9), (-6.35, -4.3, 3.8), (-6.35, -4.3, 1.9), (-5.2, -4.4, 1.6), (-3.55, -4.6, 1.8)]); s.camk(0, (-4.8, -11.9, 4.0), (-4.98, -4.4, 3.0), 30); s.camk(H, (-4.8, -11.7, 4.0), (-4.95, -4.4, 3.0), 30); s.camk(H + .10, (-4.7, -11.1, 4.0), (-4.88, -4.4, 3.1), 30); s.camk(2.4, (-4.7, -10.7, 4.0), (-4.85, -4.4, 3.1), 30)
 def d2(s):      # shoved into Booth Four, the laptop rings
-    f = seat(s, "b"); L0 = f.root.location.copy(); m = CK.make("mom"); A.place(m, dict(pos=(-2.95, -1.55, 0), rot=48, seated=False)); T = s.b.get("shove", .22); g, sp = desk(s, "ringa", ("ringb",), (.62, -.62, TZ), -10, 100); blink(s, sp, "ringb", "ringa", .34, .17)
+    f = seat(s, "b"); L0 = f.root.location.copy(); m = CK.make("mom"); A.place(m, dict(pos=(-2.95, -.75, 0), rot=100, seated=False)); T = s.b.get("shove", .22); g, sp = desk(s, "ringa", ("ringb",), (.62, -.62, TZ), -10, 100); blink(s, sp, "ringb", "ringa", .34, .17)
     for t, x, l, y in ((0, -1.7, 4, -16), (T, -1.4, 6, -20), (T + .20, .22, 4, 20), (T + .36, 0, 12, -6), (T + .6, 0, 8, 0), (3, 0, 9, 0)): A.zero(f); f.root.location = L0 + V(x, 0, .30 * (x < -1)); f.torso.rotation_euler = RD(l, y, 0); f.head.rotation_euler = RD(0, -y * .4, 0 if t < T + .3 else -8); A.upd(); [hand(f, q, loc(f, k * 1.25, -.75, 3.1 if t < T + .3 else 2.05), (0, -.6, .6)) for q, k in (("R", 1), ("L", -1))]; s.pose(f, t)
-    for t, u in ((0, .2), (T, .5), (T + .16, 1), (T + .5, .9), (T + .8, .2), (3, .2)): A.zero(m); m.torso.rotation_euler = RD(4 + 14 * u, 0, 0); m.head.rotation_euler = RD(-6 * u, 0, 0 if t < T + .6 else -14); A.upd(); hand(m, "R", loc(m, .5, -.7 - .75 * u, 3.0), (0, -1, .5)); hand(m, "L", loc(m, -.5, -.7 - .75 * u, 3.0) if t < T + .6 else loc(m, -.55, -1.25, 2.9), (0, -1, .5)); s.pose(m, t)
+    for t, u in ((0, .2), (T, .5), (T + .16, 1), (T + .5, .9), (T + .8, .2), (3, .2)): A.zero(m); m.torso.rotation_euler = RD(4 + 14 * u, 0, 0); m.head.rotation_euler = RD(-6 * u, 0, -38 if t < T + .3 else -52); A.upd(); hand(m, "R", loc(m, .5, -.7 - .75 * u, 3.0), (0, -1, .5)); hand(m, "L", loc(m, -.5, -.7 - .75 * u, 3.0) if t < T + .6 else loc(m, -.55, -1.25, 2.9), (0, -1, .5)); s.pose(m, t)
     s.face(f, -9, "red_terrified_shout"); s.face(f, T + .5, "red_uhoh"); s.face(f, T + 1.0, "red_dazed"); shake(m, s, T + .7, 9, .012); talk(s, m, "shouting", "1404"); eye = (.4, -7, 4.2); s.light(eye, (-.6, .6, 3.4), [(.15, 1.8, 3.9), (-2.9, -1.5, 3.8)]); s.camk(0, (.6, -8.4, 4.3), (-1.50, .2, 3.15), 31); s.camk(T + .3, (.5, -8.0, 4.3), (-1.46, .2, 3.15), 31); s.camk(2.6, (.4, -7.7, 4.2), (-1.46, .2, 3.15), 31)
 # ---------------------------------------------------------------- the interview
 def study(s):
@@ -184,13 +188,13 @@ def f1(s):      # lanterns orbit his head
     f = seat(s, "b"); c = fcookie("fc", 1.0); g, sp = desk(s, "call", (), (-.25, -.20, TZ), 180); T = s.b.get("lift", .15); hamlet(s, f, 0, .2); hamlet(s, f, T, .4); hamlet(s, f, T + .4, 1); hamlet(s, f, 2.6, 1, .08); L_ = [lantern(f"lo{i}", .62) for i in range(6)]
     def go(t):
         for i, o in enumerate(L_): a = 2 * math.pi * i / 6 + t * 1.9; o.location = V(.15 + 1.75 * math.cos(a), 1.95 + .95 * math.sin(a), 5.42 + .18 * math.sin(a * 2 + t * 2)); o.rotation_euler = RD(0, 14 * math.sin(a), 0)
-        A.upd(); c.location = f.props["handR"].matrix_world.translation + V(-.02, -.20, .30); c.rotation_euler = RD(0, 0, 10)
+        A.upd(); c.location = f.props["handR"].matrix_world.translation + V(-.16, -.50, .16); c.rotation_euler = RD(0, 10, 10)
     s.hooks.append(go); talk(s, f, "red_serene", "1406"); eye = (.3, -8, 4); s.light(eye, (.2, 1.3, 3.9), [(.15, 1.8, 3.9), (1.2, .8, 3.8)]); s.camk(0, (.9, -7.6, 3.7), (.45, 1.3, 3.85), 36); s.camk(2.6, (-.6, -6.9, 3.7), (.45, 1.3, 3.88), 36)
 def f2(s):      # to the cookie, dead serious
-    f = seat(s, "b"); c = fcookie("fc", 1.0); [hamlet(s, f, t, 1, b) for t, b in ((0, 0), (.5, .10), (1.0, 0), (1.6, .10), (2.2, 0))]; s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.02, -.20, .30)), setattr(c, "rotation_euler", RD(0, 0, 10 + 10 * math.sin(t * 3)))))
+    f = seat(s, "b"); c = fcookie("fc", 1.0); [hamlet(s, f, t, 1, b) for t, b in ((0, 0), (.5, .10), (1.0, 0), (1.6, .10), (2.2, 0))]; s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.16, -.50, .16)), setattr(c, "rotation_euler", RD(0, 10 + 5 * math.sin(t * 5), 10 + 10 * math.sin(t * 3)))))
     talk(s, f, "red_for_yale" if 0 else "red_focused", "1406"); eye = (-.3, -5.2, 3.9); s.light(eye, (.5, 1.4, 3.8), [(.15, 1.8, 3.9), (1.2, .8, 3.8)]); s.camk(0, (-.35, -4.9, 3.75), (.86, 1.4, 3.66), 40); s.camk(2.2, (-.30, -4.4, 3.8), (.90, 1.4, 3.70), 40)
 def f3(s):      # everything on the table floats, so does he
-    f = seat(s, "b"); L0 = f.root.location.copy(); g, sp = desk(s, "call", (), (-.95, -.10, TZ), 160); T = s.b.get("float", .10); O = [(g, V(-.95, -.10, TZ), 1.15, (8, 14, 160))]; fc = fcookie("fc", 1.1); O.append((fc, V(1.25, .15, TZ + .1), 2.1, (40, 60, 20)))
+    f = seat(s, "b"); L0 = f.root.location.copy(); g, sp = desk(s, "call", (), (-.95, -.10, TZ), 160); T = s.b.get("float", .10); O = [(g, V(-.95, -.10, TZ), 1.15, (8, 14, 160))]; fc = fcookie("fc", 1.1); O.append((fc, V(1.30, .15, TZ + .4), .75, (10, -25, 12)))
     for i, (x, y) in enumerate(((.35, -.35), (1.05, -.45), (-.30, .35))): o = P7.tea_cup(f"c{i}"); O.append((o, V(x, y, TZ), 1.15 + .55 * i, (30 + 20 * i, -40 + 30 * i, 0)))
     ch = K.get("chopsticks", id="chp"); O.append((ch, V(.6, .4, TZ + .1), 1.9, (70, 30, 40)))
     def go(t):
@@ -217,23 +221,29 @@ def g1(s):      # his square melts into wonton soup and runs over the keys
     eye = (.2, 5.0, 4.4); s.light(eye, (.15, .5, 2.6), [(.15, .5, 2.4)]); s.camk(0, (.35, 4.3, 3.7), (.12, .65, 2.46), 40); s.camk(T, (.28, 3.8, 3.4), (.12, .65, 2.46), 40); s.camk(2.4, (.18, 3.6, 3.45), (.14, .75, 2.36), 40)
 def flop(s, f, t, u, tw=0): A.zero(f); f.torso.rotation_euler = RD(66 * u, 0, tw); f.head.rotation_euler = RD(10 * u, 8 * u, 4); A.upd(); [hand(f, q, V(.15 + x * mix(1.0, 1.45, u), mix(.9, .15, u), TZ + .22), (-x * .1, -1, 0), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
 def g2(s):      # sways and hits the table face first
-    f = seat(s, "b"); T = s.b.get("flop", .3); flop(s, f, 0, .02, -4); flop(s, f, max(.05, T - .16), -.06, 4); flop(s, f, T, 1); flop(s, f, T + .08, .93); flop(s, f, T + .18, 1); flop(s, f, 4, 1); C = [P7.tea_cup(f"c{i}") for i in range(4)]; P = [(-1.3, -.55), (1.55, -.45), (-1.55, .35), (1.75, .45)]
+    f = seat(s, "b"); T = s.b.get("flop", .3); flop(s, f, 0, .02, -4); flop(s, f, max(.05, T - .16), -.06, 4); down(s, f, T); down(s, f, T + .08, 6); down(s, f, T + .18, 0); down(s, f, 4, 0); C = [P7.tea_cup(f"c{i}") for i in range(4)]; P = [(-1.3, -.55), (1.55, -.45), (-1.55, .35), (1.75, .45)]
     def go(t):
         v = t - T
         for i, (o, p) in enumerate(zip(C, P)): h = max(0, 2.4 * v - 7 * v * v) if v > 0 else 0; o.location = V(*p, TZ + h * (1 + .3 * (i % 2))); o.rotation_euler = RD(0, 30 * h * (-1) ** i, 0)
-    s.hooks.append(go); s.face(f, -9, "red_dazed"); s.face(f, T - .10, "dead"); eye = (.4, -6, 4.3); s.light(eye, (.15, .8, 3.0), [(.15, 1.6, 3.8), (.15, 0, 2.6)]); s.camk(0, (.45, -5.6, 4.2), (.15, .9, 3.45), 40); s.camk(T - .05, (.42, -5.3, 4.2), (.15, .9, 3.45), 40); s.camk(T + .12, (.60, -5.4, 4.3), (.15, .5, 2.75), 38); s.camk(3, (.55, -4.8, 4.2), (.15, .5, 2.70), 38)
+    s.hooks.append(go); s.face(f, -9, "red_dazed"); s.face(f, T - .10, "dead"); eye = (.4, -6, 4.3); s.light(eye, (.15, .8, 3.0), [(.15, 1.6, 3.8), (.15, 0, 2.6)]); s.camk(0, (.45, -5.6, 4.2), (.15, .9, 3.45), 40); s.camk(T - .05, (.42, -5.3, 4.2), (.15, .9, 3.45), 40); s.camk(T + .12, (1.2, -5.6, 4.6), (.30, .3, 2.75), 38); s.camk(3, (1.1, -4.9, 4.5), (.32, .2, 2.70), 38)
 def down(s, f, t, z=0, yaw=52): A.zero(f); f.torso.rotation_euler = RD(63, 0, 0); f.head.rotation_euler = RD(-6 + z, 0, 0); f.head.rotation_euler = RD(-30, yaw, 6 + z); A.upd(); hand(f, "R", V(1.55, .25, TZ + .22), (-.1, -1, 0), (0, 0, 1), "flat"); hand(f, "L", V(-1.25, .25, TZ + .22), (.1, -1, 0), (0, 0, 1), "flat"); s.pose(f, t)
 def g3(s):      # at table height: out cold
-    f = seat(s, "b"); down(s, f, 0); down(s, f, 1.2, 2); down(s, f, 3, -1); cp = P7.tea_cup("cup"); cp.location = (-1.45, -.35, TZ); fc = fcookie("fc", .7); fc.location = (-.85, -.72, TZ); s.face(f, -9, "dead"); eye = (.6, -4.4, 3.0); s.light(eye, (.15, 0, 2.5), [(.15, -.1, 2.6)]); s.camk(0, (1.5, -5.2, 3.1), (.42, -.1, 2.62), 42); s.camk(2.6, (1.3, -4.6, 2.95), (.42, -.1, 2.58), 42)
+    f = seat(s, "b"); down(s, f, 0); down(s, f, 1.2, 2); down(s, f, 3, -1); cp = P7.tea_cup("cup"); cp.location = (-1.45, -.35, TZ); fc = fcookie("fc", .7); fc.location = (-.85, -.72, TZ + .28); s.face(f, -9, "dead"); eye = (.6, -4.4, 3.0); s.light(eye, (.15, 0, 2.5), [(.15, -.1, 2.6)]); s.camk(0, (1.5, -5.2, 3.1), (.42, -.1, 2.62), 42); s.camk(2.6, (1.3, -4.6, 2.95), (.42, -.1, 2.58), 42)
 # ---------------------------------------------------------------- next morning
 def wrap(f):
-    g = SK.empty("wr", (f.hw * .335, -f.hd / 2 - .035, f.CH + f.hh * .16), f.head); g.rotation_euler = RD(4, 16, 10); o = card("wr_c", .42, .30, "wrapper", g, .25); m = FS.pmat("s14_wrapb", "#D3202A", .5, .2); SK.block("wr_b", (.43, .012, .31), (0, .010, .15), m, g, .004); [SK.block("wr_e", (.07, .02, .33), (x * .235, .004, .15), m, g, .008) for x in (-1, 1)]; return g
+    """a used cookie wrapper: crinkled clear-silver film, both ends pleated like a fan, a small red label"""
+    g = SK.empty("wr", (f.hw * .335, -f.hd / 2 - .035, f.CH + f.hh * .16), f.head); g.rotation_euler = RD(4, 16, 10); m = FS.pmat("s14_film", "#E8EEF2", .18, .6); r = random.Random(3); n, k = 13, 6; vs = []
+    for i in range(n):
+        u = 2 * i / (n - 1) - 1; e = max(0, (abs(u) - .62) / .38); h = .15 * (1 - .55 * math.exp(-((abs(u) - .62) / .09) ** 2)) * (1 + .35 * e)
+        for j in range(k): v = 2 * j / (k - 1) - 1; vs.append((u * .34 + (.03 * (j % 2) * (1 if u > 0 else -1) if e == 1 else 0), -.035 * (1 - abs(u)) - r.uniform(0, .03) - (.03 * (j % 2) if e else 0), .15 + v * h))
+    F = [(i * k + j, i * k + j + 1, (i + 1) * k + j + 1, (i + 1) * k + j) for i in range(n - 1) for j in range(k - 1)]; T = [q for a, b, c, d in F for q in ((a, b, c), (a, c, d))]; T += [tuple(q + n * k for q in x[::-1]) for x in T]; SK._mesh("wr_b", vs + [(x, y + .012, z) for x, y, z in vs], T, m, g)
+    o = card("wr_c", .27, .193, "wrapper", g, .25); o.location = (0, -.075, .055); return g
 def h1(s):      # jolts up, the wrapper sticks to his cheek
     f = seat(s, "b"); wrap(f); T = s.b.get("jolt", .12); down(s, f, 0); down(s, f, T); g, sp = desk(s, "sleep", (), (-1.25, .20, TZ), 160)
     for t, l, z in ((T + .16, -12, -14), (T + .32, 4, 10), (T + .6, 0, -4), (1.4, 2, -18), (1.8, 2, -16), (3, 3, -16)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-l * .4, 0, z); A.upd(); [hand(f, q, V(.15 + x * 1.05, .80, TZ + .22), (-x * .2, -1, 0), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
     s.face(f, -9, "dead"); s.face(f, T + .08, "terrified_shout"); s.face(f, T + .6, "confused"); s.face(f, 1.4, "disbelief"); eye = (.4, -6, 4.1); s.light(eye, (.15, 1, 3.4), [(.15, 1.7, 3.9), (.15, 0, 2.6)]); s.camk(0, (.5, -5.2, 3.7), (.15, .8, 3.0), 40); s.camk(T + .25, (.45, -4.9, 4.0), (.10, 1.2, 3.55), 40); s.camk(2.6, (.4, -4.1, 4.0), (.10, 1.2, 3.55), 40)
 def h2(s):      # ping: green
-    g, sp = desk(s, "sleep", ("met",)); T = s.b.get("ping", .2); s.hooks.append(lambda t: sp("sleep" if t < T else "met")); fc = fcookie("fc", 1.); fc.location = (-1.05, 1.25, TZ); cp = P7.tea_cup("cup"); cp.location = (1.45, 1.0, TZ); eye = (.2, 5.0, 4.4); s.light(eye, (.15, .5, 2.6), [(.15, .5, 2.4)]); s.camk(0, (.38, 4.6, 3.85), (.13, .6, 2.50), 40); s.camk(T, (.36, 4.5, 3.8), (.13, .6, 2.50), 40); s.camk(T + .14, (.28, 3.7, 3.35), (.14, .58, 2.46), 40); s.camk(3.4, (.16, 3.25, 3.15), (.15, .58, 2.44), 40)
+    gone("div_rail"); g, sp = desk(s, "sleep", ("met",)); T = s.b.get("ping", .2); s.hooks.append(lambda t: sp("sleep" if t < T else "met")); cp = P7.tea_cup("cup"); cp.location = (1.45, 1.0, TZ); eye = (.2, 5.0, 4.4); s.light(eye, (.15, .5, 2.6), [(.15, .5, 2.4)]); s.camk(0, (.38, 4.6, 3.85), (.13, .6, 2.50), 40); s.camk(T, (.36, 4.5, 3.8), (.13, .6, 2.50), 40); s.camk(T + .14, (.28, 3.7, 3.35), (.14, .58, 2.46), 40); s.camk(3.4, (.16, 3.25, 3.15), (.15, .58, 2.44), 40)
 def h3(s):      # he reads it twice, then the relief
     f = seat(s, "b"); wrap(f); T = s.b.get("get", .45); g, sp = desk(s, "met", (), (-1.15, .10, TZ), 160)
     for t, l, z, u in ((0, 9, -20, 0), (T, 11, -22, 0), (T + .18, -6, -6, 1), (T + .6, -2, -2, 1), (3, 1, 2, 1)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(4 - 6 * u, 0, z); A.upd(); [hand(f, q, V(.15 + x * mix(1.0, .95, u), mix(.80, .75, u), TZ + mix(.22, .78, u)), (-x * .3, -.6, .1 + .7 * u), (0, 0, 1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
@@ -244,7 +254,7 @@ def i1(s):      # passed: both fists up
     for t, l, a, z in ((0, 3, 0, 0), (T - .08, 8, 0, 0), (T + .10, -8, 1, .35), (T + .30, -4, 1, 0), (T + .5, -7, 1, .22), (T + .7, -4, 1, 0), (2, -4, 1, 0)): A.zero(f); f.root.location = L0 + V(0, 0, z); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-l * .5, 0, 0); A.upd(); [hand(f, q, loc(f, x * (.95 if not a else 1.25), -.8 if not a else -.35, 2.2 if not a else 4.15), (0, -.6, .6) if not a else (0, 0, 1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
     s.face(f, -9, "disbelief"); talk(s, f, "huge_joy", "1409", frm=T - .1); eye = (.3, -6.4, 4.1); s.light(eye, (.15, 1.4, 3.8), [(.15, 1.8, 3.9)]); s.camk(0, (.4, -5.0, 4.0), (.15, 1.4, 3.6), 38); s.camk(T, (.4, -6.0, 4.0), (.15, 1.4, 3.85), 36); s.camk(1.6, (.35, -6.4, 4.0), (.15, 1.4, 3.9), 36)
 def last(s, two):
-    f = seat(s, "b"); wrap(f); g = red(CK.make("grandpa")); A.place(g, s.S["marks"]["booth4_left"]); fo = foil("foil", .82, 1., half=2 if not two else 0, brownie=False); fo.location = (-1.02, -.30, TZ); fo.rotation_euler.z = rad(40); c = cake("half", 2); cp = P7.tea_cup("cup"); B = s.b.get("bite", .8); S_ = s.b.get("sip", .05); W = s.b.get("wide", .75); mouth = lambda: g.head.matrix_world @ V(0, -.80, .40)
+    f = seat(s, "b"); wrap(f); g = red(CK.make("grandpa")); A.place(g, s.S["marks"]["booth4_left"]); fo = foil("foil", .82, 1., half=2 if not two else 0, brownie=False, tape=not two); fo.location = (-1.02, -.30, TZ); fo.rotation_euler.z = rad(40); c = cake("half", 2); cp = P7.tea_cup("cup"); B = s.b.get("bite", .8); S_ = s.b.get("sip", .05); W = s.b.get("wide", .75); mouth = lambda: g.head.matrix_world @ V(0, -.80, .40)
     if not two:
         for t, k in ((0, 0), (.42, .15), (B - .10, 1), (B, 1), (B + .25, .85), (3, .85)): A.zero(g); g.torso.rotation_euler = RD(6 + 4 * k, 0, -20); g.head.rotation_euler = RD(6 * k, 0, -14); A.upd(); hand(g, "R", V(-1.10, -.35, 2.45).lerp(g.head.matrix_world @ V(.66, -.80, .16), k), g.head.matrix_world.to_3x3() @ V(-1, -.1, .2), (0, 0, 1)); hand(g, "L", V(-1.15, .55, 2.10), (.6, -.6, 0)); s.pose(g, t)
         s.hooks.append(lambda t: (A.upd(), setattr(c, "location", g.props["handR"].matrix_world.translation + g.head.matrix_world.to_3x3() @ V(-.50, -.04, .02)), setattr(c, "rotation_euler", RD(-14, 0, 56)), setattr(cp, "location", V(-.85, .75, TZ)))); s.face(g, -9, "serene"); s.face(g, B - .28, "serene", "AH"); s.face(g, B, "satisfied"); [s.face(g, B + .12 * i, "satisfied", ("EE", None)[i % 2]) for i in range(1, 8)]

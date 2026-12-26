@@ -398,17 +398,18 @@ def typing(s,d,L,T,lean=16,amp=1.):
 
 # ---------------------------------------------------------------- made for Episode 14
 def red(f):
-    """faces whose name starts with red_ get bright red eyes; everything else is painted as before"""
+    """faces whose name starts with red_ get bright red eyes, with redder_ the white around them is bloodshot too; everything else is painted as before"""
     show = f.show
     def go(ex="smile", *a, **k):
-        r = ex.startswith("red_"); o = show(ex[4:] if r else ex, *a, **k); o = o or f.faces[("shown", False)][0]
+        r = ex.startswith(("red_", "redder_")); more = ex.startswith("redder_"); o = show(ex.split("_", 1)[1] if r else ex, *a, **k); o = o or f.faces[("shown", False)][0]
         if r:
-            n = next(n for n in o.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE"); p = bpy.path.abspath(n.image.filepath); q = p[:-4] + "_red2.png"
+            n = next(n for n in o.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE"); p = bpy.path.abspath(n.image.filepath); q = p[:-4] + ("_red3.png" if more else "_red2.png")
             if not os.path.exists(q):
                 im = np.asarray(Image.open(p).convert("RGBA")).astype(np.float32).copy(); H, W = im.shape[:2]; k_ = W / 132; F = CF.REG.get(f.cid) or CF.TB.FACE[f.cid]; Y, X = np.mgrid[:H, :W]; u, v = X / k_ - 66, 118 - Y / k_
                 for e in (-1, 1):
                     d = np.sqrt(((u - e * F["ex"]) / (F["rx"] * 1.45)) ** 2 + ((v - F["ey"]) / (F["ry"] * 1.32)) ** 2); lum = im[..., :3].mean(-1); m = np.clip((1 - d) * 8, 0, 1) * np.clip((120 - lum) / 50, 0, 1) * (im[..., 3] > 40)
                     im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([238., 14, 22]) * m[..., None]
+                    if more: m = np.clip((1.12 - d) * 8, 0, 1) * np.clip((im[..., 1] - 205) / 25, 0, 1) * (im[..., 3] > 40); im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([255., 128, 118]) * m[..., None]
                 Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(q)
             n.image = bpy.data.images.load(q, check_existing=False)
         return o
