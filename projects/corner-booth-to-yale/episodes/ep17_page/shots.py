@@ -83,7 +83,7 @@ def e2(s):      # the first strip
     s.hooks.append(go); s.face(f, -9, "terrified", None, (5, -4)); s.face(f, T + .5, "uhoh", None, (4, 2)); s.face(f, T + 1.2, "locked_in"); s.hooks.append(drops_(f, 4)); eyeline(s, (.35, -7.8, 4.8), (.25, -6.7, 4.5), 2.2, (.2, -7, 4.4), (.22, 0, 3.05), 38)
 def e3(s):      # up
     f = leo(s, True); tp = Tape(("rec",), 1.); T = s.b.get("up", .08); mates(s, [(2, -2.8, 1.2, 35), (4, 3.2, 1.4, -35)], "shock"); Z0 = f.root.location.copy()
-    for t, u in ((0, -.55), (T, -.55), (T + .20, 1.06), (T + .32, 1), (2, 1)): A.zero(f); f.root.location = Z0 + V(0, 0, .55 * min(0, u - 1) * .75); f.torso.rotation_euler = RD(6 - 10 * max(0, u), 0, 0); f.head.rotation_euler = RD(-4, 0, 8); A.upd(); ear(f, "R", loc(f, .88 + .30 * max(0, u), -1.02 + .40 * max(0, u), 2.35 + 1.25 * max(0, u)), (-.2, -.5, .8), (.9, 0, .2)); hand(f, "L", loc(f, -1.0, -.6, 2.1), (0, -.7, -.3)); s.pose(f, t)
+    for t, u in ((0, -.55), (T, -.55), (T + .20, 1.06), (T + .32, 1), (2, 1)): A.zero(f); f.root.location = Z0 + V(0, 0, .55 * min(0, u - 1) * .75); f.torso.rotation_euler = RD(6 - 10 * max(0, u), 0, 0); f.head.rotation_euler = RD(-4, 0, 8); A.upd(); ear(f, "R", loc(f, 1.40 - .22 * max(0, u), -1.05 + .43 * max(0, u), 2.35 + 1.25 * max(0, u)), (-.2, -.5, .8), (.9, 0, .2)); hand(f, "L", loc(f, -1.0, -.6, 2.1), (0, -.7, -.3)); s.pose(f, t)
     hang(s, f, tp, "R", (0, -.62, .16), sway); s.hooks.append(lambda t: tp.unroll(mix(.5, 1, sm((t - T) / .3)))); s.face(f, -9, "braced"); s.light((.2, -8, 4.4), (0, 0, 3.8)); s.camk(0, (.35, -8.6, 4.3), (.15, 0, 3.0), 36); s.camk(T + .22, (.3, -8.2, 4.2), (.15, 0, 3.35), 36); s.camk(1, (.3, -8.0, 4.2), (.15, 0, 3.35), 36)
 
 
