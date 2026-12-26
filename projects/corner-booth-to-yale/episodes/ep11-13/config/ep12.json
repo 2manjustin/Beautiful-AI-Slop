@@ -30,11 +30,11 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 36,
+   "frames": 38,
    "visual": "Extreme close-up: the red and blue SNOW DAY, STILL OPEN window sign flashes in a blizzard; whip-pan.",
    "prompt": "Extreme close-up: the red and blue SNOW DAY, STILL OPEN window sign flashes in a blizzard; whip-pan.",
    "beats": {
-    "whip": 1.1
+    "whip": 1.167
    },
    "pictures": {
     "final": "/tmp/e12/film/a1/graded",
@@ -46,7 +46,7 @@
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 39,
+   "frames": 26,
    "visual": "A red snow shovel slams into Leo's chest in howling snow.",
    "prompt": "A red snow shovel slams into Leo's chest in howling snow.",
    "beats": {
@@ -62,7 +62,7 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 76,
+   "frames": 62,
    "visual": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
    "prompt": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
    "beats": {},
@@ -76,7 +76,7 @@
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 58,
+   "frames": 41,
    "visual": "Phone: Devon asleep under blankets, Snow day naps.",
    "prompt": "Phone: Devon asleep under blankets, Snow day naps.",
    "beats": {},
@@ -90,7 +90,7 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 48,
+   "frames": 44,
    "visual": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
    "prompt": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
    "beats": {
@@ -332,7 +332,7 @@
   {
    "id": "01_leo",
    "character": "leo",
-   "text": "Blizzards cancel school—not a Chinese restaurant…",
+   "text": "A blizzard cancels school—not your shift…",
    "delivery": "voice over, fast, shivering",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -345,7 +345,7 @@
   {
    "id": "02_leo",
    "character": "leo",
-   "text": "…and sixty AP Bio cards are due tomorrow. Classmates are snoring under blankets. Mom just threw a shovel at you.",
+   "text": "…with sixty AP Bio cards due tomorrow. Classmates are sleeping. You got handed a shovel.",
    "delivery": "voice over, dry, urgent",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -626,7 +626,7 @@
  "music_mute_windows": [
   {
    "before": "b1",
-   "seconds": 2.5,
+   "seconds": 2.133,
    "why": "no music in the hook"
   },
   {
@@ -748,12 +748,12 @@
     "line": "02_leo",
     "text": "CLASSMATES: SLEEPING.",
     "from": "02_leo:Classmates-0.04",
-    "to": "02_leo:Mom-0.04"
+    "to": "02_leo:You-0.04"
    },
    {
     "line": "02_leo",
     "text": "YOU: SHOVEL + 60 CARDS.",
-    "from": "02_leo:Mom-0.04",
+    "from": "02_leo:You-0.04",
     "to": "b3.end"
    },
    {

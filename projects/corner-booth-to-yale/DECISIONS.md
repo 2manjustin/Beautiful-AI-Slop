@@ -34,6 +34,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Covers: Episode 11 = B "50 ORDERS. 2% BATTERY.", Episode 12 = A "SNOW DAY? NOT FOR ME." (`episodes/ep11-13/publishing/ep11_B.jpg`, `ep12_A.jpg`) | confirmed: "11 B and 12A" | project chat, 2026-12-26 07:28 UTC |
 | Voice of Auntie in Episode 13 = version 4, take `1305_aun_qd` (`episodes/ep11-13/auntie/voice_line_1305.wav`) | confirmed: "Do aunie voice 4" | thread of Episodes 11 to 13, 2026-12-26 07:55 UTC |
 | New numbers: Midnight Rush = SP-01 (was 11), Snow Day? Open. = SP-02 (was 12), Red Envelope Tax = SP-03 (was 13) | confirmed: "Use htese as refrence and relabel the episodes of what we have so far" | project chat, 2026-12-26 15:58 UTC |
+| SP-01, SP-02, SP-03: lines 1 and 2 follow the user's script file of 2026-12-26 (all other lines are the same); the old recordings are kept | Claude's choice from the user's file, not yet confirmed by the user; tell them with the finished films | project chat, 2026-12-26 15:59 UTC |
 | All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 
