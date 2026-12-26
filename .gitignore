@@ -10,3 +10,5 @@ projects/*/episodes/*/tests/
 projects/*/episodes/*/*.mp4
 .claude/settings.local.json
 CLAUDE.local.md
+projects/*/episodes/**/look/
+projects/*/episodes/**/frames/

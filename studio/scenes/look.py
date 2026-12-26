@@ -11,23 +11,23 @@ def moments(n, k): return sorted({max(1, min(n, round(n * (i + .5) / k))) for i 
 def worker():
     """one Blender that stays open: takes shot names from standard input, answers one line per shot"""
     sys.path[:0] = [ROOT, HERE]; os.chdir(ROOT); ar = json.loads(sys.argv[2]); sys.argv = ["shots.py"]; say = os.fdopen(os.dup(1), "w"); os.dup2(os.open(os.devnull, os.O_WRONLY), 1)      # Blender's own chatter goes nowhere
-    import traceback, bpy, check, plan, shots as SH, fastkit; fastkit.on()
+    import traceback, bpy, check, plan, shots as SH, fastkit; fastkit.on(); FPS = getattr(plan, "FPS", 24)
     from PIL import Image
     import numpy as np
     memo = {}; print(json.dumps(dict(ready=1)), file=say, flush=True)
     for n in iter(lambda: sys.stdin.readline().strip(), ""):
         T = time.time(); r = dict(shot=n)
         try:
-            s = SH.Shot(SH.KIND.get(n, "room")); before = {o.name for o in bpy.data.objects}; N, s.off, s.b = plan.info(n)[:3]; s.len = N / 24; SH.ALL[n](s); r["built"] = round(time.time() - T, 1); s.at(0); T = time.time(); F = moments(N, ar["draw"])
+            s = SH.Shot(SH.KIND.get(n, "room")); before = {o.name for o in bpy.data.objects}; N, s.off, s.b = plan.info(n)[:3]; s.len = N / FPS; SH.ALL[n](s); r["built"] = round(time.time() - T, 1); s.at(0); T = time.time(); F = moments(N, ar["draw"])
             if ar["draw"]:
                 import bpy as B; B.context.scene.render.threads_mode = "FIXED"; B.context.scene.render.threads = ar["threads"]
             for o in bpy.data.objects:      # the rays follow what would be drawn
                 if o.type in check.MESH and o.hide_viewport != o.hide_render: o.hide_viewport = o.hide_render
             w = check.Watch(s, before, getattr(SH, "SHOW", {}).get(n, ())); box = {}; look = sorted(set(range(1, N + 1, max(1, N // 9))) | set(F))
-            for f in look: s.at((f - 1) / 24); _sync(bpy, check); box[f] = w.look((f - 1) / 24)
+            for f in look: s.at((f - 1) / FPS); _sync(bpy, check); box[f] = w.look((f - 1) / FPS)
             A = w.faults(); r["checked"] = round(time.time() - T, 1); T = time.time(); r["pics"] = []; dark = []; drawn = 0
             for f in F:
-                s.at((f - 1) / 24); p = f"{ROOT}/look/{n}_{f:04d}.png"; q = p[:-4] + ".json"; h = check.fingerprint(s.sc, memo) + f"_{ar['size']}"
+                s.at((f - 1) / FPS); p = f"{ROOT}/look/{n}_{f:04d}.png"; q = p[:-4] + ".json"; h = check.fingerprint(s.sc, memo) + f"_{ar['size']}"
                 if ar["fresh"] or not (os.path.exists(p) and os.path.exists(q) and json.load(open(q))["scene"] == h):
                     s.render("look_" + n, [f], ar["size"]); os.replace(f"{SH.HERE if hasattr(SH, 'HERE') else ROOT}/frames/look_{n}/k{f:04d}.png", p); json.dump(dict(scene=h), open(q, "w")); drawn += 1
                 r["pics"].append(p); a = np.asarray(Image.open(p).convert("L"), np.float32); H, W = a.shape

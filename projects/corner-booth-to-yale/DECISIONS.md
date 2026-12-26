@@ -132,3 +132,11 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Faster building of scenes and repairs | Asked for: "make it so building scnenes and fixingf shots can be faster without losing any quality". This includes the shared library. Built in `studio/scenes/`; the kit and approved figures are unchanged | user, 2026-12-25, optimisation thread |
 | Several shots per Studio start | Now tried on the PC, no visible difference (replaces the line above) | measured 2026-12-26 |
 | Faster scenes and repairs | Approved: "This is good I like this change". Use it for the coming episodes. Merging into main was not asked for yet | user, 2026-12-26, optimisation thread |
+
+## 2026-12-26: Episodes 14 to 16
+| Point | Valid now | Evidence |
+|---|---|---|
+| Work on Episodes 14 to 16 | Asked for: "Lets start working on episode 14-16 too". Same way of working as Episodes 11 to 13 | user, 2026-12-26, thread of Episodes 14 to 16 |
+| Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
+| Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
+| Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
