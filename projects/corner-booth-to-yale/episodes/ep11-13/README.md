@@ -1,4 +1,6 @@
 # Episodes 11 to 13: scenes, sound and captions
+
+**New numbers (user's overview of 2026-12-26):** these three are specials now. `ep11` = SP-01 Midnight Rush (target December 28 to 29), `ep12` = SP-02 Snow Day? Open. (first January blizzard), `ep13` = SP-03 Red Envelope Tax (February 3 to 4). Folder and file names stay. The numbers 11, 12 and 13 belong to other episodes. Never show them to viewers for these three.
 | Folder | Content |
 |---|---|
 | `ep11`, `ep12`, `ep13` | `shots.py` every shot, `plan.json` lengths and beats (30 pictures a second), `scr/` screens and signs, `words11.json` spoken words with times (Episode 13: placeholders until its voices are recorded) |
