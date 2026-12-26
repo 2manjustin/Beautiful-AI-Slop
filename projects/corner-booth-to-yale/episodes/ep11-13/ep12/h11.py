@@ -176,8 +176,8 @@ def c2(s):      # points at the wall of bags
     A.zero(m); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.2,1),(0,1,0)); hand(m,"L",loc(m,-.95,-.45,1.9),(0,-.2,1),(0,1,0)); s.pose(m,0); s.pose(m,3); s.face(m,-9,"huge_grin"); talk(s,f,"shouting","1103"); eye=(-4.6,1.2,4.2); s.light(eye,(-10.8,.6,3.4),[(-11.4,1.4,4.3),(-9.5,3,3.8)]); s.camk(0,(-3.9,1.3,4.35),(-10.7,1.45,3.45),34); s.camk(2.4,(-4.4,1.3,4.3),(-10.7,1.45,3.5),34)
 def d1(s):      # the brick goes in, CLACK
     m=CK.make("mei"); A.place(m,dict(pos=(-11.85,1.75,1.75),rot=90,seated=False)); specs(m); G=bag("b412",(-10.72,1.75,CT),90,.86,False,"412"); b=brick(); st,cl=stapler(); T0=s.b.get("in",.42); T=s.b.get("clack",1.0); top=CT+.99
-    for t,y,z,h in ((0,2.72,.72,0),(.22,2.70,.86,-4),(.45,2.72,.74,0),(T0-.40,2.68,.84,0),(T0-.20,1.86,1.02,-6),(T0-.10,1.86,.98,-4),(T0+.04,1.88,.34,6),(T0+.14,2.35,.62,2),(T0+.22,2.10,.70,2),(T,1.95,.30,12),(T+.10,1.95,.46,2),(2.2,1.95,.42,0)):
-        A.zero(m); m.torso.rotation_euler.x=rad(4+max(0,h)*.5); m.head.rotation_euler=RD(4+h*.6,0,14 if t<T0-.3 else 0); A.upd(); hand(m,"R",V(-10.88,y,top+z),(1,0,-.4)); hand(m,"L",V(-10.9,1.15,CT+.95),(1,.3,0),(0,-1,0)); s.pose(m,t)
+    for t,y,z,h in ((0,2.72,.72,0),(.22,2.70,.86,-4),(.45,2.72,.74,0),(T0-.34,2.68,.74,0),(T0-.15,1.88,.76,-6),(T0-.08,1.88,.72,-4),(T0+.04,1.88,.34,6),(T0+.14,2.35,.62,2),(T0+.22,2.10,.70,2),(T,1.95,.30,12),(T+.10,1.95,.46,2),(2.2,1.95,.42,0)):
+        A.zero(m); m.torso.rotation_euler.x=rad(4+(h if h>0 else 2.2*h)*.5); m.head.rotation_euler=RD(4+h*.6,0,14 if t<T0-.3 else 0); A.upd(); hand(m,"R",V(-10.88,y,top+z),(1,0,-.4)); hand(m,"L",V(-10.9,1.15,CT+.95),(1,.3,0),(0,-1,0)); s.pose(m,t)
     def go(t):
         A.upd(); p=m.props["handR"].matrix_world.translation; 
         if t<T0: b.location=(mix(-10.86,-10.70,min(1,max(0,(p.y-1.9)/.6))),p.y-.10,p.z-.60); st.location=(-10.7,3.1,CT); st.rotation_euler=(0,0,rad(70)); b.rotation_euler=RD(0,0,90)
