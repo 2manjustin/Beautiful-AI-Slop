@@ -1,0 +1,871 @@
+{
+ "episode": 10,
+ "id": "ep10",
+ "title": "Mom Mode",
+ "fps": 24,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_seconds": 38.5,
+ "max_seconds": 45.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.0
+ },
+ "open_loop": {
+  "question": "Will Leo get Slide 4 done in five minutes?",
+  "opens": "a1",
+  "second_loop": "e4",
+  "answered": "g1.done"
+ },
+ "props": [
+  {
+   "name": "laptop",
+   "planted": "a1",
+   "returns": "i1.mirror"
+  }
+ ],
+ "shots": [
+  {
+   "id": "a1",
+   "beat": "01 Hook",
+   "frames": 43,
+   "visual": "Extreme close-up of the glowing laptop SLIDE 4: TODO above the flashing red 04:58 timer, then a whip-pan to the partner kicked back with headphones, scrolling his phone.",
+   "prompt": "Extreme close-up of the glowing laptop SLIDE 4: TODO above the flashing red 04:58 timer, then a whip-pan to the partner kicked back with headphones, scrolling his phone.",
+   "beats": {
+    "whip": 0.95
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/a1/graded",
+    "tests": [
+     "/tmp/e10/film/a1"
+    ]
+   }
+  },
+  {
+   "id": "b1a",
+   "beat": "02 Live Stakes",
+   "frames": 32,
+   "visual": "Partner does not look up from the phone, lazily waves one C-hand, chews gum.",
+   "prompt": "Partner does not look up from the phone, lazily waves one C-hand, chews gum.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/b1a/graded",
+    "tests": [
+     "/tmp/e10/film/b1a"
+    ]
+   }
+  },
+  {
+   "id": "b1b",
+   "beat": "02 Live Stakes",
+   "frames": 55,
+   "visual": "Closer: he smirks, the gum bubble pops.",
+   "prompt": "Closer: he smirks, the gum bubble pops.",
+   "beats": {
+    "pop": 2.192
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/b1b/graded",
+    "tests": [
+     "/tmp/e10/film/b1b"
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "03 Attempt 1 Fails",
+   "frames": 43,
+   "visual": "Leo leans across the library desk and points frantically at the blank slide.",
+   "prompt": "Leo leans across the library desk and points frantically at the blank slide.",
+   "beats": {
+    "slap": 0.14
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/c1/graded",
+    "tests": [
+     "/tmp/e10/film/c1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "03 Attempt 1 Fails",
+   "frames": 45,
+   "visual": "Partner calmly slides the headphones back over his ears and turns away.",
+   "prompt": "Partner calmly slides the headphones back over his ears and turns away.",
+   "beats": {
+    "click": 0.42
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/c2/graded",
+    "tests": [
+     "/tmp/e10/film/c2"
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "beat": "04 Mom Mode",
+   "frames": 45,
+   "visual": "Extreme close-up of Leo: the left dot-eye twitches, then dead-eyed and calm.",
+   "prompt": "Extreme close-up of Leo: the left dot-eye twitches, then dead-eyed and calm.",
+   "beats": {
+    "twitch": 0.24
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/d1/graded",
+    "tests": [
+     "/tmp/e10/film/d1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "beat": "04 Mom Mode",
+   "frames": 43,
+   "visual": "Red Booth Four light washes over him, Mom's red apron silhouette flashes behind him for 0.4 s.",
+   "prompt": "Red Booth Four light washes over him, Mom's red apron silhouette flashes behind him for 0.4 s.",
+   "beats": {
+    "flash": 0.76
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/d2/graded",
+    "tests": [
+     "/tmp/e10/film/d2"
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "05 Guilt Loop",
+   "frames": 36,
+   "visual": "Leo stands up, both hands on his hips, over the partner's shoulder.",
+   "prompt": "Leo stands up, both hands on his hips, over the partner's shoulder.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/e1/graded",
+    "tests": [
+     "/tmp/e10/film/e1"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "beat": "05 Guilt Loop",
+   "frames": 54,
+   "visual": "Slow push-in: Leo leans over the desk, Mom's head tilt.",
+   "prompt": "Slow push-in: Leo leans over the desk, Mom's head tilt.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/e2/graded",
+    "tests": [
+     "/tmp/e10/film/e2"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "beat": "05 Guilt Loop",
+   "frames": 33,
+   "visual": "The partner shrinks in his chair.",
+   "prompt": "The partner shrinks in his chair.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/e3/graded",
+    "tests": [
+     "/tmp/e10/film/e3"
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "beat": "05 Guilt Loop",
+   "frames": 31,
+   "visual": "Very close on Leo leaning in.",
+   "prompt": "Very close on Leo leaning in.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/e4/graded",
+    "tests": [
+     "/tmp/e10/film/e4"
+    ]
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "06 Psychological KO",
+   "frames": 48,
+   "visual": "Headphones fly off, giant teardrops burst out of his dot-eyes.",
+   "prompt": "Headphones fly off, giant teardrops burst out of his dot-eyes.",
+   "beats": {
+    "fly": 0.03
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/f1/graded",
+    "tests": [
+     "/tmp/e10/film/f1"
+    ]
+   }
+  },
+  {
+   "id": "f2",
+   "beat": "06 Psychological KO",
+   "frames": 47,
+   "visual": "He lunges on to the laptop and types at Mach 5.",
+   "prompt": "He lunges on to the laptop and types at Mach 5.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/f2/graded",
+    "tests": [
+     "/tmp/e10/film/f2"
+    ]
+   }
+  },
+  {
+   "id": "f3",
+   "beat": "06 Psychological KO",
+   "frames": 28,
+   "visual": "Close on the sobbing, typing partner.",
+   "prompt": "Close on the sobbing, typing partner.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/f3/graded",
+    "tests": [
+     "/tmp/e10/film/f3"
+    ]
+   }
+  },
+  {
+   "id": "g1",
+   "beat": "07 Speedrun",
+   "frames": 46,
+   "visual": "SLIDE 4 fills with six charts and bullet points, 100% DONE.",
+   "prompt": "SLIDE 4 fills with six charts and bullet points, 100% DONE.",
+   "beats": {
+    "done": 1.0
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/g1/graded",
+    "tests": [
+     "/tmp/e10/film/g1"
+    ]
+   }
+  },
+  {
+   "id": "g2",
+   "beat": "07 Speedrun",
+   "frames": 24,
+   "visual": "Partner slams SAVE.",
+   "prompt": "Partner slams SAVE.",
+   "beats": {
+    "slam": 0.24
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/g2/graded",
+    "tests": [
+     "/tmp/e10/film/g2"
+    ]
+   }
+  },
+  {
+   "id": "g3",
+   "beat": "07 Speedrun",
+   "frames": 39,
+   "visual": "He drops a water bottle beside Leo and sprints out of the library.",
+   "prompt": "He drops a water bottle beside Leo and sprints out of the library.",
+   "beats": {
+    "drop": 0.16
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/g3/graded",
+    "tests": [
+     "/tmp/e10/film/g3"
+    ]
+   }
+  },
+  {
+   "id": "h1a",
+   "beat": "08 Dark Smirk",
+   "frames": 47,
+   "visual": "Leo leans back beside the finished presentation with the water bottle.",
+   "prompt": "Leo leans back beside the finished presentation with the water bottle.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/h1a/graded",
+    "tests": [
+     "/tmp/e10/film/h1a"
+    ]
+   }
+  },
+  {
+   "id": "h1b",
+   "beat": "08 Dark Smirk",
+   "frames": 38,
+   "visual": "Closer: he sips like an evil genius.",
+   "prompt": "Closer: he sips like an evil genius.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/h1b/graded",
+    "tests": [
+     "/tmp/e10/film/h1b"
+    ]
+   }
+  },
+  {
+   "id": "i1",
+   "beat": "09 Prop Payoff",
+   "frames": 73,
+   "visual": "The laptop goes to sleep, glossy black; the reflection shows Leo in Mom's red apron with a dripping yellow sponge. His eyes go huge. Hard cut to black.",
+   "prompt": "The laptop goes to sleep, glossy black; the reflection shows Leo in Mom's red apron with a dripping yellow sponge. His eyes go huge. Hard cut to black.",
+   "beats": {
+    "sleep": 0.1,
+    "mirror": 0.62
+   },
+   "pictures": {
+    "final": "/tmp/e10/film/i1/graded",
+    "tests": [
+     "/tmp/e10/film/i1"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beat": "10 Black",
+   "frames": 20,
+   "visual": "Black.",
+   "prompt": "Black.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e10/film/end/graded",
+    "tests": [
+     "/tmp/e10/film/end"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "01_leo",
+   "character": "leo",
+   "text": "Five minutes left—your partner did nothing.",
+   "delivery": "voice over, urgent",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "a1+0.05"
+  },
+  {
+   "id": "02_dev",
+   "character": "devon",
+   "text": "Relax, bro. I'll just wing Slide Four.",
+   "delivery": "smug, lazy",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/dev",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "b1a+0.1"
+  },
+  {
+   "id": "03_leo",
+   "character": "leo",
+   "text": "You had two weeks! This is forty percent of our grade!",
+   "delivery": "panicking, loud",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "c1+0.16"
+  },
+  {
+   "id": "04_leo",
+   "character": "leo",
+   "text": "Being nice failed. Time to unlock Mom Mode.",
+   "delivery": "voice over, low, ominous",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "d1+0.28"
+  },
+  {
+   "id": "05_leo",
+   "character": "leo",
+   "text": "Am I annoying? Be honest. I do four slides, ask one tiny thing—and I'm the villain?",
+   "delivery": "rapid-fire, rising pitch",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "e1+0.5"
+  },
+  {
+   "id": "06_dev",
+   "character": "devon",
+   "text": "NO! You're not annoying! Don't be mad, I'm typing! I'M TYPING!",
+   "delivery": "sobbing, frantic",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/dev",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "f1+0.12"
+  },
+  {
+   "id": "07_leo",
+   "character": "leo",
+   "text": "Bro started crying, built six charts in ninety seconds, and ran to buy me water.",
+   "delivery": "voice over, amazed, deadpan",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "g1+0.1"
+  },
+  {
+   "id": "08_leo",
+   "character": "leo",
+   "text": "Wait… I'm actually unstoppable. Why didn't I use this sooner?",
+   "delivery": "cocky",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "h1a+0.14"
+  },
+  {
+   "id": "09_leo",
+   "character": "leo",
+   "text": "Hold on—why am I wearing a red apron?!",
+   "delivery": "horrified scream",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i1+0.62"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "tick_beep",
+   "at": "a1+0.0",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "tick_beep",
+   "at": "a1+0.5",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "a1.whip-0.10",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "a1.whip+0.12",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "swipes",
+   "at": "b1a+0.05",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "swipes",
+   "at": "b1b+0.0",
+   "gain": -12,
+   "bus": "sfx"
+  },
+  {
+   "sound": "bubble_pop",
+   "at": "b1b.pop-0.30",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "desk_slap",
+   "at": "c1.slap-0.01",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "headphone_click",
+   "at": "c2.click-0.02",
+   "gain": -1,
+   "bus": "front"
+  },
+  {
+   "sound": "ep7_twitch",
+   "at": "d1.twitch",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "power_up",
+   "at": "d2.flash-1.05",
+   "gain": -7,
+   "bus": "sfx",
+   "until": "d2.flash+0.05"
+  },
+  {
+   "sound": "boss_hit",
+   "at": "d2.flash",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "e1+0.28",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "05_leo:honest",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "record_scratch",
+   "at": "f1+0.0",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "f1+0.06",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "typing_storm",
+   "at": "f2+0.18",
+   "gain": -9,
+   "bus": "sfx",
+   "until": "f3.end"
+  },
+  {
+   "sound": "popup_whoosh",
+   "at": "g1+0.0",
+   "gain": -11,
+   "bus": "sfx"
+  },
+  {
+   "sound": "victory_chime",
+   "at": "g1.done",
+   "gain": -8,
+   "bus": "sfx",
+   "until": "g3.drop"
+  },
+  {
+   "sound": "desk_slap",
+   "at": "g2.slam-0.01",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "plate_down",
+   "at": "g3.drop-0.01",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "footsteps",
+   "at": "g3+0.36",
+   "gain": -6,
+   "bus": "sfx",
+   "until": "g3.end"
+  },
+  {
+   "sound": "tea_slurp_clean",
+   "at": "h1b+0.0",
+   "gain": -10,
+   "bus": "sfx",
+   "until": "h1b+0.6"
+  },
+  {
+   "sound": "sleep_chime",
+   "at": "i1.sleep",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "horror_sting",
+   "at": "09_leo:red-0.02",
+   "gain": -6,
+   "bus": "sfx",
+   "until": "end+0.0"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "end+0.0",
+   "gain": -5,
+   "bus": "sfx"
+  },
+  {
+   "sound": "speedrun",
+   "at": "g1+0.0",
+   "gain": -6,
+   "bus": "music",
+   "until": "h1b.end-0.2"
+  }
+ ],
+ "music": [
+  {
+   "style": "violin",
+   "from": "e1+0.1",
+   "until": "e4.end-0.2",
+   "gain": 2,
+   "climb_under_voice": true
+  }
+ ],
+ "music_mute_windows": [
+  {
+   "before": "e1",
+   "seconds": 12.75,
+   "why": "no music before the guilt loop"
+  },
+  {
+   "before": "f1",
+   "seconds": 0.2,
+   "why": "hard stop before the crying"
+  },
+  {
+   "before": "i1",
+   "seconds": 0.2,
+   "why": "hard stop before the laptop sleeps"
+  },
+  {
+   "before": "end.end",
+   "seconds": 3.875,
+   "why": "no music in the prop payoff"
+  }
+ ],
+ "end_fade": 0.15,
+ "hud_states": [
+  {
+   "title": "MODE: MOM ACTIVATED",
+   "color": "red",
+   "from": "d2.flash+0.42",
+   "to": "d2.end",
+   "xy": [
+    0.5,
+    0.16
+   ],
+   "size": 0.92
+  },
+  {
+   "title": "SLIDE 4: 100% ✓",
+   "color": "green",
+   "from": "g2.slam",
+   "to": "g3.end",
+   "xy": [
+    0.5,
+    0.16
+   ],
+   "size": 0.62
+  },
+  {
+   "title": "YOU BECAME HER.",
+   "color": "red",
+   "from": "09_leo:wearing",
+   "to": "i1.end",
+   "xy": [
+    0.5,
+    0.16
+   ],
+   "size": 0.92
+  }
+ ],
+ "graphics": [],
+ "headline": "MY PARTNER DID NOTHING",
+ "captions": {
+  "style": "templates/captions.json",
+  "fixed": [
+   {
+    "line": "01_leo",
+    "text": "5 MINUTES LEFT.",
+    "from": "01_leo.start-0.03",
+    "to": "01_leo:your-0.04"
+   },
+   {
+    "line": "01_leo",
+    "text": "PARTNER DID NOTHING.",
+    "from": "01_leo:your-0.04",
+    "to": "a1.end"
+   },
+   {
+    "line": "02_dev",
+    "text": "\"RELAX, BRO.",
+    "from": "02_dev.start-0.03",
+    "to": "02_dev:I'll-0.04"
+   },
+   {
+    "line": "02_dev",
+    "text": "I'LL WING IT.\"",
+    "from": "02_dev:I'll-0.04",
+    "to": "b1b.end"
+   },
+   {
+    "line": "03_leo",
+    "text": "TWO WEEKS!",
+    "from": "03_leo.start-0.03",
+    "to": "03_leo:This-0.04",
+    "color": "yell"
+   },
+   {
+    "line": "03_leo",
+    "text": "40% OF OUR GRADE!",
+    "from": "03_leo:This-0.04",
+    "to": "c2.end-0.30",
+    "color": "yell"
+   },
+   {
+    "line": "04_leo",
+    "text": "NICE FAILED.",
+    "from": "04_leo.start-0.03",
+    "to": "04_leo:failed.end+0.45"
+   },
+   {
+    "line": "04_leo",
+    "text": "MOM MODE: ON.",
+    "from": "04_leo:Time-0.04",
+    "to": "d2.end",
+    "color": "mom"
+   },
+   {
+    "line": "05_leo",
+    "text": "AM I ANNOYING?!",
+    "from": "05_leo.start-0.03",
+    "to": "e2.end-0.8",
+    "color": "mom"
+   },
+   {
+    "line": "05_leo",
+    "text": "I'M THE VILLAIN?!",
+    "from": "05_leo:and-0.04",
+    "to": "e4.end",
+    "color": "mom"
+   },
+   {
+    "line": "06_dev",
+    "text": "YOU'RE NOT ANNOYING!",
+    "from": "06_dev.start-0.03",
+    "to": "06_dev:I'm-0.04"
+   },
+   {
+    "line": "06_dev",
+    "text": "I'M TYPING!!",
+    "from": "06_dev:I'm-0.04",
+    "to": "f3.end",
+    "color": "yell"
+   },
+   {
+    "line": "07_leo",
+    "text": "6 CHARTS. 90 SECONDS.",
+    "from": "07_leo:built-0.04",
+    "to": "07_leo:ran-0.04"
+   },
+   {
+    "line": "07_leo",
+    "text": "BOUGHT ME WATER.",
+    "from": "07_leo:ran-0.04",
+    "to": "g3.end"
+   },
+   {
+    "line": "08_leo",
+    "text": "I'M UNSTOPPABLE.",
+    "from": "08_leo:I'm-0.04",
+    "to": "h1b.end"
+   },
+   {
+    "line": "09_leo",
+    "text": "WHY AM I WEARING",
+    "from": "09_leo:why-0.04",
+    "to": "09_leo:a-0.04",
+    "color": "yell"
+   },
+   {
+    "line": "09_leo",
+    "text": "A RED APRON?!",
+    "from": "09_leo:a-0.04",
+    "to": "i1.end",
+    "color": "yell"
+   }
+  ],
+  "overrides": [
+   {
+    "line": "03_leo",
+    "text": [
+     "40% OF OUR GRADE!"
+    ],
+    "size": 1.05,
+    "w": 0.8,
+    "color": "#FFFFFF"
+   },
+   {
+    "line": "01_leo",
+    "text": [
+     "PARTNER DID NOTHING."
+    ],
+    "size": 1.05,
+    "w": 0.76
+   },
+   {
+    "line": "06_dev",
+    "text": [
+     "YOU'RE NOT ANNOYING!"
+    ],
+    "size": 1.05,
+    "w": 0.76
+   },
+   {
+    "line": "07_leo",
+    "text": [
+     "6 CHARTS. 90 SECONDS."
+    ],
+    "size": 1.0,
+    "w": 0.76
+   },
+   {
+    "line": "01_leo",
+    "text": [
+     "5 MINUTES LEFT."
+    ],
+    "y": 0.56
+   },
+   {
+    "line": "06_dev",
+    "text": [
+     "I'M TYPING!!"
+    ],
+    "color": "#FFFFFF"
+   }
+  ]
+ }
+}
