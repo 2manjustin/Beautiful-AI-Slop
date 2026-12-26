@@ -1,0 +1,18 @@
+# Episodes 11 to 13: scenes, sound and captions
+| Folder | Content |
+|---|---|
+| `ep11`, `ep12`, `ep13` | `shots.py` every shot, `plan.json` lengths and beats (30 pictures a second), `scr/` screens and signs, `words11.json` spoken words with times (Episode 13: placeholders until its voices are recorded) |
+| `cast`, `places`, `fonts` | what the three episodes share |
+| `scripts`, `config`, `templates` | sound mix, captions, colour, final file (`mk_epNN.py` holds the user's words) |
+
+## Prepare one shot for filming
+With the bpy module (Linux, cloud):
+```
+FILM_SCENES=ep12 python ../../../../studio/film/export_shot.py e2:FRAMES:START WORK/shots/e2 sub2:.5      # numbers: python ep12/plan.py e2
+```
+With the Blender program (MacBook):
+```
+caffeinate -i /Applications/Blender.app/Contents/MacOS/Blender -b --python export_blender.py -- 12 e2 WORK
+```
+Result: `WORK/shots/e2/` with `scene.json`, `blob.bin`, `key.png`. Pack finished shots with `studio/film/pack.py add WORK e2 ..` (needs numpy and zstandard); the PC films from the bundle, see `studio/film/README.md`.
+Several shots can run at the same time, one for every 2 to 3 processor cores and 3 GB of memory.

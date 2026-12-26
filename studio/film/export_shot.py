@@ -9,7 +9,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from unwrap import
 T0=time.time();src,out=sys.argv[1],os.path.abspath(sys.argv[2]);os.makedirs(out,exist_ok=True)
 sys.path.insert(0,os.path.abspath(os.environ.get('FILM_SCENES') or os.getcwd()));os.chdir(sys.path[0]);import shots as SH
 sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'scenes'));import fastkit;fastkit.on()      # hands and light guests come from disk when they were made before
-sid,nf_,off_=src.split(':');SHOT=SH.Shot(SH.KIND.get(sid,'room')) if hasattr(SH,'KIND') else SH.Shot();SHOT.len=int(nf_)/24;SHOT.off=float(off_);SHOT.b=__import__("plan").info(sid)[2];SH.ALL[sid](SHOT);SHOT.sc.frame_start,SHOT.sc.frame_end=1,int(nf_);SHOT.at(0);FACE={}
+sid,nf_,off_=src.split(':');SHOT=SH.Shot(SH.KIND.get(sid,'room')) if hasattr(SH,'KIND') else SH.Shot();FPS=getattr(__import__('plan'),'FPS',24);SHOT.len=int(nf_)/FPS;SHOT.off=float(off_);SHOT.b=__import__("plan").info(sid)[2];SH.ALL[sid](SHOT);SHOT.sc.frame_start,SHOT.sc.frame_end=1,int(nf_);SHOT.at(0);FACE={}
 def facepic(o):
     m=o.data.materials[0] if o.data.materials else None;n=next((n for n in m.node_tree.nodes if n.type=='TEX_IMAGE'),None) if m and m.use_nodes else None
     return bpy.path.abspath(n.image.filepath) if n and n.image else None
@@ -20,7 +20,7 @@ TM=[float(f) for f in range(S.frame_start,S.frame_end+1)];ar=sys.argv[3] if len(
 if ar.startswith('sub'): NS,sh=int(ar[3:].split(':')[0]),float(ar.split(':')[1]);TM=[min(max(f+((k+.5)/NS-.5)*sh,S.frame_start),S.frame_end) for f in TM for k in range(NS)]
 elif ar: TM=[float(ar)]
 N=len(TM);F0,F1=0,N-1
-def FS(i): SHOT.at((TM[i]-1)/24);bpy.context.view_layer.update()
+def FS(i): SHOT.at((TM[i]-1)/FPS);bpy.context.view_layer.update()
 say=lambda *a:print(f'{time.time()-T0:6.1f}',*a,flush=True)
 # faces: the kit makes a new face object for every expression. Paint them all once, keep ONE object per figure and only swap its picture
 def oneface(f):

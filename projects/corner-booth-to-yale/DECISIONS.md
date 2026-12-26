@@ -8,7 +8,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 |---|---|---|
 | Build a reusable studio, not a remake of the old 306 s video. That video is a style reference only | confirmed | EXP-02-D-001 |
 | Vertical, 1080x1920 | confirmed | EXP-02-D-003 |
-| 24 fps | user called the old 12 fps motion choppy; the number is Claude's answer | EXP-02-K-033 |
+| 24 fps up to Episode 10, 30 fps from Episode 11 on | 24: Claude's answer to choppy 12 fps (EXP-02-K-033). 30: confirmed, the user's rulebook of 2026-12-26 | project chat, 2026-12-26 04:49 UTC |
 | 35 to 45 s, after Episode 1 lost viewers at 70 s | confirmed (user's V2 brief) | EXP-02-D-011, K-020 |
 | V2 brief wins over older story rules | confirmed | EXP-02-C-010 |
 | People and faces from design B, dumplings from design C | confirmed | EXP-04-D-014, EXP-03-D-007 |
@@ -27,6 +27,9 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
 | Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
 | Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
+| Episodes 11 and 12 open with the words of the script file "Episodes 1 to 19"; all other lines are the same in both versions | confirmed: the user picked "Opening from the file" | thread of Episodes 11 to 13, 2026-12-26 04:51 UTC |
+| Episode 13 opens with the words of the same file | Claude, following the choice for 11 and 12 | 2026-12-26 |
+| Scenes built in Blender, filmed in Roblox Studio on the PC ("lets keep making it the new way") | confirmed | project chat, 2026-12-26 04:25 UTC |
 | All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 
