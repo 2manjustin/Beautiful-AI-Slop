@@ -158,7 +158,7 @@
         "captions": {"status": "in_progress", "note": "Texts exactly as in the user's order."},
         "assembly": {"status": "approved", "approval": "A-ep09-film", "note": "Posting needs its own yes."},
         "review": {"status": "in_progress", "note": "Two gradings by a reviewer who did not build it. Second one: look 8, laptop screens 8, opening, acting, staging, consistency and ending 7, movement and captions 6. Caption position, blur, face brightness and laptop size were repaired after that and not graded again."},
-        "publish": {"status": "in_progress", "approval": "A-ep09-schedule", "note": "Scheduled in Buffer for 2026-12-28, 4:00 PM New York, Instagram and TikTok; and for 2026-12-26, 8:00 PM New York, YouTube (user, 2026-12-25 23:20 UTC: \"Yea lets do episode 9 set for tmr at 8pm\"). Texts in episodes/ep09/publishing."}
+        "publish": {"status": "in_progress", "approval": "A-ep09-schedule", "note": "Scheduled in Buffer for 2026-12-26, 7:00 PM New York, Instagram and TikTok (moved from 2026-12-28 by another thread). The YouTube post was cancelled by the user, 2026-12-26 08:10 UTC: \"Cancel the yotuube one\". Do not create it again. Texts in episodes/ep09/publishing."}
       }
     }
   ],
