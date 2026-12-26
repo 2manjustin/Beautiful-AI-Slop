@@ -11,10 +11,10 @@
   },
   "working_on": null,
   "next_action": {
-    "episode": "ep07",
-    "stage": "publish",
-    "do": "Episode 7 version 3 is finished with the light repair. Live on YouTube, TikTok and Instagram. Google Colab was tested, see providers/google-colab.md.",
-    "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
+    "episode": null,
+    "stage": null,
+    "do": "Episodes 1 to 7 are live. Episode 8 and later are made on their own branches with their own state; read those first. Google Colab was tested, see providers/google-colab.md.",
+    "then": "Posting plan: three episodes a day through Buffer since 2026-12-26, see the project thread \"Post three Leo episodes daily\"."
   },
   "episodes": [
     {

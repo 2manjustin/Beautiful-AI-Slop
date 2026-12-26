@@ -52,9 +52,10 @@ def references():
             n += 1
             if not os.path.exists(os.path.normpath(os.path.join(ROOT, os.path.dirname(f), t))): fail("broken link", f"{f} -> {t}")
         if f.startswith("migration/"): continue           # history: names branches and files on the PC as they were
+        # samples/ in the text means the folder on the PC; the repository keeps only a few test pictures of it
         for m in re.finditer(r"`([^`\n]+)`", text):
             t = m[1].strip().rstrip("/")
-            if t.split("/")[0] not in tops or "/" not in t or re.search(r"[<>*{}\s$|…]|NN|\.\.\.", t): continue
+            if t.split("/")[0] not in tops or "/" not in t or t.startswith("samples/") or re.search(r"[<>*{}\s$|…]|NN|\.\.\.", t): continue
             t = re.sub(r":\d+$", "", t.split("#")[0]); n += 1
             if not os.path.exists(os.path.join(ROOT, t)) and not re.search(r"machine\.local\.json|/build(/|$)|takes(/|$)", t): fail("path does not exist", f"{f} -> {t}")
     counts["references checked"] = n
