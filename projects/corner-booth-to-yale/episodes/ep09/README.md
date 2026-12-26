@@ -28,3 +28,6 @@ Order from the user: settings file, nine separate voice lines, prompt list, auto
 - Graded twice from stills. Repaired after the second grading and not graded again: Mom's caption moved off the tablet, smoother blur on the pop-up and the falling boxes, Leo's face brighter at 6 to 8 s, laptop larger at 31 s.
 - Still true after the second grading: Mom only stands and moves her hands at 3.8 to 5.6 s, she does not walk.
 - Lesson: a shot exported again keeps its old light reference picture if one exists. Move the old picture away first, otherwise the light is matched to the old framing.
+
+## Version without end card, 2026-12-26
+The user's new script file asks for no end card and a hard cut to black on "extra zero". The scheduling thread made it and put it in both posts for 7 PM New York: project files `ep09/no-end-card/ep09_no_end_card.mp4`. The 41 s film stays in `ep09/final`.
