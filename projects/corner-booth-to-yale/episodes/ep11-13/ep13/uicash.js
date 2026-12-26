@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');
+const L=(body,extra='')=>`<html><style>*{box-sizing:border-box;margin:0;font-family:Inter,Arial}body{width:1550px;height:910px;overflow:hidden;position:relative;background:#F4F6FA}
+.bar{height:92px;background:#0D2A5E;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 44px;font-weight:800;font-size:46px}.bat{color:#FF5A50}
+.c{position:absolute;left:0;right:0;top:92px;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.icon{width:640px;height:270px;border:22px solid;border-radius:44px;position:relative}.icon:after{content:"";position:absolute;right:-62px;top:68px;width:36px;height:90px;border-radius:0 18px 18px 0;background:currentColor}.icon i{position:absolute;left:20px;top:20px;bottom:20px;width:46px;border-radius:14px;background:currentColor}
+${extra}</style><body>${body}</body></html>`;
+const batt=(p,t,on)=>L(`<div class=bar style="background:#000;height:230px;font-size:190px;justify-content:center"><span style="color:#fff">${t}</span></div><div class=c style="background:${on?'#D90A12':'#2A0205'};color:${on?'#fff':'#FF3B36'};top:230px"><div style="display:flex;align-items:center;gap:110px"><div class=icon style="width:470px"><i></i></div><div style="font-weight:900;font-size:360px;line-height:1.05;letter-spacing:-8px">${p}%</div></div><div style="font-weight:900;font-size:210px;line-height:1">BATTERY</div></div>`);
+const head=(t,p)=>`<div class=bar><span>YALE SCHOLARSHIP</span><span>${t} &nbsp;<span class=bat>${p}</span></span></div>`;
+const S={};
+(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1550,height:910}});
+for(const k in S){await p.setContent(S[k]);await p.screenshot({path:`scr/${k}.png`})}
+const fs=require('fs');if(fs.existsSync('scr/cash_raw.png')){await p.setViewportSize({width:820,height:1700});const d=fs.readFileSync('scr/cash_raw.png').toString('base64');
+await p.setContent(`<html><style>*{margin:0;font-family:Inter,Arial}body{width:820px;height:1700px;position:relative;overflow:hidden;background:#000}img{position:absolute;inset:0;width:820px;height:1700px;object-fit:cover}</style><img src="data:image/png;base64,${d}"><div style="position:absolute;left:30px;right:30px;top:36px;height:10px;border-radius:5px;background:linear-gradient(90deg,#fff 55%,#ffffff66 55%)"></div><div style="position:absolute;left:40px;top:78px;color:#fff;font-size:56px;font-weight:800;text-shadow:0 3px 10px #000">devon &nbsp;<span style="opacity:.8;font-weight:600">2m</span></div><div style="position:absolute;left:0;right:0;top:230px;text-align:center"><span style="display:inline-block;background:#fff;color:#111;border-radius:34px;padding:22px 48px;font-size:104px;font-weight:900;transform:rotate(-4deg)">holiday cash 💸</span></div></html>`);await p.screenshot({path:'scr/cash.png'})}
+await b.close()})();

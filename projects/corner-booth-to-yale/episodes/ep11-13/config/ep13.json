@@ -1,0 +1,917 @@
+{
+ "episode": 13,
+ "id": "ep13",
+ "title": "Red Envelope Tax",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_seconds": 41.0,
+ "max_seconds": 47.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.0
+ },
+ "open_loop": {
+  "question": "Will Leo keep his twelve red envelopes?",
+  "opens": "a1",
+  "second_loop": "h3",
+  "answered": "i3.give"
+ },
+ "props": [
+  {
+   "name": "backup envelope",
+   "planted": "h3+0.0",
+   "returns": "i2+0.0"
+  }
+ ],
+ "shots": [
+  {
+   "id": "a1",
+   "beat": "01 Hook",
+   "frames": 31,
+   "visual": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
+   "prompt": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
+   "beats": {
+    "whip": 0.933
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/a1/graded",
+    "tests": [
+     "/tmp/e13/film/a1"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "beat": "01 Hook",
+   "frames": 34,
+   "visual": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
+   "prompt": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/a2/graded",
+    "tests": [
+     "/tmp/e13/film/a2"
+    ]
+   }
+  },
+  {
+   "id": "b1",
+   "beat": "02 Stakes",
+   "frames": 76,
+   "visual": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
+   "prompt": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/b1/graded",
+    "tests": [
+     "/tmp/e13/film/b1"
+    ]
+   }
+  },
+  {
+   "id": "b2",
+   "beat": "02 Stakes",
+   "frames": 47,
+   "visual": "Phone: classmates show their holiday gift cash.",
+   "prompt": "Phone: classmates show their holiday gift cash.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/b2/graded",
+    "tests": [
+     "/tmp/e13/film/b2"
+    ]
+   }
+  },
+  {
+   "id": "b3",
+   "beat": "02 Stakes",
+   "frames": 80,
+   "visual": "Packed Lunar New Year banquet, 200 GUESTS, glowing red lanterns.",
+   "prompt": "Packed Lunar New Year banquet, 200 GUESTS, glowing red lanterns.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/b3/graded",
+    "tests": [
+     "/tmp/e13/film/b3"
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "03 Scheme",
+   "frames": 69,
+   "visual": "Leo glances at Mom, who eyes his apron with her polite smile.",
+   "prompt": "Leo glances at Mom, who eyes his apron with her polite smile.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/c1/graded",
+    "tests": [
+     "/tmp/e13/film/c1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "03 Scheme",
+   "frames": 103,
+   "visual": "In the frosty walk-in freezer he buries the stack behind a box of FROZEN DUMPLINGS.",
+   "prompt": "In the frosty walk-in freezer he buries the stack behind a box of FROZEN DUMPLINGS.",
+   "beats": {
+    "bury": 1.655
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/c2/graded",
+    "tests": [
+     "/tmp/e13/film/c2"
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "beat": "04 Work",
+   "frames": 67,
+   "visual": "Leo balances a huge roast duck platter past spinning Lazy Susans.",
+   "prompt": "Leo balances a huge roast duck platter past spinning Lazy Susans.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/d1/graded",
+    "tests": [
+     "/tmp/e13/film/d1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "beat": "04 Work",
+   "frames": 66,
+   "visual": "Behind the register he types tax numbers, FAFSA 68%.",
+   "prompt": "Behind the register he types tax numbers, FAFSA 68%.",
+   "beats": {
+    "up": 0.587
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/d2/graded",
+    "tests": [
+     "/tmp/e13/film/d2"
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "05 Backfires",
+   "frames": 60,
+   "visual": "Kitchen: Auntie marches out of the walk-in freezer with the frosty brick held high.",
+   "prompt": "Kitchen: Auntie marches out of the walk-in freezer with the frosty brick held high.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/e1/graded",
+    "tests": [
+     "/tmp/e13/film/e1"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "beat": "05 Backfires",
+   "frames": 68,
+   "visual": "Closer: the brick beside her confused face.",
+   "prompt": "Closer: the brick beside her confused face.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/e2/graded",
+    "tests": [
+     "/tmp/e13/film/e2"
+    ]
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "06 Dive",
+   "frames": 26,
+   "visual": "Slow motion: Leo drops the tray and dives.",
+   "prompt": "Slow motion: Leo drops the tray and dives.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/f1/graded",
+    "tests": [
+     "/tmp/e13/film/f1"
+    ]
+   }
+  },
+  {
+   "id": "f2",
+   "beat": "06 Dive",
+   "frames": 82,
+   "visual": "He misses by two inches as Auntie hands the brick to Mom.",
+   "prompt": "He misses by two inches as Auntie hands the brick to Mom.",
+   "beats": {
+    "miss": 1.328
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/f2/graded",
+    "tests": [
+     "/tmp/e13/film/f2"
+    ]
+   }
+  },
+  {
+   "id": "g1",
+   "beat": "07 Mom",
+   "frames": 54,
+   "visual": "Mom tucks the brick under her arm like a football and points a wooden ladle at his laptop.",
+   "prompt": "Mom tucks the brick under her arm like a football and points a wooden ladle at his laptop.",
+   "beats": {
+    "tuck": 0.28,
+    "point": 1.25
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/g1/graded",
+    "tests": [
+     "/tmp/e13/film/g1"
+    ]
+   }
+  },
+  {
+   "id": "g2",
+   "beat": "07 Mom",
+   "frames": 76,
+   "visual": "Closer on Mom.",
+   "prompt": "Closer on Mom.",
+   "beats": {
+    "tuck": 0.01,
+    "point": 0.86
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/g2/graded",
+    "tests": [
+     "/tmp/e13/film/g2"
+    ]
+   }
+  },
+  {
+   "id": "h1",
+   "beat": "08 Fake Victory",
+   "frames": 86,
+   "visual": "Empty restaurant, lanterns glow; Leo collapses into Booth Four, FAFSA SENT.",
+   "prompt": "Empty restaurant, lanterns glow; Leo collapses into Booth Four, FAFSA SENT.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/h1/graded",
+    "tests": [
+     "/tmp/e13/film/h1"
+    ]
+   }
+  },
+  {
+   "id": "h2",
+   "beat": "08 Fake Victory",
+   "frames": 31,
+   "visual": "A smug smile, one hand goes under the table.",
+   "prompt": "A smug smile, one hand goes under the table.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/h2/graded",
+    "tests": [
+     "/tmp/e13/film/h2"
+    ]
+   }
+  },
+  {
+   "id": "h3",
+   "beat": "08 Fake Victory",
+   "frames": 71,
+   "visual": "Under the table: one secret $100 envelope, taped.",
+   "prompt": "Under the table: one secret $100 envelope, taped.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/h3/graded",
+    "tests": [
+     "/tmp/e13/film/h3"
+    ]
+   }
+  },
+  {
+   "id": "i1",
+   "beat": "09 Fresh Disaster",
+   "frames": 24,
+   "visual": "His hand finds only empty tape.",
+   "prompt": "His hand finds only empty tape.",
+   "beats": {
+    "rip": 0.3
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/i1/graded",
+    "tests": [
+     "/tmp/e13/film/i1"
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "beat": "09 Fresh Disaster",
+   "frames": 67,
+   "visual": "Whip-pan: Grandpa already sits there with the $100 envelope.",
+   "prompt": "Whip-pan: Grandpa already sits there with the $100 envelope.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/i2/graded",
+    "tests": [
+     "/tmp/e13/film/i2"
+    ]
+   }
+  },
+  {
+   "id": "i3",
+   "beat": "09 Fresh Disaster",
+   "frames": 95,
+   "visual": "He hands it up to Mom and sips his tea. Hard cut to black.",
+   "prompt": "He hands it up to Mom and sips his tea. Hard cut to black.",
+   "beats": {
+    "give": 0.377,
+    "sip": 2.087
+   },
+   "pictures": {
+    "final": "/tmp/e13/film/i3/graded",
+    "tests": [
+     "/tmp/e13/film/i3"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beat": "10 Black",
+   "frames": 15,
+   "visual": "Black.",
+   "prompt": "Black.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/end/graded",
+    "tests": [
+     "/tmp/e13/film/end"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "01_leo",
+   "character": "leo",
+   "text": "Lunar New Year means getting taxed by Mom…",
+   "delivery": "voice over, fast, panicked",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "a1+0.05"
+  },
+  {
+   "id": "02_leo",
+   "character": "leo",
+   "text": "…and your financial aid form closes at midnight. Normal kids keep their cash. You're dodging the 'safekeeping' scam mid-banquet.",
+   "delivery": "voice over, urgent",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "b1+0.04"
+  },
+  {
+   "id": "03_leo",
+   "character": "leo",
+   "text": "You know the 'safekeeping' scam is coming. So you hide every envelope in the freezer behind the dumplings.",
+   "delivery": "voice over, scheming",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "c1+0.08"
+  },
+  {
+   "id": "04_leo",
+   "character": "leo",
+   "text": "Back on the floor—balancing roast duck while typing tax numbers behind the register.",
+   "delivery": "voice over, fast",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "d1+0.1"
+  },
+  {
+   "id": "05_aun",
+   "character": "aun",
+   "text": "Wait—why is there a frozen brick of red envelopes in the dumpling freezer?!",
+   "delivery": "loud, confused",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/aun",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "e1+0.25"
+  },
+  {
+   "id": "06_leo",
+   "character": "leo",
+   "text": "AUNTIE, STOP! Put that down—I need that cash for textbooks!",
+   "delivery": "desperate, yelling",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "f1+0.08"
+  },
+  {
+   "id": "07_mom",
+   "character": "mom",
+   "text": "Hiding money in my freezer? Hand it over. Finish your financial aid.",
+   "delivery": "flat, victorious",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "g1+0.3"
+  },
+  {
+   "id": "08_leo",
+   "character": "leo",
+   "text": "Midnight. Banquet cleared. Financial aid sent. Good thing you taped one backup hundred under Booth Four.",
+   "delivery": "voice over, exhausted, sly",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "h1+0.15"
+  },
+  {
+   "id": "09_gpa",
+   "character": "gpa",
+   "text": "Oh, look what I found under your booth. Here—hold this for safekeeping too.",
+   "delivery": "warm, deadpan",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/gpa",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i1+0.95"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "gong",
+   "at": "a1+0.0",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "a1.whip-0.06",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "freezer_creak",
+   "at": "a2+0.05",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "a2+0.30",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "laptop_beep",
+   "at": "b1+0.05",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "laptop_beep",
+   "at": "b1+0.85",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "cartoon_pop",
+   "at": "b2+0.08",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "lion_drum",
+   "at": "b3+0.0",
+   "gain": -7,
+   "bus": "sfx",
+   "until": "b3.end"
+  },
+  {
+   "sound": "tiptoe",
+   "at": "c1+0.15",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "latch_clack",
+   "at": "c2+0.0",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "envelope_rustle",
+   "at": "c2.bury-0.10",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "plates_clatter",
+   "at": "d1+0.10",
+   "gain": -11,
+   "bus": "sfx"
+  },
+  {
+   "sound": "keyboard",
+   "at": "d2+0.0",
+   "gain": -5,
+   "bus": "front",
+   "until": "d2.end"
+  },
+  {
+   "sound": "record_scratch",
+   "at": "e1+0.0",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "gasp",
+   "at": "e1+0.35",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "tray_crash",
+   "at": "f1+0.55",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "bass_drop",
+   "at": "f1+0.20",
+   "gain": -5,
+   "bus": "sfx"
+  },
+  {
+   "sound": "whoosh",
+   "at": "f2+0.05",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "ice_thud",
+   "at": "g1.tuck-0.02",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "g1.tuck+0.10",
+   "gain": -7,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "g1.point-0.10",
+   "gain": -11,
+   "bus": "sfx"
+  },
+  {
+   "sound": "victory_chime",
+   "at": "h1+0.30",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "tape_rip",
+   "at": "i1.rip-0.02",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "i2-0.0",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "envelope_rustle",
+   "at": "i3.give-0.05",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "slurp_own",
+   "at": "i3.sip-0.02",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "end+0.0",
+   "gain": -5,
+   "bus": "sfx"
+  },
+  {
+   "sound": "trap_guzheng",
+   "at": "d1+0.0",
+   "gain": -8,
+   "bus": "music",
+   "until": "d2.end"
+  },
+  {
+   "sound": "guzheng_chord",
+   "at": "h1+0.0",
+   "gain": -9,
+   "bus": "music",
+   "until": "h3.end-0.2"
+  }
+ ],
+ "music": [],
+ "music_mute_windows": [
+  {
+   "before": "b1",
+   "seconds": 2.166,
+   "why": "no music in the hook"
+  },
+  {
+   "before": "i1",
+   "seconds": 0.2,
+   "why": "hard stop before the last beat"
+  }
+ ],
+ "hud_states": [
+  {
+   "title": "CASH: $600 ⚠️",
+   "color": "red",
+   "from": "a1+0.0",
+   "to": "a2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "FAFSA: 12% // GUESTS: 200",
+   "color": "red",
+   "from": "b1+0.0",
+   "to": "b3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "STASH: HIDDEN ✓",
+   "color": "green",
+   "from": "c2.bury+0.25",
+   "to": "c2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "FAFSA: 68%",
+   "color": "cyan",
+   "from": "d1+0.0",
+   "to": "d2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "STASH: EXPOSED",
+   "color": "red",
+   "from": "e1+0.0",
+   "to": "e2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CASH: $0",
+   "color": "red",
+   "from": "f2.miss",
+   "to": "f2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "BALANCE: $0.00",
+   "color": "red",
+   "from": "g1+0.0",
+   "to": "g2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SECRET STASH: $100",
+   "color": "green",
+   "from": "h2+0.0",
+   "to": "h3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "BALANCE: $0.00",
+   "color": "red",
+   "from": "i2+0.0",
+   "to": "i3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  }
+ ],
+ "graphics": [],
+ "headline": "12 RED ENVELOPES. 1 FREEZER.",
+ "captions": {
+  "style": "templates/captions.json",
+  "fixed": [
+   {
+    "line": "01_leo",
+    "text": "TAXED BY MOM.",
+    "from": "01_leo.start-0.03",
+    "to": "01_leo:taxed-0.04"
+   },
+   {
+    "line": "01_leo",
+    "text": "12 ENVELOPES.",
+    "from": "01_leo:taxed-0.04",
+    "to": "a2.end"
+   },
+   {
+    "line": "02_leo",
+    "text": "NORMAL KIDS: KEEP CASH.",
+    "from": "02_leo:Normal-0.04",
+    "to": "02_leo:You're-0.04"
+   },
+   {
+    "line": "02_leo",
+    "text": "YOU: SAFEKEEPING SCAM.",
+    "from": "02_leo:You're-0.04",
+    "to": "b3.end"
+   },
+   {
+    "line": "03_leo",
+    "text": "DODGE THE",
+    "from": "03_leo.start-0.03",
+    "to": "03_leo:safekeeping-0.04"
+   },
+   {
+    "line": "03_leo",
+    "text": "\"SAFEKEEPING\" SCAM.",
+    "from": "03_leo:safekeeping-0.04",
+    "to": "c2.end"
+   },
+   {
+    "line": "04_leo",
+    "text": "DUCK PLATTERS +",
+    "from": "04_leo.start-0.03",
+    "to": "04_leo:typing-0.04"
+   },
+   {
+    "line": "04_leo",
+    "text": "TAX BRACKETS.",
+    "from": "04_leo:typing-0.04",
+    "to": "d2.end"
+   },
+   {
+    "line": "05_aun",
+    "text": "FROZEN BRICK OF",
+    "from": "05_aun:why-0.04",
+    "to": "05_aun:red-0.04"
+   },
+   {
+    "line": "05_aun",
+    "text": "RED ENVELOPES?!",
+    "from": "05_aun:red-0.04",
+    "to": "e2.end"
+   },
+   {
+    "line": "06_leo",
+    "text": "AUNTIE, STOP!!",
+    "from": "06_leo.start-0.03",
+    "to": "06_leo:Put-0.04",
+    "color": "yell"
+   },
+   {
+    "line": "06_leo",
+    "text": "FOR TEXTBOOKS!!",
+    "from": "06_leo:Put-0.04",
+    "to": "f2.end",
+    "color": "yell"
+   },
+   {
+    "line": "07_mom",
+    "text": "HIDING MONEY",
+    "from": "07_mom.start-0.03",
+    "to": "07_mom:in-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "07_mom",
+    "text": "IN MY FREEZER?",
+    "from": "07_mom:in-0.04",
+    "to": "g2.end",
+    "color": "mom"
+   },
+   {
+    "line": "08_leo",
+    "text": "FAFSA SENT. ✓",
+    "from": "08_leo:Financial-0.04",
+    "to": "08_leo:Good-0.04"
+   },
+   {
+    "line": "08_leo",
+    "text": "BACKUP $100 UNDER BOOTH.",
+    "from": "08_leo:Good-0.04",
+    "to": "h3.end"
+   },
+   {
+    "line": "09_gpa",
+    "text": "HOLD THIS FOR",
+    "from": "09_gpa:hold-0.04",
+    "to": "09_gpa:safekeeping-0.04",
+    "color": "grandpa"
+   },
+   {
+    "line": "09_gpa",
+    "text": "SAFEKEEPING TOO.",
+    "from": "09_gpa:safekeeping-0.04",
+    "to": "i3.end",
+    "color": "grandpa"
+   }
+  ],
+  "overrides": [
+   {
+    "line": "02_leo",
+    "text": [
+     "NORMAL KIDS: KEEP CASH."
+    ],
+    "size": 0.95,
+    "w": 0.76
+   },
+   {
+    "line": "02_leo",
+    "text": [
+     "YOU: SAFEKEEPING SCAM."
+    ],
+    "size": 0.95,
+    "w": 0.76
+   },
+   {
+    "line": "03_leo",
+    "text": [
+     "\"SAFEKEEPING\" SCAM."
+    ],
+    "size": 1.1,
+    "w": 0.76
+   },
+   {
+    "line": "08_leo",
+    "text": [
+     "BACKUP $100 UNDER BOOTH."
+    ],
+    "size": 0.85,
+    "w": 0.76
+   }
+  ]
+ }
+}
