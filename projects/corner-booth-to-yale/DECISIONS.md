@@ -128,3 +128,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Film factory | Asked for: "Lets create a film factory workflow that we can run multiple reels at the same time". First version in `studio/FACTORY.md`; not yet used for a real episode | user, 2026-12-25, project chat |
 | Faster building of scenes and repairs | Asked for: "make it so building scnenes and fixingf shots can be faster without losing any quality". This includes the shared library. Built in `studio/scenes/`; the kit and approved figures are unchanged | user, 2026-12-25, optimisation thread |
 | Several shots per Studio start | Now tried on the PC, no visible difference (replaces the line above) | measured 2026-12-26 |
+| Faster scenes and repairs | Approved: "This is good I like this change". Use it for the coming episodes. Merging into main was not asked for yet | user, 2026-12-26, optimisation thread |
