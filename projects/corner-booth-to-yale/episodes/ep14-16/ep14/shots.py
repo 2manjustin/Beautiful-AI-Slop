@@ -44,17 +44,19 @@ def cake(name="cake", half=0):
 def lantern(name, k=.7):
     g = SK.empty(name, (0, 0, 0)); m = own("s13_lan", "#D8201C", .55, "#FF3A20"); o = E.sphere(name + "_l", 1, (0, 0, 0), m, g, seg=20); o.scale = (.55 * k, .55 * k, .46 * k); gd = FS.pmat("s13_gold", "#E8B63A"); [E.cyl(name + "_c", .26 * k, .10 * k, (0, 0, q * .45 * k), gd, g, seg=16, bevel=.01) for q in (1, -1)]; E.cyl(name + "_t", .03 * k, .55 * k, (0, 0, -.75 * k), gd, g, seg=8); return g
 def fcookie(name="fc", s=1.):
-    """fortune cookie: two puffed wings folded round a deep notch, tips together at the bottom, a long paper slip with red print sticks out of the left wing"""
-    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("s14_cookie", "#E9A64A", .5, .2, bump=.05, bscale=8); n, k = 41, 20; vs = []; mid = []
+    """fortune cookie: a folded round wafer bent in the middle. Two fat pointed wings, a pinch between them, an open seam with browned lips along the back, a long paper slip with red print out of the left wing (the first one, a thin ring, read as a croissant)"""
+    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("s14_cookie", "#E2B06A", .5, .2, bump=.05, bscale=8); n, k = 41, 20; vs = []; mid = []
     for i in range(n):
-        q = 2 * i / (n - 1) - 1; a = rad(126) * q; r = .285 * max(0, 1 - abs(q) ** 2.2) ** .62 * (1 - .30 * math.exp(-(q / .10) ** 2)) + .003; R_ = .36 + .08 * abs(q); c = V(R_ * math.sin(a) * 1.12, 0, R_ * math.cos(a)); mid.append((a, r, c))
-        for j in range(k): b = 2 * math.pi * j / k; vs.append((c.x + math.sin(a) * r * math.cos(b), .95 * r * math.sin(b), c.z + math.cos(a) * r * math.cos(b)))
+        q = 2 * i / (n - 1) - 1; a = rad(98) * q; r = .40 * max(0, 1 - abs(q) ** 1.7) ** .80 * (1 - .42 * math.exp(-(q / .13) ** 2)) + .003; R_ = .22 + .40 * abs(q) ** 1.3; c = V(R_ * math.sin(a) * 1.12, 0, R_ * math.cos(a)); mid.append((a, r, c))
+        for j in range(k): b = 2 * math.pi * j / k; w = math.cos(b); y = .80 * r * math.sin(b) * (1 - .35 * max(0, w)); vs.append((c.x + math.sin(a) * r * w, y, c.z + math.cos(a) * r * w))
     F = [(i * k + j, i * k + (j + 1) % k, (i + 1) * k + (j + 1) % k, (i + 1) * k + j) for i in range(n - 1) for j in range(k)]; o = SK._mesh(name + "_b", vs, F, m, g); [setattr(p, "use_smooth", True) for p in o.data.polygons]
-    vs = []      # the folded rim: a thin darker edge along the back of the fold
-    for a, r, c in mid:
-        for rr, y in ((r - .02, -.035), (r + .035, -.022), (r + .035, .022), (r - .02, .035)): vs.append((c.x + math.sin(a) * rr, y, c.z + math.cos(a) * rr))
-    F = [(i * 4 + j, i * 4 + (j + 1) % 4, (i + 1) * 4 + (j + 1) % 4, (i + 1) * 4 + j) for i in range(n - 1) for j in range(4)]; SK._mesh(name + "_r", vs, F, FS.pmat("s14_cookie2", "#B8742A", .55, .15), g)
-    e = SK.empty(name + "_pe", (-.50, -.16, -.22), g); e.rotation_euler = RD(0, -34, 0); SK.block(name + "_p", (.62, .014, .19), (-.30, 0, 0), FS.pmat("s14_slip", "#FBFAF4", .8, 0), e, .003); [SK.block(name + "_l", (w, .006, .026), (-.33, -.010, z), FS.pmat("s14_ink", "#D3202A", .8, 0), e, 0) for w, z in ((.44, .04), (.34, -.035))]
+    for side in (-1, 0, 1):      # the open seam: two browned lips and the dark gap between them
+        vs = []; top, y0, y1 = (.075, .035, .095) if side else (.035, -.040, .040)
+        for a, r, c in mid:
+            h = min(1, r / .10)
+            for rr, y in ((r - .10, y0), (r + top * h, y0), (r + top * h * .8, y1), (r - .10, y1)): vs.append((c.x + math.sin(a) * rr, (side or 1) * y * h, c.z + math.cos(a) * rr))
+        F = [(i * 4 + j, i * 4 + (j + 1) % 4, (i + 1) * 4 + (j + 1) % 4, (i + 1) * 4 + j) for i in range(n - 1) for j in range(4)]; SK._mesh(f"{name}_r{side}", vs, F, FS.pmat("s14_cookie2", "#BC7A34", .55, .15) if side else FS.pmat("s14_cookie3", "#5A3212", .8, 0), g)
+    e = SK.empty(name + "_pe", (-.52, -.20, -.06), g); e.rotation_euler = RD(0, -34, 0); SK.block(name + "_p", (.62, .014, .19), (-.30, 0, 0), FS.pmat("s14_slip", "#FBFAF4", .8, 0), e, .003); [SK.block(name + "_l", (w, .006, .026), (-.33, -.010, z), FS.pmat("s14_ink", "#D3202A", .8, 0), e, 0) for w, z in ((.44, .04), (.34, -.035))]
     g.scale = (s,) * 3; return g
 def ricesack(at_, rot=0):
     g = SK.empty("sack", at_); g.rotation_euler.z = rad(rot); w = FS.pmat("s14_sack", "#EFE8D6", .85, 0, bump=.15, bscale=12); SK.block("sack_b", (1.35, .85, 1.55), (0, 0, .78), w, g, .20); SK.block("sack_t", (1.15, .30, .28), (0, 0, 1.60), w, g, .08); card("sack_l", .95, .95, "ricelab", g, .5, -.435).location.z = .30; return g
@@ -107,18 +109,18 @@ def b3(s):      # the booth sways; the walls themselves are bent in the finished
         t = i * .36; a = 1 if i % 2 else -1; A.zero(f); f.torso.rotation_euler = RD(7, 6 * a, 0); f.head.rotation_euler = RD(-4, -7 * a, 16 * a); A.upd(); [hand(f, q, V(.15 + x * 1.0, .85, TZ + .20), (-x * .2, -1, 0), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
     s.face(f, -9, "redder_uhoh"); s.face(f, .9, "redder_terrified"); eye = (.3, -7, 4.2); s.light(eye, (.15, 1.5, 3.8), [(.15, 1.8, 3.9)]); s.camk(0, (.35, -6.6, 4.0), (.15, 1.6, 3.95), 34); s.camk(3.0, (.05, -5.6, 3.9), (.15, 1.6, 3.95), 34)
 # ---------------------------------------------------------------- the fix
-def c1(s):      # five teacups, one after the other, the empty ones fly
+def c1(s):      # five teacups, one after the other, the empty ones fly; the hand holds the cup at its side so the cup stays visible
     f = seat(s); D = s.b.get("cup", .35); C = [P7.tea_cup(f"c{i}") for i in range(5)]; X = [(-.45, -.35), (.10, -.45), (.62, -.40), (1.12, -.20), (1.55, .10)]; order = [3, 1, 4, 0, 2]; r = random.Random(3); fly = [V(r.uniform(-1, 1), 0, 0) for _ in C]; mouth = lambda: f.head.matrix_world @ V(0, -.80, .34)
     for n in range(6):
         t = n * D; q = "R" if n % 2 == 0 else "L"; x = 1 if q == "R" else -1
         for dt, h, k in ((.0, 10, 0), (.40 * D, -16, 1), (.80 * D, -20, 1)):
-            A.zero(f); f.torso.rotation_euler.x = rad(8 - 10 * k); f.head.rotation_euler.x = rad(h); A.upd(); p = V(X[order[min(n, 4)]][0], .45, 2.45) if not k else mouth() + V(x * .60, .02, -.34); hand(f, q, p, (-x, -.1, .2), (0, -.3, 1)); hand(f, "L" if q == "R" else "R", V(-x * 1.15, .85, 2.35), (x * .4, -.8, .3)); s.pose(f, t + dt)
+            A.zero(f); f.torso.rotation_euler.x = rad(8 - 10 * k); f.head.rotation_euler.x = rad(h); A.upd(); p = V(X[order[min(n, 4)]][0], .45, 2.45) if not k else mouth() + V(x * .92, .10, -.42); hand(f, q, p, (-x, -.1, .2), (0, -.3, 1)); hand(f, "L" if q == "R" else "R", V(-x * 1.15, .85, 2.35), (x * .4, -.8, .3)); s.pose(f, t + dt)
     def go(t):
         A.upd()
         for n, i in enumerate(order):
             o = C[i]; t0 = n * D; u = t - t0; x = 1 if n % 2 == 0 else -1; h_ = V(-x * -.55, .55, 3.3)
             if u < .10 * D: o.location = (*X[i], TZ); o.rotation_euler = (0, 0, 0)
-            elif u < D: h = f.props["hand" + "RL"[n % 2]].matrix_world.translation; w = sm((u / D - .10) / .3); o.location = V(*X[i], TZ).lerp(h + V(-x * .50, -.10, -.16), w); o.rotation_euler = RD(-58 * sm((u / D - .30) / .3), 0, 0)
+            elif u < D: h = f.props["hand" + "RL"[n % 2]].matrix_world.translation; w = sm((u / D - .10) / .3); o.location = V(*X[i], TZ).lerp(h + V(-x * .62, -.30, -.10), w); o.rotation_euler = RD(-58 * sm((u / D - .30) / .3), 0, 0)
             else: v = min(1, (u - D) / .22); o.location = h_.lerp(V(-.86, -.30, TZ + .42 + .27 * n), v) + V(0, 0, 1.1 * math.sin(math.pi * v) * (1 - v * .5)); o.rotation_euler = RD(180 * v, 0, 20 * n * v)      # empty: it joins the tower, upside down
     s.hooks.append(go); s.face(f, -9, "red_frantic"); [s.face(f, n * D + .36 * D, "red_squint" if n % 2 else "red_frantic", "OH") for n in range(5)]; [s.face(f, n * D, "red_frantic") for n in range(1, 5)]
     eye = (.2, -6, 4.2); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -5.2, 4.15), (.15, 1.2, 3.30), 40); s.camk(2.0, (.2, -4.4, 4.05), (.15, 1.2, 3.42), 40)

@@ -53,6 +53,13 @@ def buzz(s, f, t0=0, t1=99, amp=.045, seed=1):
             a = Q[round(t * 30) % 199]      # one position for the whole picture: its two moments lie a quarter picture beside it, int() put them in different positions (doubled face)
             f.root.location = f.root.location + V(a[0], a[1] * .4, 0) * amp; f.head.rotation_euler.y += a[2] * amp * 1.2; f.torso.rotation_euler.y += a[1] * amp * .5
     s.hooks.append(go)
+def clear_way(dy=1.8):
+    """the laid table in the middle of the dining room goes back by dy, its front chair away: the figures ran and stood inside it (c1, f1, f2)"""
+    hide("chair_s")
+    for n in ("chair", "chair_e", "table_table3", "laid_table3"):
+        o = bpy.data.objects.get(n)
+        if o and o.parent is None: o.location.y += dy
+    A.upd()
 def broom():
     g = SK.empty("broom", (0, 0, 0)); E.cyl("br_s", .07, 4.4, (0, 0, 0), FS.pmat("s12_wood", "#B07A42", .6, .05), g, seg=16); SK.block("br_h", (.95, .30, .34), (0, 0, 2.3), FS.pmat("s12_red", "#D3141C", .35, .3), g, .05); SK.block("br_b", (1.0, .30, .62), (0, 0, 2.75), FS.pmat("s15_bris", "#D9B45A", .85, 0, bump=.3, bscale=20), g, .04); return g
 def steel(name, s_=1.):
@@ -103,10 +110,10 @@ def b3(s):      # Mom slams the stack of tickets on the table
 # ---------------------------------------------------------------- hyper speed
 def c1(s):      # runs with bags, green afterimages behind him; hand directions turn with him (room directions tore his sleeves), the camera keeps pace (doubled face)
     TURN = lambda x, y, z: tuple(Matrix.Rotation(rad(52), 3, 'Z') @ V(x, y, z))
-    f = red(CK.make("leo")); G = [ghost(f"GH{i}") for i in range(3)]; D = s.len + .1; p0, p1 = V(-8.6, -4.5, 0), V(-3.7, -5.3, 0); B = [bag(f"bg{i}", (0, 0, 0), 0, .72, False, o) for i, o in enumerate(("12", "31"))]
+    clear_way(); f = red(CK.make("leo")); G = [ghost(f"GH{i}") for i in range(3)]; D = s.len + .1; p0, p1 = V(-8.6, -4.5, 0), V(-3.7, -5.3, 0); B = [bag(f"bg{i}", (0, 0, 0), 0, .72, False, o) for i, o in enumerate(("12", "31"))]
     for k, q in enumerate([f] + G):
         A.place(q, dict(pos=(0, 0, 0), rot=52, seated=False))
-        for i in range(int(D / .06) + 2): t = i * .06; tt = max(-.5, t - k * .13); A.zero(q); run(q, tt, p0, p1, D, per=.24); q.head.rotation_euler.x = rad(-8); a = math.sin(2 * math.pi * tt / .24); A.upd(); [hand(q, h, loc(q, x * 1.40, -.62 - .30 * a * x, 2.35), TURN(-x * .1, -.9, -.2)) for h, x in (("R", 1), ("L", -1))]; s.pose(q, t)
+        for i in range(int(D / .06) + 2): t = i * .06; tt = max(-.5, t - k * .13); A.zero(q); run(q, tt, p0, p1, D, per=.32); q.root.location.z *= .35; q.head.rotation_euler.x = rad(-8); a = math.sin(2 * math.pi * tt / .32); A.upd(); [hand(q, h, loc(q, x * 1.50, -.50 - .32 * a * x, 1.95), TURN(0, -.6, -.8), TURN(0, -.8, .6)) for h, x in (("R", 1), ("L", -1))]; s.pose(q, t)
     s.hooks.append(lambda t: (A.upd(), [setattr(b, "location", f.props["hand" + q].matrix_world.translation + V(0, -.05, -1.35)) for b, q in zip(B, "RL")])); s.face(f, -9, "red_unhinged"); eye = (-4.2, -11.8, 3.8); s.light(eye, (-5.6, -4, 3.2), [(x, -5, z) for x in (-7.8, -6.8, -5.8, -4.8, -3.8) for z in (.7, 1.8, 3.6)]); s.camk(0, (-6.9, -11.9, 3.6), (-7.9, -4.8, 2.8), 32); s.camk(D, (-2.8, -11.9, 3.6), (-3.8, -5.2, 2.8), 32)
 def c2(s):      # bags fly onto the pile, his arms are a blur; body and head sway slowly (a quick shake doubled his face)
     f = seat(s); gh = ghost("GH0"); A.place(gh, s.S["marks"]["booth4_leo"]); P = [(-1.35, -.35, TZ), (-.45, -.70, TZ), (.60, -.70, TZ), (1.55, -.35, TZ), (-1.0, -.40, TZ + .93), (1.15, -.45, TZ + .93), (-1.65, .35, TZ), (1.85, .40, TZ), (-1.60, .15, TZ + .93), (1.75, .25, TZ + .93)]
@@ -156,18 +163,18 @@ def e2(s):      # a fifth can out of the fridge; the can stays in front of him (
     s.hooks.append(fizz); s.face(f, -9, "exhausted"); s.face(f, T, "red_manic"); eye = (-4.2, -11.6, 3.9); s.light(eye, (-4.6, -5, 3.2), [(-3.7, -5.4, 3.9), (-6, -5, 3)]); s.camk(0, (-4.2, -11.6, 3.9), (-4.65, -5.0, 3.05), 35); s.camk(T, (-4.1, -11.2, 3.9), (-4.45, -5.0, 3.15), 35); s.camk(T + .15, (-4.0, -10.8, 3.9), (-3.85, -5.2, 3.15), 40); s.camk(2.4, (-4.0, -10.4, 3.9), (-3.85, -5.2, 3.15), 40)
 def e3(s):      # chugs, then the heart races
     f = seat(s); T = s.b.get("spike", .55); c = can("five", 0, 1, .8); c.scale = (1.15,) * 3; buzz(s, f, T, 99, .085)
-    for t, k in ((0, .6), (.10, 1), (T - .08, 1), (T + .06, 0), (3, 0)): A.zero(f); f.torso.rotation_euler.x = rad(4 - 8 * k); f.head.rotation_euler.x = rad(-18 * k); A.upd(); M = f.head.matrix_world; hand(f, "R", V(1.05, .70, 2.75).lerp(M @ V(.80, -1.02, .42), k), (-1, -.1, .2), (0, -.3, 1)); hand(f, "L", V(-.80, .80, 2.45), (.2, -.8, .4), (0, 0, 1)); s.pose(f, t)
+    for t, k in ((0, .6), (.10, 1), (T - .08, 1), (T + .06, 0), (3, 0)): A.zero(f); f.torso.rotation_euler.x = rad(4 - 8 * k); f.head.rotation_euler.x = rad(-18 * k); A.upd(); M = f.head.matrix_world; hand(f, "R", V(1.05, .70, 2.75).lerp(M @ V(1.22, -1.02, .02), k), (-1, -.1, .2), (0, -.3, 1)); hand(f, "L", V(-.80, .80, 2.45), (.2, -.8, .4), (0, 0, 1)); s.pose(f, t)
     c.rotation_mode = "QUATERNION"
     def go(t):      # the can lies across his mouth, then he lowers it
-        A.upd(); k = 1 - sm((t - T + .08) / .14); M = f.head.matrix_world; d = V(0, 0, 1).lerp(M.to_3x3() @ V(-.92, .10, -.42), k).normalized(); up = f.props["handR"].matrix_world.translation + V(-.42, -.12, -.42); c.location = up.lerp(M @ V(.02, -f.hd / 2 - .16, .33) - d * 1.06, k); c.rotation_quaternion = d.to_track_quat("Z", "Y")
+        A.upd(); k = 1 - sm((t - T + .08) / .14); M = f.head.matrix_world; d = V(0, 0, 1).lerp(M.to_3x3() @ V(-.97, .06, -.20), k).normalized(); up = f.props["handR"].matrix_world.translation + V(-.42, -.12, -.42); c.location = up.lerp(M @ V(.10, -f.hd / 2 - .20, .16) - d * 1.06, k); c.rotation_quaternion = d.to_track_quat("Z", "Y")
     s.hooks.append(go)
     s.face(f, -9, "exhausted", "OH"); s.face(f, T, "red_unhinged"); s.face(f, T + .30, "red_terrified_shout"); s.face(f, T + .75, "red_unhinged"); eye = (.2, -5.6, 4.1); s.light(eye, (.15, 1.3, 3.6), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -4.6, 4.0), (.18, 1.2, 3.55), 40); s.camk(T, (.3, -4.3, 4.0), (.18, 1.2, 3.6), 40); s.camk(T + .12, (.2, -2.9, 4.0), (.15, 1.5, 3.80), 42); s.camk(2.4, (.18, -2.5, 4.0), (.15, 1.5, 3.82), 42)
 # ---------------------------------------------------------------- Mom
 def mom_f(s, give):
-    f = red(CK.make("leo")); m = CK.make("mom"); d = CK.make("courier"); b = broom(); T = s.b.get("thump", .30); G_ = s.b.get("give", .30); X = -3.70 if give else -4.0; bg = bag("bg", (0, 0, 0), 0, .80, True, "22"); buzz(s, f, 0, 99, .07, 4)
+    clear_way(); f = red(CK.make("leo")); m = CK.make("mom"); d = CK.make("courier"); b = broom(); T = s.b.get("thump", .30); G_ = s.b.get("give", .30); X = -3.70 if give else -4.0; bg = bag("bg", (0, 0, 0), 0, .80, True, "22"); buzz(s, f, 0, 99, .07, 4)
     A.place(f, dict(pos=(-3.2, -4.9, 0), rot=-22, seated=False)); A.place(m, dict(pos=(-6.1 + .15 * give, -4.7, 0), rot=36 if not give else 4, seated=False)); A.place(d, dict(pos=(-7.80, -4.9, 0), rot=10, seated=False)) if give else d.root.location.__setitem__(2, -60)
     for i in range(24):
-        t = i * .12; a = (1, -1)[i % 2]; u = sm((t - T) / .12) if not give else 1; x = -.35 * (1 - u) + .35 * min(1, max(0, t - T)) if not give else .35 + .10 * t; A.zero(f); f.root.location = V(X + x - .35 * give, -4.9 + .5 * give, 0); f.torso.rotation_euler = RD(-10 * u if t < T + .5 or give else 0, 6 * u, 4 * a); f.head.rotation_euler = RD(6, 0, 8); f.legs["L"].rotation_euler.x = rad(18 * a); f.legs["R"].rotation_euler.x = rad(-18 * a); A.upd(); [hand(f, q, loc(f, k * 1.45, -.5, 2.7 + .22 * a * k), (k * .3, -.5, .7)) for q, k in (("R", 1), ("L", -1))]; s.pose(f, t)
+        t = i * .12; a = (1, -1)[i % 2]; u = sm((t - T) / .12) if not give else 1; x = -.35 * (1 - u) + .35 * min(1, max(0, t - T)) if not give else .35 + .10 * t; A.zero(f); f.root.location = V(X + x - .35 * give, -4.9 + .5 * give, 0); f.torso.rotation_euler = RD(-10 * u if t < T + .5 or give else 0, 6 * u, 4 * a); f.head.rotation_euler = RD(6, 0, 8); f.legs["L"].rotation_euler.x = rad(18 * a); f.legs["R"].rotation_euler.x = rad(-18 * a); A.upd(); [hand(f, q, loc(f, k * 1.45, -.5, 2.7 + .22 * a * k), (k * .3, -.5, .7)) for q, k in (("R", 1), ("L", -1)) if give or k > 0]; (None if give else hand(f, "L", loc(f, -1.28, .12 - .08 * a, 1.72), (0, -.5, -.85), (0, -.85, .5))); s.pose(f, t)      # alone with Mom (f1) his left hand stays low: raised, it went into her cheek
     for t, u in (((0, -.5), (T - .08, -.7), (T + .06, 1), (T + .4, .8), (3, .9)) if not give else ((0, .9), (G_, .9), (3, 1.0))): A.zero(m); m.torso.rotation_euler = RD(6 + 6 * max(0, u), 0, 4); m.head.rotation_euler = RD(0, 0, 0 if not give else 6); A.upd(); hand(m, "L", loc(m, -.55, -.95 - .22 * u, 2.65) if not give else V(-7.02, -5.55, 2.95), (.8, -.4, .1) if not give else (-.9, -.2, .1)); hand(m, "R", loc(m, .45, -.75 - .22 * u, 2.45) if not give else loc(m, .62, -1.05, 2.45), (-.8, -.4, .1) if not give else (-.3, -.8, .1)); s.pose(m, t)
     if give: [(A.zero(d), setattr(d.torso, "rotation_euler", RD(-6, 0, 10)), setattr(d.head, "rotation_euler", RD(0, 0, 18 + k)), A.upd(), hand(d, "L", loc(d, -1.05, -.9, 2.55), (.6, -.6, .1)), hand(d, "R", loc(d, .95, -.8, 2.9), (-.2, -.8, .5)), s.pose(d, t)) for t, k in ((0, 0), (1, 4), (2.6, -2))]
     def go(t):
