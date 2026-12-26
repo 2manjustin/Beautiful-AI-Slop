@@ -65,7 +65,7 @@ class Shot:
         for h in s.hooks: h(t)
         A.upd()
     def render(s,name,only,pct=50,samples=6):
-        r=s.sc.render; c=s.sc.cycles; c.device="CPU"; r.use_persistent_data=True; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=1; c.transmission_bounces=1; c.adaptive_threshold=.1; c.samples=samples; c.use_denoising=True; r.use_motion_blur=False; r.resolution_x,r.resolution_y,r.resolution_percentage=540,960,pct; r.image_settings.file_format="PNG"; r.image_settings.compression=15
+        r=s.sc.render; c=s.sc.cycles; c.device="CPU"; r.use_persistent_data=False; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=1; c.transmission_bounces=1; c.adaptive_threshold=.1; c.samples=samples; c.use_denoising=True; r.use_motion_blur=False; r.resolution_x,r.resolution_y,r.resolution_percentage=540,960,pct; r.image_settings.file_format="PNG"; r.image_settings.compression=15
         d=f"{HERE}/frames/{name}"; os.makedirs(d,exist_ok=True); t0=time.time()
         for i in only: s.at((i-1)/FPS); r.filepath=f"{d}/k{i:04d}.png"; bpy.ops.render.render(write_still=True)
         print("DONE",name,round(time.time()-t0),flush=True)
