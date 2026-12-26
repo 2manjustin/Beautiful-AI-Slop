@@ -31,6 +31,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Episode 13 opens with the words of the same file | Claude, following the choice for 11 and 12 | 2026-12-26 |
 | Scenes built in Blender, filmed in Roblox Studio on the PC ("lets keep making it the new way") | confirmed | project chat, 2026-12-26 04:25 UTC |
 | Auntie of Episode 13 looks like `episodes/ep11-13/auntie/approved.png` | confirmed: "Yes, use this Auntie" | thread of Episodes 11 to 13, 2026-12-26 06:36 UTC |
+| Covers: Episode 11 = B "50 ORDERS. 2% BATTERY.", Episode 12 = A "SNOW DAY? NOT FOR ME." (`episodes/ep11-13/publishing/ep11_B.jpg`, `ep12_A.jpg`) | confirmed: "11 B and 12A" | project chat, 2026-12-26 07:28 UTC |
 | All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 
