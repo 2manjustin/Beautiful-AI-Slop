@@ -12,23 +12,6 @@ class Shot(base.Shot):
         if kind == "day": s.kind = "room"      # same booth, morning light
 
 
-# ---------------------------------------------------------------- red eyes
-def red(f):
-    """faces whose name starts with red_ get bright red eyes; everything else is painted as before"""
-    show = f.show
-    def go(ex="smile", *a, **k):
-        r = ex.startswith("red_"); o = show(ex[4:] if r else ex, *a, **k); o = o or f.faces[("shown", False)][0]
-        if r:
-            n = next(n for n in o.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE"); p = bpy.path.abspath(n.image.filepath); q = p[:-4] + "_red2.png"
-            if not os.path.exists(q):
-                im = np.asarray(Image.open(p).convert("RGBA")).astype(np.float32).copy(); H, W = im.shape[:2]; k_ = W / 132; F = CF.REG.get(f.cid) or CF.TB.FACE[f.cid]; Y, X = np.mgrid[:H, :W]; u, v = X / k_ - 66, 118 - Y / k_
-                for e in (-1, 1):
-                    d = np.sqrt(((u - e * F["ex"]) / (F["rx"] * 1.45)) ** 2 + ((v - F["ey"]) / (F["ry"] * 1.32)) ** 2); lum = im[..., :3].mean(-1); m = np.clip((1 - d) * 8, 0, 1) * np.clip((120 - lum) / 50, 0, 1) * (im[..., 3] > 40)
-                    im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([238., 14, 22]) * m[..., None]
-                Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(q)
-            n.image = bpy.data.images.load(q, check_existing=False)
-        return o
-    f.show = go; return f
 def seat(s, who="leo"): f = red(CK.make("leo") if who == "leo" else blazer()); A.place(f, s.S["marks"]["booth4_leo"]); return f
 def blazer(): return CK.make("leo", dict(outfit="blazer", color="#22376E", under="#F4F2EC", tie="#8E2430"), "LEO_B")
 

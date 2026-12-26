@@ -394,3 +394,22 @@ def hips(s,f,lean,tilt,yaw=0,z=0):      # C-hands on the hips, also while he lea
 def typing(s,d,L,T,lean=16,amp=1.):
     A.zero(d); d.torso.rotation_euler.x=rad(lean); A.upd(); A.pose(d,"type",prop=L,table=TZ); base=A.snap(d); k=0; t=0.
     while t<T: A.load(d,base); q="RL"[k%2]; d.arms[q].rotation_euler.x-=rad(20*amp); d.torso.rotation_euler.x+=rad(3 if k%2 else 7); d.head.rotation_euler.z+=rad(6 if k%2 else -6); s.pose(d,s.t0+t); t+=1/12; k+=1
+
+
+# ---------------------------------------------------------------- made for Episode 14
+def red(f):
+    """faces whose name starts with red_ get bright red eyes; everything else is painted as before"""
+    show = f.show
+    def go(ex="smile", *a, **k):
+        r = ex.startswith("red_"); o = show(ex[4:] if r else ex, *a, **k); o = o or f.faces[("shown", False)][0]
+        if r:
+            n = next(n for n in o.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE"); p = bpy.path.abspath(n.image.filepath); q = p[:-4] + "_red2.png"
+            if not os.path.exists(q):
+                im = np.asarray(Image.open(p).convert("RGBA")).astype(np.float32).copy(); H, W = im.shape[:2]; k_ = W / 132; F = CF.REG.get(f.cid) or CF.TB.FACE[f.cid]; Y, X = np.mgrid[:H, :W]; u, v = X / k_ - 66, 118 - Y / k_
+                for e in (-1, 1):
+                    d = np.sqrt(((u - e * F["ex"]) / (F["rx"] * 1.45)) ** 2 + ((v - F["ey"]) / (F["ry"] * 1.32)) ** 2); lum = im[..., :3].mean(-1); m = np.clip((1 - d) * 8, 0, 1) * np.clip((120 - lum) / 50, 0, 1) * (im[..., 3] > 40)
+                    im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([238., 14, 22]) * m[..., None]
+                Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(q)
+            n.image = bpy.data.images.load(q, check_existing=False)
+        return o
+    f.show = go; return f
