@@ -25,5 +25,5 @@ Start step 5 or 6 again after any interruption: it goes on at the first missing 
 - `film_log.jsonl` holds the time of every start, light fit and shot. The next plan uses these numbers.
 
 ## Files
-`run_film.py` plans the turns · `film.py` one turn · `sess.py`, `rbx.py`, `win.py` our own Studio window · `build.lua` builds a shot inside Studio · `state.py` what is finished · `pack.py`, `join.py`, `export_shot.py`, `check_shot.py`, `unwrap.py` · `hold_bad_ram.py` keeps faulty memory pages out of use (stop it with a file `stop_hold`).
+`run_film.py` plans the turns · `film.py` one turn · `sess.py`, `rbx.py`, `win.py` our own Studio window · `build.lua` builds a shot inside Studio · `state.py` what is finished · `pack.py`, `join.py`, `export_shot.py`, `check_shot.py`, `unwrap.py` · `compare.py` old and new filming of a shot side by side · `hold_bad_ram.py` keeps faulty memory pages out of use (stop it with a file `stop_hold`).
 To take over a shot packed by an older tool: `python pack.py place WORK OLD.rbxlx ID KEY.png SCENE.json`.
