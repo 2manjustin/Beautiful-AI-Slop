@@ -117,8 +117,11 @@ class Episode:
 
 def alive(pid):
     if os.name == "nt": return str(pid) in subprocess.run(["tasklist", "/FI", f"PID eq {pid}", "/NH"], capture_output=True, text=True).stdout
-    try: os.kill(pid, 0); return True
+    try: os.kill(pid, 0)
     except OSError: return False
+    try:
+        with open(f"/proc/{pid}/stat") as f: return f.read().rsplit(")", 1)[1].split()[0] != "Z"      # ended, only its number is still listed
+    except OSError: return True
 
 
 def kill(p):
