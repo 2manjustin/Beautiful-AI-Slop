@@ -18,11 +18,13 @@ Three reviewers who did not build the film judged it from pictures, not motion o
 
 Repaired after the first two: the partner's arms at the headphones, SAVE slam, Leo's sip, Mom's whole face in the red flash, partner sinks behind the table, bubble burst, one skin tone for the partner, captions off the timer and the laptop, larger panels.
 
-Still open after the third:
-- 12.8 to 14.2 s (`e1`): the partner's sleeve and headphones fill the left foreground.
-- 27.2 to 28.8 s (`g3`): the water delivery is hard to read, Leo's back is in the way.
-- 21.2 to 23.1 s (`f2`): strong blur while typing.
-- 12.0 s (`d2`): Mom's hand shows as a pale shape behind Leo's hair.
+Repaired after the third (the user: "keep tryuing to fix it now"), not graded again:
+- 12.8 s (`e1`): the partner's sleeve filled the foreground; now Leo alone, both hands on his hips.
+- 27.2 s (`g3`): seen from Leo's chair, the partner sets the bottle down in front of the camera, turns and runs.
+- 21.2 s (`f2`): two of six moments per picture instead of six, so the typing is sharp (`join_mid.py f2 2`).
+- The sipping sound now falls on the sip at the end of `h1b`.
+
+Still open: 12.0 s (`d2`), Mom's hand shows as a pale shape behind Leo's hair.
 
 ## Lessons
 - Look at five pictures across every arm movement before filming, not only at the first, middle and last one.
