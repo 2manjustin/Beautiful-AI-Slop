@@ -223,6 +223,7 @@ def f1(s):      # Mom points out of the window
         t=i*.22; A.zero(m); m.torso.rotation_euler=RD(6+3*(i%2),0,-10); m.head.rotation_euler=RD(-2,0,(-26 if i%4<2 else 12)); A.upd(); A.point_hand(m,"L"); m.set_hand("L","point"); m.reach("L",loc(m,-1.75-.14*(i%2),-1.2,3.55+.10*(i%2))); m.orient_hand("L",loc(m,-6,-3.2,4.0)-loc(m,-1.75,-1.2,3.55),(0,0,1)); hand(m,"R",loc(m,1.05,-.35,1.95),(0,-.6,-.6)); s.pose(m,t)
     talk(s,m,"shouting","1106"); eye=(.9,-6.0,4.3); s.face_light(m,eye,130); s.camk(0,(.9,-6.0,4.4),(1.95,1.6,3.5),36); s.camk(1.4,(1.0,-5.5,4.3),(2.0,1.6,3.55),36)
 def f3(s):      # grabs his sleeve, the wok shoots up
+    b0=bpy.data.objects['k8_bowl0']; b0.location.x+=.12; b0.location.y-=.5      # out of the way of Mom's forearm
     m=CK.make("mom"); A.place(m,dict(pos=(1.55,1.7,0),rot=-30,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(-1.15,1.55,0),rot=-58,seated=False)); T=s.b.get("grab",.22); fire(s,lambda t:.5+.7*sm((t-.35)/.2))
     for t,x,l,k in ((0,-.75,8,0),(T,-1.05,16,1),(T+.14,-.90,-4,1),(T+.5,-.98,8,1),(T+.8,-.88,-2,1),(2.4,-.90,4,1)):
         A.zero(f); f.root.location.x=x; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-3,0,46 if k and t>T else 10); A.upd(); hand(f,"L",loc(f,-1.15,-1.0,2.8),(0,-1,.2)); hand(f,"R",loc(f,1.3,.25,2.35),(.2,0,-1)); s.pose(f,t); e=f.elbows["R"].matrix_world.translation.copy() if k else V(.15,1.0,2.9)
@@ -255,6 +256,13 @@ def run(f,t,p0,p1,T,arms=True,per=.34):
 def sky_fire(s,x0,x1,y,z,n=5,t0=-.3,every=.32,R=4.5,seed=1,face_=(0,-1,0)):
     r=random.Random(seed)
     for i in range(n): s.hooks.append(rocket_burst(f"sf{seed}_{i}",FW[i%5],(mix(x0,x1,(i*.618+.15)%1),y,z+r.uniform(-1,1)*R*.5),t0+i*every,R*r.uniform(.8,1.1),16,1.3,face_,1.6))
+def low_end():
+    """the house across the end of the street becomes a low shop, so that there is sky for the fireworks above it"""
+    A.upd()
+    for o in bpy.data.objects:
+        if o.name.startswith("nbE-1_") and o.type=="MESH":
+            if o.name=="nbE-1_b": o.scale.z*=.36; o.location.z*=.36
+            elif o.matrix_world.translation.z>5.8: o.hide_render=True
 def f2(s):      # red tail lights pull away
     C,d=red_car(s,9.7,-23.6,small=.80); hide("post2","hyd","suv"); 
     def go(t): u=sm(t/1.6); P7.place(C,9.7-17*(t/1.15)**1.5,mix(-23.6,RY,sm(t/1.0)),20*math.sin(math.pi*min(1,t/1.0))); P7.brake(C,.4); P7.roll(C,-17*(t/1.15)**1.5,0)
@@ -275,7 +283,7 @@ def g2(s):      # slides over the bonnet at the red light
     talk(s,f,"terrified_shout"); s.face(d,-9,"surprised" if "surprised" in CF.MOODS else "shock"); eye=(-21,-24.5,3.4); s.light(eye,(-11,-28,2)); s.face_light(f,(-20,-27,4),90,-1); s.face_light(d,(-20,-28,4),60); s.camk(0,(-22.6,-26.2,3.0),(-11.2,-28.7,4.35),27.5); s.camk(1.9,(-21.8,-25.4,3.0),(-11.2,-28.3,4.35),27.5)
 def g3(s):      # through the passenger window: rips bag #412 open
     C,d=red_car(s,-9.5,driver=False); [setattr(o,"hide_render",True) for o in [C["doors"]["driver"],*C["doors"]["driver"].children_recursive]]; hide("red_pb-1","red_pa-1","red_gr-1","red_wheel","red_rimw","red_hubw","red_spw"); G=bag("b412",tuple(P7.at(C,.55,.75,.86)),0,.95,False,"412"); f=CK.make("leo"); p=P7.at(C,.55,3.15,0); A.place(f,dict(pos=(p.x,p.y,-.43),rot=0,seated=False)); T=s.b.get("rip",.45); R_=[o for o in G.children_recursive if o.name.endswith("_roll") or "_slip" in o.name or "_sl" in o.name or "_stp" in o.name]; b=brick(); c=G.location+V(0,0,1.05)
-    for t,q,w,l in ((0,V(0,.55,.75),.75,16),(.2,V(0,.05,.1),.35,30),(T,V(0,.0,.12),.38,32),(T+.12,V(0,.05,.62),1.0,24),(T+.4,V(0,0,.40),.5,28),(2.4,V(0,.05,.85),.42,24)):
+    for t,q,w,l in ((0,V(0,.06,.26),.46,30),(.2,V(0,.05,.1),.35,31),(T,V(0,.0,.12),.38,32),(T+.12,V(0,.05,.50),.9,29),(T+.4,V(0,0,.40),.5,28),(2.4,V(0,.05,.85),.42,24)):
         A.zero(f); f.torso.rotation_euler.x=rad(l); f.root.location.z=-.75; f.head.rotation_euler.x=rad(-l*.6); A.upd(); [hand(f,k,c+q+V(x*w,0,0),(-x*.5,-1,-.3),(0,0,1)) for k,x in (("R",1),("L",-1))]; s.pose(f,t)
     hm={o:o.matrix_world.copy() for o in R_ if o.parent==G}; 
     def go(t):
@@ -296,11 +304,11 @@ def h1(s):      # the brick goes into the outlet
     C,d,f,g,sp,b,out=inside(s,"batt1a",("batt1b","wake")); T=s.b.get("plug",.55); 
     for t,x in ((0,1.25),(T-.14,.95),(T,.42),(T+.12,.47),(T+.32,.42),(T+.65,1.7),(9,1.9)): A.zero(f); A.upd(); f.torso.rotation_euler.x=rad(14); A.upd(); hand(f,"L",out+V(x+.30,.16,.02),(-1,0,0),(0,0,1)); s.pose(f,t)
     def go(t): A.upd(); h=f.props["handL"].matrix_world.translation; b.location=(out.x+.42,out.y,out.z-.36) if t>=T else (max(out.x+.42,h.x-.28),out.y,out.z-.36+(h.z-out.z)*.3); sp("wake" if t>T+.02 else "batt1a" if t%.3<.18 else "batt1b")
-    s.hooks.append(go); arm_only(s,f,d,"L"); eye=P7.at(C,2.6,.4,4.0); s.light(eye,out); s.C=[]; s.camk(0,P7.at(C,2.3,.55,3.75),out+V(0,.05,.42),30); s.camk(1.4,P7.at(C,1.9,.6,3.55),out+V(0,.05,.36),30); sky_fire(s,-45,-44,RY+3,14,1,face_=(1,0,0))
+    s.hooks.append(go); arm_only(s,f,d,"L"); eye=P7.at(C,2.6,.4,4.0); s.light(eye,out); s.C=[]; s.camk(0,P7.at(C,2.3,.55,3.75),out+V(0,.05,.42),30); s.camk(1.4,P7.at(C,1.9,.6,3.55),out+V(0,.05,.36),30); low_end(); [s.hooks.append(rocket_burst(f'sfp{i}',FW[i%5],(-72,RY+y,z),-.3+i*.42,3.1,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((1.5,11),(9,12),(-3,12.2),(5,10.5)))]
 def h3(s):      # wakes up, the finger slams SUBMIT
     C,d,f,g,sp,b,out=inside(s,"wake",("submit","press","sent")); cable(b.location+V(0,.17,.1),g.location+V(.3,.85,.05)); T0=s.b.get("wake",.45); T=s.b.get("submit",1.25); scr=g.location+V(.50,0,.52)
     for t,x,z in ((0,1.6,-.4),(T-.25,1.0,.25),(T-.08,.85,.15),(T,.18,0),(T+.12,.20,0),(T+.26,1.2,-.7),(3,1.8,-1.3)): A.zero(f); f.torso.rotation_euler.x=rad(12); A.upd(); A.point_hand(f,"L"); f.set_hand("L","point"); f.reach("L",scr+V(x+.42,.42,z-.30)); f.orient_hand("L",(-1,-.1,.05),(0,0,1)); s.pose(f,t)
-    s.hooks.append(lambda t:sp("wake" if t<T0 else "submit" if t<T else "press" if t<T+.14 else "sent")); arm_only(s,f,d,"L"); hide("red_roof"); eye=P7.at(C,2.6,.4,4.4); s.light(eye,scr); sky_fire(s,-46,-45,RY+1,13,7,t0=T-.1,every=.16,R=6,face_=(1,0,0)); s.hooks.append(lambda t:None)
+    s.hooks.append(lambda t:sp("wake" if t<T0 else "submit" if t<T else "press" if t<T+.14 else "sent")); arm_only(s,f,d,"L"); hide("red_roof"); eye=P7.at(C,2.6,.4,4.4); s.light(eye,scr); low_end(); [s.hooks.append(rocket_burst(f'sfh{i}',FW[i%5],(-72,RY+y,z),T-.1+i*.2,4.6,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((-6,14.5),(5,16),(-1,11.5),(-9,16.5),(7,12.5),(0,16)))]; s.hooks.append(lambda t:None)
     s.camk(0,P7.at(C,2.2,.75,4.0),g.location+V(.2,0,.62),30); s.camk(3,P7.at(C,1.9,.85,3.8),g.location+V(.2,0,.72),30)
 def h5(s):      # both arms up, the driver has no idea
     C,d,f,g,sp,b,out=inside(s,"sent"); g.location=V(0,0,-90); 
