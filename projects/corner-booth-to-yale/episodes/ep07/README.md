@@ -58,4 +58,4 @@ String lights at 36 to 38 s spaced out (48 frames rendered again), film rebuilt,
 ## Posting
 Scheduled on 2026-12-25 for 2026-12-26, 4 PM New York (approval A-daily-4pm). Cover: Leo's shocked face at 27.145 s. Buffer asset `6b2ea3ddc7a957245202915a`.
 - TikTok post `6b2ea5203b7750b7eaa2bc2a`, Instagram reel `6b2ea521b153ef714d3fb151`, both marked as AI-made.
-- YouTube Short, Buffer post `6b2efa02b240e18b87b3ae4e`, 2026-12-25, 8 PM New York.
+- YouTube Short, live since 2026-12-25, 8 PM New York: https://www.youtube.com/shorts/ASj7gXNaUwc (Buffer post `6b2efa02b240e18b87b3ae4e`). The AI label was set in Buffer, but Buffer shows it off since publishing; the user can turn it on in YouTube Studio.

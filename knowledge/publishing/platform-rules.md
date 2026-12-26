@@ -52,3 +52,6 @@ Check again before applying for payment, and when this date is more than three m
 - Whether posting two versions of one video hurts reach. See the test method in `knowledge/publishing/open-tests.md`.
 - **Real names.** The current series shows a real university's name. No rights check was made (`EXP-04-C-010`).
   The user wants the name; the risk is for the user to weigh. A review site named in a script is the same kind of question.
+
+## Buffer and the AI label
+Seen once on 2026-12-25: a YouTube Short was scheduled in Buffer with the AI label on, and after publishing Buffer showed the label as off. TikTok kept it on Episode 6. After every YouTube post, read the post again and tell the user to turn the label on in YouTube Studio if it is off.
