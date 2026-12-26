@@ -13,7 +13,9 @@
 - Figures, library and movements are built in Blender, the pictures are filmed in Roblox Studio on the user's PC, colour and sound are finished in the cloud.
 - Work files and tools: project files `ep10-work`. Film: project files `ep10/final`.
 
-## Grading (not posted, waiting for the user)
+**Film approved by the user on 2026-12-25** ("epsiode 10 looks good. I will map out uploads later"). Not scheduled and not posted: wait for the user's date.
+
+## Grading
 Three reviewers who did not build the film judged it from pictures, not motion or sound: 6.5, then 7, then 6.5 of 10. The rule asks for 8. Each one named different faults.
 
 Repaired after the first two: the partner's arms at the headphones, SAVE slam, Leo's sip, Mom's whole face in the red flash, partner sinks behind the table, bubble burst, one skin tone for the partner, captions off the timer and the laptop, larger panels.
