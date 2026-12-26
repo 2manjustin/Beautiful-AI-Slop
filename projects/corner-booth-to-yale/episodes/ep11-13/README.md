@@ -15,4 +15,6 @@ With the Blender program (MacBook):
 caffeinate -i /Applications/Blender.app/Contents/MacOS/Blender -b --python export_blender.py -- 12 e2 WORK
 ```
 Result: `WORK/shots/e2/` with `scene.json`, `blob.bin`, `key.png`. Pack finished shots with `studio/film/pack.py add WORK e2 ..` (needs numpy and zstandard); the PC films from the bundle, see `studio/film/README.md`.
+
+A partial checkout also needs `characters_and_sets/`, `blender-kit/E4/` and all of `studio/`. Tested on a MacBook with Blender 5.3.1: shot e2 took 112 seconds and matched the cloud export (same parts and points, picture difference 0.08 of 255).
 Several shots can run at the same time, one for every 2 to 3 processor cores and 3 GB of memory.
