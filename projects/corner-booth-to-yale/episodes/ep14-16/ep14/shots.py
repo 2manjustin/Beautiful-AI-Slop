@@ -234,6 +234,10 @@ def h1(s):      # jolts up, the wrapper sticks to his cheek
     s.face(f, -9, "dead"); s.face(f, T + .08, "terrified_shout"); s.face(f, T + .6, "confused"); s.face(f, 1.4, "disbelief"); eye = (.4, -6, 4.1); s.light(eye, (.15, 1, 3.4), [(.15, 1.7, 3.9), (.15, 0, 2.6)]); s.camk(0, (.5, -5.2, 3.7), (.15, .8, 3.0), 40); s.camk(T + .25, (.45, -4.9, 4.0), (.10, 1.2, 3.55), 40); s.camk(2.6, (.4, -4.1, 4.0), (.10, 1.2, 3.55), 40)
 def h2(s):      # ping: green
     g, sp = desk(s, "sleep", ("met",)); T = s.b.get("ping", .2); s.hooks.append(lambda t: sp("sleep" if t < T else "met")); fc = fcookie("fc", 1.); fc.location = (-1.05, 1.25, TZ); cp = P7.tea_cup("cup"); cp.location = (1.45, 1.0, TZ); eye = (.2, 5.0, 4.4); s.light(eye, (.15, .5, 2.6), [(.15, .5, 2.4)]); s.camk(0, (.38, 4.6, 3.85), (.13, .6, 2.50), 40); s.camk(T, (.36, 4.5, 3.8), (.13, .6, 2.50), 40); s.camk(T + .14, (.28, 3.7, 3.35), (.14, .58, 2.46), 40); s.camk(3.4, (.16, 3.25, 3.15), (.15, .58, 2.44), 40)
+def h3(s):      # he reads it twice, then the relief
+    f = seat(s, "b"); wrap(f); T = s.b.get("get", .45); g, sp = desk(s, "met", (), (-1.15, .10, TZ), 160)
+    for t, l, z, u in ((0, 9, -20, 0), (T, 11, -22, 0), (T + .18, -6, -6, 1), (T + .6, -2, -2, 1), (3, 1, 2, 1)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(4 - 6 * u, 0, z); A.upd(); [hand(f, q, V(.15 + x * mix(1.0, .95, u), mix(.80, .75, u), TZ + mix(.22, .78, u)), (-x * .3, -.6, .1 + .7 * u), (0, 0, 1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
+    s.face(f, -9, "confused"); s.face(f, T, "disbelief"); s.face(f, T + .55, "huge_joy"); eye = (.3, -6, 4.1); s.light(eye, (.15, 1.2, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (.38, -4.2, 4.0), (.12, 1.2, 3.62), 40); s.camk(T, (.35, -3.9, 4.0), (.12, 1.2, 3.62), 40); s.camk(T + .2, (.28, -3.1, 4.0), (.13, 1.3, 3.75), 41); s.camk(2.6, (.25, -2.7, 4.0), (.14, 1.3, 3.76), 41)
 # ---------------------------------------------------------------- fresh disaster
 def i1(s):      # passed: both fists up
     f = seat(s, "b"); L0 = f.root.location.copy(); wrap(f); T = s.b.get("fists", .4); g, sp = desk(s, "met", (), (-1.15, .10, TZ), 160)
