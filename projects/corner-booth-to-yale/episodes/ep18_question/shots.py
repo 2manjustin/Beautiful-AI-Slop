@@ -23,9 +23,9 @@ def flat(sh, x, y, rot=0, tilt=-90): return sh.put((x, y + Y0, DT + .06 + .60 * 
 def pencil(id="pencil", k=1.): return pen(k, "#F2B632", id)
 def page(s, pics, D, col="#F2B632", sleeve="#1E56C8", skin=SKINC, start=.0, still=False, last=None):
     """the page fills up, seen big, with a fist that writes; last = second at which the final picture comes"""
-    PS.desk("dk", 0, 1.18, w=5.2, d=4.6); sh = Sheet(pics, 2.75).put((0, 0, DT + 1.55), (-38, 0, 0)); p = pen(1.15, col, "pencil"); h = fist(1.15, sleeve, skin=skin); n = len(pics)
+    PS.desk("dk", 0, 1.18, w=5.2, d=4.6); sh = Sheet(pics, 2.75).put((0, 0, DT + 1.55), (-38, 0, 0)); p = pen(1.15, col, "pencil"); h = fist(1.15, sleeve, skin=skin); n = len(pics); J = [sn(start + max(.1, D - start) * j / n) for j in range(1, n)]      # new lines start between two pictures
     def go(t):
-        u = max(0, min(.999, (t - start) / max(.1, D - start))); i = min(n - 1, int(u * n)) if last is None else (n - 1 if t >= sn(last) else 0); sh.set(pics[i]); r = u * n % 1; row = i if last is None else n; z = .42 - .155 * min(5, row + (0 if last is None else 1)); x = -.40 + .74 * r if last is None else -.05 + .45 * sm((t - last + .25) / .5) + .62 * sm((t - last - .30) / .22); A.upd(); w = 0 if still else 1
+        u = max(0, min(.999, (t - start) / max(.1, D - start))); i = sum(t >= j for j in J) if last is None else (n - 1 if t >= sn(last) else 0); sh.set(pics[i]); r = min(1, max(0, u * n - i)); row = i if last is None else n; z = .42 - .155 * min(5, row + (0 if last is None else 1)); x = -.40 + .74 * r if last is None else -.05 + .45 * sm((t - last + .25) / .5) + .62 * sm((t - last - .30) / .22); A.upd(); w = 0 if still else 1
         q = sh.g.matrix_world @ V(x + .012 * math.sin(qt(t) * 70) * w, -.02, z + .022 * math.sin(qt(t) * 95) * w); p.location = h.location = q; p.rotation_euler = h.rotation_euler = RD(26, 24 + 5 * math.sin(qt(t) * 60) * w, 0)
     s.hooks.append(go); s.light((.3, -6, 5.2), (0, 0, 3.4)); s.camk(0, (.45, -7.0, 5.4), (.10, 0, 3.32), 38); s.camk(D, (.2, -6.1, 5.2), (.10, 0, 3.32), 38)
 def scribbles(f, s, x=.34, T=0., sp=17., other=True, lean=13, head=(6, 0, 0)):

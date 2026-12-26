@@ -34,7 +34,7 @@ def clapping(s, m, T0=0., per=.42, lean=4, wipe=None):
     """slow clap in front of her chest; wipe = second at which one hand goes to the eye"""
     for i in range(16):
         t = T0 + i * per / 2; u = i % 2; w = wipe is not None and wipe <= t < wipe + .5; A.zero(m); m.torso.rotation_euler = RD(lean + 2 * u, 0, 0); m.head.rotation_euler = RD(3 - 3 * u, 5, 0); A.upd()
-        hand(m, "L", m.torso.matrix_world @ V(-.10 - .42 * u, -1.05, 1.02), (.10, -.35, .9), (-1, 0, 0), "flat"); hand(m, "R", (m.head.matrix_world @ V(.62, -.72, .30)) if w else m.torso.matrix_world @ V(.10 + .42 * u, -1.05, 1.02), (-.10, -.35, .9), (1, 0, 0), "flat"); s.pose(m, t)
+        hand(m, "L", m.torso.matrix_world @ V(-.27 - .34 * u, -1.05, 1.02), (.10, -.35, .9), (-1, 0, 0), "flat"); hand(m, "R", (m.head.matrix_world @ V(.62, -.72, .30)) if w else m.torso.matrix_world @ V(.27 + .34 * u, -1.05, 1.02), (-.10, -.35, .9), (1, 0, 0), "flat"); s.pose(m, t)
 def tear(f, x=.30, n=2):
     """tears run down from one eye"""
     m = own("s16_sweat", "#7CC8F2", .25, "#9ED8F8"); O = [E.sphere("tear", .06, (0, 0, 0), m, f.head, seg=12) for _ in range(n)]; [setattr(o, "scale", (.8, .5, 1.3)) for o in O]
