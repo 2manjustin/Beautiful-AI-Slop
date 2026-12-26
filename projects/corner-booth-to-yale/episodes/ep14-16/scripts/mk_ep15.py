@@ -1,6 +1,7 @@
 """mk_ep15.py -> config/ep15.json. Words, captions and HUD are the user's, word for word (script file of Episodes 1 to 19)."""
 import mkkit as Z; from mkkit import sx, hud
 TITLE = "Four Monsters, Zero Sleep"; HEADLINE = "4 ENERGY DRINKS. SEEING WI-FI."
+HEAD = ('4 ENERGY DRINKS.', 'SEEING WI-FI.'); import headline; GRAPHICS = [dict(file=headline.draw("15", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
 LINES = [("01_leo", "Four energy drinks lets you see Wi-Fi…", "voice over, hyper fast"), ("02_leo", "…and your AP Chem final opens at noon. Classmates got eight hours of sleep. You're vibrating through forty lunch orders.", "voice over, dry, frantic"),
          ("03_leo", "Heart rate hits two-ten. You bag forty orders in twenty seconds—vibrating straight through Booth Four.", "voice over, manic"), ("04_drv", "Uh, kid… you just handed me six staplers and no lo mein.", "deadpan"),
          ("05_leo", "Your eyelids drop mid-rush. Genius fix: crack a fifth energy drink to stay awake.", "voice over, frantic"), ("06_mom", "Stop shaking! Take your exam before you explode!", "sharp"),
@@ -21,7 +22,7 @@ SFX = [sx("can_crack", "a1+0.0", -3, "front"), sx("whoosh", "a1.whip-0.06", -8),
        sx("laptop_beep", "h1.start+0.0", -7, "front"), sx("whistle_fade", "h2.drain+0.0", -9), sx("sponge_slap", "h3.thud+0.0", -3, "front"), sx("xp_shutdown", "h3.thud+0.25", -7), sx("key_beep", "h3.sun-0.1", -12, until="h3.end"), sx("gasp", "i1.wake-0.02", -8), sx("zoom_ding", "i2.ding+0.0", -4, "front"), sx("vine_boom", "i3.boom+0.0", -5, "front")]
 HUD = [hud("HEART RATE: 210 BPM", "red", "a1+0.0", "a2.end"), hud("AP CHEM: 12:00 // ORDERS: 0/40", "red", "b1+0.0", "b3.end"), hud("SPEED: 300%", "green", "c1+0.0", "c3.end"), hud("ACCURACY: 0%", "red", "d1+0.0", "d2.end"), hud("HEART RATE: 260 BPM ⚠", "red", "e2.crack+0.0", "e3.end"), hud("CLOCK: 11:58 AM", "red", "f1+0.0", "f2.end"),
        hud("CAFFEINE: 1%", "red", "g1+0.0", "g3.end"), hud("HEART RATE: 45 BPM", "cyan", "h1+0.0", "h3.end"), hud("AP CHEM: F", "red", "i2.ding+0.0", "i3.end")]
-CAPS = [("01_leo", "4 ENERGY DRINKS.", "SEEING WI-FI.", "see", "a2.end", None, None, None), ("02_leo", "CLASSMATES: 8 HRS SLEEP.", "YOU: 40 ORDERS.", "You're", "b3.end", None, "Classmates", None), ("03_leo", "40 ORDERS", "IN 20 SECONDS.", "in", "c3.end", None, "bag", None), ("04_drv", "SIX STAPLERS.", "NO LO MEIN.", "no", "d2.end", "side", "six", None),
+CAPS = [("01_leo", "FOUR ENERGY DRINKS", "LETS YOU SEE WI-FI…", "lets", "a2.end", None, None, None), ("02_leo", "CLASSMATES: 8 HRS SLEEP.", "YOU: 40 ORDERS.", "You're", "b3.end", None, "Classmates", None), ("03_leo", "40 ORDERS", "IN 20 SECONDS.", "in", "c3.end", None, "bag", None), ("04_drv", "SIX STAPLERS.", "NO LO MEIN.", "no", "d2.end", "side", "six", None),
         ("05_leo", "GENIUS FIX:", "CRACK CAN #5.", "crack", "e3.end", None, "Genius", None), ("06_mom", "TAKE YOUR EXAM", "BEFORE YOU EXPLODE!", "before", "f2.end", "mom", None, None), ("07_leo", "RUSH CLEARED.", "START EXAM.", "click", "g3.end", None, "Rush", None), ("08_leo", "ALL 5 CANS", "CRASHED AT ONCE.", "crash", "h3.end", None, "all", None),
         ("09_leo", "14 PAGES OF", "THE LETTER G?!", "of", "i3.end", "yell", "fourteen", None)]
 if __name__ == "__main__": import sys; Z.build(15, sys.modules["__main__"])

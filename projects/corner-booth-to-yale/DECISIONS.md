@@ -140,3 +140,5 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
 | Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
 | Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
+| Voices of the Yale interviewer (Episode 14) and the delivery driver (Episode 15) | Voice 1 of 3 for both (takes `1405_yal_pb`, `1504_drv_pb`). The user answered "ok sure toi eveeryrhtung but the pc back" to "If voice 1 is fine for both, nothing changes" | user, 2026-12-26 07:42 UTC, project chat |
+| Headline of the first 3.5 s | Drawn at the top under the game panel (`ep14-16/scripts/headline.py`); the caption of line 1 shows spoken words instead of repeating it | Claude, from the user's rulebook rule 2 |

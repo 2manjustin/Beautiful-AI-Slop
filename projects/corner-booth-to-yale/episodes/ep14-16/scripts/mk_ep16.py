@@ -1,6 +1,7 @@
 """mk_ep16.py -> config/ep16.json. Words, captions and HUD are the user's, word for word (script file of Episodes 1 to 19)."""
 import mkkit as Z; from mkkit import sx, hud
 TITLE = "The Free Haircut"; HEADLINE = "MOM'S FREE KITCHEN HAIRCUT."
+HEAD = ("MOM'S FREE", 'KITCHEN HAIRCUT.'); import headline; GRAPHICS = [dict(file=headline.draw("16", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
 LINES = [("01_leo", "Never let Mom save thirty bucks on haircuts…", "voice over, fast, horrified"), ("02_leo", "…right before seeing your crush at school. Every guy got a fresh fade. You got a crooked kitchen-scissor bowl cut.", "voice over, dry, panicked"),
          ("03_leo", "Nobody can see this. Especially not the huzz. You zip your hoodie tight and hug the lockers.", "voice over, whispering"), ("04_tea", "Hey! No hoods inside the building! Take it off right now!", "loud, sharp"),
          ("05_leo", "You sprint to the bathroom to fix it yourself with safety scissors. Huge mistake—now it's a barcode.", "voice over, panicking"), ("06_cru", "Oh, hey Leo! Wait—why are you balancing an AP Calc textbook on your head?", "curious, laughing"),
@@ -21,7 +22,7 @@ SFX = [sx("big_snip", "a1.snip+0.0", -2, "front"), sx("whoosh", "a1.whip-0.06", 
        sx("door_bang", "i1.burst+0.0", -1, "front"), sx("book_smack", "i2.slap+0.0", -1, "front"), sx("crowd_gasp", "i2.slap+0.25", -5, "front"), sx("xp_shutdown", "i3+0.10", -9)]
 HUD = [hud("HAIRLINE: 0/10", "red", "a1+0.0", "a2.end"), hud("AURA: -9999", "red", "b1+0.0", "b3.end"), hud("STEALTH: 95%", "green", "c1+0.0", "c4.end"), hud("STEALTH: 0%", "red", "d1+0.0", "d2.end"), hud("AURA: CRITICAL", "red", "e1+0.0", "e3.end"),
        hud("HUZZ DISTANCE: 2 FT", "red", "f1.meet+0.0", "f3.end"), hud("SPEECH CHECK: 5%", "red", "g1+0.0", "g3.end"), hud("SURVIVAL: 99%", "green", "h1+0.0", "h2.end"), hud("AURA: DELETED", "red", "i2.slap+0.0", "i3.end")]
-CAPS = [("01_leo", "MOM'S FREE", "KITCHEN HAIRCUT.", "on", "a2.end", None, None, None), ("02_leo", "EVERY GUY: FRESH FADE.", "YOU: BOWL CUT.", "You", "b3.end", None, "Every", None), ("03_leo", "HIDE FROM", "THE HUZZ.", "not", "c4.end", None, "Especially", None), ("04_tea", "NO HOODS IN", "THE BUILDING!", "inside", "d2.end", "side", "No", None),
+CAPS = [("01_leo", "THIRTY BUCKS", "ON HAIRCUTS…", "on", "a2.end", None, None, None), ("02_leo", "EVERY GUY: FRESH FADE.", "YOU: BOWL CUT.", "You", "b3.end", None, "Every", None), ("03_leo", "HIDE FROM", "THE HUZZ.", "not", "c4.end", None, "Especially", None), ("04_tea", "NO HOODS IN", "THE BUILDING!", "inside", "d2.end", "side", "No", None),
         ("05_leo", "FIXED IT MYSELF.", "NOW IT'S A BARCODE.", "it's", "e3.end", None, "fix", None), ("06_cru", "WHY IS A TEXTBOOK", "ON YOUR HEAD?", "on", "f3.end", "side", "why", None), ("07_leo", "POSTURE TRAINING!", "FOR YALE!", "For", "g3.end", None, "posture", None), ("08_leo", "SHE BOUGHT IT.", "WALK AWAY SLOW.", "walk", "h2.end", None, "buys", None),
         ("09_mom", "SHOW YOUR GIRLFRIEND", "MY FREE HAIRCUT!", "my", "i3.end", "mom", "show", None)]
 if __name__ == "__main__": import sys; Z.build(16, sys.modules["__main__"])

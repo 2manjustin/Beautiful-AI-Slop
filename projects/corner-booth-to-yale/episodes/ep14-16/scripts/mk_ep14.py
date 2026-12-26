@@ -1,6 +1,7 @@
 """mk_ep14.py -> config/ep14.json. Words, captions and HUD are the user's, word for word (script file of Episodes 1 to 19)."""
 import mkkit as Z; from mkkit import sx, hud
 TITLE = "The Special Brownie"; HEADLINE = "WRONG BROWNIE. YALE IN 10 MIN."
+HEAD = ('WRONG BROWNIE.', 'YALE IN 10 MIN.'); import headline; GRAPHICS = [dict(file=headline.draw("14", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
 LINES = [("01_leo", "Never eat a mystery brownie before Yale…", "voice over, fast, panicked"), ("02_leo", "…especially when your Zoom interview starts in ten. Other applicants hired private coaches. You're watching Booth Four melt like Jell-O.", "voice over, dry, urgent"),
          ("03_leo", "You chug five cups of hot tea and chew raw white rice to cancel it out. Zero effect.", "voice over, frantic"), ("04_mom", "Leo! Suit on! Your Yale guy is on Zoom right now!", "sharp"),
          ("05_yal", "So, tell me—why do you want to attend Yale?", "formal, polite"), ("06_leo", "Sir… isn't a fortune cookie just a crunchy envelope for destiny? Gravity's fake, bro.", "dead serious"),
@@ -21,7 +22,7 @@ SFX = [sx("foil_crinkle", "a1+0.0", -3, "front"), sx("whoosh", "a1.whip-0.06", -
        sx("rooster", "h1+0.0", -14), sx("gasp", "h1.jolt-0.02", -10), sx("victory_chime", "h2.ping+0.0", -6, "front"), sx("morning_chime", "h1+0.2", -11, "music", until="h3.end-0.2"), sx("whoosh", "i2-0.04", -8), sx("foil_crinkle", "i2+0.0", -5, "front"), sx("slurp_own", "i3.sip-0.02", -7, "front"), sx("bass_drop", "i3.wide-0.05", -6)]
 HUD = [hud("INTERVIEW: 10:00", "red", "a1+0.0", "b1.end"), hud("GRAVITY: 80%", "cyan", "b2+0.0", "b3.end"), hud("GRAVITY: 45%", "red", "c1+0.0", "c3.end"), hud("INTERVIEW: LIVE", "red", "d1+0.0", "d2.end"), hud("INTERVIEW: 4 / 10", "red", "e1+0.0", "e2.end"), hud("GRAVITY: FADING", "red", "f1+0.0", "f3.end"),
        hud("CONSCIOUSNESS: 0%", "red", "g1+0.0", "g3.end"), hud("INTERVIEW: 10/10 ✓", "green", "h2.ping+0.0", "i1.end"), hud("GRANDPA GRAVITY: 0%", "red", "i2+0.0", "i3.end")]
-CAPS = [("01_leo", "WRONG BROWNIE.", "YALE IN 10 MIN.", "before", "a2.end", None, None, None), ("02_leo", "OTHER KIDS: COACHES.", "YOU: WALLS MELTING.", "You're", "b3.end", None, "Other", None), ("03_leo", "5 CUPS TEA.", "ZERO EFFECT.", "Zero", "c3.end", None, "five", None), ("04_mom", "SUIT ON!", "ZOOM IS LIVE!", "Your", "d2.end", "mom", None, None),
+CAPS = [("01_leo", "MYSTERY BROWNIE", "BEFORE YALE…", "before", "a2.end", None, None, None), ("02_leo", "OTHER KIDS: COACHES.", "YOU: WALLS MELTING.", "You're", "b3.end", None, "Other", None), ("03_leo", "5 CUPS TEA.", "ZERO EFFECT.", "Zero", "c3.end", None, "five", None), ("04_mom", "SUIT ON!", "ZOOM IS LIVE!", "Your", "d2.end", "mom", None, None),
         ("05_yal", "WHY DO YOU", "WANT YALE?", "want", "e2.end", "side", "why", None), ("06_leo", "CRUNCHY ENVELOPE", "FOR DESTINY.", "for", "f3.end", None, "crunchy", None), ("07_leo", "WEBCAM MELTED.", "4 YEARS RUINED.", "certain", "g3.end", None, "webcam", None), ("08_leo", "\"MOST PHILOSOPHICAL", "APPLICANT EVER.\"", "applicant", "h3.end", None, "Most", None),
         ("09_leo", "GRANDPA,", "PUT THAT DOWN!!", "PUT", "i3.end", "yell", "Grandpa", None)]
 if __name__ == "__main__": import sys; Z.build(14, sys.modules["__main__"])
