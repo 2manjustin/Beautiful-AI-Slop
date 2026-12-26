@@ -29,6 +29,7 @@ Full list with evidence: `projects/USER_RULES.md`.
 - Never without asking: post, download software, change the words of a script, delete the user's files, lower quality to save time.
 - The user writes the scripts, chooses voices by ear and uploads the videos.
 - Samples first, full render after approval. Someone who did not build it grades from 1 to 10; redo anything under 8.
+- Length (user, 25 Dec 2026): the default floor is 45 s. A full cinematic emotional story may run 65 to 88 s, only when every sentence has its own distinct moving camera shot and there are no silent dead zones. A series with its own limit in `PROJECT.md` (Corner Booth to Yale: 45 s) keeps it.
 - Silence is not approval. Write down approvals with the user's words and the date.
 - Never remake, resize or replace approved pictures, voices or character sheets. A description is not a substitute for the original picture.
 
