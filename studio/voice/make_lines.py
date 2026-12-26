@@ -3,6 +3,7 @@
   python studio/voice/make_lines.py --project SLUG --episode ep04 --dry-run          show the plan, no model needed
   python studio/voice/make_lines.py --project SLUG --episode ep04                    8 takes of every line
   python studio/voice/make_lines.py --project SLUG --episode ep04 --line 6_name --takes 16
+  python studio/voice/run_takes.py  --project SLUG --episode ep04                    the same, but stops at a line when enough takes pass the word check
   python studio/voice/make_lines.py --project SLUG --episode ep04 --status           what exists, what is approved
   python studio/voice/make_lines.py --project SLUG --episode ep04 --approve 6_name FILE --user-words "yes, B is good"
 
@@ -25,12 +26,20 @@ def plan(P, ep, a):
 
 def identity(P, l):
     """what a take depends on; if one of these changes, old takes are stale"""
-    return dict(text=l["spoken"], language=l["language"], voice=V.sha256(P.voice(l["character"])[0])[:12])
+    d = dict(text=l["spoken"], language=l["language"], voice=V.sha256(P.voice(l["character"])[0])[:12]); c = P.acting(l)
+    if c: d["acting"] = V.hashlib.sha256((V.sha256(c[0]) + c[1]).encode()).hexdigest()[:12]
+    return d
 
 
 def is_done(R, P, l, n):
-    r = R.get(f"{l['id']}_t{n}")
-    return bool(r) and all(r.get(k) == v for k, v in identity(P, l).items())
+    r = R.get(f"{l['id']}_t{n}"); d = identity(P, l)
+    return bool(r) and all(r.get(k) == v for k, v in d.items()) and ("acting" in d or "acting" not in r)
+
+
+def passed(R, P, l, out):
+    """how many takes of this line, with today's words and voice, exist and passed check_words.py"""
+    ns = [int(k.rsplit("_t", 1)[1]) for k in R if k.rsplit("_t", 1)[0] == l["id"]]
+    return sum(is_done(R, P, l, n) and R[f"{l['id']}_t{n}"].get("ok") is True and (out / f"{l['id']}_t{n}.wav").exists() for n in ns)
 
 
 def paused(project):
@@ -45,6 +54,7 @@ def main():
     p.add_argument("--project", required=True); p.add_argument("--episode", required=True); p.add_argument("--line", action="append")
     p.add_argument("--takes", type=int, default=8); p.add_argument("--batch", type=int, default=4, help="takes made together; a different batch size gives different takes")
     p.add_argument("--seed", type=int, default=300, help="batch b uses seed+b (300 = the last released lines)"); p.add_argument("--max-new-tokens", type=int, default=300, help="length limit, about 12 per second")
+    p.add_argument("--until-pass", type=int, metavar="N", help="make only the next batch, and only for lines with fewer than N takes that passed check_words.py (used by run_takes.py)")
     p.add_argument("--skip-missing", action="store_true", help="leave out characters that have no locked voice")
     p.add_argument("--dry-run", action="store_true"); p.add_argument("--status", action="store_true")
     p.add_argument("--approve", nargs=2, metavar=("LINE", "FILE")); p.add_argument("--user-words", help="the user's own words of approval")
@@ -80,7 +90,11 @@ def main():
     if miss and not a.skip_missing: V.stop(f"no locked voice for: {', '.join(miss)}. Make one with design_voice.py, or use --skip-missing")
     L = [l for l in L if l["character"] not in miss]
     todo = [(l, b) for l in L for b in range(batches) if not all(is_done(R, P, l, b * a.batch + k + 1) and (out / f"{l['id']}_t{b * a.batch + k + 1}.wav").exists() for k in range(a.batch))]
-    if not todo: print("all takes exist already"); return
+    if a.until_pass:
+        todo = [(l, b) for l, b in todo if passed(R, P, l, out) < a.until_pass]; first = {}
+        for l, b in todo: first.setdefault(l["id"], b)
+        todo = [(l, b) for l, b in todo if b == first[l["id"]]]
+    if not todo: print("no more takes needed" if a.until_pass else "all takes exist already"); return
     V.share_the_card()
     old = out / "old" / time.strftime("%Y%m%d_%H%M%S")      # takes with other words are moved aside, never deleted
     for l, b in todo:
@@ -96,7 +110,11 @@ def generate(P, L, todo, R, out, a):
     for c in dict.fromkeys(l["character"] for l in L):
         clip, text, _ = P.voice(c); prompt[c] = m.create_voice_clone_prompt(ref_audio=clip.as_posix(), ref_text=text, x_vector_only_mode=False)
     for l, b in todo:
-        p = prompt[l["character"]]; home = p[0].ref_spk_embedding.float()
+        p = prompt[l["character"]]; home = p[0].ref_spk_embedding.float(); c = P.acting(l)
+        if c:      # how it is acted comes from this clip, who speaks from the locked voice
+            k = (str(c[0]), c[1], l["character"])
+            if k not in prompt: prompt[k] = m.create_voice_clone_prompt(ref_audio=c[0].as_posix(), ref_text=c[1], x_vector_only_mode=False); prompt[k][0].ref_spk_embedding = p[0].ref_spk_embedding
+            p = prompt[k]
         torch.manual_seed(a.seed + b); t = time.time()
         ws, sr = m.generate_voice_clone(text=[l["spoken"]] * a.batch, language=[l["language"]] * a.batch, voice_clone_prompt=p * a.batch, max_new_tokens=a.max_new_tokens)
         for k, w in enumerate(ws):

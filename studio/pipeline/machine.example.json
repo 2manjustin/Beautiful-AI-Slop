@@ -29,5 +29,10 @@
  "voice_command": ["C:/Program Files/Git/bin/bash.exe", "-c", "source '{voice_studio}/scripts/env.sh'; GPU_TEST=1 bash '{gpu_lock}' '{voice_python}' -X utf8 '{script}' '{job}'"],
 
  "_quality_floor": "Folder with the approved benchmark pictures (floor_F*.png, original_F*.png). Only used by finish_kit.check, not by the film commands.",
- "quality_floor": null
+ "quality_floor": null,
+
+ "_filming": "Only for filming in Roblox Studio (studio/film). film_root = one work folder per episode, film_root/ep10. The card queue is gpu_lock above; cpu_queue = the same for heavy processor work; bash = the program that runs these two scripts.",
+ "film_root": null,
+ "bash": null,
+ "cpu_queue": null
 }

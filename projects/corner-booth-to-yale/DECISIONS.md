@@ -116,3 +116,11 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Two sets of YouTube numbers | **Open.** Different uploads; the account was not checked | LOC-C-002 |
 | Origin of the first pennant clip | **Open**, matters only for rights | EXP-05-C-007, EXP-06-C-003 |
 | Copy the 60 GB work folder | "Not now" | LOC-D-014 |
+
+## 2026-12-25: faster production, first step
+| Point | Valid now | Evidence |
+|---|---|---|
+| Backups and quick wins | Approved: "Yea lets do this Backups and quick wins (my pick) ... I show you the result before doing more." Asset library, set packages and the batch runner are **not** approved yet | user, 2026-12-25, optimisation thread |
+| Same picture, sound, panels and captions | Kept: Episode 9 built again with the new finish program is identical in sound and in all 985 pictures of the full-size film (79 s instead of 115 s) | measured 2026-12-25 |
+| Old tools | Stay in `tools_backup/` until the new way has finished one full episode | plan the user approved |
+| Several shots per Roblox Studio start | Built and tested with stand-ins (`studio/film/README.md`). Not yet tried on the PC | Claude, 2026-12-25 |

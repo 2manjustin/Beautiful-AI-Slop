@@ -152,7 +152,8 @@ class SameAsOriginal(Base):
         for e in ("ep02", "ep03", "ep04"): os.makedirs(f"{P}/episodes/{e}"); shutil.copyfile(f"{ORIGINAL}/config/{e}.json", f"{P}/episodes/{e}/config.json")
         c.env.update(STUDIO_WHISPER_PYTHON=sys.executable, STUDIO_PATH_MAP=json.dumps({"D:/AI slop for claude": c.root + "/pc"})); S.shot(c.root + "/pic", 1, (90, 60, 50), 1)
     def both(self, e, *more):
-        a, b = f"{self.root}/{e}_old.json", f"{self.root}/{e}_new.json"; P = [subprocess.Popen([sys.executable, "-X", "utf8", HERE + "/dump_state.py", code, ref, out, *more], env=self.env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for code, ref, out in ((self.O + "/scripts", e, a), (PIPE, "old/" + e, b))]
+        import glob; f = next(iter(glob.glob("/usr/share/fonts/**/DejaVuSans-Bold.ttf", recursive=True)), None) if os.name != "nt" else None; same = dict(self.env, STUDIO_FONT_SEMI=f, STUDIO_FONT_BOLD=f) if f else self.env      # without Segoe the original falls back to this font, the newer code to Inter
+        a, b = f"{self.root}/{e}_old.json", f"{self.root}/{e}_new.json"; P = [subprocess.Popen([sys.executable, "-X", "utf8", HERE + "/dump_state.py", code, ref, out, *more], env=same, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for code, ref, out in ((self.O + "/scripts", e, a), (PIPE, "old/" + e, b))]
         for p in P: out = p.communicate()[0]; self.assertEqual(p.returncode, 0, out[-3000:])
         a, b = J(a), J(b); self.assertEqual(set(a), set(b)); [self.assertEqual(a[k], b[k], f"{e}: {k}") for k in a]; return a
     def test_timing_captions_hud(self):

@@ -2,7 +2,9 @@
    render_episode.py EP --preview    540x960 in seconds: finished frames where they exist, else the newest test, else a card -> build/SERIES/EP/preview.mp4
    render_episode.py EP --final      1080x1920, only finished frames, everything checked before and after -> build/SERIES/EP/final/{EP}.mp4, {EP}_phone.mp4 (under 30 MB), {EP}.srt
 Both take sound, HUD and captions from projects/SERIES/episodes/EP/config.json. Every shot is kept: only what changed is made again. --no-audio skips the sound (picture timing only)."""
-import glob, os, shutil, subprocess, sys, time
+import glob, multiprocessing, os, shutil, subprocess, sys, time
+from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
 sys.dont_write_bytecode = True; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + "/lib")
 import machine, manifest as M; from manifest import ROOT, J, dump, sha
 machine.activate()
@@ -31,21 +33,39 @@ def pictures(c, final_only):
             except OSError: pass
     return (snap, "test") if full(snap) else (None, "CARD")
 def local(items, c, L): return [dict(q, t0=q["t0"] - c["start"], t1=q["t1"] - c["start"]) for q in items if q["t1"] > c["start"] + .02 and q["t0"] < c["start"] + L - .02]
-def caption_layer(q, W, Ht):
-    """caption picture and its place (left, top); one size for preview and final"""
-    import finish_kit as K; keep = K.SAFE["sub_width"], K.SAFE["sub_base"]; K.SAFE["sub_width"] = q["w"]; h = round(Ht * q["size"])
-    try: L, y0 = K.sub_layer.__wrapped__(q["text"], W, h, q["color"], None)
+@lru_cache(64)
+def words_layer(text, W, Ht, size, color, w, y, x, plate):
+    """caption picture and its place (left, top); one size for preview and final. Drawn once, then used for every frame that shows it"""
+    import finish_kit as K; keep = K.SAFE["sub_width"], K.SAFE["sub_base"]; K.SAFE["sub_width"] = w; h = round(Ht * size)
+    try: L, y0 = K.sub_layer.__wrapped__(text, W, h, color, None)
     finally: K.SAFE["sub_width"] = keep[0]
-    return L, round((q.get("x", .5) - .5) * W), round(Ht * q["y"]) + y0 - round(h * keep[1])
-def graphic_layer(g, W, Ht):
-    from PIL import Image; im = Image.open(g["file"]).convert("RGBA"); w = round(W * g["w"]); im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS); return im, round(g["xy"][0] * W - im.width / 2), round(g["xy"][1] * Ht - im.height / 2)
+    if plate:      # "plate": .6 = dark plate behind the words, for captions that stand on other writing
+        from PIL import Image, ImageDraw; b = L.getchannel("A").point(lambda v: 255 * (v > 200)).getbbox(); m = round(h * .0115); P = Image.new("RGBA", L.size, (0, 0, 0, 0)); ImageDraw.Draw(P).rounded_rectangle((max(0, b[0] - m), max(0, b[1] - m), min(L.width - 1, b[2] + m), min(L.height - 1, b[3] + m)), m, fill=(22, 14, 10, round(255 * plate))); L = Image.alpha_composite(P, L)
+    return L, round((x - .5) * W), round(Ht * y) + y0 - round(h * keep[1])
+def caption_layer(q, W, Ht): return words_layer(q["text"], W, Ht, q["size"], q["color"], q["w"], q["y"], q.get("x", .5), q.get("plate"))
+@lru_cache(16)
+def picture_layer(file, w): from PIL import Image; im = Image.open(file).convert("RGBA"); return im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+def graphic_layer(g, W, Ht): im = picture_layer(g["file"], round(W * g["w"])); return im, round(g["xy"][0] * W - im.width / 2), round(g["xy"][1] * Ht - im.height / 2)
 def frame(j):
-    src, dst, t, subs, hud = j; import finish_kit as K; from PIL import Image; im = Image.open(src).convert("RGB"); 
+    """one finished picture with HUD and captions, as raw colours for the encoder"""
+    src, t, subs, hud = j; import finish_kit as K; from PIL import Image; im = Image.open(src).convert("RGB")
     if im.size != (1080, 1920): raise SystemExit(f"STOP: {src} is {im.size[0]}x{im.size[1]}, a final needs 1080x1920")
     im = K.overlay(im, t, (), hud)
     for q in subs:
         if q["t0"] <= t < q["t1"]: L, x, y = (graphic_layer if "file" in q else caption_layer)(q, *im.size); im.paste(L, (x, y), L)
-    im.save(dst + ".part", "PNG", compress_level=1); os.replace(dst + ".part", dst)
+    return im.tobytes()
+def encode(ex, jobs, fps, out):
+    """pictures go straight from memory into the encoder: no temporary PNG files. At most 24 pictures wait in memory (150 MB)"""
+    import tempfile
+    with tempfile.TemporaryFile() as log:
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-nostdin", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-video_size", "1080x1920", "-framerate", str(fps), "-i", "pipe:0", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264", "-threads", "3", "-preset", "medium", "-crf", "14", *BT, out], stdin=subprocess.PIPE, stderr=log)
+        try:
+            for k in range(0, len(jobs), 24):
+                for b in ex.map(frame, jobs[k:k + 24], chunksize=2): p.stdin.write(b)
+            p.stdin.close()
+        except BrokenPipeError: pass
+        except BaseException: p.kill(); p.wait(); raise
+        if p.wait(): log.seek(0); raise SystemExit("STOP: ffmpeg: " + log.read().decode("utf-8", "replace")[-800:])
 def make(E, final):
     t0 = time.time(); O = f"{E.build}/{'final' if final else 'preview'}"; os.makedirs(O, exist_ok=True); subs, hud, gr = E.captions(), E.hud(), E.graphics(); S = []; bad = []; lost = sorted({g["file"] for g in gr if not os.path.exists(g["file"])}); me = sha(open(__file__, encoding="utf-8").read(), open(H + "/lib/finish_kit.py", encoding="utf-8").read())
     if lost and final: raise SystemExit("STOP: these graphics are missing: " + ", ".join(lost))
@@ -55,15 +75,13 @@ def make(E, final):
         if final and not d: bad.append(c["id"])
         print(f"  {c['id']:4} {c['start']:6.2f} s {N:4} frames  {kind:20} " + " / ".join(q.get("text", "[picture]") for q in s) + ("  | " + " > ".join(p["title"] for p in h) if h else ""))
     if bad: raise SystemExit("STOP, not finished yet: " + " ".join(bad) + "\n" + "\n".join(f"  {c['id']}: {kind}, looked in {c['pictures'].get('final') or '(no folder in the settings file)'}" for c, d, kind, _, _ in S if not d))
-    made = 0
+    made = 0; pool = None
     for c, d, kind, s, h in S:
         N = c["frames"]; v = f"{O}/{c['id']}.mkv"; key = sha(me, d, kind, N, d and [os.path.getmtime(f"{d}/{f:04d}.png") for f in range(1, N + 1)], s, h)
         if os.path.exists(v) and os.path.exists(v + ".json") and J(v + ".json") == key: continue
         made += 1; w = f"{O}/{c['id']}"; shutil.rmtree(w, ignore_errors=True); os.makedirs(w)
         if final:
-            from concurrent.futures import ProcessPoolExecutor
-            with ProcessPoolExecutor(3) as ex: list(ex.map(frame, [(f"{d}/{f:04d}.png", f"{w}/{f:04d}.png", (f - 1) / E.fps, s, h) for f in range(1, N + 1)], chunksize=4))
-            ff("-framerate", E.fps, "-i", w + "/%04d.png", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264", "-threads", 3, "-preset", "medium", "-crf", 14, *BT, v + ".part.mkv")
+            pool = pool or ProcessPoolExecutor(3, multiprocessing.get_context("spawn")); encode(pool, [(f"{d}/{f:04d}.png", (f - 1) / E.fps, s, h) for f in range(1, N + 1)], E.fps, v + ".part.mkv")
         else:
             import finish_kit as K; from PIL import Image, ImageDraw; W, Ht = 540, 960; I = []; F = []; last = "[v0]"
             if d: I += ["-framerate", E.fps, "-start_number", 1, "-i", d + "/%04d.png"]
@@ -76,6 +94,7 @@ def make(E, final):
             for n, (L, x, y, q) in enumerate(layers, 1): L.save(f"{w}/l{n}.png"); I += ["-i", f"{w}/l{n}.png"]; F.append(f"{last}[{n}:v]overlay={x}:{y}:enable='between(t,{max(0, q['t0']):.3f},{q['t1'] - .001:.3f})'[v{n}]"); last = f"[v{n}]"
             ff(*I, "-filter_complex_threads", 3, "-filter_complex", ";".join(F) + f";{last}format=yuv420p[o]", "-map", "[o]", "-frames:v", N, "-r", E.fps, "-c:v", "libx264", "-threads", 3, "-preset", "ultrafast", "-crf", 26, v + ".part.mkv")
         os.replace(v + ".part.mkv", v); dump(v + ".json", key); shutil.rmtree(w, ignore_errors=True)
+    if pool: pool.shutdown()
     open(O + "/join.txt", "w").write("".join(f"file '{c['id']}.mkv'\n" for c in E.shots)); out = f"{O}/{E.name}.mp4" if final else f"{E.build}/preview.mp4"; wav = f"{E.build}/audio/mix.wav"; snd = "--no-audio" not in sys.argv
     A = ["-i", wav, "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "256k" if final else "128k"] if snd else []
     ff("-f", "concat", "-safe", 0, "-i", O + "/join.txt", *A, "-c:v", "copy", "-t", f"{E.length:.4f}", "-movflags", "+faststart", out + ".part.mp4"); os.replace(out + ".part.mp4", out)

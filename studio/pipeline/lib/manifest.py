@@ -44,6 +44,9 @@ def caption_split(S, W, red, limit=42):
     o, e = [], n
     while e: a = best[e][1]; o.append((a, e - 1)); e = a
     return o[::-1]
+def parts(n, k):
+    """captions.parts: {line: [words in each caption]} = breaks set by hand (only with captions.strict)"""
+    assert sum(n) == k, f"captions.parts: {n} does not add up to {k} words"; return [(sum(n[:i]), sum(n[:i + 1]) - 1) for i in range(len(n))]
 class Episode:
     def __init__(s, ep, voices=True):
         s.project, s.series, s.name, s.path = machine.locate(ep); s.ref = ep; s.folder = os.path.dirname(s.path)
@@ -100,7 +103,7 @@ class Episode:
                 if G and G[-1]["w"][-1][-1] not in ".?!—" and red == G[-1]["red"] and len(" ".join(G[-1]["w"] + [w])) <= mx * 1.7 and not (G[-1]["w"][-1][-1] == "," and len(" ".join(G[-1]["w"]) + " " + clause) > mx * 1.3): G[-1]["w"].append(w); G[-1]["b"] = q[2]
                 else: G.append(dict(a=q[1], b=q[2], w=[w], red=red))
             strict = s.d.get("captions", {}).get("strict"); strict = strict is True or l["id"] in (strict or [])
-            if strict: R = [any(a <= k <= b for a, b in l["scream"]) if l.get("scream") else bool(l.get("yell")) or (yell is not None and k >= next((n for n, x in enumerate(S) if plain(x) == yell), len(S))) for k in range(len(S))]; G = [dict(a=W[a][1], b=W[b][2], w=S[a:b + 1], red=R[a]) for a, b in caption_split(S, W, R)]
+            if strict: R = [any(a <= k <= b for a, b in l["scream"]) if l.get("scream") else bool(l.get("yell")) or (yell is not None and k >= next((n for n, x in enumerate(S) if plain(x) == yell), len(S))) for k in range(len(S))]; G = [dict(a=W[a][1], b=W[b][2], w=S[a:b + 1], red=R[a]) for a, b in (parts(s.d["captions"]["parts"][l["id"]], len(S)) if l["id"] in s.d["captions"].get("parts", {}) else caption_split(S, W, R))]
             i = 0
             while not strict and i < len(G) and len(G) > 1:
                 N = [x for x in (i - 1, i + 1) if 0 <= x < len(G) and G[x]["red"] == G[i]["red"] and len(" ".join(G[x]["w"] + G[i]["w"])) <= mx * 1.7]
@@ -110,8 +113,11 @@ class Episode:
                 a = g["a"] - .04; b = G[n + 1]["a"] - .04 if n + 1 < len(G) else min(s.length, g["b"] + .25); near = [c for c in cuts if a < c < a + .3 and g["b"] > c + .3]; tail = [c for c in cuts if g["b"] <= c + .02 < b]; b = tail[0] if tail and g is G[-1] else b      # never hangs over into the next shot
                 if near: a = near[0]; out and out[-1]["line"] == l["id"] and out[-1].update(t1=a)
                 out.append(dict(line=l["id"], who=l["character"], t0=round(max(0, a), 3), t1=round(b, 3), text=" ".join(g["w"]).replace("— ", "—"), color=st["colors"].get("yell" if g["red"] else l["character"], st["colors"]["other"])))
-        over = {o["line"]: o for o in s.d.get("captions", {}).get("overrides", [])}
-        for q in out: q.update(size=st["size"], y=st["y"], w=st["w"]); q.update({k: v for k, v in over.get(q["line"], {}).items() if k in ("size", "y", "w", "x")})
+        fx = s.d.get("captions", {}).get("fixed", [])      # "fixed": [{line, text, from, to, color?}]: caption texts the user wrote; they replace the automatic captions of that line
+        if fx: ids = {f["line"] for f in fx}; out = sorted([q for q in out if q["line"] not in ids] + [dict(line=f["line"], who=s.lines[f["line"]]["character"], t0=round(s.t(f["from"]), 3), t1=round(s.t(f["to"]), 3), text=f["text"], color=st["colors"].get(f.get("color") or s.lines[f["line"]]["character"], st["colors"]["other"])) for f in fx], key=lambda q: q["t0"])
+        over = {o["line"]: o for o in s.d.get("captions", {}).get("overrides", []) if "text" not in o}; part = [o for o in s.d.get("captions", {}).get("overrides", []) if "text" in o]      # "text": only captions of that line that are in this list of texts
+        for q in out: q.update(size=st["size"], y=st["y"], w=st["w"]); q.update({k: v for k, v in over.get(q["line"], {}).items() if k in ("size", "y", "w", "x", "color", "plate")})
+        for q in out: [q.update({k: v for k, v in o.items() if k in ("size", "y", "w", "x", "t0", "color", "plate")}) for o in part if o["line"] == q["line"] and q["text"] in o["text"]]
         for a, b in zip(out, out[1:]): a["t1"] = min(a["t1"], b["t0"])
         return out
     def graphics(s): return [dict(g, file=s.find(g["file"]), t0=s.t(g["from"]), t1=s.t(g["to"])) for g in s.d.get("graphics", [])]      # own pictures on top: {"file", "from", "to", "xy": [centre x, y], "w": width 0-1}
