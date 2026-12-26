@@ -96,7 +96,10 @@
         "review": {"status": "not_started"},
         "publish": {"status": "not_started"}
       }
-    }
+    },
+    {"id": "ep14", "title": "The Special Brownie", "status": "in_progress", "files": {"folder": "episodes/ep14-16/ep14", "script": "episodes/ep14-16"}, "stages": {"script": {"status": "done"}, "voices": {"status": "done"}, "stills": {"status": "done"}, "motion": {"status": "done"}, "finals": {"status": "done"}, "sound": {"status": "done"}, "captions": {"status": "done"}, "assembly": {"status": "done"}, "review": {"status": "in_progress", "note": "Shown to viewers as Episode 11. Independent grade 6 of 10 on 2026-12-26, waits for the user's word"}, "publish": {"status": "not_started"}}},
+    {"id": "ep15", "title": "Four Monsters, Zero Sleep", "status": "in_progress", "files": {"folder": "episodes/ep14-16/ep15", "script": "episodes/ep14-16"}, "stages": {"script": {"status": "done"}, "voices": {"status": "done"}, "stills": {"status": "done"}, "motion": {"status": "done"}, "finals": {"status": "done"}, "sound": {"status": "done"}, "captions": {"status": "done"}, "assembly": {"status": "done"}, "review": {"status": "in_progress", "note": "Shown to viewers as Episode 12. Independent grade 6 of 10 on 2026-12-26, waits for the user's word"}, "publish": {"status": "not_started"}}},
+    {"id": "ep16", "title": "The Free Haircut", "status": "in_progress", "files": {"folder": "episodes/ep14-16/ep16", "script": "episodes/ep14-16"}, "stages": {"script": {"status": "done"}, "voices": {"status": "done"}, "stills": {"status": "done"}, "motion": {"status": "done"}, "finals": {"status": "done"}, "sound": {"status": "done"}, "captions": {"status": "done"}, "assembly": {"status": "done"}, "review": {"status": "in_progress", "note": "Shown to viewers as Episode 13. Independent grade 6.5 of 10 on 2026-12-26, waits for the user's word"}, "publish": {"status": "not_started"}}}
   ],
   "approvals": [
     {"id": "A-format", "what": "Vertical video", "strength": "confirmed", "evidence": "User: \"Vertical\" (EXP-02-D-003)"},
