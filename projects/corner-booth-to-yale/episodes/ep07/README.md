@@ -59,3 +59,7 @@ String lights at 36 to 38 s spaced out (48 frames rendered again), film rebuilt,
 Scheduled on 2026-12-25 for 2026-12-26, 4 PM New York (approval A-daily-4pm). Cover: Leo's shocked face at 27.145 s. Buffer asset `6b2ea3ddc7a957245202915a`.
 - TikTok post `6b2ea5203b7750b7eaa2bc2a`, Instagram reel `6b2ea521b153ef714d3fb151`, both marked as AI-made.
 - YouTube Short, live since 2026-12-25, 8 PM New York: https://www.youtube.com/shorts/ASj7gXNaUwc (Buffer post `6b2efa02b240e18b87b3ae4e`). The AI label was set in Buffer, but Buffer shows it off since publishing; the user can turn it on in YouTube Studio.
+
+Live on 2026-12-26 at 11:05 AM New York, not 4 PM: the plan changed to three episodes a day (project thread "Post three Leo episodes daily"). The posted file has a new cover picture added at the very end (56.2 s, Buffer asset `6b2f5fb41f019993af9709d6`). AI label on for both.
+- TikTok: https://tiktok.com/@leonightshifttoyale/video/7723644000401362190
+- Instagram: https://www.instagram.com/reel/DhavPR1hVom/
