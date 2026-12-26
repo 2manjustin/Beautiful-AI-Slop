@@ -110,7 +110,7 @@ def b3(s):      # the booth sways; the walls themselves are bent in the finished
     s.face(f, -9, "redder_uhoh"); s.face(f, .9, "redder_terrified"); eye = (.3, -7, 4.2); s.light(eye, (.15, 1.5, 3.8), [(.15, 1.8, 3.9)]); s.camk(0, (.35, -6.6, 4.0), (.15, 1.6, 3.95), 34); s.camk(3.0, (.05, -5.6, 3.9), (.15, 1.6, 3.95), 34)
 # ---------------------------------------------------------------- the fix
 def c1(s):      # five teacups, one after the other, the empty ones fly; the hand holds the cup at its side so the cup stays visible
-    f = seat(s); D = s.b.get("cup", .35); C = [P7.tea_cup(f"c{i}") for i in range(5)]; X = [(-.45, -.35), (.10, -.45), (.62, -.40), (1.12, -.20), (1.55, .10)]; order = [3, 1, 4, 0, 2]; r = random.Random(3); fly = [V(r.uniform(-1, 1), 0, 0) for _ in C]; mouth = lambda: f.head.matrix_world @ V(0, -.80, .34)
+    f = seat(s); D = s.b.get("cup", .35); C = [P7.tea_cup(f"c{i}") for i in range(5)]; [setattr(o, "scale", o.scale * .84) for o in C]; X = [(-.45, -.35), (.10, -.45), (.62, -.40), (1.12, -.20), (1.55, .10)]; order = [3, 1, 4, 0, 2]; r = random.Random(3); fly = [V(r.uniform(-1, 1), 0, 0) for _ in C]; mouth = lambda: f.head.matrix_world @ V(0, -.80, .34)
     for n in range(6):
         t = n * D; q = "R" if n % 2 == 0 else "L"; x = 1 if q == "R" else -1
         for dt, h, k in ((.0, 10, 0), (.40 * D, -16, 1), (.80 * D, -20, 1)):
@@ -121,7 +121,7 @@ def c1(s):      # five teacups, one after the other, the empty ones fly; the han
             o = C[i]; t0 = n * D; u = t - t0; x = 1 if n % 2 == 0 else -1; h_ = V(-x * -.55, .55, 3.3)
             if u < .10 * D: o.location = (*X[i], TZ); o.rotation_euler = (0, 0, 0)
             elif u < D: h = f.props["hand" + "RL"[n % 2]].matrix_world.translation; w = sm((u / D - .10) / .3); o.location = V(*X[i], TZ).lerp(h + V(-x * .62, -.30, -.10), w); o.rotation_euler = RD(-58 * sm((u / D - .30) / .3), 0, 0)
-            else: v = min(1, (u - D) / .22); o.location = h_.lerp(V(-.86, -.30, TZ + .42 + .27 * n), v) + V(0, 0, 1.1 * math.sin(math.pi * v) * (1 - v * .5)); o.rotation_euler = RD(180 * v, 0, 20 * n * v)      # empty: it joins the tower, upside down
+            else: v = min(1, (u - D) / .22); o.location = h_.lerp(V(-.86, -.30, TZ + .36 + .23 * n), v) + V(0, 0, 1.1 * math.sin(math.pi * v) * (1 - v * .5)); o.rotation_euler = RD(180 * v, 0, 20 * n * v)      # empty: it joins the tower, upside down
     s.hooks.append(go); s.face(f, -9, "red_frantic"); [s.face(f, n * D + .36 * D, "red_squint" if n % 2 else "red_frantic", "OH") for n in range(5)]; [s.face(f, n * D, "red_frantic") for n in range(1, 5)]
     eye = (.2, -6, 4.2); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -5.2, 4.15), (.15, 1.2, 3.30), 40); s.camk(2.0, (.2, -4.4, 4.05), (.15, 1.2, 3.42), 40)
 def c2(s):      # dry white rice, straight into the mouth
@@ -196,11 +196,11 @@ def f2(s):      # to the cookie, dead serious
     f = seat(s, "b"); c = fcookie("fc", 1.0); [hamlet(s, f, t, 1, b) for t, b in ((0, 0), (.5, .10), (1.0, 0), (1.6, .10), (2.2, 0))]; s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.10, -.22, .60)), setattr(c, "rotation_euler", RD(0, 16 + 5 * math.sin(t * 5), 10 + 10 * math.sin(t * 3)))))
     talk(s, f, "red_for_yale" if 0 else "red_focused", "1406"); eye = (-.3, -5.2, 3.9); s.light(eye, (.5, 1.4, 3.8), [(.15, 1.8, 3.9), (1.2, .8, 3.8)]); s.camk(0, (-.35, -4.9, 3.75), (.86, 1.4, 3.66), 40); s.camk(2.2, (-.30, -4.4, 3.8), (.90, 1.4, 3.70), 40)
 def f3(s):      # everything on the table floats, so does he
-    f = seat(s, "b"); L0 = f.root.location.copy(); g, sp = desk(s, "call", (), (-.95, -.10, TZ), 160); T = s.b.get("float", .10); O = [(g, V(-.95, -.10, TZ), 1.15, (8, 14, 160))]; fc = fcookie("fc", 1.1); O.append((fc, V(1.30, .15, TZ + .4), .75, (10, -25, 12)))
-    for i, (x, y) in enumerate(((.35, -.35), (1.05, -.45), (-.30, .35))): o = P7.tea_cup(f"c{i}"); O.append((o, V(x, y, TZ), 1.15 + .55 * i, (30 + 20 * i, -40 + 30 * i, 0)))
+    f = seat(s, "b"); L0 = f.root.location.copy(); g, sp = desk(s, "call", (), (-.95, -.10, TZ), 160); T = s.b.get("float", .10); O = [(g, V(-.95, -.10, TZ), 1.15, (8, 14, 160))]; fc = fcookie("fc", 1.1); O.append((fc, V(1.75, .20, TZ + .4), .55, (10, -25, 12)))
+    for i, (x, y) in enumerate(((.20, -.45), (.92, -.70), (-.30, .35))): o = P7.tea_cup(f"c{i}"); O.append((o, V(x, y, TZ), (.70, 1.95, 2.25)[i], (30 + 20 * i, -40 + 30 * i, 0)))
     ch = K.get("chopsticks", id="chp"); O.append((ch, V(.6, .4, TZ + .1), 1.9, (70, 30, 40)))
     def go(t):
-        u = sm((t - T) / 1.5); D_ = (-.25, .22, 1.15, .42, -1.10, .85)      # they drift apart, his face stays free
+        u = sm((t - T) / 1.5); D_ = (-.25, -.12, .42, .75, -1.10, .85)      # they drift apart, his face stays free, nothing touches
         for i, (o, p, h, r) in enumerate(O): o.location = p + V((D_[i] + .08 * math.sin(t * 2 + i)) * u, 0, h * u + .10 * math.sin(t * 3 + i) * u); o.rotation_euler = RD(r[0] * u, r[1] * u, r[2])
     s.hooks.append(go)
     for t, z in ((0, 0), (T, 0), (T + 1.4, .62), (3, .70)): k = z / .7; A.zero(f); f.root.location = L0 + V(0, 0, z); f.torso.rotation_euler = RD(-6 * k, 5 * k, 0); f.head.rotation_euler = RD(-6 * k, 6 * k, 0); A.upd(); [hand(f, q, loc(f, x * (1.1 + .75 * k), -.45, 2.2 + 1.25 * k), (x, -.2, .4 * k), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
