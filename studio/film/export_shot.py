@@ -150,7 +150,18 @@ def emitpart(name,P,Nn,UV,tri,kind,extra):
     for s in range(0,len(tri),MAXT):
         t=tri[s:s+MAXT];u=t.reshape(-1);q=np.concatenate([np.round(P[u],4),np.round(Nn[u],2),np.round(UV[u],4)],1);_,ix,inv=np.unique(q,axis=0,return_index=True,return_inverse=True);yield u[ix],inv.reshape(-1,3).astype(np.uint16)
 # deforming parts (paper, ribbons, cloth): measured at the frame where they are most open, with room for every frame
-REF={};BOX={};DO=[o for o in objs if deform(o) or o.name=='fuse8_rope']
+def ptsmove():
+    """names of meshes whose points a scene hook moves by itself (hood of The Free Haircut): deform() cannot see those"""
+    A0={};M=set()
+    for f in sorted({F0+round((F1-F0)*k/12) for k in range(13)}):
+        FS(f)
+        for o in objs:
+            if o.type!='MESH' or o.name in M: continue
+            q=np.empty(len(o.data.vertices)*3,np.float32);o.data.vertices.foreach_get('co',q);k=(o.data.name,len(q));a=A0.setdefault(o.name,(k,q))
+            if a[0]==k and len(q) and np.abs(a[1]-q).max()>1e-4: M.add(o.name)
+    return M
+MOVED=ptsmove();say('points moved by a hook',sorted(MOVED)[:12])
+REF={};BOX={};DO=[o for o in objs if deform(o) or o.name=='fuse8_rope' or o.name in MOVED]
 def scl(o): L0=split(mats[o.name][0])[2];return any(np.abs(split(m)[2]-L0).max()>1e-3 for m in mats[o.name])
 DO+=[o for o in objs if o not in DO and scl(o)];AR={};AREA={}
 for f in range(F0,F1+1):
