@@ -30,11 +30,11 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 29,
+   "frames": 26,
    "visual": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
    "prompt": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
    "beats": {
-    "whip": 0.867
+    "whip": 0.767
    },
    "pictures": {
     "final": "/tmp/e11/film/a1/graded",
@@ -46,7 +46,7 @@
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 28,
+   "frames": 25,
    "visual": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
    "prompt": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
    "beats": {},
@@ -60,7 +60,7 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 97,
+   "frames": 88,
    "visual": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
    "prompt": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
    "beats": {},
@@ -74,7 +74,7 @@
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 34,
+   "frames": 32,
    "visual": "Phone: Devon and friends cheer under disco lights, 2027!!",
    "prompt": "Phone: Devon and friends cheer under disco lights, 2027!!",
    "beats": {},
@@ -88,7 +88,7 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 28,
+   "frames": 26,
    "visual": "Fifty white bags crash down over Booth Four, fireworks in the window.",
    "prompt": "Fifty white bags crash down over Booth Four, fireworks in the window.",
    "beats": {},
@@ -769,7 +769,7 @@
  "music_mute_windows": [
   {
    "before": "b1",
-   "seconds": 1.9,
+   "seconds": 1.7,
    "why": "no music in the hook"
   },
   {

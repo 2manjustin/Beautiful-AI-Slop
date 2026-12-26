@@ -8,6 +8,7 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "Two minutes left. You sprint into freezing traffic, slide onto his hood at a red light, and rip open the bag.", "voice over, breathless"),
          ("08_leo", "Charger plugged into his dashboard. Screen wakes up. Eleven fifty-nine—scholarship submitted.", "voice over, triumphant"),
          ("09_leo", "Happy New Year! Wait—why's the light green?! STOP DRIVING, I'M STILL ON YOUR HOOD!", "hyped, then pure terror")]
+FILMED = dict(a1=27, a2=49, b1=92, b2=53, b3=70)      # pictures filmed before the wording of lines 1 and 2 changed
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .95, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),
          ("04 Backfires", "04_mei", .10, .50, [("d1", None, 0), ("d2", "heavy", -.05), ("d3", "Order", -.05)]), ("05 Crisis Doubles", "05_leo", .30, .16, [("e1", None, 0), ("e2", "Battery's", -.05), ("e3", "where", -.08)]),
@@ -26,6 +27,8 @@ def build():
     w = lambda i, k, e=1: W[i][0][ix(i, k)][e]; shots, at, bt, st = [], {}, {}, {}
     for name, i, lead, tail, S in BEATS:
         n = round((lead + W[i][1] + tail) * FPS) if i else round(.5 * FPS); c = [0] + [round((lead + w(i, k) + d) * FPS) for _, k, d in S[1:]] + [n]
+        for j, (q, _, _) in enumerate(S): c[j + 1] = min(c[j + 1], c[j] + FILMED.get(q, 9999))      # never longer than what was filmed
+        if i and c[-1] / FPS < lead + W[i][1] - .01: raise SystemExit(f"STOP {i}: the line is {lead + W[i][1] - c[-1] / FPS:.2f} s longer than its filmed pictures")
         if i: at[i] = f"{S[0][0]}+{lead}"
         for (s, _, _), a, b in zip(S, c, c[1:]): shots.append(dict(id=s, beat=name, frames=b - a, visual=VIS[s])); bt[s] = {}; st[s] = (i, a / FPS - lead if i else 0)
     T = lambda s, k, d=0, e=1: round(w(st[s][0], k, e) - st[s][1] + d, 3)      # second of the shot at which a word starts (e=2: ends)
@@ -59,6 +62,7 @@ def build():
         z = 1.25
         while z > .8 and K.font(round(.0325 * 1920 * z)).getlength(q["text"]) > .755 * 1080: z = round(z - .05, 2)
         if z < 1.25: d["captions"]["overrides"].append(dict(line=q["line"], text=[q["text"]], size=z, w=.76))
+    d["captions"]["overrides"].append(dict(line="01_leo", text=["= BELT TO ASS."], y=.545))      # above the laptop, so that 2% BATTERY can be read
     save = lambda: json.dump(d, open(f"{R}/config/ep11.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False); save(); E = M.Episode("ep11")
     for z in d["music_mute_windows"]: z["seconds"] = min(z["seconds"], int(E.t(z["before"]) * 1000) / 1000)
     save(); print(f"{E.length:.2f} s"); [print(f"  {s['id']:4} {s['start']:6.2f}  {s['length']:.2f}  {s['frames']}  {s['beats']}") for s in E.shots]
