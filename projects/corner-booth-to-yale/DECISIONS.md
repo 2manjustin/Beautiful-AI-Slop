@@ -142,3 +142,6 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
 | Voices of the Yale interviewer (Episode 14) and the delivery driver (Episode 15) | Voice 1 of 3 for both (takes `1405_yal_pb`, `1504_drv_pb`). The user answered "ok sure toi eveeryrhtung but the pc back" to "If voice 1 is fine for both, nothing changes" | user, 2026-12-26 07:42 UTC, project chat |
 | Headline of the first 3.5 s | Drawn at the top under the game panel (`ep14-16/scripts/headline.py`); the caption of line 1 shows spoken words instead of repeating it | Claude, from the user's rulebook rule 2 |
+| Small choices for the night of December 26 to 27 | The user: "Im goign to sleep now and i automatically approve whaetver you do". Looks and small choices are decided without asking; the finished films are still shown before posting | user, 2026-12-26 08:05 UTC, project chat |
+| Red eyes in Episode 14 | Shots b3 and c3 also have bloodshot whites (`redder_` faces), because the script says the eyes only get redder | Claude, after the independent check |
+| Energy drink cans in Episode 15 | Neon green and violet, so they look like no real brand | Claude, after the independent check |
