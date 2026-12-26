@@ -1,6 +1,6 @@
 # Voices of this series
 
-Who speaks, and with what. General lessons: `knowledge/audio/README.md`. Tools: `studio/voice/README.md`. **Production is paused; make no new takes until the user says "continue".**
+Who speaks, and with what. General lessons: `knowledge/audio/README.md`. Tools: `studio/voice/README.md`. **Production resumed on 2026-12-23, voice work included.**
 
 ## Locked voices: do not change
 | Character | The user picked | Folder | Language setting | Middle pitch |

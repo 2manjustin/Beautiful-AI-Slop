@@ -1,3 +1,13 @@
+# Newest words: version 4 for YouTube and TikTok, up to 50 s
+
+Approved by the user on 2026-12-23, 7:04 PM New York, on a card ("Make the new version"). Built after Episode 5 version 3.
+Every line not named here stays word for word.
+
+| Where | New | Replaces |
+|---|---|---|
+| Opening, over the scream | "Why is a baby about to cost me Yale?" then "My physics final is in ten minutes. Can I stop this kid without catching a felony?" | "This screaming baby is the reason I just caught a felony while studying for Yale." |
+| After "Also, I might've just ruined my Yale background check." | "Wait… are those sirens?" Hard cut to black | Nothing |
+
 # Episode 3 and 4: VALID version (user, 2026-12-22, about 19:05)
 
 - **Episode 3:** the new order and lines under "Fix 1" below replace the whole Episode 3 table of the first version (now 40 s). "Geeked" version, no tea.

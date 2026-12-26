@@ -24,7 +24,7 @@ size, and let someone who does not know the story say what is happening.
 | # | Question | Now | Other side | How to test | Status |
 |---|---|---|---|---|---|
 | 1 | **How long should an episode be?** | User brief: 35 to 45 s | Research proposal: 60 to 90 s for relatable stories. TikTok's reward programme wants 60 s or more | One long story that needs the time, against two or three short ones of the same kind. Compare seconds watched and shares per 100 likes | Open. The brief wins for the current series. A long one needs the user's yes |
-| 2 | Did the V2 format beat Episode 1? | 27.96% stayed, 29.38% viewed (early) | Goals of 55 to 65% and 45 to 55% | Log Episode 2 at 24 h, 7 d and 30 d. Also get Episode 1's later numbers | Waiting for numbers |
+| 2 | Did the V2 format beat Episode 1? | 27.96% stayed, 29.38% viewed (early) | Goals of 55 to 65% and 45 to 55% | Log Episode 2 at 24 h, 7 d and 30 d. Also get Episode 1's later numbers | Hint only, 2026-12-23: on Instagram people watch about 22 of 43 s of Episode 2 (51%) and 23 of 70 s of Episode 1 (33%). Same seconds, so length does most of that. Episode 1 has more shares (19 against 2). TikTok viewers leave Episode 2 after about 9 s |
 | 3 | Which opening is best for Episode 2? | A: sponge hits the desk beside the screen (made) | B: the timer is set while a shadow looms. C: Grandpa slides his cup away | Opening test above | Written by the user, B and C not made |
 | 4 | Which engine works for us? | Three engines in rotation | Growing absurdity, first-person rant | Compare after about six videos | Open |
 | 5 | Quiet or nearly non-stop talk? | Silence before jokes | The three references talk almost all the time | Needs a story that suits it | Open |

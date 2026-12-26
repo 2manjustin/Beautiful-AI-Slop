@@ -16,7 +16,8 @@ answer is not approved.
 2. Read the project's limits in `projects/<slug>/PROJECT.md` (length, who speaks, banned things), and `projects/<slug>/rules/`.
    A project rule beats a general rule.
 3. Check with `knowledge/story/script-checklist.md`. For a doubt, read `knowledge/story/story-rules.md` and
-   `knowledge/story/anti-patterns.md`.
+   `knowledge/story/anti-patterns.md`. For the first 3 seconds also use the hook check in
+   `knowledge/publishing/content-skills.md`.
 4. Time it: count each spoken line at natural speed, add silences and wordless action. Say it is an estimate.
 5. Answer in this order:
    - What works. One or two lines.

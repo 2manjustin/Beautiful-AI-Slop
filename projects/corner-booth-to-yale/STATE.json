@@ -5,16 +5,16 @@
   "active": true,
   "updated": "2026-12-23",
   "pause": {
-    "paused": true,
+    "paused": false,
     "resume_word": "continue",
-    "evidence": "User, 2026-12-23: \"pause the task\", \"dont stop them jsut pause\" (EXP-02-D-028, EXP-02-S-014). No \"continue\" up to 2026-12-23 06:32 UTC (CHAT-VIDEO-01). 2026-12-23: the user is fine with resuming, voice work included, but still has things to wait for on the PC. Stay paused until the user says the PC is ready"
+    "evidence": "Paused by the user on 2026-12-23 (EXP-02-D-028). Resumed 2026-12-23, 07:57 UTC: \"Alright lets just run it sart rendering episode 4 and 5 for me now\". Voice work included (\"Yea those are all fine\", same day)"
   },
   "working_on": null,
   "next_action": {
-    "episode": "ep03",
-    "stage": "captions",
-    "do": "Finish Episode 3: look at the caption frames of the newer film, decide on \"DEGREES?!\" standing alone for 1 second, make the phone copy again, send film, phone copy, cover and text to the user.",
-    "then": "Episode 4: make one Leo voice sample and let the user hear it before making more takes."
+    "episode": "ep07",
+    "stage": "publish",
+    "do": "Version 3 of Episode 7 (more detail) renders on the PC. Then show it and ask for the posting time. Google Colab test is ready on the PC. Also check the scheduled posts: Episode 6 on 2026-12-25, 4:00 PM New York time. Episode 4 version 4 is still meant for YouTube; ask for a time.",
+    "then": "Episode 8 is on hold until the user says so (2026-12-24: \"Episode 8 however lets hold on off on that for now\"). Later built in Blender and filmed in Roblox Studio (DECISIONS.md)."
   },
   "episodes": [
     {
@@ -62,30 +62,78 @@
         "captions": {"status": "in_progress", "note": "Newer captions are built but nobody has looked at the frames. \"DEGREES?!\" stands alone for 1 second. Seen in chat, not checked on the PC (CHAT-VIDEO-09)."},
         "assembly": {"status": "in_progress", "note": "Film built. Phone copy is only half written, make it again under 30 MB. Then copy both to samples/ep3_final on the PC."},
         "review": {"status": "in_progress", "note": "First complete film scored 8/10 and was sent to the user (CHAT-VIDEO-08). The version with new captions still needs a look."},
-        "publish": {"status": "needs_user", "question": "Q-ep03-film", "note": "User was asked to hold the upload until the version with fixed captions arrives (CHAT-VIDEO-08). Cover A approved, title and caption ready. The user uploads."}
+        "publish": {"status": "done", "note": "Uploaded on 2026-12-23, about 11:10 AM New York, to Instagram, YouTube and TikTok (Buffer numbers in the project chat). Which version is not known."}
       }
     },
     {
       "id": "ep04", "title": "Projectile Motion", "status": "in_progress",
-      "files": {"folder": "episodes/ep04", "script": "episodes/ep04/script.md", "plan": "episodes/ep04/plan.md", "config": "episodes/ep04/config.json"},
+      "files": {"folder": "episodes/ep04", "script": "episodes/ep04/script.md", "plan": "episodes/ep04/plan.md", "config": "episodes/ep04/config.json", "publishing": "episodes/ep04/publishing"},
       "stages": {
         "script": {"status": "approved", "approval": "A-ep04-script"},
-        "voices": {"status": "in_progress", "note": "Leo takes exist, nobody approved them. The user stopped the voice and sound helpers: do not restart them without the user (CHAT-VIDEO-13). Mom and Customer 2 do not exist. Customer 1 unknown."},
-        "stills": {"status": "in_progress", "note": "First look approved (A-ep04-look). Several later shots were still being built."},
-        "motion": {"status": "in_progress", "note": "Open: c3a, c3b, c4b, c4c, c4d, c5a, c5b, c6a, c6b, c6c, c7a to c7e. c9 waits for a repair, c8c needs a new pose. Leo's resting hands cut into his cuffs. Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12)."},
-        "finals": {"status": "in_progress", "note": "Passed: h1, h2, h3c. h3a: all 58 frames, no final check. h3b: 17 of 46 raw. c8a: 15 of 24, frames 16 to 24 to repair. Seen in chat, not checked on the PC (CHAT-VIDEO-11)."},
-        "sound": {"status": "not_started", "note": "Effects approved (A-effects). The mix must be better than Episode 3's."},
-        "captions": {"status": "not_started"},
-        "assembly": {"status": "not_started"},
-        "review": {"status": "not_started"},
-        "publish": {"status": "not_started"}
+        "voices": {"status": "in_progress", "note": "All 10 lines picked by measuring. The user has not heard them. Picks and alternates: episodes/ep04/README.md."},
+        "stills": {"status": "done"},
+        "motion": {"status": "done"},
+        "finals": {"status": "done", "note": "Version 4 is done, 45.9 s, 8 or higher in every part. Earlier versions: 23 shots, 1,080 frames. Reported from the PC, 2026-12-23."},
+        "sound": {"status": "in_progress", "note": "Full mix built and measured. The user has not heard it. It must be better than Episode 3's."},
+        "captions": {"status": "done", "note": "Version 4 is done, 45.9 s, 8 or higher in every part. Done for the earlier versions."},
+        "assembly": {"status": "done", "note": "Version 4 is done, 45.9 s, 8 or higher in every part. Earlier versions: 45.0 s. Automatic check: 0 faults, 1 warning about cuts in the first 3 seconds."},
+        "review": {"status": "done", "note": "Version 4 is done, 45.9 s, 8 or higher in every part. Earlier versions: Version 2 as a whole: 8 in every area; the reviewer knew the old scores. The user has not watched it."},
+        "publish": {"status": "in_progress", "note": "Uploaded by the user (2026-12-23: \"episode 4 is now uploaded\"). Instagram 4:00 PM New York time, link in episodes/ep04/README.md. YouTube upload taken down by the user. Version 4 on TikTok since 8:31 PM. Version 4 is also meant for YouTube, not posted there yet (ep4_full_film_v4.mp4). Version, cover and numbers are not known yet."}
       }
     },
     {
-      "id": "ep05", "title": "County Booth Four", "status": "planned",
-      "files": {"folder": "episodes/ep05", "script": "episodes/ep05/script.md"},
+      "id": "ep05", "title": "County Booth Four", "status": "in_progress",
+      "files": {"folder": "episodes/ep05", "script": "episodes/ep05/script.md", "publishing": "episodes/ep05/publishing"},
       "stages": {
-        "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
+        "script": {"status": "approved", "approval": "A-ep05-v3-words", "note": "Version 3 words, see script.md. The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
+        "voices": {"status": "in_progress", "note": "All lines picked by measuring. The user has not heard them."},
+        "stills": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Grandpa stands behind Mom: Claude's pick, Q-ep05-dad is open."},
+        "motion": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: 21 of 22 shots 8 or more in every part. Below standard: Grandpa pinning the mugshot, movement 7 after three repairs, a sliver of skin at the cuff."},
+        "finals": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: 1,080 frames. Reported from the PC, 2026-12-23."},
+        "sound": {"status": "in_progress", "note": "Mix built and measured. The user has not heard it."},
+        "captions": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: \"we're doing derivatives\" is on screen for only about half a second."},
+        "assembly": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 2, 45.0 s."},
+        "review": {"status": "done", "note": "Version 3 is done too, 49.75 s, 8 or higher in every part. Version 2: Version 1: 7 overall. Version 2: 8 in every part, reviewer who did not build it. The user has not watched it."},
+        "publish": {"status": "done", "note": "Roblox Series cut live on TikTok and Instagram since 2026-12-24, 4:03 PM New York. Links in episodes/ep05/README.md. Not on YouTube as far as known."}
+      }
+    },
+    {
+      "id": "ep06", "title": "Silent Night, Violent Wok", "status": "in_progress",
+      "files": {"folder": "episodes/ep06", "script": "episodes/ep06/script.md"},
+      "stages": {
+        "script": {"status": "approved", "approval": "A-ep06-script"},
+        "voices": {"status": "in_progress", "note": "Made and measured. The user has not heard them."},
+        "stills": {"status": "done", "note": "First sample sheet shown on the PC, 2026-12-23."},
+        "motion": {"status": "done", "note": "All 21 shots passed review."},
+        "finals": {"status": "done", "note": "1,080 frames. Reported from the PC, 2026-12-23."},
+        "sound": {"status": "in_progress", "note": "Mix built, 45.0 s, automatic checks passed. The user has not heard it."},
+        "captions": {"status": "done", "note": "Leo's scream is white, because red was hard to read on the red lid."},
+        "assembly": {"status": "done", "note": "45.0 s."},
+        "review": {"status": "done", "note": "Whole film: 8 in every part by a reviewer who had not seen it before, after one repair round. The user has not watched it."},
+        "publish": {"status": "in_progress", "note": "Post ep6_final_v2_soft_end.mp4 (softer last boom). Film, phone copy and cover are on the PC in samples/morning_review_2026-12-23. Title and caption drafted. The user watched the sample and approved the post (2026-12-24 UTC: \"Episoded 6 is good lets do that on christmas day at 4pm\"). Scheduled in Buffer for 2026-12-25, 4:00 PM New York time, TikTok and Instagram."}
+      }
+    },
+    {
+      "id": "ep07", "title": "How to Ragebait Your Friend at Parallel Parking", "status": "in_progress",
+      "files": {"folder": "episodes/ep07", "script": "episodes/ep07/script.md"},
+      "stages": {
+        "script": {"status": "approved", "approval": "A-ep07-picks", "note": "Pasted script plus a 4.5 s ending picked by Claude."},
+        "voices": {"status": "approved", "approval": "A-ep07-v2", "note": "Twelve lines plus the new lines of version 2."},
+        "stills": {"status": "approved", "approval": "A-ep07-pictures", "note": "20 shots, sheet in look/ep7_look."},
+        "motion": {"status": "done", "note": "Preview ep07_preview_v2.mp4, 49.3 s. Review: 16 of 20 shots at 8 or higher in every part, opening 8, muted 8, pace 8, ending 9. Four small faults fixed after the review, not scored again."},
+        "finals": {"status": "in_progress", "note": "Version 3: small details added, then a new full render."},
+        "sound": {"status": "in_progress", "note": "Mix built and measured. Nobody has listened to it yet."},
+        "captions": {"status": "done", "note": "In the film."},
+        "assembly": {"status": "done", "note": "Version 2, 56 s: samples/ep07_v2_2026-12-24/ep7_full_film_v2.mp4 on the PC. Version 1 (49 s) stays saved."},
+        "review": {"status": "done", "note": "Version 1: 8 in the main areas. New parts of version 2: nine of eleven at 8 or 9, cliffhanger 9; two at 7 fixed afterwards, not scored again."},
+        "publish": {"status": "in_progress", "note": "Waits for version 3. Suggested: TikTok and Instagram, 2026-12-26, 4 PM New York. Time not approved."}
+      }
+    },
+    {
+      "id": "ep08", "title": "Spicy wing challenge (working title)", "status": "planned",
+      "files": {"folder": "episodes/ep08", "script": "episodes/ep08/script.md"},
+      "stages": {
+        "script": {"status": "needs_user", "question": "Q-ep07-08", "note": "Pasted by the user on 2026-12-23 without a title."},
         "voices": {"status": "not_started"},
         "stills": {"status": "not_started"},
         "motion": {"status": "not_started"},
@@ -96,9 +144,29 @@
         "review": {"status": "not_started"},
         "publish": {"status": "not_started"}
       }
+    },
+    {
+      "id": "ep09", "title": "Tab Two", "status": "in_progress",
+      "files": {"folder": "episodes/ep09", "script": "episodes/ep09/script.md"},
+      "stages": {
+        "script": {"status": "approved", "approval": "A-ep09-script"},
+        "voices": {"status": "in_progress", "note": "Nine lines made and picked by measurement on 2026-12-25. In the preview; the user has not commented on them, so keep them easy to change."},
+        "stills": {"status": "in_progress", "note": "Seen by the user in the preview on 2026-12-25, no comment on single pictures."},
+        "motion": {"status": "done", "note": "14 room shots filmed in Roblox Studio at full size on 2026-12-25; six of them filmed twice after grading."},
+        "finals": {"status": "approved", "approval": "A-ep09-film", "note": "Finished film built 2026-12-25 (41.0 s, 1080x1920, automatic check 0 faults) and approved by the user the same day; nothing posted."},
+        "sound": {"status": "in_progress", "note": "Preview mix. Ten new sounds, made by ourselves."},
+        "captions": {"status": "in_progress", "note": "Texts exactly as in the user's order."},
+        "assembly": {"status": "approved", "approval": "A-ep09-film", "note": "Posting needs its own yes."},
+        "review": {"status": "in_progress", "note": "Two gradings by a reviewer who did not build it. Second one: look 8, laptop screens 8, opening, acting, staging, consistency and ending 7, movement and captions 6. Caption position, blur, face brightness and laptop size were repaired after that and not graded again."},
+        "publish": {"status": "in_progress", "approval": "A-ep09-schedule", "note": "Scheduled in Buffer for 2026-12-28, 4:00 PM New York, Instagram and TikTok; and for 2026-12-26, 8:00 PM New York, YouTube (user, 2026-12-25 23:20 UTC: \"Yea lets do episode 9 set for tmr at 8pm\"). Texts in episodes/ep09/publishing."}
+      }
     }
   ],
   "approvals": [
+    {"id": "A-ep09-schedule", "what": "Schedule all Leo episodes in order in Buffer, one a day at 4 PM", "strength": "confirmed", "evidence": "User, 2026-12-25 17:11 UTC: \"LEs schedule all the leo episodesin ordeer for however logn on buffer at 4pm every single day untilw e run out\""},
+    {"id": "A-ep09-film", "what": "The finished Episode 9 film (41.0 s, built 2026-12-25). Posting and posting time not mentioned", "strength": "confirmed", "evidence": "User, 2026-12-25 17:11 UTC, after getting the film: \"Episode 9 looks good\""},
+    {"id": "A-ep09-final", "what": "Make the Episode 9 final from the preview. No word about voices or story order, and posting is not included", "strength": "confirmed", "evidence": "User, 2026-12-25 06:29 UTC, asked whether to make the final or change something first: \"Yes just do what you want\""},
+    {"id": "A-ep09-script", "what": "Episode 9 script, texts and order of work, locked word for word", "strength": "confirmed", "evidence": "User, 2026-12-25: \"Episode 9 lets produce it\" and \"Do not rewrite or pad the script\""},
     {"id": "A-format", "what": "Vertical video", "strength": "confirmed", "evidence": "User: \"Vertical\" (EXP-02-D-003)"},
     {"id": "A-v2-brief", "what": "V2 brief: 35 to 45 s, story rules, Episode 2 script", "strength": "confirmed", "evidence": "Pasted by the user as the brief to follow; the finished Episode 2 was uploaded. No line-by-line yes (CHAT-RENDERS-05) (EXP-02-K-020, EXP-02-P-032)"},
     {"id": "A-open-loop", "what": "Open loop rule", "strength": "confirmed", "evidence": "Review pasted by the user (EXP-02-K-021)"},
@@ -118,23 +186,30 @@
     {"id": "A-shout", "what": "Level of Leo's shouting: the \"Shakespeare\" take, every other time", "strength": "confirmed", "evidence": "User message on that take (EXP-02-D-020, EXP-02-K-053)"},
     {"id": "A-ep04-script", "what": "Episode 4 script with Fix 2", "strength": "confirmed", "evidence": "Script and fix pasted by the user (EXP-02-D-023, EXP-02-P-033)"},
     {"id": "A-ep04-look", "what": "Episode 4 first look: scream, Leo studying, Booth Two, Dad scrolling, police light", "strength": "second_hand", "evidence": "User: \"episode 4 shots look amazing\" as logged on 22 Dec, 22:13 (EXP-02-D-012, EXP-02-A-019)"},
+    {"id": "A-ep04-ep05-scoring", "what": "Episodes 4 and 5: Claude may keep work that passes the usual scoring. Voices are Claude's reading of this; keep the other takes for the user to hear", "strength": "confirmed", "evidence": "User, 2026-12-23: \"use the same logic that i have in the bpast if it gets above a score of 8 then u can keep it\""},
+    {"id": "A-ep04-board", "what": "Episode 4 reference pictures: story board as the story, first look as the final look, cast sheet, h3b frame 40. Told: it opens on the scream, the woman in purple has no line", "strength": "confirmed", "evidence": "User, 2026-12-23, on those four pictures: \"i approve all of thjis here u go GO AND DO THIS!\""},
+    {"id": "A-ep06-script", "what": "Episode 6 script", "strength": "confirmed", "evidence": "The user offered it and pasted it for production on 2026-12-23: \"I can give u episode 6 script if you need\""},
     {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"},
     {"id": "A-ep04-length", "what": "Episode 4 may run 45 seconds instead of 43", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep04-v4-words", "what": "Episode 4, new version for YouTube and TikTok: new opening lines and a sirens ending", "strength": "confirmed", "evidence": "User chose \"Make the new version\" on a card, 2026-12-24, 00:04 UTC"},
+    {"id": "A-ep05-v3-words", "what": "Episode 5, four new Leo lines and a cliffhanger, up to 50 s", "strength": "confirmed", "evidence": "User chose \"Use all the new words\" on a card, 2026-12-23, 22:26 UTC"},
     {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
-    {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"}
+    {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep07-v2", "what": "Episode 7 version 2: story, voices and ending are good. Add small details, then final render", "strength": "confirmed", "evidence": "User, 2026-12-24 22:04 UTC: \"I think episode 7 is great do some final rendering and a little changes in mroe detailed and it looks great\""},
+    {"id": "A-ep07-pictures", "what": "Episode 7: all 20 shots and Devon's look, final render may start. Sound not mentioned", "strength": "confirmed", "evidence": "User, 2026-12-24 15:31 UTC, answering the picture sheet and the note that the final render needs a yes: \"These all look good to me\""},
+    {"id": "A-ep07-picks", "what": "Claude picks the ending of Episode 7 and Devon's look and voice", "strength": "confirmed", "evidence": "User, 2026-12-24 04:11 UTC, asked for the cliffhanger and for Devon's look and sound: \"You can suggest both ideas I trust your own opimion\""}
   ],
   "open_questions": [
-    {"id": "Q-ep03-film", "episode": "ep03", "question": "What do you think of the Episode 3 film you got, and did you hold the upload?", "until_answered": "Treat it as not uploaded. Finish the fixed captions version, then send it (CHAT-VIDEO-08)."},
     {"id": "Q-ep03-reach", "episode": "ep03", "question": "The words geeked, sober and skunk may limit how far apps spread Episode 3. Post it as it is?", "until_answered": "The script words stay. Remind the user before the upload (CHAT-VIDEO-10)."},
     {"id": "Q-ep04-voices", "episode": "ep04", "question": "May the Episode 4 voice work start again, and do Leo's shouted lines and the two customer voices sound right?", "until_answered": "No full voice set until the user has heard samples (EXP-02-S-005)."},
     {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
     {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
-    {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "No Dad figure exists for the family. Do not design one unasked."},
+    {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "Grandpa for now, Claude's pick, easy to swap. Do not design a Dad unasked."},
+    {"id": "Q-ep07-08", "episode": "ep08", "question": "Title for Episode 8 (spicy wings)?", "until_answered": "Planned after Episode 7. Do not build it."},
     {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
     {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
     {"id": "Q-self-approval", "question": "May Claude approve single shots itself at 8 or more, as in Episodes 1 and 2, for all later episodes?", "until_answered": "See projects/USER_RULES.md: look, voice sample and cover go to the user (EXP-03-C-004)."},
     {"id": "Q-numbers", "question": "What are the numbers for Episodes 1 and 2 now (stayed to watch, average viewed, views)?", "until_answered": "Nobody knows yet if the shorter format works better (EXP-02-C-012)."},
-    {"id": "Q-temp-folder", "question": "When may the 60 GB Blender work folder be copied out of the Windows temporary folder?", "until_answered": "User said \"Not now\" (CHAT-VOICE-01), later \"not now\" to 369 old scenes (CHAT-RENDERS-02). Run no cleanup tool on that PC. Ask again before Episode 4 work."},
     {"id": "Q-name", "question": "Should the restaurant be called Golden Lantern? It is already on the counter sign.", "until_answered": "Keep the sign as it is (EXP-02-S-011)."},
     {"id": "Q-profile", "question": "Which profile picture do you want: red, lanterns or phone panic?", "until_answered": "None is approved (EXP-02-A-021)."},
     {"id": "Q-stickers", "question": "Are the laptop stickers and the poster fine?", "until_answered": "Keep them. The odds sticker must not give an ending away (EXP-02-S-011, EXP-02-D-030)."},

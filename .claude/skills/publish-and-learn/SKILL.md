@@ -17,7 +17,8 @@ description: Prepare the post package for a finished episode (title, caption, co
    look it up at the platform's own page and correct the file.
 5. Make the package: full film, phone copy under 30 MB, SRT, three covers, text file. Copy the film, never recompress
    the full version.
-6. Read title, caption, cover and pinned comment once more: does anything give away the answer?
+6. Read title, caption, cover and pinned comment once more: does anything give away the answer? Then run the bait and
+   caption checks named in `knowledge/publishing/content-skills.md`.
 7. Give the user the files, two other titles, the cover choice and the short upload list.
 8. Ask them to tell you the app, date, time and version after uploading.
 
