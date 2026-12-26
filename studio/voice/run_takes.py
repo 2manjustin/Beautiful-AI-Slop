@@ -5,6 +5,7 @@
 One round = one batch for every line that still needs it (graphics card), then the word check of the new takes (processor).
 A line is finished when --enough takes have all the words, or when --takes takes exist. Changed words, voice or acting clip
 make old takes invalid; unchanged lines are never made again. Mandarin always gets all takes, a machine cannot check it.
+With the setting gpu_lock each round asks the shared card queue, which ends a job after 7 minutes; the next round goes on.
 The user still chooses by ear. Needs whisper_python in studio/pipeline/machine.local.json (or this Python, when it has whisper).
 """
 import argparse, subprocess, sys
@@ -23,12 +24,15 @@ def main():
     run = lambda py, tool, *x: subprocess.run([py, "-X", "utf8", str(here / tool), *base, *map(str, x)]).returncode and V.stop(f"{tool} did not finish. Start this again; finished takes are kept")
     count = lambda: (V.read_json(out / "takes.json") if (out / "takes.json").exists() else {})
     done = lambda R: {l["id"]: sum(M.is_done(R, P, l, int(q.rsplit("_t", 1)[1])) for q in R if q.rsplit("_t", 1)[0] == l["id"]) for l in L}
+    q = machine.settings().get("gpu_lock"); card = [machine.settings().get("bash") or "bash", q] if q else []
+    make = lambda *x: subprocess.run([*card, sys.executable, "-X", "utf8", str(here / "make_lines.py"), *base, *map(str, x)]).returncode
     if count(): run(ears, "check_words.py", "--new")      # left over from an interrupted run
-    for _ in range((a.takes + a.batch - 1) // a.batch):
+    for _ in range((a.takes + a.batch - 1) // a.batch * (3 if card else 1)):      # a round that the queue ended early is repeated
         n = done(count()); need = [l["id"] for l in L if M.passed(count(), P, l, out) < a.enough]
         if not need: break
         print(f"still needed: {' '.join(need)}", flush=True)
-        run(sys.executable, "make_lines.py", "--until-pass", a.enough, "--takes", a.takes, "--batch", a.batch, "--seed", a.seed, *own)
+        bad = make("--until-pass", a.enough, "--takes", a.takes, "--batch", a.batch, "--seed", a.seed, *own)
+        if bad and done(count()) == n: V.stop("make_lines.py made no take. Read its message above; finished takes are kept")
         run(ears, "check_words.py", "--new")
         if done(count()) == n: break
     R = count(); made = 0

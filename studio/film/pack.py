@@ -1,6 +1,7 @@
 """pack.py: exported shots -> one bundle file for the film PC, and bundles -> place files for Roblox Studio. Nothing goes online.
 
   pack.py add WORK SHOT..          packs WORK/shots/ID/{scene.json, blob.bin, key.png} into a new WORK/bundles/N.zip. What an earlier bundle has is not packed again
+  pack.py addnew WORK              the same for every exported shot that is new or changed
   pack.py split WORK/bundles/N.zip cuts it into pieces of 24 MB for copying; pack.py unpack joins them
   pack.py unpack WORK              on the PC: unfolds the newest version of every shot
   pack.py place WORK OLD.rbxlx ID KEY.png SCENE.json     takes over a shot that was packed by the older tools (one place per shot)
@@ -79,6 +80,15 @@ def add(W, ids):
     return bundle(W, out)
 
 
+def addnew(W):
+    """every exported shot that is not in a bundle as it is now"""
+    f = W + "/bundles/packed.json"; old = state.read(f); now = {}
+    for p in sorted(glob.glob(W + "/shots/*/blob.bin")): d = os.path.dirname(p) + "/"; now[os.path.basename(d[:-1])] = state.sha(d + "scene.json", p, d + "key.png")
+    new = [s for s, h in now.items() if old.get(s) != h]
+    if new: add(W, new); state.save(f, {**old, **now})
+    else: print("nothing new to pack")
+
+
 def unpack(W):
     for p in sorted(glob.glob(W + "/bundles/*.zip.p00")):
         o = p[:-4]
@@ -129,6 +139,7 @@ def old_place(W, place, s, key, scene):
 def main(a):
     if len(a) < 2: sys.exit(__doc__)
     if a[0] == "add" and len(a) > 2: add(a[1], a[2:])
+    elif a[0] == "addnew": addnew(a[1])
     elif a[0] == "unpack": unpack(a[1])
     elif a[0] == "place" and len(a) == 6: old_place(a[1], a[2], a[3], a[4], a[5])
     elif a[0] == "split":

@@ -3,6 +3,7 @@
 Always checks: the settings file (check_config.py), every sound, every voice line (file there, word times inside the file and equal to the script, voice inside the film, no two people by accident on top of each other), panels and captions.
 --film WORK   also the exported shots: every shot there, right number of pictures, light reference picture that belongs to the export, sleeves not coloured from a stretched arm, looks that are out of date
 --audio       also the finished mix: as long as the picture
+--mark FILE   writes FILE when there are no faults, removes it when there are
 FAULT = do not start. NOTE = look once. Ends with code 1 when there are faults. The names of shots that are not filmed in Roblox Studio go after --not: --not b3b,end"""
 import glob, hashlib, json, os, sys
 H = os.path.dirname(os.path.abspath(__file__)); sys.dont_write_bytecode = True; sys.path[:0] = [H + "/pipeline", H + "/pipeline/lib", H + "/film"]
@@ -87,6 +88,9 @@ def run(ref, work=None, leave=(), sound=False):
 def main(a):
     val = lambda k: a[a.index(k) + 1] if k in a and a.index(k) + 1 < len(a) else None; ref = a[0] if a and not a[0].startswith("-") else sys.exit(__doc__)
     machine.activate(); F, N = run(ref, val("--film"), (val("--not") or "").split(","), "--audio" in a)
+    m = val("--mark")
+    if m and F and os.path.exists(m): os.remove(m)
+    if m and not F: open(m, "w").write(f"{ref} {len(N)} notes\n")
     for t in F: print("  FAULT  " + t)
     for t in N: print("  NOTE   " + t)
     print(f"PREFLIGHT {ref}: " + (f"{len(F)} faults, do not start" if F else "OK, ready") + f", {len(N)} notes"); return 1 if F else 0

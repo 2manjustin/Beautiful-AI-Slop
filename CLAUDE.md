@@ -19,6 +19,7 @@ Load only what the task needs. Do not read whole folders.
 | Make stills, motion or final frames in Blender | skill `render-shots` |
 | Grade a picture, clip or episode | skill `review-quality` |
 | Run a whole episode from script to file | skill `make-episode` |
+| Work on several episodes at once | `studio/FACTORY.md` |
 | Mix sound, captions, final video file | skill `assemble-episode` |
 | Title, caption, cover, upload pack, numbers after posting | skill `publish-and-learn` |
 | Start another series | skill `new-project` |

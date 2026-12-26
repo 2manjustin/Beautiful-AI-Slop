@@ -34,5 +34,9 @@
  "_filming": "Only for filming in Roblox Studio (studio/film). film_root = one work folder per episode, film_root/ep10. The card queue is gpu_lock above; cpu_queue = the same for heavy processor work; bash = the program that runs these two scripts.",
  "film_root": null,
  "bash": null,
- "cpu_queue": null
+ "cpu_queue": null,
+
+ "_factory": "Only for studio/factory.py (several episodes at once). factory_root = its notes and logs. factory_cpu = how many processor jobs run side by side, 2 when empty. The graphics card always gets one.",
+ "factory_root": null,
+ "factory_cpu": null
 }
