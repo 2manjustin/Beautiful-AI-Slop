@@ -4,8 +4,10 @@ import glob, json, os, re, shutil, sys, tempfile
 PIPE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace("\\", "/")
 REPO = os.path.dirname(os.path.dirname(PIPE))
 DEFAULT = dict(projects_root="projects", build_root=PIPE + "/build", media_root=PIPE + "/media", voice_cache=PIPE + "/voice_cache", temp_dir=None, path_map={}, ffmpeg=None, ffprobe=None,
-               font_semi=None, font_bold=None, voice_studio=None, voice_python=None, whisper_python=None, gpu_lock=None, voice_command=None, quality_floor=None)
+               font_semi=None, font_bold=None, voice_studio=None, voice_python=None, whisper_python=None, gpu_lock=None, voice_command=None, quality_floor=None,
+               film_root=None, bash=None, cpu_queue=None, factory_root=None, factory_cpu=None)
 STRUCTURED = ("path_map", "voice_command")      # JSON in an environment variable
+NUMBERS = ("factory_cpu",)
 FILES = ("ffmpeg", "ffprobe", "font_semi", "font_bold")      # must exist when given; the voice tools are only checked when a voice is made
 FULL = re.compile(r"^([A-Za-z]:/|/)")
 _seen = {}; sys.dont_write_bytecode = True
@@ -39,7 +41,7 @@ def settings():
             except ValueError: stop(f"environment variable STUDIO_{k.upper()} must be JSON")
     if not isinstance(s["path_map"], dict): stop("setting path_map must look like {\"D:/old folder\": \"/new/folder\"}")
     for k, v in s.items():
-        if v and k not in STRUCTURED: s[k] = full(v)
+        if v and k not in STRUCTURED + NUMBERS: s[k] = full(v)
     for k in FILES:
         if s[k] and not os.path.exists(s[k]): stop(f"setting {k}: there is no file {s[k]} ({f} or STUDIO_{k.upper()})")
     _seen.update(s); return _seen

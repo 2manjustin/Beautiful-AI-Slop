@@ -30,7 +30,12 @@ subprocess.run = real
 out = dict(frames=E.frames, length=E.length, shots=[(c["id"], c["first"], c["start"], c["length"]) for c in E.shots], keys=[l["key"] for l in E.d["vo_lines"]], lines=[(l["id"], l["start"], l["end"], l["words"]) for l in E.d["vo_lines"]], captions=E.captions(),
            hud=E.hud(), graphics=[{k: v for k, v in g.items() if k != "file"} for g in E.graphics()], sfx=[E.t(s["at"]) for s in E.d["sfx"]], music=[(E.t(s["from"]), E.t(s["until"])) for s in E.d["music"]], measured=measured)
 if "mix" in sys.argv: import hashlib; O = B.mix(E); out["audio"] = {n: hashlib.sha1(K.load(f"{O}/{n}.wav").tobytes()).hexdigest() for n in ("mix", "voices", "music_sfx")}; r = M.J(O + "/report.json"); out["report"] = {k: r[k] for k in ("lufs", "true_peak", "samples", "clicks", "mute_windows")}
+def pixels(src, t):
+    """one picture with captions and panels: the original writes a file, the new code hands over raw colours"""
+    try: raw = R.frame((src, t, E.captions(), E.hud()))
+    except ValueError: from PIL import Image; R.frame((src, OUT + ".png", t, E.captions(), E.hud())); raw = Image.open(OUT + ".png").tobytes()
+    return raw
 if "frame" in sys.argv:
     import hashlib; from PIL import Image; src = sys.argv[sys.argv.index("frame") + 1]; out["pixels"] = []
-    for t in sorted({round(q["t0"] + .1, 2) for q in E.captions() + E.hud()})[:6]: R.frame((src, OUT + ".png", t, E.captions(), E.hud())); out["pixels"].append(hashlib.sha1(Image.open(OUT + ".png").tobytes()).hexdigest())
+    for t in sorted({round(q["t0"] + .1, 2) for q in E.captions() + E.hud()})[:6]: out["pixels"].append(hashlib.sha1(pixels(src, t)).hexdigest())
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)

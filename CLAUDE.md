@@ -19,6 +19,7 @@ Load only what the task needs. Do not read whole folders.
 | Make stills, motion or final frames in Blender | skill `render-shots` |
 | Grade a picture, clip or episode | skill `review-quality` |
 | Run a whole episode from script to file | skill `make-episode` |
+| Work on several episodes at once | `studio/FACTORY.md` |
 | Mix sound, captions, final video file | skill `assemble-episode` |
 | Title, caption, cover, upload pack, numbers after posting | skill `publish-and-learn` |
 | Start another series | skill `new-project` |
@@ -36,7 +37,7 @@ Full list with evidence: `projects/USER_RULES.md`.
 | Folder | Content |
 |---|---|
 | `projects/<slug>/` | One series: state, decisions, rules, characters, look, voices, episodes |
-| `studio/` | Reusable tools: `pipeline` (sound, captions, final file), `voice`, and `render` (Blender queue and review tools, plus the figures and rooms of Corner Booth to Yale) |
+| `studio/` | Reusable tools: `pipeline` (sound, captions, final file), `voice`, `film` (Roblox Studio, used since Episode 8), `scenes` (read its README before building or repairing shots), `preflight.py` (find mistakes before card time) and `render` (Blender queue and review tools, plus the figures and rooms of Corner Booth to Yale) |
 | `TOOLBOX.md` | Front page of the complete kit: `blender-kit/` (figures, sets, scenes as really used), `pipeline/` (repaired program, not yet used for a real episode), and guides for characters, voice, sound, quality, setup and a new episode |
 | `knowledge/` | Reusable lessons: story, research, production, audio, publishing |
 | `providers/` | One page per outside tool: allowed or not, limits |

@@ -7,6 +7,7 @@ Make, check and lock character voices, and make the spoken lines of an episode. 
 | I want to | Tool | Python |
 |---|---|---|
 | Make the lines of an episode, record approvals | `make_lines.py` | Voice Studio |
+| The same with fewer takes: stops at a line when enough takes have all the words, never makes a finished line again | `run_takes.py` | Voice Studio |
 | Create a new voice (about 10 candidates) | `design_voice.py` | Voice Studio |
 | Add an accent to a voice | `accent_voice.py` | Voice Studio |
 | Let a locked voice act like a recording (shouting) | `act_line.py` | Voice Studio |

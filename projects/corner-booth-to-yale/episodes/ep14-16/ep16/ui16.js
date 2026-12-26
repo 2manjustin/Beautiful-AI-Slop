@@ -1,0 +1,8 @@
+// pictures of Episode 16. node ui16.js (in this folder); faces fade1..3.png come from pics16.py
+const {chromium}=require('playwright');const fs=require('fs');const b=f=>fs.existsSync(f)?'data:image/png;base64,'+fs.readFileSync(f).toString('base64'):'';
+(async()=>{const br=await chromium.launch(),p=await br.newPage({viewport:{width:1000,height:610}});const shot=async(k,h)=>{await p.setContent(h);await p.screenshot({path:`scr/${k}.png`})};
+await shot('calc',`<body style="margin:0;width:1000px;height:610px;background:#C4101A;font-family:Inter,Arial;font-weight:900;color:#fff;text-align:center;overflow:hidden"><div style="border:12px solid #F2C94C;box-sizing:border-box;position:absolute;inset:26px"></div><div style="font-size:300px;line-height:1;margin-top:52px;letter-spacing:-8px">AP</div><div style="font-size:158px;line-height:1.08;color:#FFE08A;letter-spacing:-4px;margin-top:-6px">CALCULUS</div></body>`);
+await p.setViewportSize({width:820,height:1700});
+const row=(n,t,c)=>`<div style="position:relative;height:545px;margin:0 26px 18px;border-radius:40px;overflow:hidden;background:${c}"><img src="${b('scr/fade'+n+'.png')}" style="position:absolute;left:50%;top:0;height:545px;transform:translateX(-50%)"><span style="position:absolute;left:22px;bottom:20px;background:#111;color:#fff;border-radius:26px;padding:8px 28px;font-size:74px">${t}</span></div>`;
+await shot('feed1',`<body style="margin:0;width:820px;height:1700px;background:#fff;font-family:Inter,Arial;font-weight:900;overflow:hidden;padding-top:26px;box-sizing:border-box">${row(1,'FRESH FADE 🔥','#F2C94C')}${row(2,'FRESH FADE 💈','#5FA7B8')}${row(3,'FRESH FADE ✨','#E2712B')}</body>`);
+await br.close()})();

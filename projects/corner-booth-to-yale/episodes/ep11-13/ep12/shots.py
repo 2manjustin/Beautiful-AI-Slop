@@ -1,0 +1,254 @@
+from h11 import *
+import h11
+SCR=HERE+"/scr/%s.png"
+SN=lambda:FS.pmat("s12_snow","#EEF3FA",.85,0,bump=.10,bscale=5,mottle=.02)
+def lot(s,bank=True,snow=True,night=False,ice=0,clear=False,n=170,hz=(1.75,-14.9)):
+    """the restaurant front in a blizzard: everything under snow, grey morning light. ice=1: the parking lot is a mirror"""
+    S=s.S; hide("lane","bay","hyd","kerb","suv","sedan","red","plant","moon","star","post3","post4","far","p6_")
+    for o in bpy.data.objects:
+        if o.name.startswith(("night","sky")) and o.type=="MESH": o.hide_render=o.hide_viewport=True
+    w=bpy.context.scene.world.node_tree.nodes["Background"]; w.inputs[0].default_value=(.62,.72,.88,1); w.inputs[1].default_value=.95
+    SK.block("sky12",(170,.2,80),(0,-13.42+75,30),own("s12_sky","#A9B9D2",.75,"#A9B9D2"),None,0); 
+    [SK.block("sky12",a,b,own("s12_sky","#A9B9D2",.75,"#A9B9D2"),None,0) for a,b in (((170,.2,80),(0,-62,30)),((.2,140,80),(-64,0,30)),((.2,140,80),(64,0,30)))]
+    m=SN(); SK.block("lot",(120,28,.5),(0,-28.0,-.22),m if not (ice or clear) else FS.pmat("s12_wet","#59616E",.55,.1),None,0)
+    if ice: s.ice=ice_sheet(s)
+    r=random.Random(5)
+    def mound(x,y,rx,ry,rz,n_="mound"): o=E.sphere(n_,1,(x,y,0),m,None,seg=28); o.scale=(rx,ry,rz); return o
+    if bank:
+        for i in range(9): x=-14+i*3.6; abs(x+6.7)>2.4 and mound(x,-15.2+r.uniform(-.2,.2),2.2+r.uniform(0,.4),1.2,1.9+r.uniform(-.2,.3))
+        [mound(x,-39.5+r.uniform(-.4,.4),4,2,1.8+r.uniform(0,.8)) for x in range(-34,36,6)]; [mound(x,-15.4,3.2,1.4,2.2) for x in (-22,-28,18,24)]
+    for x0,x1 in ((-9.0,-4.35),(-1.55,5.35)): SK.block("awn_snow",(x1-x0,1.1,.22),((x0+x1)/2,-14.0,6.55),m,None,.10)
+    o=SK._mesh("opensign",[(-1.15,0,0),(1.15,0,0),(1.15,0,1.07),(-1.15,0,1.07)],[(0,1,2,3)],K.pic(SCR%"open",1.0,.4),SK.empty("os",(hz[0],-13.62,3.55)),None,[(0,0),(1,0),(1,1),(0,1)])
+    if snow: flakes(s,n)
+def flakes(s,n=170,box=None,wind=5.,seed=3,vis=None):
+    m=own("s12_flake","#FFFFFF",.9,"#FFFFFF"); r=random.Random(seed); me=E.sphere("fl12",1,(0,0,-90),m,None,seg=10); O=[]
+    for i in range(n): o=bpy.data.objects.new("fl12",me.data); bpy.context.scene.collection.objects.link(o); k=r.uniform(.014,.034); o.scale=(k*1.7,k,k); o.visible_shadow=False; O.append((o,r.random(),r.random(),r.random(),r.uniform(.8,1.3)))
+    def go(t):
+        A.upd() if 0 else None; c=s.cam.location; d=(s.tgt.location-c); L_=d.length; d.normalize(); rt=d.cross(V(0,0,1)).normalized(); up=rt.cross(d)
+        for o,a,b,q,v in O: z=3.2+q*13; u=(a+wind*v*t/12)%1; w_=(b-2.4*v*t/12)%1; o.location=c+d*z+rt*(u-.5)*z*.85+up*(w_-.5)*z*1.3
+    s.hooks.append(go)
+def shovel(name="shov"):
+    """red snow shovel: root = middle of the shaft, blade towards -z, front of the blade -y"""
+    g=SK.empty(name,(0,0,0)); g["prop"]="shovel"; rd=FS.pmat("s12_red","#D3141C",.35,.3); wd=FS.pmat("s12_wood","#B07A42",.6,.05); st=FS.pmat("kit_steel","#B9BBC0",.25,.2,metallic=.8)
+    E.cyl(name+"_s",.075,3.0,(0,0,.2),wd,g,seg=18); SK.block(name+"_h",(.62,.14,.14),(0,0,1.95),rd,g,.05); [SK.block(name+"_h2",(.12,.12,.42),(x,0,1.75),rd,g,.04) for x in (-.27,.27)]; SK.block(name+"_h3",(.62,.12,.10),(0,0,1.56),rd,g,.04)
+    P=[(-.95,.10),(-.95,-.02),(-.62,-.14),(0,-.18),(.62,-.14),(.95,-.02),(.95,.10)]; vs=[(x,y,z) for z in (-1.25,-2.75) for x,y in P]+[(x,y+.07,z) for z in (-1.25,-2.75) for x,y in P]; n=len(P); F=[]
+    for i in range(n-1): F+=[(i,i+1,n+i+1,n+i)[::-1],(2*n+i,2*n+i+1,3*n+i+1,3*n+i),(i,2*n+i,2*n+i+1,i+1)[::-1],(n+i,n+i+1,3*n+i+1,3*n+i)[::-1]]
+    F+=[(0,n,3*n,2*n)[::-1],(n-1,3*n-1,4*n-1,2*n-1)[::-1]]; SK._mesh(name+"_b",vs,F,rd,g); SK.block(name+"_e",(1.9,.10,.10),(0,-.10,-2.76),st,g,.02); SK.block(name+"_c",(.30,.16,.5),(0,-.04,-1.2),rd,g,.05); return g
+def cap(f):
+    """warm winter hat and scarf for Leo"""
+    m=FS.pmat("s12_knit","#1D3E8A",.85,0,bump=.25,bscale=30); w=FS.pmat("s12_knitw","#E9EEF6",.85,0,bump=.25,bscale=30); g=SK.empty("scarf",(0,0,0),f.torso); SK.block("scarf_a",(1.02,1.02,.30),(0,0,A.M(f).sz+.10 if hasattr(A,"M") else 1.7),w,g,.12); SK.block("scarf_b",(.30,.12,.95),(.28,-.52,1.15),w,g,.05); return g
+def pot(name="pot"):
+    g=SK.empty(name,(0,0,0)); st=FS.pmat("s12_steel","#B5B8BD",.28,.2,metallic=.7); K.lathe(name+"_b",[(0,0),(.70,0),(.74,.05),(.74,1.12),(.80,1.15),(.80,1.20),(.68,1.20),(.66,.96),(0,.96)],st,g); SK.block(name+"_l",(1.0,1.0,.02),(0,0,.98),own("s12_soup","#E8A23C",.12,"#D98E2B"),g,.0) if 0 else E.cyl(name+"_l",.655,.04,(0,0,.99),FS.pmat("s12_soupm","#D9902F",.25,.4),g,seg=36)
+    [SK.block(name+"_h",(.14,.44,.12),(x,0,.86),FS.pmat("e11_dark","#33363D",.4,.2),g,.04) for x in (-.82,.82)]; return g
+def puffs(s,at_,n=10,t0=0,size=.55,rise=1.9,spread=.5,name="st12"):
+    """steam: soft clouds that rise and fade; at_(t) gives the source"""
+    O=[K.get("steam",id=f"{name}{i}",loc=(0,0,-90),w=size*2.2,h=size*2.6,a=.8) for i in range(n)]; r=random.Random(name); Q=[(r.uniform(-1,1),r.uniform(-1,1),r.random()) for _ in O]
+    def go(t):
+        for i,(o,(a,b,p)) in enumerate(zip(O,Q)):
+            u=((t-t0)/1.3+i/n)%1; on=t>=t0 and t-t0>u*1.3-1.3*(1-0); q=at_(t); o.location=q+V(a*spread*(1+u),b*spread*.5,rise*u-.1); k=.35+.9*u; o.scale=(k,k,k*(1-.5*u)); 
+            for c in [o,*o.children_recursive]: c.hide_render=not on or u>.93 or u<.03
+    s.hooks.append(go)
+def mist(s,at_,n=8,t0=0,w=2.2,h=2.0,spread=3.,name="ms12"):
+    """steam that stands on the hot puddle, grows and sinks back; nothing floats"""
+    O=[K.get("steam",id=f"{name}{i}",loc=(0,0,-90),w=w,h=h,a=.7) for i in range(n)]; r=random.Random(name); Q=[(r.uniform(-1,1),r.uniform(-1,1),r.random(),r.uniform(1.2,1.8)) for _ in O]
+    def go(t):
+        for o,(a,b,p,d) in zip(O,Q):
+            v=t-t0-p*.5; u=(v/d)%1; k=math.sin(math.pi*u) if v>0 else 0; q=at_(t); o.location=(q.x+a*spread,q.y+b*spread*.6,.06); o.scale=(.8+.4*u,1,max(.01,k))
+            for c in [o,*o.children_recursive]: c.hide_render=k<.04
+    s.hooks.append(go)
+def ice_sheet(s,x0=-16,x1=10,y0=-38,y1=-16.3):
+    m=FS.pmat("s12_ice","#A9D4EE",.06,.8,spec=.9); b=m.node_tree.nodes["Principled BSDF"]; b.inputs["Metallic"].default_value=.35
+    o=SK.block("ice",(x1-x0,y1-y0,.05),((x0+x1)/2,(y0+y1)/2,.055),m,None,0); r=random.Random(2); cr=FS.pmat("s12_crack","#F2FAFF",.4,.2); B=[]
+    for i in range(26):
+        x,y,a=r.uniform(x0+1,x1-1),r.uniform(y0+1,y1-1),r.uniform(0,6.28)
+        for k in range(4): L_=r.uniform(.5,1.4); q=SK.block("crk",(L_,.035,.02),(x+math.cos(a)*L_/2,y+math.sin(a)*L_/2,.085),cr,None,0); q.rotation_euler.z=a; x+=math.cos(a)*L_; y+=math.sin(a)*L_; a+=r.uniform(-.8,.8)
+    return o
+def nolegs(d):
+    """legs out of sight inside the car (they would stick out of its floor)"""
+    for l in d.legs.values(): [setattr(o,"hide_render",True) for o in (l,*l.children_recursive)]
+def hatch(s,x,y,rot,driver=True):
+    """green hatchback with an open sunroof: the red car's body, repainted, square tail"""
+    C=P7.car("hat","red",(x,y,.05),rot); m=bpy.data.materials["p7_paint_red"]; b=m.node_tree.nodes["Principled BSDF"]; 
+    g=m.copy(); g.name="s12_green"
+    for n in g.node_tree.nodes:
+        if n.type=="BSDF_PRINCIPLED" and not n.inputs["Base Color"].is_linked: n.inputs["Base Color"].default_value=(*hexc("#2FA84A"),1)
+        for i in n.inputs:
+            if i.type=="RGBA" and not i.is_linked and n.type!="BSDF_PRINCIPLED": c=i.default_value; c[0]>.3 and c[1]<.2 and setattr(i,"default_value",(*hexc("#2FA84A"),1))
+        if n.type=="VALTORGB":
+            for e in n.color_ramp.elements: e.color=(*hexc("#2FA84A"),1)
+    for o in C["obj"].children_recursive:
+        if o.type=="MESH":
+            for sl in o.material_slots:
+                if sl.material==m: sl.material=g
+    SK.block("hat_back",(1.6,3.9,1.75),(3.35,0,3.05),g,C["body"],.22); SK.block("hat_bw",(.06,2.9,1.0),(4.17,0,3.35),FS.pmat("e11_dark","#33363D",.4,.2),C["body"],.05); SK.block("hat_sun",(1.25,1.7,.05),(.25,-.55,4.70),FS.pmat("e11_dark","#33363D",.4,.2),C["body"],.03)
+    [setattr(o,"hide_render",True) for o in C["obj"].children_recursive if "_plate" in o.name]; P7.head(C,1.); P7.brake(C,.4); d=None; A.upd()
+    if driver:
+        d=CK.make("customer2"); q=P7.seat(C); v=P7.at(C,0,.42)-V(*C["obj"].location); q["pos"]=(q["pos"][0]+v.x,q["pos"][1]+v.y,*q["pos"][2:]); A.place(d,q); A.upd(); P7.ride(C,d); nolegs(d); s.pose(d,0)
+    return C,d
+LX=1.9
+# ---------------------------------------------------------------- shots
+def outside_leo(s,x=1.0,y=-24,rot=0): f=CK.make("leo"); A.place(f,dict(pos=(x,y,.04),rot=rot,seated=False)); cap(f); return f
+def a1(s):      # SNOW DAY - STILL OPEN flashes in the window, blizzard behind it; whips away at the end
+    import neon; neon.sign_shot(s,(("SNOW DAY",2.75,.56,0,.50,"red"),("STILL OPEN",2.75,.50,0,-.42,"blue")),"blue")
+def b3(s):      # Mom throws the red shovel and the sixty cards onto Leo's lap
+    f=CK.make("leo"); A.place(f,dict(pos=(1.25,-1.0,0),rot=-28,seated=True,seat=1.15)); SK.block("stool",(1.5,1.3,1.1),(1.25,-1.0,.55),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.06); m=CK.make("mom"); A.place(m,dict(pos=(-1.75,-.7,0),rot=52,seated=False)); q=shovel(); q.scale=(.86,)*3; T=s.b.get("throw",.75); g=cards((0,0,-90),30,0)
+    for t,u in ((0,-.4),(T-.10,-.7),(T+.06,1),(T+.35,.9),(T+.8,.2),(4,.1)):
+        A.zero(m); m.torso.rotation_euler=RD(4+10*max(0,u),0,-16*u); m.head.rotation_euler=RD(0,0,8); A.upd(); hand(m,"R",loc(m,.55,-.55-.95*max(0,u),2.75+.2*u),(-.2,-.8,.3)); hand(m,"L",loc(m,-.55,-.55-.95*max(0,u),2.55+.2*u),(.2,-.8,.3)); s.pose(m,t)
+    for t,l,h in ((0,2,0),(T+.16,2,0),(T+.28,-10,1),(T+.6,-2,1),(4,2,1)):
+        A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-l*.4+(8 if h else 0),0,-20 if not h else 4); A.upd(); [hand(f,k,loc(f,x*(1.35 if h else 1.1),-1.0 if h else -.6,2.35 if h else 1.9),(-x*.4,-.6,.4) if h else (0,-.6,-.5)) for k,x in (("R",1),("L",-1))]; s.pose(f,t)
+    A.upd(); a0=m.root.matrix_world@V(.1,-1.5,3.0); a1=f.root.matrix_world@V(-1.30,-1.22,2.62); c1=f.root.matrix_world@V(.0,-.98,1.62)
+    def go(t):
+        u=max(0,min(1,(t-T)/.24)); p=a0.lerp(a1,u); p.z+=.7*math.sin(math.pi*u); k=math.exp(-(t-T-.24)*7)*math.sin((t-T-.24)*30) if t>T+.24 else 0; q.location=p+V(0,0,.05*k); q.rotation_euler=RD(0,mix(20,-6,u)+4*k+40*math.sin(math.pi*u),mix(40,-28,u))
+        v=max(0,min(1,(t-T-.45)/.26)); z=c1+V(-2.2*(1-v),-.6*(1-v),2.4*(1-v)**1.0+.5*math.sin(math.pi*v)); g.location=z if t>T+.30 else V(0,0,-90); g.rotation_euler=RD(-30*(1-v),20*(1-v),-28)
+    s.hooks.append(go); s.face(m,-9,"deadpan"); s.face(f,-9,"exhausted"); s.face(f,T+.1,"terrified_shout"); s.face(f,T+.8,"disbelief"); eye=(0,-8,4); s.light(eye,(0,-1,3),[(-1.7,-.8,3.9),(1.2,-1.1,3.5)]); s.camk(0,(-.1,-9.6,3.9),(-.15,-1,2.75),34); s.camk(2.2,(.05,-8.6,3.8),(-.1,-1,2.75),34)
+def a2(s):      # the red shovel slams into his chest in the blizzard
+    lot(s); f=outside_leo(s,0,-24); T=s.b.get("hit",.18); q=shovel(); base=V(0,-24,0)
+    for t,l,h in ((0,3,10),(T-.03,3,10),(T+.08,-16,-14),(T+.25,-8,4),(T+.9,-5,6),(2.6,-4,6)):
+        A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler.x=rad(h); A.upd()
+        if t<T: hand(f,"R",loc(f,1.05,-.6,2.0),(0,-1,0)); hand(f,"L",loc(f,-1.05,-.6,2.0),(0,-1,0))
+        else: hand(f,"R",loc(f,1.12,-1.02,2.75),(-.3,-.8,.3)); hand(f,"L",loc(f,-1.12,-1.02,2.35),(.3,-.8,.3))
+        s.pose(f,t)
+    def go(t):
+        u=sm((t-T+.16)/.16); q.location=loc(f,mix(4.6,.42,u),mix(-2.4,-1.12,u),mix(1.6,.62,u)); q.rotation_euler=RD(-4,180+mix(-60,-12,u)+ (6*math.exp(-(t-T)*6)*math.sin((t-T)*30) if t>T else 0),0)
+    s.hooks.append(go); s.face(f,-9,"exhausted"); s.face(f,T-.06,"terrified_shout"); s.face(f,T+.45,"disbelief"); eye=(0,-31,3.6); s.light(eye,(0,-24,3)); s.face_light(f,eye,70); s.camk(0,(.12,-28.6,3.1),(.05,-24,3.0),40); s.camk(T-.05,(.10,-28.4,3.1),(.05,-24,3.0),40); s.camk(T+.15,(.1,-30.2,3.3),(.05,-24,2.95),38); s.camk(2.4,(.1,-29.6,3.3),(.05,-24,2.95),38)
+def b2(s):      # Devon asleep, on the phone in Leo's mitten
+    lot(s); f=outside_leo(s,0,-24); p=K.get("phone",id="ph",picture=SCR%"sleep"); p.scale=(1.6,)*3
+    for t,z in ((0,0),(1.8,.05)): A.zero(f); f.head.rotation_euler=RD(12,0,-4); A.upd(); hand(f,"R",loc(f,.60,-1.32,2.35+z),(-.5,-.2,.8),(.8,-.2,.2)); hand(f,"L",loc(f,-.9,-.9,1.9),(0,-1,0)); s.pose(f,t)
+    s.hooks.append(lambda t:(setattr(p,"location",loc(f,.05,-1.62,2.02+.05*sm(t/1.8))),setattr(p,"rotation_euler",RD(-6,0,-3)))); s.face(f,-9,"sad",None,(0,-2)); eye=(0,-31,4); s.light(eye,(0,-24,3.4)); s.face_light(f,eye,60); s.camk(0,(.12,-28.9,3.5),(.05,-24,3.2),42); s.camk(1.6,(.06,-28.2,3.3),(.05,-24,3.1),42)
+def cards(at_,n=26,rot=0,pic_="bio",name="cd"):
+    g=SK.empty(name,at_); g.rotation_euler.z=rad(rot); w=FS.pmat("s12_card","#FBFAF4",.8,0); r=random.Random(1)
+    for i in range(n): SK.block(name+"_c",(1.15,.82,.035),(r.uniform(-.03,.03),r.uniform(-.03,.03),.02+i*.042),w,g,.005).rotation_euler.z=rad(r.uniform(-4,4))
+    z=.02+n*.042+.02; SK._mesh(name+"_t",[(-.57,-.40,z),(.57,-.40,z),(.57,.40,z),(-.57,.40,z)],[(0,1,2,3)],K.pic(SCR%pic_,.85,.6),g,None,[(0,0),(1,0),(1,1),(0,1)])
+    q=SK.empty(name+"_f",(0,-.62,0),g); q.rotation_euler.x=rad(-14); SK._mesh(name+"_fr",[(-.62,0,0),(.62,0,0),(.62,0,.88),(-.62,0,.88)],[(0,1,2,3)],K.pic(SCR%pic_,.85,.6),q,None,[(0,0),(1,0),(1,1),(0,1)]); return g
+def b1(s):      # OPEN behind the snowbanks, sixty AP Bio cards in front
+    lot(s); SK.block("crate",(2.4,1.5,1.5),(2.1,-22.4,.75),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.05); cards((1.75,-22.5,1.52),30,6); cards((2.75,-22.3,1.52),16,-10,"dna","ce"); f=outside_leo(s,-.35,-21.0,18); q=shovel(); 
+    for t,z in ((0,0),(.8,.05),(1.6,0),(2.4,.05),(3.4,0)): A.zero(f); f.torso.rotation_euler=RD(6,0,0); f.head.rotation_euler=RD(4,0,-14 if t<1.2 else 12); f.root.location.z=.04+z; A.upd(); hand(f,"R",loc(f,-.45,-1.0,2.65),(-.4,-.6,.2)); hand(f,"L",loc(f,-.85,-.95,1.9),(.4,-.6,.2)); s.pose(f,t)
+    q.location=loc(f,-.62,-1.0,2.5); q.rotation_euler=RD(0,14,18); s.face(f,-9,"exhausted"); shake(f,s,0,9,.02); eye=(1.4,-31,4); s.light(eye,(1.5,-16,3)); s.face_light(f,eye,60); s.camk(0,(1.5,-33.2,3.9),(1.3,-16,3.15),36); s.camk(3.4,(1.4,-29.2,3.5),(1.25,-16,3.05),36)
+def c1(s):      # out of the door with two stockpots, smirking
+    lot(s); PL.door_open(s.S["rest"],86); f=outside_leo(s,-6.7,-13.4); P_=[pot("pa"),pot("pb")]; 
+    for i in range(14):
+        t=i*.13; A.zero(f); a=math.sin(2*math.pi*t/.52); f.root.location=V(-6.7,mix(-13.6,-19.6,min(1,t/1.6)),.04+.08*abs(math.cos(2*math.pi*t/.52))); f.torso.rotation_euler=RD(5,3*a,0); f.legs["L"].rotation_euler.x=rad(-26*a); f.legs["R"].rotation_euler.x=rad(26*a); A.upd(); [hand(f,q,loc(f,x*1.35,-.55,2.15),(0,-.7,-.7)) for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    def go(t): A.upd(); [setattr(o,"location",f.props["hand"+q].matrix_world.translation+V(.18*x,-.35,-1.15)) for o,q,x in zip(P_,"RL",(1,-1))]
+    s.hooks.append(go); puffs(s,lambda t:P_[0].location+V(0,0,1.3),6,-2,name="sa"); puffs(s,lambda t:P_[1].location+V(0,0,1.3),6,-2,name="sb"); s.face(f,-9,"smirk"); eye=(-6.0,-28,3.6); s.light(eye,(-6.7,-17,2.6)); s.face_light(f,eye,80); s.camk(0,(-6.1,-26.5,3.1),(-6.7,-15,2.9),36); s.camk(1.8,(-6.2,-28.6,3.0),(-6.7,-18.5,2.6),36)
+def wave_mesh(s,t0,x0=-6.5,y0=-20.6):
+    """a tidal wave of soup: a curling sheet that runs over the lot and flattens"""
+    m=FS.pmat("s12_wave","#E3A03A",.12,.6); b=m.node_tree.nodes["Principled BSDF"]; b.inputs["Emission Color"].default_value=(*hexc("#E09A30"),1); b.inputs["Emission Strength"].default_value=.18; n,k=26,16; me=bpy.data.meshes.new("wave"); F=[(j*n+i,j*n+i+1,(j+1)*n+i+1,(j+1)*n+i) for j in range(k-1) for i in range(n-1)]
+    F+=[tuple(q+n*k for q in f[::-1]) for f in F]; me.from_pydata([(0,0,0)]*(2*n*k),[],F); [setattr(p,"use_smooth",True) for p in me.polygons]; o=bpy.data.objects.new("wave",me); bpy.context.scene.collection.objects.link(o); me.materials.append(m); md=o.modifiers.new("d","CAST"); md.factor=0; D=PL.balls("wdrop",[((0,0,0),.12)],m,None).data; Q=random.Random(6); dr=[]
+    for i in range(46): d=bpy.data.objects.new("wdrop",D); bpy.context.scene.collection.objects.link(d); dr.append((d,Q.uniform(-1,1),Q.uniform(.2,1),Q.uniform(.6,1.4),Q.uniform(.6,1.9),Q.uniform(0,.25)))
+    def go(t):
+        u=max(0,t-t0); L_=min(13,.8+11*u); H=2.7*math.sin(math.pi*min(1,u/1.05))**.7 if u<1.05 else 0; W_=1.2+min(1,u/.7)*6.5; vs=[]
+        for j in range(k):
+            v=j/(k-1)
+            for i in range(n): a=2*i/(n-1)-1; e=1-abs(a)**3; h=H*e*math.exp(-((v-.82)/.20)**2)*(1+.18*math.sin(a*9+u*9)); cu=1.1*h*max(0,(v-.70))*2; vs.append((a*W_*(.45+.55*v)*(1 if u else 0),-(L_*v*(.85+.15*e)+cu),.075+h if u else -9))
+        co=[c for q in vs for c in (x0+q[0],y0+q[1],q[2])]+[c for q in vs for c in (x0+q[0],y0+q[1]+.10,q[2]-.05)]; me.vertices.foreach_set("co",co); me.update(); o.hide_render=u<=0
+        for d,a,q,v,w_,ph in dr: z=max(-.2,2.0+5*w_*(u-ph)-9*(u-ph)**2); d.location=(x0+a*W_*.9,y0-(1+10*v*(u-ph)),z); d.hide_render=not 0<u-ph<1.2 or z<0; d.scale=(1.4*q,)*3
+    s.hooks.append(go); return go
+def c2(s):      # the tidal wave of soup over the lot
+    lot(s); f=outside_leo(s,-6.5,-19.0); P_=[pot("pa"),pot("pb")]; T=s.b.get("splash",.40); wave_mesh(s,T)
+    for t,l,z,y in ((0,-14,3.0,-.7),(T-.12,-18,3.4,-.6),(T+.06,18,2.9,-1.6),(T+.35,22,2.6,-1.6),(1.6,8,2.6,-1.5),(3.4,2,2.6,-1.4)): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler.x=rad(-l*.6); A.upd(); [hand(f,q,loc(f,x*.95,y,z),(0,-1,0)) for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    def go(t): A.upd(); k=sm((t-T+.12)/.2); [(setattr(o,"location",f.props["hand"+q].matrix_world.translation+V(.75*x,-.25-.5*k,mix(-.85,-.55,k))),setattr(o,"rotation_euler",RD(mix(0,96,k),0,0))) for o,q,x in zip(P_,"RL",(1,-1))]
+    s.hooks.append(go); mist(s,lambda t:V(-6.5,-26,.06),8,T+.35,2.4,2.6,3.6,"sw"); talk(s,f,"proud"); eye=(-7,-40,5); s.light(eye,(-6.5,-24,1.5)); s.face_light(f,(-6.5,-28,4),80); s.camk(0,(-5.4,-35.5,3.6),(-6.4,-20,2.6),32); s.camk(1.6,(-5.4,-38.0,4.4),(-6.4,-21,2.2),32)
+def thermometer(name="thermo"):
+    g=SK.empty(name,(0,0,0)); SK.block(name+"_b",(2.0,.22,4.9),(0,0,0),FS.pmat("s12_board","#F4F1E6",.6,.1),g,.12); SK.block(name+"_r",(2.2,.16,5.1),(0,.06,0),FS.pmat("s12_navy","#1D3E8A",.5,.2),g,.14); dk=FS.pmat("e11_dark","#33363D",.4,.2); [SK.block(name+"_t",(.34 if i%2 else .55,.03,.05),(-.62,-.12,-1.2+i*.33),dk,g,.005) for i in range(11)]
+    gl=FS.pmat("s12_tube","#D9E2EA",.2,.4); SK.block(name+"_g",(.34,.12,3.9),(.0,-.12,.25),gl,g,.15); E.sphere(name+"_o",.42,(0,-.14,-1.85),own("s12_merc","#E8121C",.5,"#D3141C"),g,seg=30); bar=SK.block(name+"_m",(.20,.10,1.0),(0,0,.5),own("s12_merc","#E8121C",.5,"#D3141C"),SK.empty(name+"_mg",(0,-.17,-1.75),g),.04).parent
+    im=Image.new("RGBA",(900,420),(0,0,0,0)); d=ImageDraw.Draw(im); d.text((450,210),"11°F",(29,62,138,255),ImageFont.truetype(IX,330),anchor="mm"); im2=Image.new("RGB",(900,420),(244,241,230)); im2.paste(im,(0,0),im); im2.save(SCR%"eleven")
+    return g,lambda u:setattr(bar,"scale",(1,1,mix(3.4,.62,u)))
+def d1(s):      # the thermometer drops to 11 degrees
+    lot(s); g,setm=thermometer(); g.location=(-1.2,-24,2.7); g.rotation_euler=RD(0,-4,0); T=s.b.get("drop",.25); q=SK._mesh("lab",[(-1.05,0,0),(1.05,0,0),(1.05,0,.98),(-1.05,0,.98)],[(0,1,2,3)],K.pic(SCR%"eleven",.9,.5),SK.empty("labg",(0,-.16,2.50),g),None,[(0,0),(1,0),(1,1),(0,1)]); q.parent.scale=(1.05,)*3; SK.block("labb",(2.35,.14,1.18),(0,-.06,3.0),FS.pmat("s12_navy","#1D3E8A",.5,.2),g,.10)
+    def go(t): u=max(0,min(1,(t-T)/.22)); setm(u*u if u<1 else 1); q.hide_render=t<T+.20; g.location.z=2.7+(.10*math.exp(-(t-T-.22)*8)*math.sin((t-T-.22)*40) if t>T+.22 else 0)
+    s.hooks.append(go); eye=(-1.1,-32,3.4); s.light(eye,(-1.2,-24,3)); s.camk(0,(-1.0,-31.6,3.5),(-1.2,-24,3.45),40); s.camk(1.4,(-1.1,-30.6,3.4),(-1.2,-24,3.5),40)
+def d2(s):      # the freeze races across the lot, Leo stands in the middle
+    lot(s,clear=True); ice=ice_sheet(s); T=s.b.get("freeze",.10); A.upd(); Q=[(o,o.location.copy()) for o in bpy.data.objects if o.name.startswith("crk")]; cx,cy=-2.5,-21.5; r=random.Random(9); m=FS.pmat("s12_ice","#A9D4EE",.06,.8); SH=[]
+    for i in range(46):
+        a=r.uniform(0,6.28); q=r.uniform(.4,12.5); o=SK.block("shard",(r.uniform(.12,.3),r.uniform(.12,.3),r.uniform(.5,1.2)),(cx+q*math.cos(a),cy+q*math.sin(a)*.8,0),m,None,.02,taper=(.1,.1)); o.rotation_euler=RD(r.uniform(-25,25),r.uniform(-25,25),0); SH.append((o,q,o.location.copy()))
+    f=outside_leo(s,-2.5,-21.0); 
+    for i in range(12): t=i*.24; A.zero(f); a=(1 if i%2 else -1); f.torso.rotation_euler=RD(4+6*a,7*a,0); f.head.rotation_euler=RD(10 if i<4 else -4,-6*a,0); f.legs["L"].rotation_euler.x=rad(12*a); f.legs["R"].rotation_euler.x=rad(-12*a); A.upd(); [hand(f,q,loc(f,x*1.7,-.4,2.9+.3*a*x),(x,-.3,.2)) for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    def go(t):
+        R_=13.5*sm((t-T)/.95); ice.scale=(max(.01,R_/13.5),)*2+(1,); ice.location=(mix(cx,-3,R_/13.5),mix(cy,-27.15,R_/13.5),.055)
+        for o,p in Q: o.hide_render=(p.xy-V(cx,cy,0).xy).length>R_*.95
+        for o,q,p in SH: k=max(0,min(1,(R_-q)/1.2)); d=max(0,min(1,(R_-q-3)/5)); o.scale=(1,1,max(.01,k*(1-d*.75))); o.hide_render=k<=0
+    s.hooks.append(go); s.face(f,-9,"uhoh"); s.face(f,T+.5,"terrified_shout"); s.face(f,T+1.0,"terrified"); eye=(-2,-38,5); s.light(eye,(-2.5,-22,2)); s.face_light(f,(-2.5,-30,4),80); s.camk(0,(-1.6,-35.0,5.4),(-2.5,-21,1.9),32); s.camk(2.8,(-1.8,-32.0,4.6),(-2.5,-21,2.3),32)
+def spin_path(t,T=2.2):
+    u=min(1,t/T); return mix(12,1.9,1-(1-u)**1.4),mix(-31,-25.0,u),180*0+360*(1-(1-u)**1.4)+0
+def e1(s):      # the green hatchback spins in
+    lot(s,ice=1); C,d=hatch(s,20,-31,0)
+    [setattr(o,"hide_render",False) for o in []]; hd=d.head; d.root.location.z+=0; 
+    for i in range(10): t=i*.24; hand(d,"R",P7.at(C,.1,-.6,5.6+.3*(i%2)),(0,.3*(1 if i%2 else -1),1),(-1,0,0)); s.pose(d,t)
+    s.hooks.append(lambda t:(lambda p:(P7.place(C,p[0],p[1],p[2]),C["obj"].location.__setitem__(2,.08),P7.roll(C,-t*6,0)))(spin_path(t))); s.face(d,-9,"huge_joy"); eye=(-6,-40,8); s.light(eye,(4,-24,1.5)); s.camk(0,(-4.0,-39.5,8.2),(8.0,-27,1.8),27); s.camk(2.2,(-3.0,-39.0,7.4),(3.9,-23.5,2.2),27)
+def e2(s):      # he waves through the sunroof
+    lot(s,ice=1); C,d=hatch(s,0,0,0,False); d=CK.make("customer2"); A.place(d,dict(pos=(.3,-.45,1.75),rot=-5,seated=False)); nolegs(d); A.upd(); P7.ride(C,d); P7.place(C,3,-25,-60); A.upd()
+    for i in range(12): t=i*.2; a=1 if i%2 else -1; A.zero(d); d.head.rotation_euler=RD(-4,6*a,38-76*sm(t/2.2)); A.upd(); hand(d,"R",loc(d,1.25+.35*a,-.45,4.4),(.3*a,0,1),(0,1,0)); hand(d,"L",loc(d,-1.0,-.9,2.95),(0,-1,0)); s.pose(d,t)
+    s.hooks.append(lambda t:(P7.place(C,mix(6.0,3.4,min(1,t/2)),mix(-26.5,-25.2,min(1,t/2)),-55+110*sm(t/2.2)),C["obj"].location.__setitem__(2,.08),P7.roll(C,-t*6,0))); talk(s,d,"huge_joy","1205"); eye=(-3,-36,6); s.light(eye,(4,-25,4)); s.face_light(d,(3,-36,7),90); s.camk(0,(1.5,-37.2,6.6),(5.6,-26,4.0),32); s.camk(2.2,(1.2,-35.6,6.4),(3.6,-25.2,4.1),32)
+def bucket(f,q="R"):
+    b=SK.empty("salt",(0,0,0)); m=FS.pmat("s12_red","#D3141C",.35,.3); K.lathe("salt_b",[(0,0),(.34,0),(.46,.80),(.42,.80),(.32,.05),(0,.05)],m,b); E.sphere("salt_t",.40,(0,0,.70),SN(),b,seg=20).scale=(1,1,.35); return b
+def salt(s,src,t0,n=46,dirn=(0,-1,.6),seed=5,rate=.03,sp=6.):
+    r=random.Random(seed); m=FS.pmat("s12_salt","#FFFFFF",.5,.2); me=SK.block("grain",(.10,.10,.10),(0,0,-90),m,None,.01); O=[]
+    for i in range(n): o=bpy.data.objects.new("grain",me.data); bpy.context.scene.collection.objects.link(o); O.append((o,t0+i*rate,V(*dirn)*sp*r.uniform(.6,1.2)+V(r.uniform(-2,2),r.uniform(-1,1),r.uniform(-.5,1.8)),r.uniform(0,6)))
+    pos={}
+    def go(t):
+        for i,(o,tt,v,a) in enumerate(O):
+            u=t-tt; o.hide_render=u<0
+            if u>=0: p=src(tt); z=p.z+v.z*u-9*u*u; o.location=(p.x+v.x*u,p.y+v.y*u,z) if z>.1 else o.location; o.rotation_euler=(a+u*9 if z>.1 else a,a,0)
+    s.hooks.append(go)
+def sprint(s,cam=0,cards_=True,x0=-9,x1=1.5,y=-20.0,T=1.9,rot=78):
+    lot(s,ice=1); f=outside_leo(s,x0,y,rot); b=bucket(f); g=K.get("paper",id="fc",picture=SCR%"mito",w=1.15,h=.82,bow=0,curl=0) if 0 else SK._mesh("fc",[(-.62,0,0),(.62,0,0),(.62,0,.88),(-.62,0,.88)],[(0,1,2,3)],K.pic(SCR%"mito",.85,.6),SK.empty("fcg",(0,0,0)),None,[(0,0),(1,0),(1,1),(0,1)]).parent; bk=SK.block("fcb",(1.26,.03,.90),(0,.03,.44),FS.pmat("s12_card","#FBFAF4",.8,0),g,.004); return f,b,g
+def f1(s):      # sprints out, salt left, cards right
+    f,b,g=sprint(s); n=17; q0={}
+    for i in range(n):
+        t=i*.12; A.zero(f); run(f,t,(-6.7,-15.0,.05),(-1.6,-27.0,.05),1.9,per=.44); f.root.rotation_euler.z=rad(18); f.head.rotation_euler=RD(-10,0,-10); A.upd(); a=math.sin(2*math.pi*t/.44); hand(f,"L",loc(f,-1.55,-.6-.7*a,2.7+.5*a),(-.6,-.6,.2)); hand(f,"R",loc(f,.95,-.95,4.0),(0,0,1),(0,1,0)); s.pose(f,t)
+    def go(t): A.upd(); h=f.props["handR"].matrix_world.translation; g.location=h+V(.05,-.30,.26); g.rotation_euler=RD(-6,0,8); l=f.torso.matrix_world@V(-.95,-.55,.35); b.location=l+V(0,0,-.8)
+    s.hooks.append(go); salt(s,lambda t:V(mix(-6.7,-1.6,t/1.9)-1.6,mix(-15,-27,t/1.9)-1.0,2.6),.15,56,(-.5,-1,.55)); talk(s,f,"shouting"); eye=(-3,-38,4); s.light(eye,(-4,-21,2.5)); s.face_light(f,(-3,-34,4),100); s.camk(0,(-4.6,-33.0,3.0),(-6.4,-15,3.0),32); s.camk(1.9,(-3.6,-38.2,3.2),(-1.9,-26,2.9),32)
+def f2(s):      # flash cards up, the car comes sliding from behind
+    f,b,g=sprint(s); C,d=hatch(s,9,-26,0); f.root.location=V(-3.6,-24.2,.05); f.root.rotation_euler.z=rad(28)
+    for i in range(12):
+        t=i*.17; a=1 if i%2 else -1; A.zero(f); f.torso.rotation_euler=RD(8,4*a,-8); f.head.rotation_euler=RD(-4,0,-12); f.root.location=V(-3.6,-24.2,.05+.10*(i%2)); f.legs["L"].rotation_euler.x=rad(20*a); f.legs["R"].rotation_euler.x=rad(-20*a); A.upd(); hand(f,"R",loc(f,.75,-1.05,4.05+.12*a),(0,0,1),(0,1,0)); hand(f,"L",loc(f,-1.6,-.9+.3*a,2.5+.3*a),(-.7,-.6,.2)); s.pose(f,t)
+    def go(t): A.upd(); h=f.props["handR"].matrix_world.translation; g.location=h+V(-.05,-.30,.26); g.rotation_euler=RD(-6,(6 if int(t/.34)%2 else -6),18); b.location=(0,0,-90); P7.place(C,mix(14,5.6,sm(t/2)),mix(-27.5,-22,sm(t/2)),mix(-30,40,t/2)); C["obj"].location.z=.08; P7.roll(C,-t*6,0)
+    s.hooks.append(go); salt(s,lambda t:V(-5.0,-25.4,2.5),.0,56,(-.4,-1,.6)); talk(s,f,"shouting","1206"); s.face(d,-9,"huge_joy"); eye=(-3,-33,4); s.light(eye,(-3,-24,3)); s.face_light(f,(-3.4,-32,4),90); s.camk(0,(-3.4,-32.2,3.9),(-3.0,-24,3.45),34); s.camk(2,(-3.5,-31.2,3.8),(-3.05,-24,3.5),34)
+def f3(s):      # the bumper stops two inches from the glass
+    lot(s,bank=False,ice=1); C,d=hatch(s,1.9,-24,-90); T=s.b.get("stop",.95); r=random.Random(4); m=SN(); [setattr(E.sphere("mound",1,(x,-14.9,0),m,None,seg=24),"scale",(1.6,.9,1.0)) for x in (-3.2,7.2,10,13)]; f=outside_leo(s,5.0,-14.6,-66)
+    for t,l,a in ((0,14,0),(T-.1,18,0),(T+.05,-10,1),(T+.5,6,1),(2.4,8,1)): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-4,0,8); A.upd(); [hand(f,q,loc(f,x*(1.2 if not a else .9),-1.0 if not a else -.8,2.7 if not a else 3.5),(0,-1,.4) if not a else (0,-.2,1),(0,0,1)) for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    Y0=-13.42-.28-4.46; s.hooks.append(lambda t:(P7.place(C,1.9,mix(Y0-9.5,Y0,1-(1-min(1,t/T))**2),-90-(8*(1-min(1,t/T)))),C["obj"].location.__setitem__(2,.05),P7.roll(C,-min(t,T)*5,0),setattr(C["body"].rotation_euler,"y",rad(3*math.exp(-max(0,t-T)*4)*math.cos((t-T)*14)) if t>T else 0.))); s.face(f,-9,"terrified_shout"); s.face(f,T+.15,"exhausted"); s.face(d,-9,"huge_joy"); salt(s,lambda t:V(4.6,-16.6,3.2),0,40,(-.7,-.4,.3)); eye=(-6,-22,3); s.light(eye,(0,-16,2.5)); s.face_light(f,(-7,-24,4),80); s.camk(0,(-9.4,-20.5,3.1),(-.4,-16.6,2.5),30); s.camk(T,(-8.6,-17.3,3.3),(-.2,-15.5,2.55),31); s.camk(2.4,(-7.9,-16.9,3.2),(-.1,-15.3,2.55),31)
+def g1(s):      # Mom hands the bag through the car window, Grandpa sips
+    lot(s,bank=False,ice=1); PL.door_open(s.S["rest"],86); C,d=hatch(s,-10.0,-18.1,-90,False); d=CK.make("customer2"); q_=P7.seat(C); q_["pos"]=(q_["pos"][0]+1.75,q_["pos"][1],q_["pos"][2]); q_["rot"]-=35; A.place(d,q_); nolegs(d); A.upd(); d.head.rotation_euler=RD(0,0,-60); P7.ride(C,d); s.pose(d,0); P7.window(C,1,"passenger"); P7.window(C,1,"driver"); m=CK.make("mom"); A.place(m,dict(pos=(-6.1,-18.0,.04),rot=-48,seated=False)); gp=CK.make("grandpa"); A.place(gp,dict(pos=(-4.9,-14.0,.04),rot=-2,seated=False)); cp=P7.tea_cup("cup"); T=s.b.get("give",.55); G=bag("bg",(0,0,0),0,.82,False,"57"); f=outside_leo(s,-2.9,-16.2,-30); q=shovel()
+    P7.place(C,-10.0,-18.1,-90); C["obj"].location.z=.05; A.upd(); tgt=P7.at(C,-.2,2.0,3.1)
+    for t,u in ((0,0),(T,1),(T+.9,1),(T+1.3,.2),(3.6,0)): A.zero(m); m.torso.rotation_euler=RD(3+10*u,0,-14*u); m.head.rotation_euler=RD(0,0,-20*u+ (24 if t>T+1 else 0)); A.upd(); h=loc(m,-.7,-1.0,2.6).lerp(tgt+V(.35,0,.25),u); hand(m,"L",h,(-1,-.4,0)); hand(m,"R",loc(m,1.0,-.3,1.9),(0,-.6,-.6)); s.pose(m,t)
+    def go(t): A.upd(); h=m.props["handL"].matrix_world.translation; G.location=h+V(-.25,-.10,-.95) if t<T+.5 else tgt+V(-1.0,0,-1.5); [setattr(o,"hide_render",t>T+.6) for o in G.children_recursive if o.type=="MESH"]; c=gp.props["handR"].matrix_world; cp.location=c.translation+V(-.08,-.30,-.10); cp.rotation_euler=RD(-28 if s.sip(t) else 0,0,0)
+    s.sip=lambda t:1.3<t%2.6<2.4 or t<.0; A.zero(gp); 
+    for t in (0,.9,1.25,2.2,2.6,3.6): A.zero(gp); k=1.2<t<2.4; gp.head.rotation_euler=RD(-6 if k else 6,0,0); A.upd(); hand(gp,"R",loc(gp,.35,-.95,2.62 if k else 2.0),(-.4,-.5,.6)); hand(gp,"L",loc(gp,-.35,-.85,2.0),(.4,-.5,0)); s.pose(gp,t)
+    for t in (0,.5,1,1.5,2,2.5,3,3.6): A.zero(f); l=20 if int(t*2)%2 else -6; f.torso.rotation_euler.x=rad(l); A.upd(); hand(f,"R",loc(f,.45,-1.0,2.9-.02*l),(-.4,-.6,0)); hand(f,"L",loc(f,-.35,-1.1,2.2-.03*l),(.4,-.6,0)); s.pose(f,t)
+    s.hooks.append(go); s.hooks.append(lambda t:(setattr(q,"location",(f.props["handR"].matrix_world.translation+f.props["handL"].matrix_world.translation)/2),setattr(q,"rotation_euler",RD(20,0,-60)))); talk(s,m,"deadpan","1207"); s.face(gp,-9,"serene"); s.face(f,-9,"exhausted"); s.face(d,-9,"huge_joy"); eye=(-5.4,-29,4); s.light(eye,(-7,-15,3)); [s.face_light(x,eye,70) for x in (m,gp)]; s.camk(0,(-2.0,-28.4,4.5),(-5.7,-17.2,2.9),30); s.camk(3.4,(-2.3,-27.2,4.4),(-5.6,-17.2,3.0),31)
+def h1(s,z0=0):      # Booth Four, hot tea
+    f=seat(s); cp=P7.tea_cup("cup"); cards((-1.15,.35,TZ),24,14); cards((1.45,.35,TZ),24,-14,"dna","ce"); K_=K.get("steam",id="ts",loc=(.15,.72,TZ+.55),w=.7,h=1.2,a=.7); T=.35
+    for i,(t,l,z) in enumerate(((0,-6,.4),(T,20,0),(T+.2,14,0),(1.6,12,0),(3,14,0),(5.4,12,0))): A.zero(f); f.root.location.z+=0; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler.x=rad(-l*.35+(6 if t>1 else 0)); A.upd(); [hand(f,q,V(.15+x*.42,.62,TZ+.38+z),(-x*.7,-.6,0),(x,0,.4)) for q,x in (("R",1),("L",-1))]; s.pose(f,t-z0) if t>=z0 else None
+    cp.location=(.15,.60,TZ); cp.scale=(1.35,)*3; s.hooks.append(lambda t:(setattr(K_,"location",(.15+.04*math.sin(t*2),.70,TZ+.50)),setattr(K_,"scale",(1+.08*math.sin(t*3),1,1+.10*math.sin(t*2.3))))); s.face(f,-9,"exhausted"); s.face(f,1.4-z0,"satisfied"); eye=(.3,-6,4.2); s.light(eye,(.15,2,3.4),[(.15,1.9,3.8)]); s.camk(0,(.35,-5.8,4.2),(.15,1.6,3.5),36) if not z0 else s.camk(0,(-1.5,-2.9,3.7),(.15,1.3,3.05),42); s.camk(5,(.2,-4.4,4.0),(.15,1.6,3.55),38) if not z0 else s.camk(3,(-1.2,-2.5,3.6),(.15,1.3,3.15),42)
+def h2(s): h1(s,2.99)      # closer: frozen hands around the hot cup
+def plow(s,x,y):
+    g=SK.empty("plow",(x,y,.05)); yl=FS.pmat("s12_yellow","#F2B40C",.4,.3); dk=FS.pmat("e11_dark","#33363D",.4,.2); st=FS.pmat("s12_steel","#B5B8BD",.28,.2,metallic=.7); gl=FS.pmat("s12_glass","#9CC4DE",.1,.5)
+    for a,b,m,v in (((9,4.6,1.0),(2.0,0,2.0),dk,.1),((4.4,4.8,3.6),(-2.0,0,4.3),yl,.3),((6.4,4.8,4.4),(4.0,0,4.8),yl,.25),((.10,4.0,1.5),(-4.22,0,5.1),gl,.04),((2.4,.10,1.4),(-2.2,-2.42,5.1),gl,.04),((2.4,.10,1.4),(-2.2,2.42,5.1),gl,.04),((1.4,4.0,1.4),(-4.6,0,2.9),yl,.25),((.4,3.6,.22),(-2.0,0,6.25),dk,.05)): SK.block("plow_b",a,b,m,g,v)
+    [E.cyl("plow_w",1.15,.8,(q,w,1.10),FS.pmat("p7_tyre","#1A1A1D",.72,.08),g,rot=(rad(90),0,0),seg=36,bevel=.12) for q in (-3.0,2.8,5.6) for w in (-2.1,2.1)]; [E.sphere("plow_l",.42,(q,w,6.5),own("s12_amber","#FF9A10",1.4,"#FF9A10"),g,seg=20) for q,w in ((-2,-1.3),(-2,1.3))]; [E.cyl("plow_h",.36,.12,(-5.32,w,2.9),own("s12_lamp","#FFF2CC",1.2,"#FFF2CC"),g,rot=(0,rad(90),0),seg=24) for w in (-1.4,1.4)]
+    b=SK.empty("plow_bl",(-6.6,0,0),g); b.rotation_euler.z=rad(-14); K_=[(-.55*math.sin(a),2.6*(i/8)) for i,a in enumerate([math.pi*i/8 for i in range(9)])]; n=len(K_); vs=[(x_+q,w,z) for q in (0,.14) for w in (-3.6,3.6) for x_,z in K_]; F=[]
+    for i in range(n-1): F+=[(i,n+i,n+i+1,i+1),(2*n+i,2*n+i+1,3*n+i+1,3*n+i)]
+    SK._mesh("plow_blade",vs,F,yl,b); SK.block("plow_edge",(.16,7.2,.22),(0,0,.10),st,b,.03); return g
+def i1(s):      # the city plow buries the lot
+    lot(s,clear=True,n=120); hide("lot"); SK.block("lotc",(120,70,.5),(0,-48.7,-.22),FS.pmat("s12_wet","#59616E",.55,.1),None,0); g=plow(s,0,-27); T=s.b.get("pass",.2); m=FS.pmat("s12_slush","#DCE4EE",.8,0,bump=.2,bscale=4); r=random.Random(8); W_=[]; X=lambda t:mix(16,-26,(t-T)/1.7)
+    for i in range(34): x=14-i*1.05; o=E.sphere("slush",1,(x,-22.6+r.uniform(-.8,.8),0),m,None,seg=18); W_.append((o,x,r.uniform(1.3,1.9),r.uniform(3.4,4.5),r.uniform(1.7,2.3)))
+    D=[]; 
+    for i in range(70): o=E.sphere("slb",r.uniform(.12,.42),(0,0,-90),m,None,seg=10) if i<8 else bpy.data.objects.new("slb",D[i%8][0].data); i<8 or bpy.context.scene.collection.objects.link(o); D.append((o,r.uniform(0,1.7),r.uniform(1.5,6),r.uniform(3,9),r.uniform(-4,1)))
+    def go(t):
+        x=X(t); g.location=(x,-27.4,.05); bl=x-6.6
+        for o,q,a,h,b in W_: k=sm((q-bl)/2.4); o.scale=(a,b*(.3+.7*k),max(.01,h*k)); o.hide_render=k<=.01
+        for o,u,vy,vz,vx in D: tt=T+u; k=t-tt; z=.8+vz*k-9*k*k; o.location=(X(tt)-6.4+vx*k,-24.6+vy*k,z); o.hide_render=not(k>0 and z>0)
+    s.hooks.append(go); s.kind="street"; eye=(-5,-46,8); s.light(eye,(-4,-22,2)); s.camk(0,(-2.5,-47,7.2),(-3.6,-20,4.4),30); s.camk(2.2,(-3.0,-44.5,6.8),(-4.0,-20,4.0),30)
+def i2(s):      # the same red shovel, straight into his face
+    m=CK.make("mom"); A.place(m,dict(pos=(-1.55,-1.0,0),rot=36,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(1.45,-1.2,0),rot=-42,seated=False)); q=shovel(); T=s.b.get("shove",1.8)
+    for i,(t,u,p) in enumerate(((0,0,0),(.35,0,1),(.9,0,1),(T-.3,0,1),(T-.12,-.2,0),(T,1,0),(T+.2,.85,0),(6,.9,0))):
+        A.zero(m); m.torso.rotation_euler=RD(2+10*max(0,u),0,0); m.head.rotation_euler=RD(0,0,-34 if p else 0); A.upd(); hand(m,"R",loc(m,.35,-.95-.75*max(0,u),2.75),(-.3,-.8,.2)); 
+        if p: A.point_hand(m,"L"); m.set_hand("L","point"); m.reach("L",loc(m,-1.75,-.75,3.1)); m.orient_hand("L",m.root.matrix_world.to_3x3()@V(-1,-.4,.05),(0,0,1))
+        else: hand(m,"L",loc(m,-.25,-.95-.75*max(0,u),2.1),(.3,-.8,.2))
+        s.pose(m,t); A.zero(f); f.torso.rotation_euler.x=rad(-9 if u>.5 else 2); f.head.rotation_euler=RD(-8 if u>.5 else 0,0,26 if p else 0); A.upd(); [hand(f,k,loc(f,x*(1.1 if u<=.5 else .55),-.4 if u<=.5 else -1.05,1.9 if u<=.5 else 2.9),(0,-.5,-.5) if u<=.5 else (-x*.5,-.3,.6)) for k,x in (("R",1),("L",-1))]; s.pose(f,t)
+    def go(t): A.upd(); h=m.props["handR"].matrix_world.translation; q.location=h+m.root.matrix_world.to_3x3()@V(-.28,-.30,.25); q.rotation_euler=RD(0,mix(4,0,1),36+180)
+    s.hooks.append(go); talk(s,m,"deadpan","1209"); s.face(f,-9,"exhausted"); s.face(f,.5,"disbelief"); s.face(f,T+.02,"terrified"); eye=(0,-8,4); s.light(eye,(0,-1,3.2),[(-1.5,-1.3,3.8),(1.4,-1.5,4)]); s.camk(0,(.1,-10.6,4.2),(0,-1,3.15),36); s.camk(4,(.1,-9.0,4.1),(0,-1,3.3),38)
+ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__==__name__}
+KIND={k:"street" for k in ALL}; KIND.update(a1=None,b3="room",h1="room",h2="room",i2="room")
+if __name__=="__main__":
+    n,fr=sys.argv[1],[int(x) for x in sys.argv[2].split(",")]; pct=int(sys.argv[3]) if len(sys.argv)>3 else 60; s=Shot(KIND.get(n,"room")); s.len=plan.info(n)[0]/plan.FPS; s.off,s.b=plan.info(n)[1:]; ALL[n](s); s.render(n,fr,pct)

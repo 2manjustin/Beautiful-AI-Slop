@@ -4,6 +4,11 @@ import os, sys, subprocess, re
 sys.dont_write_bytecode = True; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + "/lib"); import machine, manifest as M; from manifest import ROOT, J, dump
 machine.activate()
 import finish_kit as K; from render_episode import caption_layer, pictures
+def silent_gap(x, sr, most=3.0, floor=-50):
+    """longest stretch in which the whole mix stays below floor dB"""
+    import numpy as np; h = sr // 20; e = np.sqrt(np.mean(x[:len(x) // h * h].reshape(-1, h * x.shape[1]) ** 2, 1)); best = run = at = 0
+    for i, v in enumerate(e): run = run + 1 if v < 10 ** (floor / 20) else 0; best, at = (run, i + 1 - run) if run > best else (best, at)
+    return best / 20 <= most, f"no silent gap over {most:.0f} s", f"longest {best / 20:.2f} s at {at / 20:.1f} s"
 def main(ep, before, video):
     E = M.Episode(ep); D = E.d; R = []; add = lambda ok, what, info="", hard=True: R.append(("OK" if ok else "FAIL" if hard else "WARN", what, info)); W, Ht = E.d["size"]; cuts = [c["start"] for c in E.shots[1:]]
     add(E.length <= D["max_seconds"] + 1e-6, "length", f"{E.length:.2f} s of at most {D['max_seconds']:.1f}")
@@ -21,7 +26,7 @@ def main(ep, before, video):
     reg = J(ROOT + "/templates/sfx.json"); miss = sorted({s["sound"] for s in D["sfx"]} - set(reg) - {f[:-4] for f in M.own_sounds(E.project)}); add(not miss, "all sounds exist", " ".join(miss))
     add(not E.missing, "all voices exist", " ".join(E.missing)); mix = E.build + "/audio/mix.wav"; rep = E.build + "/audio/report.json"
     if os.path.exists(rep) and os.path.exists(mix):
-        import sound_kit as S; I, P = S.measure(mix); r = J(rep); add(P <= -1.0 + 1e-6, "no clipping", f"true peak {P:.1f} dBTP"); add(abs(I + 14) <= 1, "loudness", f"{I:.1f} LUFS", False); add(abs(r["samples"] / 48000 - E.length) < .03, "sound as long as the picture", f"{r['samples'] / 48000:.2f} / {E.length:.2f} s"); [add(w["music_peak"] < 1e-4, f"music silent before: {w['why'] or w['before']}", f"{w['t']:.2f} s") for w in r["mute_windows"]]; add(not r["clicks"], "no clicks in the voices", f"{r['clicks']}", False)
+        import sound_kit as S; I, P = S.measure(mix); r = J(rep); add(P <= -1.0 + 1e-6, "no clipping", f"true peak {P:.1f} dBTP"); add(abs(I + 14) <= 1, "loudness", f"{I:.1f} LUFS", False); add(abs(r["samples"] / 48000 - E.length) < .03, "sound as long as the picture", f"{r['samples'] / 48000:.2f} / {E.length:.2f} s"); [add(w["music_peak"] < 1e-4, f"music silent before: {w['why'] or w['before']}", f"{w['t']:.2f} s") for w in r["mute_windows"]]; add(not r["clicks"], "no clicks in the voices", f"{r['clicks']}", False); add(*silent_gap(S.load(mix), S.SR))
     else: add(False, "sound made", "run build_audio.py first")
     Z = {k: v for k, v in M.merged("safe_zones", E.project).items() if k != "_"}; hit = lambda b, z: min(b[2], z[2]) - max(b[0], z[0]) > .002 and min(b[3], z[3]) - max(b[1], z[1]) > .002; C = E.captions(); B = []
     for q in C:

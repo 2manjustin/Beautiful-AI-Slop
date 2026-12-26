@@ -1,0 +1,1030 @@
+{
+ "episode": 11,
+ "id": "ep11",
+ "title": "Midnight Rush",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_seconds": 41.5,
+ "max_seconds": 47.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.0
+ },
+ "open_loop": {
+  "question": "Will Leo submit the scholarship before midnight?",
+  "opens": "a1",
+  "second_loop": "e1",
+  "answered": "h3.submit"
+ },
+ "props": [
+  {
+   "name": "charger",
+   "planted": "d1.in",
+   "returns": "h1.plug"
+  }
+ ],
+ "shots": [
+  {
+   "id": "a1",
+   "beat": "01 Hook",
+   "frames": 27,
+   "visual": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
+   "prompt": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
+   "beats": {
+    "whip": 0.8
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/a1/graded",
+    "tests": [
+     "/tmp/e11/film/a1"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "beat": "01 Hook",
+   "frames": 49,
+   "visual": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
+   "prompt": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/a2/graded",
+    "tests": [
+     "/tmp/e11/film/a2"
+    ]
+   }
+  },
+  {
+   "id": "b1",
+   "beat": "02 Stakes",
+   "frames": 92,
+   "visual": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
+   "prompt": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/b1/graded",
+    "tests": [
+     "/tmp/e11/film/b1"
+    ]
+   }
+  },
+  {
+   "id": "b2",
+   "beat": "02 Stakes",
+   "frames": 53,
+   "visual": "Phone: Devon and friends cheer under disco lights, 2027!!",
+   "prompt": "Phone: Devon and friends cheer under disco lights, 2027!!",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/b2/graded",
+    "tests": [
+     "/tmp/e11/film/b2"
+    ]
+   }
+  },
+  {
+   "id": "b3",
+   "beat": "02 Stakes",
+   "frames": 70,
+   "visual": "Fifty white bags crash down over Booth Four, fireworks in the window.",
+   "prompt": "Fifty white bags crash down over Booth Four, fireworks in the window.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/b3/graded",
+    "tests": [
+     "/tmp/e11/film/b3"
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "03 Shortcut",
+   "frames": 41,
+   "visual": "Two-shot at the counter: Leo slaps a crisp $10 bill into Mei's hand (yellow sweater, party glasses).",
+   "prompt": "Two-shot at the counter: Leo slaps a crisp $10 bill into Mei's hand (yellow sweater, party glasses).",
+   "beats": {
+    "slap": 0.598
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/c1/graded",
+    "tests": [
+     "/tmp/e11/film/c1"
+    ]
+   }
+  },
+  {
+   "id": "c2",
+   "beat": "03 Shortcut",
+   "frames": 69,
+   "visual": "He points frantically at the wall of bags.",
+   "prompt": "He points frantically at the wall of bags.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/c2/graded",
+    "tests": [
+     "/tmp/e11/film/c2"
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "beat": "04 Backfires",
+   "frames": 49,
+   "visual": "Mei drops the white brick into the last brown bag (#412) and staples it.",
+   "prompt": "Mei drops the white brick into the last brown bag (#412) and staples it.",
+   "beats": {
+    "in": 1.088,
+    "clack": 1.508
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/d1/graded",
+    "tests": [
+     "/tmp/e11/film/d1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "beat": "04 Backfires",
+   "frames": 35,
+   "visual": "She hands it out of the door to a customer.",
+   "prompt": "She hands it out of the door to a customer.",
+   "beats": {
+    "give": 0.45
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/d2/graded",
+    "tests": [
+     "/tmp/e11/film/d2"
+    ]
+   }
+  },
+  {
+   "id": "d3",
+   "beat": "04 Backfires",
+   "frames": 49,
+   "visual": "Two thumbs up.",
+   "prompt": "Two thumbs up.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/d3/graded",
+    "tests": [
+     "/tmp/e11/film/d3"
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "05 Crisis Doubles",
+   "frames": 39,
+   "visual": "Leo yanks the cord up: an empty end dangles.",
+   "prompt": "Leo yanks the cord up: an empty end dangles.",
+   "beats": {
+    "yank": 0.24
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/e1/graded",
+    "tests": [
+     "/tmp/e11/film/e1"
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "beat": "05 Crisis Doubles",
+   "frames": 37,
+   "visual": "Laptop flashes red 1% BATTERY.",
+   "prompt": "Laptop flashes red 1% BATTERY.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/e2/graded",
+    "tests": [
+     "/tmp/e11/film/e2"
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "beat": "05 Crisis Doubles",
+   "frames": 40,
+   "visual": "Leo screams, both hands in his hair.",
+   "prompt": "Leo screams, both hands in his hair.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/e3/graded",
+    "tests": [
+     "/tmp/e11/film/e3"
+    ]
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "06 Mom",
+   "frames": 16,
+   "visual": "Mom at the kitchen doorway points out of the window.",
+   "prompt": "Mom at the kitchen doorway points out of the window.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/f1/graded",
+    "tests": [
+     "/tmp/e11/film/f1"
+    ]
+   }
+  },
+  {
+   "id": "f2",
+   "beat": "06 Mom",
+   "frames": 18,
+   "visual": "Red tail lights pull on to the street.",
+   "prompt": "Red tail lights pull on to the street.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/f2/graded",
+    "tests": [
+     "/tmp/e11/film/f2"
+    ]
+   }
+  },
+  {
+   "id": "f3",
+   "beat": "06 Mom",
+   "frames": 53,
+   "visual": "She grabs Leo's sleeve, wok flames shoot up behind her.",
+   "prompt": "She grabs Leo's sleeve, wok flames shoot up behind her.",
+   "beats": {
+    "grab": 0.22
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/f3/graded",
+    "tests": [
+     "/tmp/e11/film/f3"
+    ]
+   }
+  },
+  {
+   "id": "g1",
+   "beat": "07 Sprint",
+   "frames": 77,
+   "visual": "Leo bursts out into the night traffic, laptop in his arms.",
+   "prompt": "Leo bursts out into the night traffic, laptop in his arms.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/g1/graded",
+    "tests": [
+     "/tmp/e11/film/g1"
+    ]
+   }
+  },
+  {
+   "id": "g2",
+   "beat": "07 Sprint",
+   "frames": 50,
+   "visual": "He slides over the hood of the red sedan at the red light.",
+   "prompt": "He slides over the hood of the red sedan at the red light.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/g2/graded",
+    "tests": [
+     "/tmp/e11/film/g2"
+    ]
+   }
+  },
+  {
+   "id": "g3",
+   "beat": "07 Sprint",
+   "frames": 42,
+   "visual": "Through the passenger window he rips open bag #412.",
+   "prompt": "Through the passenger window he rips open bag #412.",
+   "beats": {
+    "rip": 0.143
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/g3/graded",
+    "tests": [
+     "/tmp/e11/film/g3"
+    ]
+   }
+  },
+  {
+   "id": "h1",
+   "beat": "08 Fake Victory",
+   "frames": 44,
+   "visual": "The white brick goes into the dashboard outlet.",
+   "prompt": "The white brick goes into the dashboard outlet.",
+   "beats": {
+    "plug": 0.61
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/h1/graded",
+    "tests": [
+     "/tmp/e11/film/h1"
+    ]
+   }
+  },
+  {
+   "id": "h3",
+   "beat": "08 Fake Victory",
+   "frames": 88,
+   "visual": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
+   "prompt": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
+   "beats": {
+    "wake": 0.553,
+    "submit": 2.141
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/h3/graded",
+    "tests": [
+     "/tmp/e11/film/h3"
+    ]
+   }
+  },
+  {
+   "id": "h5",
+   "beat": "08 Fake Victory",
+   "frames": 29,
+   "visual": "Leo cheers beside the confused driver.",
+   "prompt": "Leo cheers beside the confused driver.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/h5/graded",
+    "tests": [
+     "/tmp/e11/film/h5"
+    ]
+   }
+  },
+  {
+   "id": "i1",
+   "beat": "09 Fresh Disaster",
+   "frames": 78,
+   "visual": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
+   "prompt": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
+   "beats": {
+    "green": 1.05
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/i1/graded",
+    "tests": [
+     "/tmp/e11/film/i1"
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "beat": "09 Fresh Disaster",
+   "frames": 79,
+   "visual": "The sedan speeds down the avenue with Leo flat on the windshield, holding on to the wipers. Hard cut to black.",
+   "prompt": "The sedan speeds down the avenue with Leo flat on the windshield, holding on to the wipers. Hard cut to black.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/i2/graded",
+    "tests": [
+     "/tmp/e11/film/i2"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beat": "10 Black",
+   "frames": 15,
+   "visual": "Black.",
+   "prompt": "Black.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/end/graded",
+    "tests": [
+     "/tmp/e11/film/end"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "01_leo",
+   "character": "leo",
+   "text": "New Year's Eve puts restaurant kids belt to ass…",
+   "delivery": "voice over, fast, punchy",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "a1+0.05"
+  },
+  {
+   "id": "02_leo",
+   "character": "leo",
+   "text": "…and your Yale scholarship closes at midnight on two percent. Friends are partying at countdowns. You're buried under fifty takeout bags.",
+   "delivery": "voice over, dry, urgent",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "b1+0.04"
+  },
+  {
+   "id": "03_leo",
+   "character": "leo",
+   "text": "Mei, ten bucks! Pack these orders so I can plug in and submit!",
+   "delivery": "rushed",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "c1+0.1"
+  },
+  {
+   "id": "04_mei",
+   "character": "mei",
+   "text": "All packed! I tossed that heavy white brick into Order Four-Twelve!",
+   "delivery": "cheerful, innocent",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mei",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "d1+0.1"
+  },
+  {
+   "id": "05_leo",
+   "character": "leo",
+   "text": "THAT'S MY CHARGER! Battery's at one percent—where is Four-Twelve?!",
+   "delivery": "screaming",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "e1+0.3"
+  },
+  {
+   "id": "06_mom",
+   "character": "mom",
+   "text": "He just drove off! Get back here, the wok's burning!",
+   "delivery": "panicked, sharp",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "f1+0.34"
+  },
+  {
+   "id": "07_leo",
+   "character": "leo",
+   "text": "Two minutes left. You sprint into freezing traffic, slide onto his hood at a red light, and rip open the bag.",
+   "delivery": "voice over, breathless",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "g1+0.1"
+  },
+  {
+   "id": "08_leo",
+   "character": "leo",
+   "text": "Charger plugged into his dashboard. Screen wakes up. Eleven fifty-nine—scholarship submitted.",
+   "delivery": "voice over, triumphant",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "h1+0.1"
+  },
+  {
+   "id": "09_leo",
+   "character": "leo",
+   "text": "Happy New Year! Wait—why's the light green?! STOP DRIVING, I'M STILL ON YOUR HOOD!",
+   "delivery": "hyped, then pure terror",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i1+0.16"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "party_horn",
+   "at": "a1+0.0",
+   "gain": -5,
+   "bus": "front",
+   "until": "a1.whip"
+  },
+  {
+   "sound": "cash_slap",
+   "at": "a1.whip-0.02",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "a1.whip-0.06",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "batt_beep",
+   "at": "a2+0.12",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "a2+0.02",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "batt_beep",
+   "at": "a2+0.74",
+   "gain": -8,
+   "bus": "front"
+  },
+  {
+   "sound": "printer_brrt",
+   "at": "b1+0.0",
+   "gain": -9,
+   "bus": "sfx",
+   "until": "b1+1.8"
+  },
+  {
+   "sound": "party",
+   "at": "b2+0.0",
+   "gain": -11,
+   "bus": "sfx",
+   "until": "b2.end"
+  },
+  {
+   "sound": "tray_clang",
+   "at": "b3+0.0",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "bags_crash",
+   "at": "b3+0.02",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "fireworks",
+   "at": "b3+0.10",
+   "gain": -14,
+   "bus": "sfx",
+   "until": "b3.end"
+  },
+  {
+   "sound": "cash_slap",
+   "at": "c1.slap-0.01",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "register",
+   "at": "c1.slap+0.12",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "whoosh",
+   "at": "c2+0.0",
+   "gain": -13,
+   "bus": "sfx"
+  },
+  {
+   "sound": "thwap",
+   "at": "d1.in",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "stapler",
+   "at": "d1.clack-0.02",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "ding_dong",
+   "at": "d2+0.15",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "cartoon_pop",
+   "at": "d3+0.12",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "record_scratch",
+   "at": "e1+0.0",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "alarm_beep",
+   "at": "e2+0.0",
+   "gain": -8,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "e3+0.0",
+   "gain": -11,
+   "bus": "sfx"
+  },
+  {
+   "sound": "tire_chirp",
+   "at": "f2+0.0",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "wok_whoosh",
+   "at": "f3+0.30",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "horn",
+   "at": "g1+0.30",
+   "gain": -9,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "g2+0.35",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "horn",
+   "at": "g2+0.9",
+   "gain": -14,
+   "bus": "sfx"
+  },
+  {
+   "sound": "paper_rip",
+   "at": "g3.rip-0.02",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "plug_ding",
+   "at": "h1.plug",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "button_slam",
+   "at": "h3.submit-0.01",
+   "gain": -2,
+   "bus": "front"
+  },
+  {
+   "sound": "victory_chime",
+   "at": "h3.submit+0.12",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "fireworks",
+   "at": "h3.submit+0.0",
+   "gain": -13,
+   "bus": "sfx",
+   "until": "h5.end-0.2"
+  },
+  {
+   "sound": "fireworks",
+   "at": "i1+0.0",
+   "gain": -14,
+   "bus": "sfx",
+   "until": "i1.green"
+  },
+  {
+   "sound": "light_click",
+   "at": "i1.green-0.01",
+   "gain": 0,
+   "bus": "front"
+  },
+  {
+   "sound": "vroom",
+   "at": "i2+0.02",
+   "gain": -8,
+   "bus": "sfx",
+   "until": "i2.end"
+  },
+  {
+   "sound": "tire_screech",
+   "at": "i2+0.0",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "scream_wind",
+   "at": "i2+0.6",
+   "gain": -16,
+   "bus": "sfx",
+   "until": "i2.end"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "end+0.0",
+   "gain": -5,
+   "bus": "sfx"
+  },
+  {
+   "sound": "trap_auld",
+   "at": "g1+0.0",
+   "gain": -8,
+   "bus": "music",
+   "until": "g3.end"
+  },
+  {
+   "sound": "triumph",
+   "at": "h1+0.0",
+   "gain": -9,
+   "bus": "music",
+   "until": "h5.end-0.2"
+  }
+ ],
+ "music": [],
+ "music_mute_windows": [
+  {
+   "before": "b1",
+   "seconds": 2.533,
+   "why": "no music in the hook"
+  },
+  {
+   "before": "i1",
+   "seconds": 0.2,
+   "why": "hard stop before the last beat"
+  }
+ ],
+ "hud_states": [
+  {
+   "title": "DEC 31 // 2% BATTERY",
+   "color": "red",
+   "from": "a1+0.0",
+   "to": "a2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CLOCK: 11:55 PM // BAGS: 0/50",
+   "color": "red",
+   "from": "b1+0.0",
+   "to": "b3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "BAGS: 12 / 50",
+   "color": "cyan",
+   "from": "c1+0.0",
+   "to": "c2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "BAGS: 50 / 50 ✓",
+   "color": "green",
+   "from": "d1.clack",
+   "to": "d3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "BATTERY: 1% ⚠️",
+   "color": "red",
+   "from": "e1+0.0",
+   "to": "e3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CLOCK: 11:58 PM",
+   "color": "red",
+   "from": "f1+0.0",
+   "to": "f3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CLOCK: 11:59 PM",
+   "color": "red",
+   "from": "g1+0.0",
+   "to": "g3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SCHOLARSHIP: SENT ✓",
+   "color": "green",
+   "from": "h3.submit+0.14",
+   "to": "h5.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SPEED: 45 MPH",
+   "color": "red",
+   "from": "i2+0.5",
+   "to": "i2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  }
+ ],
+ "graphics": [],
+ "headline": "OPEN NEW YEAR'S EVE",
+ "captions": {
+  "style": "templates/captions.json",
+  "fixed": [
+   {
+    "line": "01_leo",
+    "text": "NEW YEAR'S EVE",
+    "from": "01_leo.start-0.03",
+    "to": "01_leo:restaurant-0.04"
+   },
+   {
+    "line": "01_leo",
+    "text": "= BELT TO ASS.",
+    "from": "01_leo:restaurant-0.04",
+    "to": "a2.end"
+   },
+   {
+    "line": "02_leo",
+    "text": "FRIENDS: PARTYING.",
+    "from": "02_leo:Friends-0.04",
+    "to": "02_leo:You're-0.04"
+   },
+   {
+    "line": "02_leo",
+    "text": "YOU: 50 BAGS + 2%.",
+    "from": "02_leo:You're-0.04",
+    "to": "b3.end"
+   },
+   {
+    "line": "03_leo",
+    "text": "TEN BUCKS TO MEI.",
+    "from": "03_leo.start-0.03",
+    "to": "03_leo:Pack-0.04"
+   },
+   {
+    "line": "03_leo",
+    "text": "PACK THESE BAGS!",
+    "from": "03_leo:Pack-0.04",
+    "to": "c2.end"
+   },
+   {
+    "line": "04_mei",
+    "text": "PACKED THAT WHITE BRICK",
+    "from": "04_mei.start-0.03",
+    "to": "04_mei:into-0.04",
+    "color": "mei"
+   },
+   {
+    "line": "04_mei",
+    "text": "INTO ORDER #412!",
+    "from": "04_mei:into-0.04",
+    "to": "d3.end",
+    "color": "mei"
+   },
+   {
+    "line": "05_leo",
+    "text": "THAT'S MY CHARGER!!",
+    "from": "05_leo.start-0.03",
+    "to": "05_leo:Battery's-0.04",
+    "color": "yell"
+   },
+   {
+    "line": "05_leo",
+    "text": "1% BATTERY!!",
+    "from": "05_leo:Battery's-0.04",
+    "to": "e3.end",
+    "color": "yell"
+   },
+   {
+    "line": "06_mom",
+    "text": "HE JUST DROVE OFF!",
+    "from": "06_mom.start-0.03",
+    "to": "06_mom:Get-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "06_mom",
+    "text": "WOK'S BURNING!",
+    "from": "06_mom:Get-0.04",
+    "to": "f3.end",
+    "color": "mom"
+   },
+   {
+    "line": "07_leo",
+    "text": "SPRINT INTO TRAFFIC.",
+    "from": "07_leo:You-0.04",
+    "to": "07_leo:and-0.04"
+   },
+   {
+    "line": "07_leo",
+    "text": "RIP OPEN BAG #412.",
+    "from": "07_leo:and-0.04",
+    "to": "g3.end"
+   },
+   {
+    "line": "08_leo",
+    "text": "11:59 PM.",
+    "from": "08_leo:Eleven-0.04",
+    "to": "08_leo:submitted-0.04"
+   },
+   {
+    "line": "08_leo",
+    "text": "SUBMITTED. ✓",
+    "from": "08_leo:submitted-0.04",
+    "to": "h5.end"
+   },
+   {
+    "line": "09_leo",
+    "text": "STOP DRIVING!!",
+    "from": "09_leo:STOP-0.04",
+    "to": "09_leo:I'M-0.04",
+    "color": "yell"
+   },
+   {
+    "line": "09_leo",
+    "text": "STILL ON YOUR HOOD!!",
+    "from": "09_leo:I'M-0.04",
+    "to": "i2.end",
+    "color": "yell"
+   }
+  ],
+  "overrides": [
+   {
+    "line": "04_mei",
+    "text": [
+     "PACKED THAT WHITE BRICK"
+    ],
+    "size": 0.9,
+    "w": 0.76
+   },
+   {
+    "line": "05_leo",
+    "text": [
+     "THAT'S MY CHARGER!!"
+    ],
+    "size": 1.1,
+    "w": 0.76
+   },
+   {
+    "line": "07_leo",
+    "text": [
+     "SPRINT INTO TRAFFIC."
+    ],
+    "size": 1.15,
+    "w": 0.76
+   },
+   {
+    "line": "09_leo",
+    "text": [
+     "STILL ON YOUR HOOD!!"
+    ],
+    "size": 1.1,
+    "w": 0.76
+   }
+  ]
+ }
+}

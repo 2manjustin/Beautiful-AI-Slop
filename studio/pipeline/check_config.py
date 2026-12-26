@@ -8,13 +8,13 @@ import machine, manifest as M
 
 # every field the pipeline or the handoff knows. HANDOFF.md explains them
 FIELDS = {
-    "file": "episode title fps size max_seconds loudness open_loop props shots vo_lines sfx music music_mute_windows hud_states graphics captions open_points approval status",
+    "file": "episode title fps size max_seconds target_seconds loudness open_loop props shots vo_lines sfx music music_mute_windows hud_states graphics captions open_points approval status end_fade end_card headline cover",
     "shot": "id beat frames visual prompt beats pictures hold cuts_inside speaker expressions lines camera props approval scores notes",
     "voice line": "id character text at say delivery take voice_settings import_from yell yell_from scream talk loud duck file_gain gain echo caption speech_seconds slot on_camera level_note bleep_words approval avoid_takes notes",
     "sound": "sound at gain bus opts until fill gap_after notes",
     "music cue": "style from until gain opts fade_in climb_under_voice notes",
-    "silence": "before seconds why",
-    "HUD panel": "title lines color from to pop xy pos size tilt bar percent count flash notes",
+    "silence": "before seconds why notes",
+    "HUD panel": "title lines color from to pop xy pos size tilt bar percent count flash alpha notes",
     "graphic": "file from to xy w notes",
     "approval": "status by user_words date",
 }
@@ -199,6 +199,13 @@ class Check:
         c = d.get("captions") or {}; st = M.merged("captions", self.project)
         for o in c.get("overrides", []):
             if o.get("line") not in self.lines: self.fault(f"captions.overrides names the voice line '{o.get('line')}', which does not exist")
+        for n, o in enumerate(c.get("fixed") or [], 1):      # caption texts the user wrote; they replace the automatic ones of that line
+            where = f"caption {o.get('text') or n}"; self.span(o, "from", "to", where)
+            if o.get("line") not in self.lines: self.fault(f"{where}: names the voice line '{o.get('line')}', which does not exist")
+            if not o.get("text"): self.fault(f"{where}: the text is missing")
+        for i, p in (c.get("parts") or {}).items():
+            if i not in self.lines: self.fault(f"captions.parts names the voice line '{i}', which does not exist")
+            elif sum(p) != len(M.tokens(str(self.lines[i].get("text", "")))): self.fault(f"captions.parts of line {i}: {p} does not add up to its {len(M.tokens(str(self.lines[i].get('text', ''))))} words")
         for i in c["strict"] if isinstance(c.get("strict"), list) else []:
             if i not in self.lines: self.fault(f"captions.strict names the voice line '{i}', which does not exist")
         for who in sorted({str(l.get("character")) for l in self.lines.values()} - set(st["colors"])): self.note(f"no caption colour for '{who}' in projects/{self.series}/captions.json, so white is used")

@@ -8,7 +8,7 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 |---|---|---|
 | Build a reusable studio, not a remake of the old 306 s video. That video is a style reference only | confirmed | EXP-02-D-001 |
 | Vertical, 1080x1920 | confirmed | EXP-02-D-003 |
-| 24 fps | user called the old 12 fps motion choppy; the number is Claude's answer | EXP-02-K-033 |
+| 24 fps up to Episode 10, 30 fps from Episode 11 on | 24: Claude's answer to choppy 12 fps (EXP-02-K-033). 30: confirmed, the user's rulebook of 2026-12-26 | project chat, 2026-12-26 04:49 UTC |
 | 35 to 45 s, after Episode 1 lost viewers at 70 s | confirmed (user's V2 brief) | EXP-02-D-011, K-020 |
 | V2 brief wins over older story rules | confirmed | EXP-02-C-010 |
 | People and faces from design B, dumplings from design C | confirmed | EXP-04-D-014, EXP-03-D-007 |
@@ -27,6 +27,9 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |
 | Project lives on drive D. The old link on C must stay while scripts use it | confirmed (D), notes (link) | EXP-01-D-003, EXP-02-D-029 |
 | Episodes 1 and 2 are closed | confirmed | EXP-02-D-027 |
+| Episodes 11 and 12 open with the words of the script file "Episodes 1 to 19"; all other lines are the same in both versions | confirmed: the user picked "Opening from the file" | thread of Episodes 11 to 13, 2026-12-26 04:51 UTC |
+| Episode 13 opens with the words of the same file | Claude, following the choice for 11 and 12 | 2026-12-26 |
+| Scenes built in Blender, filmed in Roblox Studio on the PC ("lets keep making it the new way") | confirmed | project chat, 2026-12-26 04:25 UTC |
 | All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 
@@ -116,3 +119,24 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Two sets of YouTube numbers | **Open.** Different uploads; the account was not checked | LOC-C-002 |
 | Origin of the first pennant clip | **Open**, matters only for rights | EXP-05-C-007, EXP-06-C-003 |
 | Copy the 60 GB work folder | "Not now" | LOC-D-014 |
+
+## 2026-12-25: faster production, first step
+| Point | Valid now | Evidence |
+|---|---|---|
+| Backups and quick wins | Approved: "Yea lets do this Backups and quick wins (my pick) ... I show you the result before doing more." Asset library, set packages and the batch runner are **not** approved yet | user, 2026-12-25, optimisation thread |
+| Same picture, sound, panels and captions | Kept: Episode 9 built again with the new finish program is identical in sound and in all 985 pictures of the full-size film (79 s instead of 115 s) | measured 2026-12-25 |
+| Old tools | Stay in `tools_backup/` until the new way has finished one full episode | plan the user approved |
+| Several shots per Roblox Studio start | Built and tested with stand-ins (`studio/film/README.md`). Not yet tried on the PC | Claude, 2026-12-25 |
+| Faulty memory in the PC | Keep working: "Alrighjt jsut run it tho i dont cvar e". So look for damaged pictures after every run | user, 2026-12-25, optimisation thread |
+| Film factory | Asked for: "Lets create a film factory workflow that we can run multiple reels at the same time". First version in `studio/FACTORY.md`; not yet used for a real episode | user, 2026-12-25, project chat |
+| Faster building of scenes and repairs | Asked for: "make it so building scnenes and fixingf shots can be faster without losing any quality". This includes the shared library. Built in `studio/scenes/`; the kit and approved figures are unchanged | user, 2026-12-25, optimisation thread |
+| Several shots per Studio start | Now tried on the PC, no visible difference (replaces the line above) | measured 2026-12-26 |
+| Faster scenes and repairs | Approved: "This is good I like this change". Use it for the coming episodes. Merging into main was not asked for yet | user, 2026-12-26, optimisation thread |
+
+## 2026-12-26: Episodes 14 to 16
+| Point | Valid now | Evidence |
+|---|---|---|
+| Work on Episodes 14 to 16 | Asked for: "Lets start working on episode 14-16 too". Same way of working as Episodes 11 to 13 | user, 2026-12-26, thread of Episodes 14 to 16 |
+| Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
+| Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
+| Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |

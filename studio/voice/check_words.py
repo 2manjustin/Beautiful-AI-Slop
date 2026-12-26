@@ -36,17 +36,28 @@ def compare(script, heard):
     return round(100 * sum(b.size for b in M) / max(len(a), len(g), 1)), [w for i, w in enumerate(a) if i not in hit]
 
 
+def verdict(script, heard, seconds, y):
+    """is a take usable at all? True, False, or None when a machine cannot tell (Mandarin). It says nothing about the acting"""
+    if re.search(r"[\u4e00-\u9fff]", script): return None
+    r, miss = compare(script, heard)
+    return bool(r >= 85 and len(miss) <= 1 and seconds >= .3 and (abs(y) > .999).sum() < 20)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("files", nargs="*"); p.add_argument("--text"); p.add_argument("--project"); p.add_argument("--episode")
     p.add_argument("--part", type=int, default=0); p.add_argument("--parts", type=int, default=1, help="share the work between several started copies"); p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--new", action="store_true", help="only takes that were not checked yet")
     a = p.parse_args(); J = [(Path(f), a.text) for f in a.files]
     if a.project and a.episode:
         P = V.Project(a.project); d = P.work_dir(a.episode)
         J += [(f, l["say"]) for l in P.lines(a.episode) for f in sorted(d.glob(l["id"] + "_*.wav"))]
+    T = P.work_dir(a.episode) / "takes.json" if a.project and a.episode else None; have = V.read_json(T) if T and T.exists() else {}
+    if a.new: J = [(f, t) for f, t in J if f.stem in have and "ok" not in have[f.stem]]
     J = J[a.part::a.parts]
     if a.dry_run: [print(f.name, "|", t or "") for f, t in J]; return
-    if not J: V.stop("no takes found")
+    if not J: return print("nothing new to check") if a.new else V.stop("no takes found")
+    if T and a.parts > 1: T = None      # several copies at once: nobody writes the list
     import torch, whisper
     torch.set_num_threads(2); kw = dict(download_root=V.setting("WHISPER_CACHE")) if V.setting("WHISPER_CACHE") else {}
     m = whisper.load_model("base", device="cpu", **kw)
@@ -55,6 +66,7 @@ def main():
         r, miss = compare(t, h) if t else (None, [])
         note = "" if r is None else f"words {r:3}%" + (f"  not heard: {' '.join(miss)}" if miss else "") + ("  MANDARIN: ask a speaker" if re.search(r"[\u4e00-\u9fff]", t) else "")
         print(f"{f.stem:22} {e - s:5.2f} s  {note}  | {h}", flush=True)
+        if T and t and f.stem in have: have[f.stem].update(ok=verdict(t, h, e - s, y), heard=h); V.write_json(T, have)
 
 
 if __name__ == "__main__": main()

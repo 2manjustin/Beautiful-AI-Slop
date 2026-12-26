@@ -1,0 +1,723 @@
+{
+ "_": "Written by studio/pipeline/sounds.py. Only 'about' is written by hand.",
+ "sounds": {
+  "alarm_beep": {
+   "seconds": 1.0,
+   "sha256": "80a03aa9ad239ee8fd692c8d37ae8fcbf0961d0c0a6a2d8ae1ecd409e631ab73",
+   "about": "",
+   "used_in": []
+  },
+  "angel_choir": {
+   "seconds": 3.0,
+   "sha256": "3659bb53ed916d5f4c8fe96e4a1ad758d31866be57d97c1bd9cfa5ff0ae966c5",
+   "about": "",
+   "used_in": []
+  },
+  "baby_wail": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "baby_wail_muffled": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "bags_crash": {
+   "seconds": 1.5,
+   "sha256": "91827134e07fbcd2075d5a7e9ee441ed951841e52ce75ea7ba31b2ded4693194",
+   "about": "",
+   "used_in": []
+  },
+  "batt_beep": {
+   "seconds": 0.42,
+   "sha256": "539b2bf7ebdfafd032b60885e6ca9529a4f71fbbca76e328936509ed3453514c",
+   "about": "",
+   "used_in": []
+  },
+  "beep_beep": {
+   "seconds": 0.75,
+   "sha256": "befd89296a1995e8a27e6835d8268e15104fbf5df2ea63401d73ec77114e2832",
+   "about": "",
+   "used_in": []
+  },
+  "bleep_1khz": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep03",
+    "ep04"
+   ]
+  },
+  "blizzard": {
+   "seconds": 4.5,
+   "sha256": "649046476a99960e2488050ddadfefeef6d549fbab1c4b1f4e19cee3af2ffab2",
+   "about": "",
+   "used_in": []
+  },
+  "boss_hit": {
+   "seconds": 2.6,
+   "sha256": "19cb0f588a1d262a4c1ebcebc8cfa169e4b6d29e3cea9e55376ebdfed2071338",
+   "about": "",
+   "used_in": []
+  },
+  "box_crash": {
+   "seconds": 1.9,
+   "sha256": "d67e7c021713b4781d0308d5c4fc49b082496a1f8a19897f6269f5c76e414651",
+   "about": "",
+   "used_in": []
+  },
+  "bubble_pop": {
+   "seconds": 0.55,
+   "sha256": "02017c7e6bcc32cf4444471241d9a4fb68348eb42c60f1254681aaa207074761",
+   "about": "",
+   "used_in": []
+  },
+  "button_slam": {
+   "seconds": 0.4,
+   "sha256": "95805a38503084d9979e56e741fe0c73e30556ddfb48f7911ccc205637de8ef0",
+   "about": "",
+   "used_in": []
+  },
+  "cartoon_pop": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep04"
+   ]
+  },
+  "cash_slap": {
+   "seconds": 0.4,
+   "sha256": "0abbc1f20451bd4f460ee6c1b0594a2a52b8e984cf52147222b489f7dddc0e51",
+   "about": "",
+   "used_in": []
+  },
+  "cheer": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "confirm_ding": {
+   "seconds": 0.9,
+   "sha256": "c169696e762b49321214796d7d587ebe3037d764ffdc23ec2e18f5456324ecf4",
+   "about": "",
+   "used_in": []
+  },
+  "cough": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep03"
+   ]
+  },
+  "count_tick": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep04"
+   ]
+  },
+  "cozy_chord": {
+   "seconds": 7.8,
+   "sha256": "1cd65b0c5cafc72b0e9ddb316660c155009009d56a45582b5886a278008d65f9",
+   "about": "",
+   "used_in": []
+  },
+  "crowd_murmur": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": []
+  },
+  "desk_slap": {
+   "seconds": 0.5,
+   "sha256": "4afcf8610021247ad4209ef70700457f83f1e90bb47ac44e6c5fa544fd894e8a",
+   "about": "",
+   "used_in": []
+  },
+  "ding_dong": {
+   "seconds": 1.7,
+   "sha256": "b3ae27ee3132efab71419b946a2141c265e10857a3c5e02b27a1f72117ea862c",
+   "about": "",
+   "used_in": []
+  },
+  "dnb_winter": {
+   "seconds": 8.8,
+   "sha256": "005999e84d284392eaadb77edb1d9e5cf04bc10cd18020ab4988d974794586cd",
+   "about": "",
+   "used_in": []
+  },
+  "door_chime": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "dreamy_harp": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep03"
+   ]
+  },
+  "ep4_scream_open": {
+   "seconds": 0.3,
+   "sha256": "b1d8f1ab08cfbe922100957c44bb6bb0e4a03e7fa26427ca79201c8b7323bdf1",
+   "about": "",
+   "used_in": []
+  },
+  "ep4_siren_rise": {
+   "seconds": 1.3,
+   "sha256": "18326fd8337bde8629a6dec13a4268d789753a43fb28251e94d054748d233881",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_alarm_chirp": {
+   "seconds": 0.5,
+   "sha256": "95046c46625cfc9858125568b13d93d4e3e6a77908314473c52b489b1a814604",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_bumper_boop": {
+   "seconds": 0.6,
+   "sha256": "651749daf1120dda68a937117eaa477143ffc247a81926aad8032792858a7f08",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_car_door": {
+   "seconds": 0.55,
+   "sha256": "acfcb377f08fd78c0af983beb878976528c5326080bb6e449ff43b0873928ca1",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_crunch": {
+   "seconds": 0.57,
+   "sha256": "7fb9894782bb9dc289f0e50ab632e6f472ee3284a895326524558f995ea592bc",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_rattle": {
+   "seconds": 1.2,
+   "sha256": "6ad09fa357dfb4dc1403076c513139da3d9778c8135c95f4dc1f1b77794e33d2",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_rewind": {
+   "seconds": 0.65,
+   "sha256": "d4190947dd69e046ab422a1fc8646b8d3699aa64387c73cddc5eb379b4c1bb61",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_riser": {
+   "seconds": 1.65,
+   "sha256": "fdc9324a6264095a6da4dfc1aee9d9828f18befdc89751c65a76c184099c4d40",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_rumble": {
+   "seconds": 3.55,
+   "sha256": "c991335cdc1bf21ff7cbb9fd75308e78f59ac2ec4834f104832152b8cf342636",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_sensor_beeps": {
+   "seconds": 2.45,
+   "sha256": "0c4f8c9cfbd169894cdb4b3dd64d3e6030b4105941512791fdd8ceec04a2c7dc",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_twitch": {
+   "seconds": 0.77,
+   "sha256": "7a3b0841c018194d4daa5eab877c2e840bbf82b14eb652b9129e16286b8acc1d",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_tyre_screech": {
+   "seconds": 1.5,
+   "sha256": "853f0235f1fb85adde0e72d28b08cdb39c5a79cfca91a4140ff1a4737a3ca21f",
+   "about": "",
+   "used_in": []
+  },
+  "ep7_yawn": {
+   "seconds": 1.3,
+   "sha256": "a78c4c71f1b5edf0ad148389dfb45b8701e1e519cffaa3a6307c9194b73cabd3",
+   "about": "",
+   "used_in": []
+  },
+  "error_buzzer": {
+   "seconds": 0.5,
+   "sha256": "4e78e37312f97200f0745a80a26f4466b104c0f85a14a2b813fdce9c2bca6bfb",
+   "about": "",
+   "used_in": []
+  },
+  "firework": {
+   "seconds": 1.6,
+   "sha256": "9997ea1d2cb7d022afb9b4a7d27939281d733e6386742ee53066aaa2bce1f98c",
+   "about": "",
+   "used_in": []
+  },
+  "fireworks": {
+   "seconds": 3.4,
+   "sha256": "87ae7b69f155eafe72e02d14b1dff060d1b10d42e77b2e77b940b298e90ac0f6",
+   "about": "",
+   "used_in": []
+  },
+  "footsteps": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep04"
+   ]
+  },
+  "glass_shatter": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "headphone_click": {
+   "seconds": 0.3,
+   "sha256": "800c9f99780f99ea556440f6242084ac686457eb190473c7be2f3b3b8fe275b4",
+   "about": "",
+   "used_in": []
+  },
+  "horn": {
+   "seconds": 1.0,
+   "sha256": "3527a0a9691fdd2216305826ca69d9946a855405a2896d245b4afae4670655e2",
+   "about": "",
+   "used_in": []
+  },
+  "horror_sting": {
+   "seconds": 1.9,
+   "sha256": "ec1a99dd2326c7982a1e6edf15ff90381d39011f44fb1ecc8e203af42c5b166f",
+   "about": "",
+   "used_in": []
+  },
+  "ice_crackle": {
+   "seconds": 1.8,
+   "sha256": "dd1b89174c237465660f117c25198d48853bd1f093cedd07e4abcdcfb5d7d16d",
+   "about": "",
+   "used_in": []
+  },
+  "keys": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03"
+   ]
+  },
+  "laptop_click": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03",
+    "ep04"
+   ]
+  },
+  "laptop_creak": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep03"
+   ]
+  },
+  "light_click": {
+   "seconds": 0.3,
+   "sha256": "8a4ff0f675aaf595e9dd45d12064a5645ae6b48ba8928b74bb4e617982382764",
+   "about": "",
+   "used_in": []
+  },
+  "lock_clang": {
+   "seconds": 1.6,
+   "sha256": "713afa97332ab4da6bbb3db110dd62a3dd9dd9d9dc2ea56d298fe9a9a1b9433b",
+   "about": "",
+   "used_in": []
+  },
+  "mouse_click": {
+   "seconds": 0.16,
+   "sha256": "a69d5cbd9ad0cd0f6dd28d4c211547d9753d0a2771451d9ef440ba350d6dc55b",
+   "about": "",
+   "used_in": []
+  },
+  "paper_rip": {
+   "seconds": 0.75,
+   "sha256": "a6c43d5d607adcb6352ffee4544bc7b8399eec4623882f3afb6bfc05a43d9558",
+   "about": "",
+   "used_in": []
+  },
+  "party": {
+   "seconds": 1.9,
+   "sha256": "c579662f53ad12728db48f0d2f9a63a5f3bec70699936be6301aad67af2c2eb0",
+   "about": "",
+   "used_in": []
+  },
+  "phone_ding": {
+   "seconds": 1.0,
+   "sha256": "59e3e9a213bb749347c89849e27a9e31a0e6856094c9052b81a4572c00f48d2e",
+   "about": "",
+   "used_in": []
+  },
+  "pickaxe": {
+   "seconds": 0.7,
+   "sha256": "95a9372528b5154dd272d7fee65f367a58da5a95226c2ef880ee05db327c2027",
+   "about": "",
+   "used_in": []
+  },
+  "plate_down": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": []
+  },
+  "plates": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "plug_ding": {
+   "seconds": 1.2,
+   "sha256": "e226a2e28ee27eae1998f5b3f354d60e713c220075971eb63ed57d3d7495f9fa",
+   "about": "",
+   "used_in": []
+  },
+  "popup_whoosh": {
+   "seconds": 0.42,
+   "sha256": "a5cd459e95d7776ea8090ce307574eb3dd63750c8ac05ce5a5caae1c6ac91d8d",
+   "about": "",
+   "used_in": []
+  },
+  "power_up": {
+   "seconds": 1.75,
+   "sha256": "e840681692b50312ab15343b3a34a7cd4ea4c9d809797c741d51113cd7246d01",
+   "about": "",
+   "used_in": []
+  },
+  "printer_brrt": {
+   "seconds": 1.8,
+   "sha256": "b068eeb028c8b380fb0fbd90d4090d46c479818984fe2b7219a7c5a992a00415",
+   "about": "",
+   "used_in": []
+  },
+  "punt": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "record_scratch": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03"
+   ]
+  },
+  "register": {
+   "seconds": 1.5,
+   "sha256": "cf4bd6f06c43698e48ced87d4c6bc93c7de3efa265526ee571a75e0a4af7ba6d",
+   "about": "",
+   "used_in": []
+  },
+  "rooster": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep03"
+   ]
+  },
+  "salt_crunch": {
+   "seconds": 1.1,
+   "sha256": "da1ae53c6a86acfea8764f814ea02dfd49424cef87482c5ff2651292a9f803da",
+   "about": "",
+   "used_in": []
+  },
+  "scream_wind": {
+   "seconds": 2.6,
+   "sha256": "08e9f458f7071c01b57516712563e07a55b0bd3d41fdc1542f2ecd9803d4e365",
+   "about": "",
+   "used_in": []
+  },
+  "scrub": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "shovel_clang": {
+   "seconds": 1.3,
+   "sha256": "52299d12512c54fc0ce11dd29af6ee214c52521b9b02421994ec12d15a269458",
+   "about": "",
+   "used_in": []
+  },
+  "siren_far": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "sleep_chime": {
+   "seconds": 1.1,
+   "sha256": "5b1c6640bc7e3b0647fefe4228eb0c687aad9e9822d5fe6ff22b096730d6ace1",
+   "about": "",
+   "used_in": []
+  },
+  "slurp_own": {
+   "seconds": 1.0,
+   "sha256": "9075dc32975762045877e9d87c3cd0bf11e27b0aafd78a163510cdb5bd2ac9cc",
+   "about": "",
+   "used_in": []
+  },
+  "slush_splash": {
+   "seconds": 2.4,
+   "sha256": "1ba516fe807a99f2d2e835cc6f7e31bf36fe2863e2e092a07a4155f00deda914",
+   "about": "",
+   "used_in": []
+  },
+  "speedrun": {
+   "seconds": 5.6,
+   "sha256": "1439846ca92a6691da78dc0ff2990af894806496385114913c004d0e93825582",
+   "about": "",
+   "used_in": []
+  },
+  "splash": {
+   "seconds": 1.8,
+   "sha256": "e23212d5a2987005c465e8033f77cbcbc3fab4bcdfbba42aca04e62bd6912ca5",
+   "about": "",
+   "used_in": []
+  },
+  "sponge_plop": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "sponge_slap": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "stapler": {
+   "seconds": 0.35,
+   "sha256": "fbf47327bcc0c51dc646792c956d05a26e9c7d40c5fdcd6b280bd7a0b4914980",
+   "about": "",
+   "used_in": []
+  },
+  "steam_hiss": {
+   "seconds": 1.6,
+   "sha256": "86182caa676b8f2128738c4167b8f7f2fc01c7a13794986de176a687c1d4b688",
+   "about": "",
+   "used_in": []
+  },
+  "swipes": {
+   "seconds": 1.5,
+   "sha256": "6dc8392c3806c5cede8f7d3552e48fdf81e8fe8f81db91d868c11b21fb30b3c8",
+   "about": "",
+   "used_in": []
+  },
+  "table_rattle": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "tea_slurp_clean": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep04"
+   ]
+  },
+  "tension_pulse": {
+   "seconds": 9.7,
+   "sha256": "63d07cd8be90a4673f4a157cd9402ab14a66b549e142aa574dc95e0605d6386c",
+   "about": "",
+   "used_in": []
+  },
+  "thunderclap": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep03"
+   ]
+  },
+  "thwap": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "tick_beep": {
+   "seconds": 0.42,
+   "sha256": "372b33261a22b5759e7c27b153674b91c354c01ed58135101d2b902036cc5464",
+   "about": "",
+   "used_in": []
+  },
+  "timer_ring": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "timer_slam": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03"
+   ]
+  },
+  "timer_tick": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "timer_twist": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "ting": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "tire_chirp": {
+   "seconds": 0.42,
+   "sha256": "daf9d95607e3e47bf95365adef6b19390f4626fbb2026df894dc855221c76d0a",
+   "about": "",
+   "used_in": []
+  },
+  "tire_screech": {
+   "seconds": 1.25,
+   "sha256": "0756bbaa8e691759cb58e5d32abe32e7120996499b002583238e31a0f8e2cde6",
+   "about": "",
+   "used_in": []
+  },
+  "tire_spin": {
+   "seconds": 3.4,
+   "sha256": "462b9cee62396c56d07573d78b6cadc927311300e103fbaa9c999881c28049d6",
+   "about": "",
+   "used_in": []
+  },
+  "trap_auld": {
+   "seconds": 9.0,
+   "sha256": "d3f8832ea91387994f95a7ba63d6763874c83c0a4dda57f77284587bda6f9e0e",
+   "about": "",
+   "used_in": []
+  },
+  "triumph": {
+   "seconds": 7.0,
+   "sha256": "23edf4979361994ba045f00ffae54fa13b9a7130c7d15e78a03e3da79d6d73e3",
+   "about": "",
+   "used_in": []
+  },
+  "truck_horn": {
+   "seconds": 1.15,
+   "sha256": "fbb7ae414bc78a7bd3c2e7e45250a0ea271753114885ceab88f50ec2817522fd",
+   "about": "",
+   "used_in": []
+  },
+  "typing_storm": {
+   "seconds": 3.4,
+   "sha256": "e363e17c1bcb5dcc2435f8a92b25c423b21f6ac0ba2ae80aa62be30038143f46",
+   "about": "",
+   "used_in": []
+  },
+  "victory_chime": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03"
+   ]
+  },
+  "vine_boom": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03",
+    "ep04"
+   ]
+  },
+  "vroom": {
+   "seconds": 2.6,
+   "sha256": "4d18d421075c3de6440efb7e75b23ba6c9eed6e9927c18f63a4d60b5bf52b36f",
+   "about": "",
+   "used_in": []
+  },
+  "warm_chord": {
+   "seconds": 6.2,
+   "sha256": "307edb647311153b56253987fee90302f236434f894d9a2edcebd9001d183b37",
+   "about": "",
+   "used_in": []
+  },
+  "water": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02"
+   ]
+  },
+  "whistle_fade": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep04"
+   ]
+  },
+  "whoosh": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03",
+    "ep04"
+   ]
+  },
+  "wok_whoosh": {
+   "seconds": 1.5,
+   "sha256": "c76558f3ddceacca09bb74f728fc4def545f1d92b5c8c942bdb4a303308d658e",
+   "about": "",
+   "used_in": []
+  },
+  "xp_shutdown": {
+   "made_by_kit": true,
+   "about": "",
+   "used_in": [
+    "ep02",
+    "ep03",
+    "ep04"
+   ]
+  }
+ }
+}

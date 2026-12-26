@@ -1,0 +1,33 @@
+{
+ "_": "Steps of one episode for studio/factory.py. {work}, {scenes} ... come from 'vars'. Sound before pictures: real voices decide the cuts.",
+ "due": null,
+ "vars": {
+   "work": "",
+   "scenes": "{work}/scenes",
+   "shots": "{work}/shots.txt",
+   "blender_py": "{py}",
+   "film_not": "end",
+   "takes": "{project}/voices/work/{ep}",
+   "_scenes": "folder with this episode's shots.py and plan.py",
+   "_shots": "one line per filmed shot: ID:FRAMES:LINESTART subN:SHUTTER",
+   "_blender_py": "the Python that has bpy",
+   "_film_not": "shots that are not filmed in Roblox Studio, with commas"
+ },
+ "steps": [
+  {"id": "settings", "run": ["{py}", "{studio}/pipeline/check_config.py", "{ref}"], "in": ["{config}"], "minutes": 2},
+  {"id": "voices", "place": "pc", "lane": "card", "after": ["settings"], "run": ["{py}", "{studio}/voice/run_takes.py", "--project", "{series}", "--episode", "{ep}"], "in": ["{config}"], "out": ["{takes}/takes.json"], "minutes": 90},
+  {"id": "voices_ok", "gate": "user", "after": ["voices"], "ask": "Which take of each line? The user chooses by ear"},
+  {"id": "sound", "after": ["voices_ok"], "run": ["{py}", "{studio}/pipeline/build_audio.py", "{ref}"], "in": ["{config}"], "out": ["{build}/audio/mix.wav"], "minutes": 20, "place": "cloud"},
+  {"id": "timing", "after": ["sound"], "run": ["{py}", "{studio}/preflight.py", "{ref}", "--audio"], "in": ["{config}", "{build}/audio/timing.json"], "minutes": 5, "place": "cloud"},
+  {"id": "export", "place": "cloud", "after": ["timing"], "each": "{shots}", "run": ["{blender_py}", "-W", "ignore", "{studio}/film/export_shot.py", "{first}", "{work}/shots/{id}", "{rest..}"], "env": {"FILM_SCENES": "{scenes}"}, "in": ["{scenes}/*.py"], "out": ["{work}/shots/{id}/scene.json", "{work}/shots/{id}/key.png", "{work}/shots/{id}/blob.bin"], "minutes": 30},
+  {"id": "pack", "place": "cloud", "after": ["export"], "run": ["{py}", "{studio}/film/pack.py", "addnew", "{work}"], "in": ["{work}/shots/*/scene.json", "{work}/shots/*/key.png"], "out": ["{work}/bundles/*.zip*"], "minutes": 30},
+  {"id": "preflight", "after": ["pack"], "run": ["{py}", "{studio}/preflight.py", "{ref}", "--audio", "--film", "{work}", "--not", "{film_not}", "--mark", "{work}/bundles/ready.txt"], "in": ["{config}", "{work}/shots/*/scene.json", "{work}/shots/*/key.png"], "minutes": 5, "place": "cloud", "out": ["{work}/bundles/ready.txt"]},
+  {"id": "film_test", "place": "pc", "lane": "card", "after": ["preflight"], "run": ["{py}", "{studio}/film/run_film.py", "{work}", "test"], "in": ["{work}/bundles/ready.txt"], "out": ["{work}/shots/*/test/done.json"], "minutes": 120, "also": ["{work}/bundles/*.zip", "{work}/shots/*/fix.json", "{work}/fix.json"]},
+  {"id": "test_grade", "gate": "grade", "after": ["film_test"], "in": ["{work}/shots/*/test/done.json"], "ask": "Someone who did not build it grades shots/ID/test from 1 to 10"},
+  {"id": "film", "place": "pc", "lane": "card", "after": ["test_grade"], "run": ["{py}", "{studio}/film/run_film.py", "{work}", "full"], "in": ["{work}/bundles/ready.txt"], "out": ["{work}/joined/*.zip"], "minutes": 180, "also": ["{work}/bundles/*.zip", "{work}/shots/*/fix.json", "{work}/fix.json"]},
+  {"id": "colour", "after": ["film"], "run": ["{py}", "{scenes}/post.py"], "in": ["{work}/joined/*.zip", "{scenes}/post.py"], "minutes": 60, "place": "cloud"},
+  {"id": "final", "after": ["colour"], "run": ["{py}", "{studio}/pipeline/render_episode.py", "{ref}", "--final"], "in": ["{config}", "{build}/audio/mix.wav", "{work}/joined/*.zip"], "out": ["{build}/final/{ep}.mp4"], "minutes": 60, "place": "cloud"},
+  {"id": "film_grade", "gate": "grade", "after": ["final"], "in": ["{build}/final/{ep}.mp4"], "ask": "Someone who did not build it grades the whole film from 1 to 10"},
+  {"id": "film_ok", "gate": "user", "after": ["film_grade"], "in": ["{build}/final/{ep}.mp4"], "ask": "Is the film good as it is? Posting is a separate yes"}
+ ]
+}

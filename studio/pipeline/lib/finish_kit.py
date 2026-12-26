@@ -78,7 +78,7 @@ FD = "C:/Windows/Fonts/" if os.name == "nt" else "/System/Library/Fonts/Suppleme
 def font(size, kind="semi"):
     own = os.environ.get("STUDIO_FONT_" + kind.upper())       # setting font_semi / font_bold
     if own: return ImageFont.truetype(own, int(size))
-    for f in {"semi": ("seguisb.ttf", "Arial Bold.ttf"), "bold": ("segoeuib.ttf", "Arial Bold.ttf")}[kind] + ("DejaVuSans-Bold.ttf",):
+    for f in {"semi": ("seguisb.ttf", "Arial Bold.ttf"), "bold": ("segoeuib.ttf", "Arial Bold.ttf")}[kind] + ("/usr/share/fonts/opentype/inter/Inter-Bold.otf", "DejaVuSans-Bold.ttf"):
         for p in (FD + f, f):
             try: return ImageFont.truetype(p, int(size))
             except OSError: pass
@@ -143,20 +143,23 @@ def _val(v, t):
 
 
 @lru_cache(64)
-def panel_layer(title, lines, bar, color, size, tilt, H, maxw, warn=False, percent=False, hot=0):
+def panel_layer(title, lines, bar, color, size, tilt, H, maxw, warn=False, percent=False, hot=0, alpha=206):
     """glowing game panel (RGBA with padding), cut corners, bright corner brackets. Drawn at 2x and shrunk; shown with a slight tilt"""
+    tick = title.endswith("\u2713"); title = title[:-1].rstrip() + "     " if tick else title      # the font has no tick: drawn below
     q = 2; u = H / 1080 * size * q; c = _rgb(color); ft, fl = font(44 * u), font(33 * u); L = [l for l in lines if l]; pc = f"{round((bar or 0) / 10)}%" if percent and bar is not None else ""; ww = 58 * u if warn else 0; mw = max([ft.getlength(title) + ww] + [fl.getlength(l) for l in L] + [300 * u if bar is not None else 0]); pw = fl.getlength("100%") + 18 * u if pc else 0; k = min(1, (maxw * q - 110 * u) / mw)
     if k < 1: ft, fl = font(44 * u * k), font(33 * u * k); mw *= k
     lt, ll = 54 * u * k, 43 * u * k; w = int(mw + 76 * u); h = int(26 * u + (lt if title else 0) + ll * len(L) + (36 * u if bar is not None else 0) + 24 * u); g = int(40 * u); W, H2 = w + 2 * g, h + 2 * g; x0, y0, x1, y1 = g, g, g + w, g + h; cut = 22 * u
     P = [(x0 + cut, y0), (x1 - cut, y0), (x1, y0 + cut), (x1, y1 - cut), (x1 - cut, y1), (x0 + cut, y1), (x0, y1 - cut), (x0, y0 + cut)]; im = Image.new("RGBA", (W, H2), c + (0,)); gl = Image.new("L", (W, H2)); ImageDraw.Draw(gl).line(P + P[:2], fill=235, width=int((7 + hot * .9) * u), joint="curve"); gl = gl.filter(ImageFilter.GaussianBlur(11 * u))
-    halo = Image.new("RGBA", im.size, c + (0,)); halo.putalpha(gl.point(lambda v: min(255, int(v * 1.25)))); im = Image.alpha_composite(im, halo); fill = Image.new("RGBA", im.size); d = ImageDraw.Draw(fill); d.polygon(P, fill=tuple(int(b_ + v * (.23 + .20 * hot / 10)) for v, b_ in zip(c, (12, 18, 34))) + (206,)); im = Image.alpha_composite(im, fill); d = ImageDraw.Draw(im)
+    halo = Image.new("RGBA", im.size, c + (0,)); halo.putalpha(gl.point(lambda v: min(255, int(v * 1.25)))); im = Image.alpha_composite(im, halo); fill = Image.new("RGBA", im.size); d = ImageDraw.Draw(fill); d.polygon(P, fill=tuple(int(b_ + v * (.23 + .20 * hot / 10)) for v, b_ in zip(c, (12, 18, 34))) + (alpha,)); im = Image.alpha_composite(im, fill); d = ImageDraw.Draw(im)
     d.line(P + P[:2], fill=tuple(int(v * .82) for v in c) + (255,), width=max(2, int(3.2 * u)), joint="curve"); B = tuple(min(255, int(v * .6 + 110)) for v in c) + (255,); wd = max(3, int(7 * u)); r = 46 * u
     for A in (((x0 + cut + r, y0), (x0 + cut, y0), (x0, y0 + cut), (x0, y0 + cut + r)), ((x1 - cut - r, y1), (x1 - cut, y1), (x1, y1 - cut), (x1, y1 - cut - r))): d.line(A, fill=B, width=wd, joint="curve")
     y = y0 + 20 * u; cx = (x0 + x1) / 2
     if title:      # title with a soft glow
         if warn:       # drawn warning triangle
             sx = cx - (ft.getlength(title) + ww) / 2 + 22 * u * k; sy = y + 34 * u * k; z = 23 * u * k; d.polygon([(sx, sy - z), (sx + z * 1.12, sy + z * .86), (sx - z * 1.12, sy + z * .86)], outline=tuple(min(255, int(v * .85 + 38)) for v in c) + (255,), width=max(3, int(5 * u * k))); d.line([(sx, sy - z * .28), (sx, sy + z * .30)], fill=(255, 255, 255, 255), width=int(5 * u * k)); d.ellipse((sx - 3 * u * k, sy + z * .46, sx + 3 * u * k, sy + z * .46 + 6 * u * k), fill=(255, 255, 255, 255)); cx += ww / 2
-        t = Image.new("L", im.size); ImageDraw.Draw(t).text((cx, y), title, font=ft, fill=255, anchor="ma"); o = Image.new("RGBA", im.size, c + (0,)); o.putalpha(t.filter(ImageFilter.GaussianBlur(7 * u)).point(lambda v: int(v * .6))); im = Image.alpha_composite(im, o); d = ImageDraw.Draw(im); d.text((cx, y), title, font=ft, fill=tuple(min(255, int(v * .85 + 38)) for v in c) + (255,), anchor="ma"); y += lt; cx = (x0 + x1) / 2
+        t = Image.new("L", im.size); ImageDraw.Draw(t).text((cx, y), title, font=ft, fill=255, anchor="ma"); o = Image.new("RGBA", im.size, c + (0,)); o.putalpha(t.filter(ImageFilter.GaussianBlur(7 * u)).point(lambda v: int(v * .6))); im = Image.alpha_composite(im, o); d = ImageDraw.Draw(im); d.text((cx, y), title, font=ft, fill=tuple(min(255, int(v * .85 + 38)) for v in c) + (255,), anchor="ma")
+        if tick: z = u * k; sx = cx + ft.getlength(title) / 2 - 36 * z; sy = y + 30 * z; d.line([(sx, sy), (sx + 11 * z, sy + 13 * z), (sx + 33 * z, sy - 15 * z)], fill=tuple(min(255, int(v * .85 + 38)) for v in c) + (255,), width=max(3, int(7 * z)), joint="curve")
+        y += lt; cx = (x0 + x1) / 2
     for l in L: d.text((cx, y), l, font=fl, fill=(244, 250, 252, 255), anchor="ma"); y += ll
     if bar is not None:
         y += 10 * u; a, b = x0 + 34 * u, x1 - 34 * u - pw; d.rectangle((a, y, b, y + 20 * u), fill=(10, 20, 28, 190), outline=c + (255,), width=max(2, int(2.4 * u))); m = 5 * u; e = a + m + (b - a - 2 * m) * max(0, min(1, bar / 1000))
@@ -172,7 +175,7 @@ def panel_at(p, t, W, H):
     if "count" in p:       # a running clock
         a0, a1, fm = p["count"]; s = a0 + (a1 - a0) * max(0, min(1, (t - t0) / max(1e-6, p.get("t1", t0 + abs(a1 - a0)) - t0))); s = math.ceil(s - 1e-6) if a1 < a0 else int(s + 1e-6); lines.append(fm.format(s=s, hh=f"{s // 3600:02d}", mm=f"{s // 60 % 60:02d}", ss=f"{s % 60:02d}"))
     pos = p.get("pos", "auto"); bar = p.get("bar"); bar = None if bar is None else round(1000 * _val(bar, t)); tilt = p.get("tilt", 0 if "center" in pos or pos == "top" else 1.5); size = p.get("size", 1) * p.get("_k", 1) * (1 if W > H else .92 if W == H else 1.5); hot = round(10 * (.5 - .5 * math.cos((t - t0) * 2 * math.pi * 2.0))) if p.get("flash") else 0
-    return panel_layer(title, tuple(lines), bar, p.get("color", "red" if p.get("flash") else "cyan"), size, tilt, H if W >= H else W, int(W * (.86 if W <= H else .60)), warn, bool(p.get("percent")), hot)
+    return panel_layer(title, tuple(lines), bar, p.get("color", "red" if p.get("flash") else "cyan"), size, tilt, H if W >= H else W, int(W * (.86 if W <= H else .60)), warn, bool(p.get("percent")), hot, p.get("alpha", 206))
 
 
 def place_panels(panels, W, H, boxes=None, fps=24, n=7):

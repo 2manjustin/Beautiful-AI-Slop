@@ -1,0 +1,20 @@
+{
+ "_": "One look for every episode. y = lower edge, w = widest line, both as parts of the picture. Captions are always English, also for Mandarin.",
+ "size": 1.25,
+ "y": 0.776,
+ "w": 0.74,
+ "max_chars": 24,
+ "colors": {
+  "leo": "#FFFFFF",
+  "mom": "#FFD84A",
+  "grandpa": "#4FE0F5",
+  "grandma": "#4FE0F5",
+  "mei": "#4FE0F5",
+  "other": "#4FE0F5",
+  "yell": "#FF4F62"
+ },
+ "hud": {
+  "pos": "topright",
+  "size": 0.62
+ }
+}

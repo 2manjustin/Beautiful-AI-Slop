@@ -183,6 +183,24 @@ class Working(Base):
         _, log = self.run_py(T / "make_lines.py", *a); self.assertEqual(sum("clone" in c for c in log), 2); self.assertEqual(len(list(W.glob("old/*/*.wav"))), 8, "old takes are moved aside, not deleted")
         self.run_py(T / "make_lines.py", *a, "--approve", "1_mom", W / "1_mom_t3.wav", "--user-words", "new words fine"); self.assertEqual(len(V.read_json(k / "approved.json")["replaced"]), 1, "a second approval of the same take number must work and keep the first"); self.assertEqual(len(list(k.glob("1_mom_t3*.wav"))), 2)
 
+    def test_only_as_many_takes_as_needed(self):
+        L = [dict(id="1_mom", character="mom", text="Dishes now.", at="s1"), dict(id="2_leo", character="leo", text="Ten minutes, two words left.", at="s1"), dict(id="3_leo", character="leo", text="Quiet please.", at="s1")]
+        P = self.project(L); a = ("--project", P, "--episode", "ep01", "--takes", 8, "--enough", 3)
+        good = {f"1_mom_t{k}.wav": "dishes now" for k in range(1, 9)}; good.update({f"2_leo_t{k}.wav": "ten minutes two words left" for k in (2, 5, 6)})
+        t, calls = self.run_py(TOOLS / "run_takes.py", *a, FAKE_HEARD=json.dumps(good)); n = lambda c, w: sum(len(x["clone"]) for x in c if "clone" in x and x["clone"][0].startswith(w))
+        self.assertEqual((n(calls, "Dishes"), n(calls, "Ten"), n(calls, "Quiet")), (4, 6, 8), t); self.assertIn("NO TAKE PASSED", t); self.assertIn("18 takes instead of 24", t)
+        t, calls = self.run_py(TOOLS / "run_takes.py", *a, "--line", "1_mom", "--line", "2_leo", FAKE_HEARD=json.dumps(good)); self.assertEqual(calls, [], t)      # nothing is made twice
+        L[0]["text"] = "Dishes later."; self.project(L); t, calls = self.run_py(TOOLS / "run_takes.py", *a, "--line", "1_mom", "--line", "2_leo", FAKE_HEARD=json.dumps({k: v.replace("now", "later") for k, v in good.items()}))
+        self.assertEqual((n(calls, "Dishes"), n(calls, "Ten")), (4, 0), t)      # changed words: only this line, all takes new
+        self.assertTrue(list((P / "voices/work/ep01/old").rglob("1_mom_t1.wav")))
+
+    def test_acting_clip_keeps_the_speaker(self):
+        l = dict(id="1_leo", character="leo", text="Dishes now.", at="s1", voice_settings=dict(language="English")); P = self.project([l]); a = ("--project", P, "--episode", "ep01", "--takes", 2, "--batch", 2)
+        _, calls = self.run_py(TOOLS / "make_lines.py", *a); plain = next(c for c in calls if "clone" in c)["prompt"][0]
+        l["voice_settings"]["acting"] = dict(file="voices/mom/voice.wav", text="other words"); self.project([l]); _, calls = self.run_py(TOOLS / "make_lines.py", *a); act = next(c for c in calls if "clone" in c)["prompt"][0]
+        self.assertEqual(act[0], "other words"); self.assertNotEqual(act[1], plain[1]); self.assertEqual(act[2], plain[2])
+        l["voice_settings"]["acting"]["file"] = "gone.wav"; self.project([l]); t, _ = self.run_py(TOOLS / "make_lines.py", *a, ok=False); self.assertIn("gone.wav was not found", t)
+
     def test_lock_a_new_voice(self):
         P = self.project([]); src = PROJECT / "voices/grandpa/voice.wav"; a = ("--project", P, "--name", "cop", "--take", src, "--text", "Yale is good.", "--language", "English", "--user-words", "number 2")
         self.run_py(TOOLS / "lock_voice.py", *a); self.assertEqual(V.sha256(P / "voices/cop/voice.wav"), V.sha256(src)); C = V.read_json(P / "voices/cast.json"); self.assertIn("cop", C["voices"]); self.assertNotIn("cop", C["no_voice_yet"])

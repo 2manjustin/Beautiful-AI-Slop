@@ -136,8 +136,16 @@ class Project:
             if "[BLEEP]" in say: stop(f"line {l['id']}: 'text' has [BLEEP], so 'say' must hold the real spoken words")
             lang = l.get("voice_settings", {}).get("language") or self.cast["voices"].get(l["character"], {}).get("language")
             if not lang: lang = "English" if not self.has_voice(l["character"]) else stop(f"line {l['id']}: no language in voice_settings or cast.json")
-            out.append(dict(id=l["id"], character=l["character"], text=l["text"], say=say, spoken=self.spoken(say), language=lang, delivery=l.get("delivery", "")))
+            out.append(dict(id=l["id"], character=l["character"], text=l["text"], say=say, spoken=self.spoken(say), language=lang, delivery=l.get("delivery", ""), acting=l.get("voice_settings", {}).get("acting")))
         return out
+
+    def acting(self, l):
+        """(clip, exact transcript) a line takes its ACTING from: voice_settings.acting = {"file", "text"}. Who speaks still comes from the locked voice. None = the locked clip itself"""
+        a = l.get("acting")
+        if not a: return None
+        if not a.get("file") or not a.get("text"): stop(f"line {l['id']}: voice_settings.acting needs file and text (the exact words of that clip)")
+        f = next((q for q in (self.root / a["file"], self.voices / a["file"], Path(a["file"])) if q.is_file()), None)
+        return (f, a["text"]) if f else stop(f"line {l['id']}: the acting clip {a['file']} was not found")
 
     def write_sums(self):
         """SHA256SUMS of every locked voice and approved take"""
