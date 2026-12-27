@@ -1,6 +1,6 @@
 """Camera life for finished shots (user's guide of 2026-12-26, fix 4): no still picture, a fast zoom on a punchline, a short shake on a hit, important things clear of the captions.
 At the end of shots.py:  import kinetics; ALL = kinetics.live(ALL, dict(i4=dict(snap="x", hit=("x",), up=.05)))
-up = share of the picture height by which everything moves up; wide = .94 shows a little more around the subject; snap = moment of the fast zoom; hit = moments of a shake: names from the plan's beats or seconds"""
+up = share of the picture height by which everything moves up; wide = .94 shows a little more around the subject; snap = moment of the fast zoom; cuts = ((moment, closer, (x, y, z)), ..) jumps closer inside a long shot and moves the aim, so that no picture stands for more than 2.5 s; hit = moments of a shake: names from the plan's beats or seconds"""
 import functools, math
 from mathutils import Vector
 PUSH, SNAP, SNAP_T, AMP, HIT_T = .035, .13, .18, 12, .15      # least slow zoom of a shot, fast zoom and its seconds, shake in pixels of a 1080 wide picture and its seconds
@@ -12,12 +12,15 @@ def pushed(s):
     C = sorted(s.C, key=lambda k: k[0]); a, b = C[0], C[-1]
     if (b[2] - a[2]).length > 1.6: return None
     u = min(1, s.len / b[0]) if b[0] > 0 else 1; return ((b[3] / (b[1] - b[2]).length) / (a[3] / (a[1] - a[2]).length) - 1) * u
-def add(s, up=0., wide=1., snap=None, hit=(), push=PUSH, amp=AMP, size=SNAP):
+def add(s, up=0., wide=1., snap=None, hit=(), push=PUSH, amp=AMP, size=SNAP, cuts=()):
     if wide != 1: s.C = [(t, e, a, l * wide) for t, e, a, l in s.C]
     if up: s.C = [(t, e - Vector((0, 0, up * height(e, a, l))), a - Vector((0, 0, up * height(e, a, l))), l) for t, e, a, l in s.C]
     p = pushed(s); more = 0 if p is None or abs(p) >= push else push - p; T = when(s, snap) if snap is not None else None; H = [h for h in (when(s, x) for x in hit) if h is not None]
+    J = [((math.floor(when(s, x) * 30) + .5) / 30, k, V) for x, k, V in cuts if when(s, x) is not None]      # a jump falls between two pictures
     def go(t):
-        c, g = s.cam, s.tgt; z = 1 + more * min(1, max(0, t / s.len))
+        c, g = s.cam, s.tgt; now = [j for j in J if j[0] <= t]
+        if now: c.data.lens *= now[-1][1]; g.location += Vector(now[-1][2])
+        z = 1 + more * min(1, max(0, t / s.len))
         if T is not None: u = min(1, max(0, (t - T) / SNAP_T)); z *= 1 + size * (1 - (1 - u) ** 3)
         c.data.lens *= z
         for h in H:

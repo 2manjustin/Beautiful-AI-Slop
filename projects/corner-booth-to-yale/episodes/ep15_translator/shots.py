@@ -250,6 +250,6 @@ ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi"
 KIND = {k: "room" for k in ALL}; KIND.update(b3="hall", d2="office", g2="office")
 import kinetics      # camera life and room for the captions: guide of 2026-12-26
 ALL = kinetics.live(ALL, dict(b1=dict(up=.12), c1=dict(up=.07), c2=dict(up=.04), d1=dict(hit=("bray",)), d2=dict(hit=("yell",)), d3=dict(up=.13, hit=("slam",)), e1=dict(hit=("grab",)), e3=dict(up=.15),
-                              f2=dict(up=.03, hit=("slam",)), f3=dict(up=.08, hit=("stamp",)), f4=dict(up=.05, hit=("gavel",)), g2=dict(snap="gulp", size=.12), i3=dict(snap="slap", hit=("slap",))))
+                              f2=dict(up=.03, hit=("slam",)), f3=dict(up=.08, hit=("stamp",)), f4=dict(up=.05, hit=("gavel",)), g2=dict(snap="gulp", size=.12), g3=dict(cuts=((1.36, 1.4, (-.15, 0, .55)),)), i3=dict(snap="slap", hit=("slap",))))
 SHOW = {}; FINE = {k: ["Mom out", "Mom rarely", "Mom away"] for k in ("a2", "i4")}      # she walks away, seen from behind
 if os.path.exists(HERE + "/words_ut.json"): W.update(json.load(open(HERE + "/words_ut.json", encoding="utf-8")))
