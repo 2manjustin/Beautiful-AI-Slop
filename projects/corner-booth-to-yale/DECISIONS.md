@@ -177,3 +177,15 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Music | A driving beat without a break under Episode 11 and later. Replaces "no hip-hop beats" there. The user has not judged the new beat yet | user's guide, 2026-12-27; beat by Claude |
 | Before a final | The user says yes to the muted opening and the picture pairs around each cut | user's guide, 2026-12-27 |
 | Leo's jacket, zipped or open | **Open**, decided by the user (see the line above) | user, 2026-12-27 |
+
+## 2026-12-27: Episodes 21, 22, 23, 25, 27 and Big Game, Small Ring (folder ep21-27)
+| Point | Valid now | Evidence |
+|---|---|---|
+| Start | Several episodes are built at the same time | user, 2026-12-27: "Lets start building several episodes once" |
+| Words | Source is the user's Google Sheet of 2026-12-27, not one word changed. 22, 23 and 27 are final. The line fixes for 21, 24, 25, 26 and SP-04 are only suggestions until the user says yes | user's sheet; suggestions of the pipeline thread |
+| Not built because of open fixes | 25 d2 to d4 (which teacher takes the phone), SP-04 b1 to b3 (picture at 0:02), all of 24 and 26 | open |
+| Headlines | Taken from the sheet's captions: 21 "LOCKED IN. PARTY OF 40.", 22 "FIRED BY MOM—IN A VIDEO GAME.", 23 "98%. MOM WANTS THE OTHER 2.", 25 "NO PHONES. MOM FOUND A WAY.", 27 "ACT COOL. DIFFICULTY: MOM.", SP-04 "DIAMOND RING IN 300 WINGS." | Claude, 2026-12-27, easy to change |
+| New people | Proposals: `miller`, `babyleo`, `crushdad`, `beau`, `bride` in `cast_new.py`, football fans in `stage.py` | open, not approved |
+| Mom in Episode 22 h1 | Open palm for "stop" instead of the raised finger of the sheet, because the finger looked like a rude gesture on a blocky hand | Claude, 2026-12-27 |
+| Voices | ElevenLabs, recorded by the voice thread, not the free voices | user, 2026-12-27, as passed on by the voice thread: "Let's redo the voices and let's do Eleven labs I bought the subscription" |
+| Test pictures | Checked by the staging check and by Claude who built them. No outside grade yet | Claude, 2026-12-27 |

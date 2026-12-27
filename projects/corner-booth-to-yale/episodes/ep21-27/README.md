@@ -1,0 +1,20 @@
+# Episodes 21 to 27 and Big Game, Small Ring (sp04)
+Shots built on 2026-12-27 from the user's Google Sheet. Lengths are drafts until the real voices are there.
+
+| Folder | Film | Shots | Still open |
+|---|---|---|---|
+| ep21 | Locked In, Party Of Forty | 28 | shorter first line (user) |
+| ep22 | The Wrong Sink | 24 | nothing, words final |
+| ep23 | Where's The Other Two? | 29 | nothing, words final |
+| ep25 | No Phones Allowed | 26 of 29 | teacher for d2 to d4, shorter first line (user) |
+| ep27 | Mysterious Era | 26 | nothing, words final |
+| epsp04 | Big Game, Small Ring | 24 of 27 | second line and the pictures b1 to b3 (user) |
+| 24, 26 | not started | | second line and the picture at 0:02 (user) |
+
+## When the voices arrive
+1. Install the finish kit in a work folder (`studio/finish/README.md`), copy `scripts/*.py` there, make the sounds with `python3 scripts/sounds21.py`.
+2. Put the takes in, then `python3 scripts/mk_epNN.py` and `python3 ../ep14-16/scripts/mkplan.py NN ep21-27/epNN`: this writes the real lengths into `plan.json`. `plan.json` in this folder still holds draft lengths.
+3. Put the measured words into `epNN/wordsNN.json` (voice line to words), so that mouths follow the speech.
+4. Run `studio/scenes/look.py` in `epNN` again, then export with `studio/film` (its README).
+
+Pictures on phones, papers and screens: `node uiNN.js` in the episode folder. Shared props and short hands: `studio/scenes/library/stage.py`.
