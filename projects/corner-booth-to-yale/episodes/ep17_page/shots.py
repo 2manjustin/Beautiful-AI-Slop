@@ -102,14 +102,14 @@ def f4(s):      # why are you clapping?!
 
 # ---------------------------------------------------------------- 7 A plus
 def g1(s):      # hand on her heart
-    m = teach((0, .2), 0); T = s.b.get("heart", .1)
-    for i in range(15): t = i * .2; b = math.sin(t * 5); u = sm((t - T) / .2); A.zero(m); m.torso.rotation_euler = RD(-3 + 4 * b, 0, 4 * b); m.head.rotation_euler = RD(-4 + 4 * b, 6, 5 * b); A.upd(); hand(m, "L", loc(m, -.7, -.85, 2.2).lerp(m.torso.matrix_world @ V(-.12, -.80, .92), u), (.8, -.1, .45), (0, -1, 0)); hand(m, "R", loc(m, 1.08, -.90, 2.75 + .28 * b), (.3, -.7, .6), (0, .3, -1), "flat"); s.pose(m, t)
-    s.hooks.append(tear(m)); talk(s, m, "huge_joy", "07"); [s.face(m, .3 + i * .14, "huge_joy", VS[i % 6]) for i in range(16) if not W]; eyeline(s, (.3, -6.6, 4.0), (.15, -5.8, 4.0), 2.7, (.2, -7, 4.2), (.05, 0, 3.42), 40)
+    m = teach((0, .2), 0); T = s.b.get("heart", .1); tp = Tape(("rec",), .86); hang(s, m, tp, "R", (.04, -.62, .16), sway)
+    for i in range(15): t = i * .2; b = math.sin(t * 5); u = sm((t - T) / .2); A.zero(m); m.torso.rotation_euler = RD(-3 + 4 * b, 0, 4 * b); m.head.rotation_euler = RD(-4 + 4 * b, 6, 5 * b); A.upd(); hand(m, "L", loc(m, -.7, -.85, 2.2).lerp(m.torso.matrix_world @ V(-.12, -.80, .92), u), (.8, -.1, .45), (0, -1, 0)); ear(m, "R", loc(m, 1.02, -.80, 3.15 + .08 * b), (-.1, -.5, .8), (.9, 0, .2)); s.pose(m, t)
+    s.hooks.append(tear(m)); talk(s, m, "huge_joy", "07"); [s.face(m, .3 + i * .14, "huge_joy", VS[i % 6]) for i in range(16) if not W]; eyeline(s, (.5, -7.2, 4.0), (.4, -6.7, 4.0), 2.7, (.2, -7, 4.2), (.34, 0, 3.30), 40)
 def g2(s):      # the marker
     tp = Tape(("rec", "recB0", "recB"), 3.1); tp.g.location = (0, 0, 6.0); p = pen(1.5, "#E3121C", "mark"); h = fist(1.5, "#6B4FA0"); T = s.b.get("write", .05); Z = 6.0 - 3.19 * 3.1 * .14
-    P_ = ((0, -.75, -.65), (.18, -.30, .72), (.34, -.02, -.62), (.44, -.62, -.10), (.54, -.10, -.08), (.64, .45, .30), (.74, .45, -.35), (.82, .15, 0), (.92, .82, .05), (1.1, 1.3, -.6), (9, 1.3, -.6))
+    P_ = ((0, -.75, -.65), (.18, -.30, .72), (.34, -.02, -.62), (.44, -.62, -.10), (.54, -.10, -.08), (.64, .45, .30), (.74, .45, -.35), (.82, .15, 0), (.92, .82, .05), (1.12, 2.6, -1.4), (9, 2.6, -1.4))
     def go(t):
-        u = max(0, t - T); a = [q for q in P_ if q[0] <= u][-1]; b = next(q for q in P_ if q[0] > u); k = (u - a[0]) / (b[0] - a[0]); p.location = h.location = (mix(a[1], b[1], k), -.16 - (.35 * sm((u - .92) / .15)), Z + mix(a[2], b[2], k) - .1); p.rotation_euler = h.rotation_euler = RD(66, 28, 0); tp.set("rec" if u < sn(.36) else "recB0" if u < sn(.84) else "recB")
+        u = max(0, t - T) * 1.7; a = [q for q in P_ if q[0] <= u][-1]; b = next(q for q in P_ if q[0] > u); k = (u - a[0]) / (b[0] - a[0]); p.location = h.location = (mix(a[1], b[1], k), -.16 - (.35 * sm((u - .92) / .15)), Z + mix(a[2], b[2], k) - .1); p.rotation_euler = h.rotation_euler = RD(66, 28, 0); tp.set("rec" if u < sn(.36) else "recB0" if u < sn(.84) else "recB")
     s.hooks.append(go); s.light((.3, -6, 4.6), (0, 0, 4.4)); s.camk(0, (.3, -6.6, Z + .1), (.12, 0, Z - .30), 40); s.camk(1.1, (.2, -5.9, Z + .05), (.12, 0, Z - .30), 40)
 def g3(s):      # 14 missed calls
     PS.desk("dk", 0, 1.0, w=4.4, d=2.2); P = Phone(("miss", "miss2"), (0, -.25, DT + .02), 2.5, (-8, 0, 0), id="ph"); s.hooks.append(rattle(P.g, (0, -.25, DT + .02), 0, .035)); s.hooks.append(lambda t: (setattr(P.g.rotation_euler, "x", rad(-8)), P.set("miss" if int(qt(t) / .1667 + 1e-6) % 2 == 0 else "miss2"))); rays(s, lambda t: V(0, -.2, DT + 1.25), 3, R1=1.25); s.light((.3, -6, 4.0), (0, -.2, 3.2)); s.camk(0, (.4, -6.2, 3.7), (0, -.2, 2.95), 40); s.camk(.8, (.2, -5.4, 3.6), (0, -.2, 2.98), 40)
@@ -123,7 +123,8 @@ def h1(s):      # no way
     s.face(m, -9, "proud"); talk(s, f, "huge_grin", "08", (5, 0)); [s.face(f, .15 + i * .13, "shock", VS[i % 6], (5, 0)) for i in range(6) if not W]; s.face(f, C, "uhoh"); s.light((.2, -8, 4.3), (.2, 0, 3.5)); s.camk(0, (.4, -8.4, 4.2), (.40, 0, 3.25), 37); s.camk(1.1, (.35, -7.7, 4.2), (.40, 0, 3.30), 37)
 def i1(s):      # BANG
     m = CK.make("mom"); T = s.b.get("bang", .03); door(s, T); A.place(m, dict(pos=(3.35, 5.75, 0), rot=0, seated=False)); M0 = m.root.location.copy(); G = mates(s, [(2, .55, 3.4, 0)], "shock")
-    for i in range(12): t = i * .1; b = (-1) ** i; u = sm((t - .10) / .3); A.zero(m); m.root.location = M0 + V(0, -1.0 * u + .4, 0); m.torso.rotation_euler = RD(7 * u, 0, 0); m.head.rotation_euler = RD(3, 0, 2 * b); A.upd(); [hand(m, q, loc(m, x * (1.25 - .2 * u), -.35, 2.65 - .75 * u), (0, -.6, .2 - .6 * u)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
+    for i in range(12): t = i * .1; b = (-1) ** i; u = sm((t - .12) / .36); A.zero(m); m.root.location = M0 + V(0, .85 - 1.45 * u, 0); m.torso.rotation_euler = RD(7 * u, 0, 0); m.head.rotation_euler = RD(3, 0, 2 * b); A.upd(); [hand(m, q, loc(m, x * (1.25 - .2 * u), -.35, 2.65 - .75 * u), (0, -.6, .2 - .6 * u)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
+    s.hooks.append(lambda t: setattr(m.root.location, "z", m.root.location.z - (30 if round(t * 30) < 3 else 0)))      # she is not there before the door is open
     s.face(m, -9, "furious"); talk(s, m, "shouting", "09"); [s.face(m, .5 + i * .12, "shouting", VS[i % 6]) for i in range(5) if not W]; s.light((3.0, -4, 4.4), (3.3, 5, 3.6)); s.camk(0, (3.0, -4.2, 4.3), (3.20, 5, 3.2), 36); s.camk(.22, (3.1, -2.8, 4.2), (3.25, 5, 3.3), 36); s.camk(1, (3.1, -2.4, 4.2), (3.25, 5, 3.35), 36)
 def i2(s):      # down the aisle
     door(s, -9); f = leo(s, True, (-1.15, .4), 0); m = CK.make("mom"); A.place(m, dict(pos=(1.62, 3.6, 0), rot=4, seated=False)); M0 = m.root.location.copy(); mates(s, [(4, 3.7, .6, -40), (3, -3.9, 2.0, 40)], "shock"); D = s.len
@@ -137,15 +138,15 @@ def i3(s):      # snatched out of the teacher's hand
     def go(t): A.upd(); a, b = te.props["handR"].matrix_world.translation + V(.14, -.60, .16), m.props["handL"].matrix_world.translation + V(-.10, -.60, .16); tp.g.location = a.lerp(b, sm((t - G) / .08)); tp.g.rotation_euler = RD(3 * math.sin(t * 3), 22 * math.exp(-max(0, t - G) * 5) * math.sin(max(0, t - G) * 16), 0)
     s.hooks.append(go); s.face(te, -9, "smile"); s.face(te, G + .04, "shock"); talk(s, m, "shouting", "09"); [s.face(m, i * .12, "shouting", VS[i % 6]) for i in range(10) if not W]; s.light((0, -8, 4.3), (0, 0, 3.6)); s.camk(0, (.1, -8.9, 4.2), (0, 0, 3.22), 37); s.camk(1.2, (.05, -8.0, 4.2), (0, 0, 3.28), 37)
 def i4(s):      # before they riot!
-    f = leo(s, True, (-1.25, 2.2), 0); m = CK.make("mom"); A.place(m, dict(pos=(.30, -.6, 0), rot=-4, seated=False)); tp = Tape(("recB",), .92); hang(s, m, tp, "R", (.02, -.62, .16), lambda t: (0, 9 * math.sin(qt(t) * 17), 0)); mates(s, [(4, 3.4, 3.2, 0)], "shock")
+    f = leo(s, True, (-1.55, 1.9), 0); m = CK.make("mom"); A.place(m, dict(pos=(.30, -.6, 0), rot=-4, seated=False)); tp = Tape(("recB",), .92); hang(s, m, tp, "R", (.02, -.62, .16), lambda t: (0, 9 * math.sin(qt(t) * 17), 0)); mates(s, [(4, 3.4, 3.2, 0)], "shock")
     for i in range(14): t = i * .09; b = (-1) ** i; A.zero(m); m.torso.rotation_euler = RD(9 + 2 * b, 0, 0); m.head.rotation_euler = RD(-3 + 3 * b, 0, 0); A.upd(); ear(m, "R", loc(m, .98, -.75, 3.15 + .10 * b), (-.1, -.5, .8), (.9, 0, .2)); hand(m, "L", loc(m, -.75, -1.15, 2.35 - .08 * b), (.1, -1, .2), (0, 0, 1), "slab"); s.pose(m, t)
     for t, u in ((0, 0), (.5, 1), (2, 1)): A.zero(f); f.torso.rotation_euler = RD(4 * u, 0, 0); f.head.rotation_euler = RD(8 * u, 0, 10); A.upd(); [hand(f, k, loc(f, x * 1.0, -.3, 1.8), (0, -.4, -.8)) for k, x in (("R", 1), ("L", -1))]; s.pose(f, t)
-    s.face(f, -9, "dead"); talk(s, m, "shouting", "09"); [s.face(m, i * .12, "shouting", VS[i % 6]) for i in range(8) if not W]; s.light((.2, -8, 4.3), (.2, -.6, 3.7)); s.camk(0, (.3, -8.6, 4.0), (.36, -.6, 3.25), 38); s.camk(1., (.3, -7.6, 4.0), (.40, -.6, 3.30), 38)
+    s.face(f, -9, "terrified"); talk(s, m, "shouting", "09"); [s.face(m, i * .12, "shouting", VS[i % 6]) for i in range(8) if not W]; s.light((.2, -8, 4.3), (.2, -.6, 3.7)); s.camk(0, (.3, -8.6, 4.0), (.36, -.6, 3.25), 38); s.camk(1., (.3, -7.6, 4.0), (.40, -.6, 3.30), 38)
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
 KIND = {k: "class" for k in ALL}; KIND.update(b1="room", **{k: "front" for k in ("d2", "f2", "f3", "g1", "g2", "g3")})
 import kinetics      # camera life and room for the captions: guide of 2026-12-26
-ALL = kinetics.live(ALL, dict(a1=dict(cuts=((1.32, 1.55, (.85, 0, .50)),)), d1=dict(snap="point"), d3=dict(snap="turn"), e1=dict(hit=("err",)), e2=dict(up=.05), f2=dict(up=.10, wide=.78), g1=dict(cuts=((1.98, 1.4, (0, 0, .60)),)), g2=dict(up=.11, wide=.78), g3=dict(up=.06), i1=dict(hit=("bang",)), i3=dict(snap="grab", hit=("grab",))))
+ALL = kinetics.live(ALL, dict(a1=dict(cuts=((1.32, 1.14, (.05, 0, .42)),)), d1=dict(snap="point"), d3=dict(snap="turn"), e1=dict(hit=("err",)), e2=dict(up=.05), f2=dict(up=.10, wide=.78), g1=dict(cuts=((1.98, 1.16, (.10, 0, .45)),)), g2=dict(up=.11, wide=.78), g3=dict(up=.06), i1=dict(hit=("bang",)), i3=dict(snap="grab", hit=("grab",))))
 SHOW = {}; FINE = {}
 if os.path.exists(HERE + "/words_pg.json"): W.update(json.load(open(HERE + "/words_pg.json", encoding="utf-8")))
