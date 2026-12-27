@@ -14,7 +14,7 @@ if __name__ == "__main__":
     if len(sys.argv) != 2: sys.exit(__doc__)
     T = sys.argv[1]; n = 0
     if not os.path.isdir(LIB): sys.exit("STOP: studio/pipeline/lib is missing. Run install.py from a full copy of the repository, not from the finish folder alone")
-    for d, sub in ((H + "/scripts", "scripts"), (H + "/scripts/lib", "scripts/lib"), (H + "/fonts", "fonts")): n += sum(put(os.path.join(d, f), os.path.join(T, sub, f)) for f in sorted(os.listdir(d)) if f.endswith((".py", ".otf")))
+    for d, sub in ((H + "/scripts", "scripts"), (H + "/scripts/lib", "scripts/lib"), (H + "/fonts", "fonts"), (H + "/rooms", "assets/rooms")): n += sum(put(os.path.join(d, f), os.path.join(T, sub, f)) for f in sorted(os.listdir(d)) if f.endswith((".py", ".otf", ".ogg")))
     n += sum(put(os.path.join(LIB, f), os.path.join(T, "scripts/lib", f)) for f in KEEP); n += put(H + "/pronunciations.json", T + "/pronunciations.json") + put(H + "/voice_settings.json", T + "/voice_settings.json"); os.makedirs(T + "/assets/sfx_own", exist_ok=True); os.makedirs(T + "/assets/voice_cache", exist_ok=True)
     S = os.path.join(H, "..", "..", "projects", "corner-booth-to-yale", "sounds")      # sounds of the series: only the ones this folder does not have yet
     for f in sorted(os.listdir(S)) if os.path.isdir(S) else []:

@@ -1,6 +1,7 @@
-"""foley.py: real-contact sounds instead of cartoon ones, the room tones, and the driving beat. All made here, so no licence is needed. fx(name, **options) like fx3 and fx4."""
-import numpy as np, sound_kit as K
+"""foley.py: real-contact sounds instead of cartoon ones and the driving beat, made here; the places and crowds are natural sounds from rooms/ (rooms/SOURCES.md). fx(name, **options) like fx3 and fx4."""
+import os, numpy as np, sound_kit as K
 from sound_kit import _t, _n, _rng, st, filt, noise, modes, fades, put, chirp, slow, reverb, hz, saw, TAU, SR
+_ROOMS = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 def phone_tap(r, length=.12): t = _t(length); return fades(st(modes([(1450, .012, 1), (3100, .007, .6), (420, .02, .7)], length, r) + .4 * filt(noise(r, len(t)) * np.exp(-t / .004), ("bp", 2600, .9))), .0005, .02)
 def tap_rain(r, length=3.2):      # thumbs hammering a phone screen
     y = np.zeros((_n(length), 2)); s = 0.
@@ -15,38 +16,21 @@ def tray_clang(r, length=1.1): return fades(reverb(st(modes([(720, .16, 1), (163
 FX = {f.__name__: f for f in (phone_tap, tap_rain, air_swish, paper_slide, vinyl_squeak, binder_thud, tray_clang)}
 def fx(name, length=None, **o): r = _rng("foley", name); return K.level(FX[name](r, **({"length": length} if length else {})), -18, .1)
 
-def chatter(r, n, voices=14, top=2600):
-    """blurred talk of a full room: nobody can be understood"""
-    out = np.zeros((n, 2))
-    for v in range(voices):
-        f = r.uniform(100, 240) * (1 + .12 * slow(r, n, 3.2)); syl = np.clip(slow(r, n, r.uniform(4, 6)) + .2, 0, 1) * np.clip(slow(r, n, .6) + .55, 0, 1); x = saw(f); out += st(sum(filt(x, ("bp", F, q)) for F, q in ((r.uniform(420, 760), 4), (r.uniform(1100, 2100), 5))) * syl, r.uniform(-.9, .9))
-    return filt(out, ("lp", top), ("hp", 220))
-def scatter(r, y, make, every, lo, hi):
-    """single sounds of a place at uneven moments, about one per `every` seconds"""
-    s = r.uniform(.1, every)
-    while s < len(y) / SR - .1: put(y, make() * r.uniform(lo, hi), s); s += r.uniform(.55, 1.45) * every
-def dish(r): b = r.uniform(1900, 4300); return st(modes([(b, .13, 1), (b * 1.6, .09, .6), (b * 2.4, .05, .3), (r.uniform(500, 800), .03, .5)], .3, r), r.uniform(-.8, .8))
-def pan(r): return st(modes([(r.uniform(420, 620), .09, 1), (r.uniform(1100, 1500), .07, .7), (r.uniform(2300, 3000), .04, .4)], .35, r) + 0, r.uniform(-.7, .7))
-def step(r): t = _t(.12); return st(filt(noise(r, len(t)) * np.exp(-t / .018), ("bp", r.uniform(700, 1300), .8)), r.uniform(-.8, .8))
-def locker(r): return st(modes([(240, .06, 1), (610, .08, .7), (1450, .05, .5), (2600, .03, .3)], .4, r) + .5 * filt(noise(r, _n(.4)) * np.exp(-_t(.4) / .02), ("bp", 1800, .7)), r.uniform(-.8, .8))
-def car(r):      # one car passing: swells and falls, brighter when it is near
-    d = r.uniform(2.2, 3.4); t = _t(d); u = (t / d - .5) / .17; w = np.exp(-u * u / 2); x = filt(noise(r, len(t)), ("bp", 480, .5)) * w + filt(noise(r, len(t)), ("bp", 1500, .6)) * w ** 2 * .8; p = np.clip(.5 + np.sign(r.uniform(-1, 1)) * (t / d - .5) * 1.4, 0, 1); return np.stack([x * np.sqrt(1 - p), x * np.sqrt(p)], 1)
-def far_horn(r): d = r.uniform(.25, .6); f = r.uniform(330, 440); x = np.full(_n(d), f); return st(fades(filt(saw(x) + saw(x * 1.26), ("lp", 1500), ("hp", 300)), .02, .06), r.uniform(-.8, .8))
+def place(name, length):
+    """a natural sound from rooms/, repeated with a .5 s crossfade until it fills the length"""
+    x = K.load(next(p for p in (f"{_ROOMS}/assets/rooms/{name}.ogg", f"{_ROOMS}/rooms/{name}.ogg") if os.path.exists(p))); n = _n(length); f = _n(.5); y = np.zeros((n + len(x), 2)); up = np.sin(np.pi / 2 * np.arange(f) / f)[:, None]; i = 0
+    while i < n:
+        z = x.copy(); z[-f:] *= up[::-1]
+        if i: z[:f] *= up
+        y[i:i + len(z)] += z; i += len(z) - f
+    return y[:n]
+ROOMS = dict(kitchen="kitchen", counter="restaurant", booth4="restaurant", school="school", street="street")
 def room(kind, length):
-    """one long bed for a place, no seams: air and hum, people, and the single sounds of that place. kitchen, counter, booth4, school, street, none"""
-    if kind == "none": return np.zeros((_n(length), 2))
-    L = length + .6; n = _n(L); r = _rng("room", kind); live = np.zeros((n, 2)); hiss = np.stack([filt(noise(r, n), ("lp", 1400), ("hp", 110)) for _ in range(2)], 1)
-    if kind in ("kitchen", "counter", "booth4"):
-        people, cook, plates = dict(kitchen=(.35, 1., 1.1), counter=(1., .35, 1.3), booth4=(1., .28, 1.6))[kind]
-        scatter(r, live, lambda: dish(r), plates, .25, .7); scatter(r, live, lambda: pan(r), 1.0 if kind == "kitchen" else 3.2, .2, .6 if kind == "kitchen" else .25)
-        parts = [(K.level(reverb(chatter(r, n), .3, .9), -24, .4), people), (K.level(K.effect("sizzle", length=L, density=.9), -26, .4), cook), (K.level(filt(K.effect("hum", length=L), ("hp", 90)), -34, .4), 1.), (reverb(live, .35, 1.) * .22, 1.)]; air = -36
-    elif kind == "school":
-        scatter(r, live, lambda: locker(r), 2.4, .25, .6); scatter(r, live, lambda: step(r), .27, .15, .5)
-        parts = [(K.level(reverb(chatter(r, n, 16, 2200), .5, 1.6), -24, .4), 1.), (reverb(live, .45, 1.6) * .22, 1.)]; air = -33
-    else:
-        scatter(r, live, lambda: car(r) * .55, 1.5, .5, 1.); scatter(r, live, lambda: far_horn(r) * .3, 3.6, .3, .8)
-        parts = [(K.level(live, -22, .4), 1.), (K.level(reverb(chatter(r, n, 8, 1800), .4, 1.4), -36, .4), 1.)]; air = -29
-    y = K.level(hiss, air, .4) + sum(x[:n] * g for x, g in parts if len(x)); i = _n(.3); return y[i:i + _n(length)]      # the beds fade at their own ends: cut that off
+    """the bed of a place: kitchen, counter, booth4, school, street, none. Never a crowd, dish or car made by code: the user heard that as a weird noise (2026-12-27)"""
+    return np.zeros((_n(length), 2)) if kind == "none" else place(ROOMS[kind], length)
+def crowd_murmur(r, length=4.): return fades(place("school", length), .05, .3)
+def cheer(r, length=3.): return fades(place("cheer", 8.)[:_n(length)], .01, .3)
+FX.update(crowd_murmur=crowd_murmur, cheer=cheer)      # these two replace the made-up people of fx4
 
 def drive(length, bpm=128, key=33):
     """nonstop driving beat: kick, clap, sixteenth hats, bass, short plucks. No breaks"""

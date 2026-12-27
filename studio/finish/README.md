@@ -15,7 +15,7 @@ All numbers (zones, colours, loudness, word lists) are in `scripts/lib/rules.py`
 |---|---|
 | `TWIST = "i1"` | Shot of the last disaster. Music is off from 0.2 s before it to the end |
 | `WHO = dict(e1="mom", g="dev leo")` | Who is seen. The check stops the final when someone speaks and neither they nor a `listener` is seen. Voice over and phone audio are exempt |
-| `ROOMS = dict(f="school", e1="kitchen")` | Background of the place under the whole film: guests, dishes and wok, school hallway, or cars and horns. It gets louder where the music is off, so set it for every shot. Places (booth4, kitchen, counter, school, street, none). School pictures are also graded cool blue-gray |
+| `ROOMS = dict(f="school", e1="kitchen")` | Background of the place under the whole film: guests, wok, school hallway or street, natural sounds from `rooms/` (never people, dishes or cars made by code). It gets louder where the music is off, so set it for every shot. Places (booth4, kitchen, counter, school, street, none). School pictures are also graded cool blue-gray |
 | `EGG = dict(shot="f2", what="..", seconds=1.0)` | The hidden joke |
 | `CAMERA = False` or `STILL = ["d1"]` | No added push, zoom or shake. **Needed for shots that already use the scene tool kinetics (branch of Episodes 15, 17 and 18)**, or the moves are doubled |
 | `SILENT = ["h2"]` | Silence is the punchline here |
