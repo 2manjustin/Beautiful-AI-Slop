@@ -180,5 +180,8 @@ def i4(s):      # = X
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
 KIND = {k: "class" for k in ALL}; KIND.update({k: "front" for k in ("a1", "g1", "g2", "i1", "i2", "i4")})
+import kinetics      # camera life and room for the captions: guide of 2026-12-26
+ALL = kinetics.live(ALL, dict(a1=dict(up=.07, hit=("jaw",)), c2=dict(up=.07, hit=("slam",)), c3=dict(up=.05), d1=dict(up=.03), e2=dict(up=.05), e4=dict(up=.10, hit=("x",)), f3=dict(up=.05), g1=dict(up=.08),
+                              h1=dict(hit=("bump",)), i2=dict(up=.07, snap="on"), i3=dict(hit=("freeze",)), i4=dict(up=.03, hit=("x",))))
 SHOW = {}; FINE = {}
 if os.path.exists(HERE + "/words_qo.json"): W.update(json.load(open(HERE + "/words_qo.json", encoding="utf-8")))

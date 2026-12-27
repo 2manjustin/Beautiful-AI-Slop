@@ -4,7 +4,7 @@ sys.path.insert(0, os.environ.get("SCENE_LIBRARY") or os.path.join(os.path.dirna
 from moves import *
 import base, cast_new, moves, places_school as PS
 _place = base.place
-base.place = lambda kind: PS.hallway() if kind == "hall" else office() if kind == "office" else _place(kind)
+base.place = lambda kind: PS.hallway(cool=True) if kind == "hall" else office() if kind == "office" else _place(kind)
 class Shot(base.Shot):
     def light(s, eye, at, faces=(), keep=()):
         if s.kind in ("hall", "office"): s.wake(); SK.light(s.S, eye, at)
@@ -103,7 +103,7 @@ def b2(s):      # the landline, the caller
     s.hooks.append(lambda t: (setattr(c, "location", C0 + V(0, 0, .04 * math.sin(t * 9))), setattr(c, "scale", (max(.001, 1.12 * sm((t - T + .06) / .14) * (1 + .16 * math.exp(-max(0, t - T) * 9) * math.sin(max(0, t - T) * 28))),) * 3), setattr(c, "rotation_euler", RD(-4, 3.5 * math.sin(qt(t) * 27), 0)))); rays(s, lambda t: V(X, -.40, TZ + .55), 3, R1=1.28, w=.045)
     eye = (.3, -6, 4.0); s.light(eye, (X, -.2, 3.0), [(X, -.2, 3.2)]); s.camk(0, (.45, -6.0, 3.85), (X, -.2, 3.25), 41); s.camk(2.4, (.2, -5.2, 3.75), (X, -.2, 3.25), 41)
 def b3(s):      # gas money
-    f = kid(9, (-.30, 1, 0), 6, "smile"); T = s.b.get("cash", .35); P = Phone(("cash",), (0, 0, 0), 1.45, id="ph"); inhand(s, f, P, "R", (0, -.24, .08), (-4, 0, -6)); N_ = [moves._note(f"n20{i}", SCR % "ten") for i in range(5)]; r = random.Random(3); Q = [(r.uniform(-1.3, 1.5), r.uniform(0, 1), r.uniform(-25, 25)) for _ in N_]
+    f = kid(4, (-.30, 1, 0), 6, "smile"); T = s.b.get("cash", .35); P = Phone(("cash",), (0, 0, 0), 1.45, id="ph"); inhand(s, f, P, "R", (0, -.24, .08), (-4, 0, -6)); N_ = [moves._note(f"n20{i}", SCR % "ten") for i in range(5)]; r = random.Random(3); Q = [(r.uniform(-1.3, 1.5), r.uniform(0, 1), r.uniform(-25, 25)) for _ in N_]
     for t, u in ((0, 0), (T, 0), (T + .15, 1), (T + .5, .6), (3, .8)): A.zero(f); f.torso.rotation_euler = RD(-4 * u, 0, 0); f.head.rotation_euler = RD(2 - 7 * u, 5 * u, 6); A.upd(); hand(f, "R", loc(f, 1.12, -.9, 2.45), (-.3, -.3, .9), (0, -1, 0)); hand(f, "L", loc(f, -1.05, -.35, 1.75), (0, -.6, -.6)); s.pose(f, t)
     def go(t):
         for i, (o, (x, p, a)) in enumerate(zip(N_, Q)): u = (t - T) * .75 - p * .35; x = -1.55 + .30 * (i % 2) if i < 3 else 1.75 - .25 * (i % 2); o.location = V(x + .10 * math.sin(t * 5 + i), .4 - .2 * (i % 2), 5.9 - 3.4 * u + (i % 3) * .55) if u > 0 else V(0, 0, -60); o.rotation_euler = RD(-8, a + 14 * math.sin(t * 6 + i), 12 * math.sin(t * 4 + i)); o.scale = (.78,) * 3
@@ -248,5 +248,8 @@ def i4(s):      # the end is the beginning
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
 KIND = {k: "room" for k in ALL}; KIND.update(b3="hall", d2="office", g2="office")
+import kinetics      # camera life and room for the captions: guide of 2026-12-26
+ALL = kinetics.live(ALL, dict(b1=dict(up=.12), c1=dict(up=.07), c2=dict(up=.04), d1=dict(hit=("bray",)), d2=dict(hit=("yell",)), d3=dict(up=.13, hit=("slam",)), e1=dict(hit=("grab",)), e3=dict(up=.15),
+                              f2=dict(up=.03, hit=("slam",)), f3=dict(up=.08, hit=("stamp",)), f4=dict(up=.05, hit=("gavel",)), g2=dict(snap="gulp", size=.12), i3=dict(snap="slap", hit=("slap",))))
 SHOW = {}; FINE = {k: ["Mom out", "Mom rarely", "Mom away"] for k in ("a2", "i4")}      # she walks away, seen from behind
 if os.path.exists(HERE + "/words_ut.json"): W.update(json.load(open(HERE + "/words_ut.json", encoding="utf-8")))
