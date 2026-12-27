@@ -96,6 +96,22 @@
         "review": {"status": "not_started"},
         "publish": {"status": "not_started"}
       }
+    },
+    {
+      "id": "ep14", "title": "The Voice Note", "status": "in_progress",
+      "files": {"folder": "episodes/ep14_voicenote", "publishing": "episodes/ep14_voicenote/publishing"},
+      "stages": {
+        "script": {"status": "done"},
+        "voices": {"status": "done", "note": "ElevenLabs voices. The user has not said how they sound."},
+        "stills": {"status": "done"},
+        "motion": {"status": "done"},
+        "finals": {"status": "done", "note": "a2, b3, e3 and i3 are the third filming (bundle 006)."},
+        "sound": {"status": "done", "note": "Checked by the program, heard by nobody yet."},
+        "captions": {"status": "done"},
+        "assembly": {"status": "done"},
+        "review": {"status": "needs_user", "note": "Independent: whole film 8 of 10; after the last repairs four passages 8, 7.5, 7, 7.5, mostly captions over the phone. Upload version sent 2026-12-27; the user must watch it."},
+        "publish": {"status": "needs_user", "note": "Covers A, B, C, title and caption are drafts. The user chooses the cover and uploads."}
+      }
     }
   ],
   "approvals": [
