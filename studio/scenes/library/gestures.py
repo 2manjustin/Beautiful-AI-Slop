@@ -26,7 +26,7 @@ def _hands(s, f, place, only="RL"):
         if q not in only: continue
         if isinstance(place, str):
             M = f.head.matrix_world; hw, hd = f.hw / 2, f.hd / 2
-            p, fw, up, el = dict(cheeks=((hw + .17, -.42, f.CH + f.hh * .12), (-.12, -.05, 1), (1, -.1, 0), (1.4, -.2, -.9)), hair=((hw + .02, -.30, f.CH + f.hh * .86), (-.75, .1, .75), (.7, 0, .7), (1.5, -.3, .1)), brow=((hw + .34, -.62, f.CH + f.hh * .74), (-.85, .05, .45), (.45, 0, .85), (1.6, -.3, .1)), eyes=((hw * .52, -hd - .22, f.CH + f.hh * .46), (-.35, 0, 1), (0, -1, 0), (1.2, -.5, -1)))[place]
+            p, fw, up, el = dict(cheeks=((hw + .17, -.42, f.CH + f.hh * .12), (-.12, -.05, 1), (1, -.1, 0), (1.4, -.2, -.9)), hair=((hw + .40, -.12, f.CH + f.hh * .80), (-.55, .05, .85), (.85, 0, .5), (2.6, .1, -.5)), brow=((hw + .34, -.62, f.CH + f.hh * .74), (-.85, .05, .45), (.45, 0, .85), (1.6, -.3, .1)), eyes=((hw * .52, -hd - .22, f.CH + f.hh * .46), (-.35, 0, 1), (0, -1, 0), (1.2, -.5, -1)))[place]
             f.set_hand(q, "flat"); f.reach(q, M @ V(x * p[0], *p[1:]), V(x * el[0], *el[1:])); f.orient_hand(q, V(x * fw[0], *fw[1:]), V(x * up[0], *up[1:])); continue
         p, fw, up, kind = place; z = p[2]; R = f.root.matrix_world.to_3x3(); w = loc(f, x * p[0], p[1], 0 if z is None else z)
         if z is None: w.z = DESK.get(s.kind, TZ + .20)

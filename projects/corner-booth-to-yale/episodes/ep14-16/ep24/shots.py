@@ -110,7 +110,7 @@ def b3(s):      # squeezed right next to her
 # ---------------------------------------------------------------- act normal
 def c1(s):      # upright like a robot
     f = seat(s); T = .25; dinner(s)
-    play(s, f, [(0, "slump", dict(tilt=-5)), (T, "slump", dict(tilt=-5)), (T + .13, "attention", dict(R="table", L="table", nod=-4)), (T + .55, "attention", dict(R="table", L="table", look=-14)), (T + .95, "attention", dict(R="table", L="table", look=12))])
+    play(s, f, [(0, "slump", dict(tilt=-5, nod=-16)), (T, "slump", dict(tilt=-5, nod=-16)), (T + .13, "attention", dict(R="table", L="table", nod=-4)), (T + .55, "attention", dict(R="table", L="table", look=-14)), (T + .95, "attention", dict(R="table", L="table", look=12))])
     s.face(f, -9, "red_dazed"); s.face(f, T, "red_terrified"); s.face(f, T + .5, "red_smile"); eye = (.2, -5, 4.1); s.light(eye, (.15, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (-1.7, -3.8, 2.7), (.15, 1.4, 3.50), 42); s.camk(1.8, (-1.1, -3.0, 2.8), (.15, 1.4, 3.65), 42)
 def wave_(f, s, t, k, b, l=0, near=False): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(0, 3 * b * k, 0); A.upd(); hand(f, "L", loc(f, -.52, -1.05, 2.25), (.4, -.8, 0)) if near else rest(f, "L"); p0 = loc(f, .95, -.75, TZ + .2); hand(f, "R", p0.lerp(loc(f, 1.28 + .16 * b, -.75, 3.55), k), (.30 * b, -.05, 1) if k > .5 else (0, -1, .2), (0, 1, 0) if k > .5 else (0, 0, 1), "slab"); s.pose(f, t)
 def c2(s):      # the hand goes up in jerks, then waves like a machine
