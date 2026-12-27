@@ -92,7 +92,7 @@ def jolt(s, f, T, a=.10): s.hooks.append(lambda t: setattr(f.root.location, "z",
 # ---------------------------------------------------------------- props
 def glasses(f, col="#2A2526"):
     """square reading glasses, low on the nose"""
-    g = SK.empty("rg", (0, -f.hd / 2 - .07, f.CH + f.hh * .42), f.head); m = FS.pmat("st_rg" + col, col, .3, .4)
+    g = SK.empty("rg", (0, -f.hd / 2 - .07, f.CH + f.hh * .47), f.head); m = FS.pmat("st_rg" + col, col, .3, .4)
     for x in (-1, 1): [SK.block("rg_b", (w, .05, h), (x * .27 + a, 0, b), m, g, .015) for w, h, a, b in ((.40, .035, 0, .13), (.40, .035, 0, -.13), (.035, .28, .19, 0), (.035, .28, -.19, 0))]; SK.block("rg_t", (.045, .62, .045), (x * (f.hw / 2 + .02), .30, .08), m, g, .01); SK.block("rg_h", (abs(f.hw / 2 - .44), .045, .045), (x * (.44 + f.hw / 2) / 2, 0, .08), m, g, .01)
     SK.block("rg_m", (.16, .05, .045), (0, 0, .04), m, g, .015); return g
 def tv(pics, at=(X, .55, TZ), k=1., rot=0, id="tv", stand=True):
