@@ -23,7 +23,7 @@ def build(ep, K):
     for i, a, b, k, end, col, start, mid in K.CAPS:      # line, first text, second text, word where the second starts, end, colour, word where the first starts, end of the first
         c = {"color": col} if col else {}; k_ = f"{i}:{k}-0.04"
         F.extend([dict(line=i, text=a, **{"from": f"{i}:{start}-0.04" if start else f"{i}.start-0.03", "to": mid or k_}, **c), dict(line=i, text=b, **{"from": k_, "to": end}, **c)])
-    for i, tx, w0, to, col in getattr(K, "MORE", []): F.append(dict(line=i, text=tx, **{"from": f"{i}:{w0}-0.04", "to": to}, **({"color": col} if col else {})))      # further spoken words, so that the film reads without sound: line, text, word where it starts, end, colour
+    for i, tx, w0, to, col in getattr(K, "MORE", []): F.append(dict(line=i, text=tx, **{"from": f"{i}:{w0}-0.04" if w0 else f"{i}.start-0.03", "to": to}, **({"color": col} if col else {})))      # further spoken words, so that the film reads without sound: line, text, word where it starts, end, colour
     F.sort(key=lambda q: q["line"])
     import finish_kit as FK
     for q in F:
