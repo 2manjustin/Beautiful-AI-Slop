@@ -146,6 +146,6 @@ def i4(s):      # before they riot!
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
 KIND = {k: "class" for k in ALL}; KIND.update(b1="room", **{k: "front" for k in ("d2", "f2", "f3", "g1", "g2", "g3")})
 import kinetics      # camera life and room for the captions: guide of 2026-12-26
-ALL = kinetics.live(ALL, dict(d1=dict(snap="point"), d3=dict(snap="turn"), e1=dict(hit=("err",)), e2=dict(up=.05), g3=dict(up=.06), i1=dict(hit=("bang",)), i3=dict(snap="grab", hit=("grab",))))
+ALL = kinetics.live(ALL, dict(d1=dict(snap="point"), d3=dict(snap="turn"), e1=dict(hit=("err",)), e2=dict(up=.05), f2=dict(up=.10, wide=.78), g2=dict(up=.11, wide=.78), g3=dict(up=.06), i1=dict(hit=("bang",)), i3=dict(snap="grab", hit=("grab",))))
 SHOW = {}; FINE = {}
 if os.path.exists(HERE + "/words_pg.json"): W.update(json.load(open(HERE + "/words_pg.json", encoding="utf-8")))
