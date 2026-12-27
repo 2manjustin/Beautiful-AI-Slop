@@ -42,7 +42,7 @@ def c3(s): mates(s, ((5, -2.8, 2.2, 0),), "smile"); f = pupil(s, "leo", 0, 0); p
 
 # ---------------------------------------------------------------- 4 it rings (the teacher's shots d2 to d4 are still to come)
 def d1(s):
-    mates(s, ((5, -2.4, 1.9, 24), (2, 2.4, 2.0, -24)), "shock"); f = pupil(s, "leo", 0, 0); p, a = cordless(1.05); T = s.b["ring"]; s.hooks.append(lambda t: (setattr(p, "location", V(-.66 + .05 * math.sin(t * 60) * (t > T), Y0 - .15, DT + .05 + .10 * abs(math.sin(t * 34)) * (t > T))), setattr(p, "rotation_euler", RD(0, 7 * math.sin(t * 52) * (t > T), 6)))); waves(s, (-.66, Y0 + .25, DT + .95), T, 3, .75, "#FF3B30", .22)
+    mates(s, ((5, -2.4, 1.9, 24), (2, 2.4, 2.0, -24)), "shock"); f = pupil(s, "leo", 0, 0); p, a = cordless(1.05); T = s.b["ring"]; s.hooks.append(lambda t: (setattr(p, "location", V(-.72 + .05 * math.sin(t * 60) * (t > T), Y0 - .15, DT + .05 + .10 * abs(math.sin(t * 34)) * (t > T))), setattr(p, "rotation_euler", RD(0, -14 + 7 * math.sin(t * 52) * (t > T), 6)))); waves(s, (-.66, Y0 + .25, DT + .95), T, 2, .5, "#FF3B30", .22)
     act(s, f, [(0, dict(lean=5)), (T, dict(lean=4)), (T + .10, dict(lean=-10, nod=-4, H=("l", 1.12, -.55, 2.9, (0, -.4, .9), (0, 0, 1), "flat")))] + [(T + .2 + i * .1, dict(roll=3 * (-1) ** i)) for i in range(int(s.len / .1))], **flatd(f)); feel(s, f, (-9, "smirk"), (T + .06, "terrified_shout")); sweat(s, f, 4); pc(s, (.35, -7.4, 4.6), (.2, -6.0, 4.3), (0, -.1, 3.2), 38)
 
 

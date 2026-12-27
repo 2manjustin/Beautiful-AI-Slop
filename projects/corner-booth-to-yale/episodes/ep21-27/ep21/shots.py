@@ -36,7 +36,7 @@ def b2(s):
     for i, f in enumerate(G): hat(f, i); act(s, f, beat(int(s.len / .15) + 3, .15, lambda k, q, i=i: dict(dz=.18 * ((k + i) % 2), dy=1.5 * max(0, 1 - k * .15 / .32) if i else 1.2 * max(0, 1 - k * .15 / .3), roll=5 * q, nod=-3)), H=FIST); feel(s, f, (-9, ("huge_joy", "huge_grin")[i % 2] if i else "huge_grin"))
     pc(s, (.5, -9.4, 4.6), (.4, -8.6, 4.5), (.3, -1.8, 3.75), 35, faces=[(.25, -2.4, 3.9)])
 def b3(s):
-    disco(s, (X, .2, 3.4), .5, None); fill((X, 1.6, 2.9), (.3, -2.6, 2.6), 190); f = sit(s); g = bio(1.0); T = s.b["stomp"]; K_ = [kid(i, (x, .10, TZ + .02), r) for i, x, r in ((6, -1.18, 8), (3, 1.48, -8))]
+    disco(s, (X, .2, 3.4), .5, None); fill((X, 1.6, 2.9), (.3, -2.6, 2.6), 190); f = sit(s); g = bio(1.0); T = s.b["stomp"]; K_ = [kid(i, (x, .10, TZ + .02), r) for i, x, r in ((6, -1.45, 8), (3, 1.75, -8))]
     for i, k in enumerate(K_): act(s, k, beat(int(s.len / .2) + 3, .2, lambda j, q, i=i: dict(dz=.26 * ((j + i) % 2), step=16 * q, tilt=3 * q)), H=("l", 1.2, -.45, 3.9, (0, -.2, 1)))
     act(s, f, beat(int(s.len / .2) + 3, .2, lambda j, q: dict(dz=-.95 + .05 * (j % 2), nod=3 * q, lean=4)), H=("t", .78, -1.0, 1.0, (-.25, -.5, .8), (0, -1, 0))); hold(s, f, g, "B", (0, -.24, .06), (-10, 0, 0)); sweat(s, f, 6); feel(s, f, (-9, "deadpan"), (T + .4, "furious", None, (-3, 1)), (T + 1.0, "exhausted")); pc(s, (.4, -6.0, 2.7), (.25, -5.0, 2.6), (X, .8, 2.45), 38, faces=[(X, 1.7, 3), (X, .6, 2.4)])
 
@@ -51,7 +51,7 @@ def c2(s):
 def c3(s):
     disco(s, (X, .2, 3.0), 1.0, None); T = s.b["stomp"]; K_ = [kid(i, (x, y, TZ + .02), r) for i, x, y, r in ((6, -.72, -.15, 8), (4, .98, -.2, -8), (0, .12, .75, 0))]
     for i, k in enumerate(K_): act(s, k, [(0, dict(dz=.95, step=26))] + [(T + .45 * j + d, dict(dz=(0 if d == 0 else .55), step=(4 if d == 0 else 24 * (-1) ** (i + j)))) for j in range(5) for d in (0, .24)], H=("l", 1.2, -.45, 3.9, (0, -.2, 1)))
-    puffs(s, lambda t: V(X, -.4, TZ + .05), 8, T, .30, .5, 1.3, "dust"); bk = bio(.8); bk.rotation_euler = RD(-38, 0, 5); s.hooks.append(lambda t: setattr(bk, "location", V(X + .15, -.85, TZ + .46 + .16 * abs(math.sin(max(0, t - T) * 7)) * (t > T)))); pc(s, (.5, -5.4, 2.7), (.3, -4.7, 2.5), (X, -.1, 2.55), 40)
+    puffs(s, lambda t: V(X, -.4, TZ + .05), 8, T, .30, .5, 1.3, "dust"); bk = bio(.8); bk.rotation_euler = RD(-70, 0, 14); s.hooks.append(lambda t: setattr(bk, "location", V(X + .55, -.78, TZ + .24 + .16 * abs(math.sin(max(0, t - T) * 7)) * (t > T)))); pc(s, (.5, -5.4, 2.7), (.3, -4.7, 2.5), (X, -.1, 2.55), 40)
 
 
 # ---------------------------------------------------------------- 4 Mom finds him
@@ -69,12 +69,12 @@ def d3(s):
 # ---------------------------------------------------------------- 5 hijack
 def e1(s): disco(s, (X, -2, 3.6), .7, None); f = stand("leo", .15, -2.6, 0); T = s.b["up"]; act(s, f, [(0, dict(lean=18, nod=12, dz=-.5)), (T, dict(lean=16, nod=14)), (T + .22, dict(lean=-3, nod=-3, dz=0)), (s.len, dict(lean=4, nod=5))], H=("t", .60, -.95, .30, (-.3, -.6, .7), (0, -1, 0))); feel(s, f, (-9, "deadpan"), (T + .15, "locked_in")); pc(s, (.4, -8.4, 3.8), (.2, -5.9, 3.9), (.15, -2.6, 3.7), 40, faces=[(.15, -2.6, 3.9)])
 def e2(s):
-    disco(s, (X, -1, 3.6), .8, None); room_for(); gone("table_hero", "laid_hero"); f = stand("leo", 1.6, -1.2, -24); d = devon(s, -1.15, -.9, 20); m, l = mic(1.35); T = s.b["grab"]; pulse(s, l); a, b = V(.02, -1.95, 3.02), V(.50, -2.35, 3.25); at = lambda t: a.lerp(b, sm((t - T) / .16))
-    s.hooks.append(lambda t: (setattr(m, "location", at(t)), setattr(m, "rotation_euler", RD(18, 24 * (1 - 2 * sm((t - T) / .16)), 0)))); w = lambda p: ("w", p[0] + .12, p[1] + .16, p[2] - .02, (-.7, -.5, .4)); act(s, f, [(0, dict(lean=2)), (T - .10, dict(lean=6, L=w(a))), (T, dict(lean=8, L=w(a))), (T + .08, dict(lean=2, L=w(a.lerp(b, .5)))), (T + .16, dict(lean=-6, nod=-4, L=w(b))), (s.len, dict(roll=5))], R=DOWN, L=("l", -.9, -.8, 2.4, (0, -.6, .6)))
-    act(s, d, [(0, dict(lean=3, L=("w", -.10, -1.75, 3.0, (.7, -.4, .5)))), (T, dict()), (T + .10, dict(lean=-7, nod=-6, L=mir(DOWN)))], R=DOWN); act_ = d; feel(s, d, (-9, "huge_grin"), (T + .06, "shock")); feel(s, f, (-9, "locked_in"), (T + .1, "manic")); pc(s, (.4, -8.4, 4.2), (.35, -7.4, 4.1), (.20, -1.4, 3.55), 37, faces=[(-1.1, -1, 3.9), (1.3, -1.4, 3.9)])
+    disco(s, (X, -1, 3.6), .8, None); room_for(); gone("table_hero", "laid_hero"); f = stand("leo", 1.45, -1.2, -24); d = devon(s, -1.15, -.9, 20); m, l = mic(1.35); T = s.b["grab"]; pulse(s, l); a, b = V(.02, -1.95, 3.02), V(.50, -2.35, 3.25); at = lambda t: a.lerp(b, sm((t - T) / .16))
+    s.hooks.append(lambda t: (setattr(m, "location", at(t)), setattr(m, "rotation_euler", RD(18, 24 * (1 - 2 * sm((t - T) / .16)), 0)))); w = lambda p: ("w", p[0] + .12, p[1] + .10, p[2] - .16, (-.7, -.5, .4)); act(s, f, [(0, dict(lean=2)), (T - .10, dict(lean=6, L=w(a))), (T, dict(lean=8, L=w(a))), (T + .08, dict(lean=2, L=w(a.lerp(b, .5)))), (T + .16, dict(lean=-6, nod=-4, L=w(b))), (s.len, dict(roll=5))], R=DOWN, L=("l", -.9, -.8, 2.4, (0, -.6, .6)))
+    act(s, d, [(0, dict(lean=3, L=("w", -.10, -1.75, 3.0, (.7, -.4, .5)))), (T, dict()), (T + .10, dict(lean=-7, nod=-6, L=mir(DOWN)))], R=DOWN); act_ = d; feel(s, d, (-9, "huge_grin"), (T + .06, "shock")); feel(s, f, (-9, "locked_in"), (T + .1, "manic")); pc(s, (.4, -8.4, 4.2), (.35, -7.4, 4.1), (.32, -1.4, 3.55), 37, faces=[(-1.1, -1, 3.9), (1.3, -1.4, 3.9)])
 def e3(s):
     disco(s, (X, -2.2, 3.6), .35, None); f = stand("leo", .15, -2.6, 0); g = eggroll(1.55, True); T = s.b["shine"]; act(s, f, [(0, dict(lean=0, R=("l", 1.0, -.95, 2.6, (-.2, -.4, .9)))), (T + .18, dict(lean=-4, nod=-5, R=("l", 1.42, -.80, 3.75, (0, -.4, .9)))), (s.len, dict(roll=6))], L=MICH); hold(s, f, g, "R", (-.10, -.24, .46), lambda t: (0, 16 + 8 * math.sin(t * 5), 0)); m, l = mic(1.05); hold(s, f, m, "L", (.02, -.16, .10), (10, 26, 0)); G = [E.sphere(f"gl{i}", .05, (0, 0, -60), own("st_spark", "#FFF3B0", 5, "#FFF3B0"), None, seg=8) for i in range(6)]
-    s.hooks.append(lambda t: (A.upd(), [setattr(o, "location", g.location + V(1.0 * math.cos(i * 1.05 + t * 2), -.3, .6 * math.sin(i * 1.05 + t * 2))) for i, o in enumerate(G)])); feel(s, f, (-9, "manic")); pc(s, (.7, -9.2, 4.2), (.65, -8.3, 4.2), (.72, -2.8, 3.8), 38, faces=[(.15, -2.6, 3.9)])
+    s.hooks.append(lambda t: (A.upd(), [setattr(o, "location", g.location + V(1.0 * math.cos(i * 1.05 + t * 2), -.3, .6 * math.sin(i * 1.05 + t * 2))) for i, o in enumerate(G)])); feel(s, f, (-9, "manic")); pc(s, (.7, -9.9, 4.2), (.65, -9.1, 4.2), (.72, -2.8, 3.8), 38, faces=[(.15, -2.6, 3.9)])
 def host(s, f, m, side="L"): hold(s, f, m, side, (.02, -.16, .10), (10, 26 if side == "L" else -26, 0))
 MICH = ("h", -.66, -.78, -.66, (.45, -.2, .85))
 def fans(s, P, mood=("huge_joy", "huge_grin")):
