@@ -7,7 +7,7 @@
 | `cast`, `places`, `fonts` | what the three episodes share |
 | `scripts`, `config`, `templates` | sound mix, captions, colour, final file (`mk_epNN.py` holds the user's words) |
 
-**Finish program since 2026-12-27:** the shared finish kit (`studio/finish`, made on branch `claude/project-thread-02g625`, commit eddb286). `scripts/mk_ep11.py` to `mk_ep13.py` are written for it, so install the kit into the work folder first. The other programs in `scripts/` are the older set. `put_voices.py` puts chosen recordings into the cut (also two lines out of one recording, or a line cut off mid-sentence); `scene_words.py` then gives the word times to the scenes.
+**Finish program since 2026-12-27:** the shared finish kit (folder "finish" under studio, not on this branch yet; made on branch `claude/project-thread-02g625`, commit eddb286). `scripts/mk_ep11.py` to `mk_ep13.py` are written for it, so install the kit into the work folder first. The other programs in `scripts/` are the older set. `put_voices.py` puts chosen recordings into the cut (also two lines out of one recording, or a line cut off mid-sentence); `scene_words.py` then gives the word times to the scenes.
 
 ## Prepare one shot for filming
 With the bpy module (Linux, cloud):
