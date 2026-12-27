@@ -140,3 +140,14 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
 | Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
 | Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
+
+## 2026-12-27: Opening rules changed after the drop in viewers who stay
+| Point | Valid now | Evidence |
+|---|---|---|
+| First frame | Leo, or whoever is in trouble, and the prop share the first frame. This replaces "sign or prop first, whip-pan to Leo at 1 second" | user, 2026-12-27, project chat: "Yes fix it all up do whatever you need then" |
+| First line | Uses "you" or "your" and is something restaurant or immigrant kids already know is true | same |
+| Text in the first 3 seconds | One caption and at most one short text | same |
+| Picture changes | Still every 1.5 to 2.5 s, but most new pictures show people acting, not screens | same |
+| Self-scored 9 or 10 out of 10 | Replaced: show the first 3 seconds on mute to someone new and ask who is in trouble and why | same |
+
+Reason: in Episodes 4 to 12 the five films with a face in the first frame kept 61 to 73% of viewers, the four with a later face 42 to 59% (YouTube Studio, 2026-12-27; numbers in `knowledge/publishing/performance-log.csv`). Probably the cause, not proven: nine films, and voices, look and pace changed too. Test: if four of the next five films reach 61%, keep the rule.
