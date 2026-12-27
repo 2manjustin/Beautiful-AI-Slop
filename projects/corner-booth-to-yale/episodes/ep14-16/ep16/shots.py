@@ -190,12 +190,16 @@ def e2(s):      # three clear snips along the fringe, a lock falls each time
         A.upd(); M = f.head.matrix_world; st(44 * (1 - cl(t))); g.location = M @ V(X(t) + .28, -1.02, 1.06); g.rotation_euler = RD(4, -86, 0)
         for i, o in enumerate(LK): t0 = i * per + .02; u = t - t0; p = M @ V(X(t0) - .55, -1.02, .92); o.hide_render = u < 0; [setattr(k, "hide_render", u < 0) for k in o.children_recursive]; o.location = p + V(-.15 * u, -.25 * u, .3 * u - 4.2 * u * u) if u >= 0 else V(0, 0, -60); o.rotation_euler = RD(170 + 90 * u, 30 * i + 200 * u, 0)
     s.hooks.append(go); bits(s, lambda t: V(X(t) - .4, -1.0, 4.15), 22, rate=.07); s.face(f, -9, "frantic"); s.face(f, .5, "squint"); s.face(f, .9, "frantic"); eye = (.2, -7, 4.2); s.light(eye, (0, 0, 3.6)); s.camk(0, (.25, -6.3, 4.1), (.12, 0, 3.68), 42); s.camk(2, (.15, -5.5, 4.1), (.10, 0, 3.72), 42)
-def e3(s):      # a barcode
+def e3_(s, two):      # he looks up from the scissors; then, very close, the scanner reads the barcode
     f = CK.make("leo"); bowl(f, True); A.place(f, s.S["marks"]["sink"]); T = s.b.get("scan", .8); g, st = shears("ss", "#F07F1E", 1.05, True); ln = SK.block("scan", (1.65, .02, .035), (0, 0, -60), own("s16_scan", "#FF1A1A", 4., "#FF1A1A"), None, .005); tw = SK.block("scan2", (1.65, .015, .13), (0, 0, -60), own("s16_scan2", "#FF5A4A", 1.1, "#FF5A4A"), None, .02)
-    for t, l, h in ((0, 16, 20), (.12, 16, 20), (.42, -4, -5), (T, -2, -4), (T + .3, 3, 3), (3, 4, 4)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 0); A.upd(); hand(f, "R", loc(f, 1.20, -.75, 2.75), (0, -.4, .9), (0, -1, 0)); hand(f, "L", loc(f, -1.15, -.70, 2.45), (0, -.5, .8)); s.pose(f, t)
+    for t, l, h in ((0, -2, -4), (T, -2, -4), (T + .3, 3, 3), (3, 4, 4)) if two else ((0, 16, 20), (.12, 16, 20), (.42, -4, -5), (3, -2, -4)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 0); A.upd(); hand(f, "R", loc(f, 1.20, -.75, 2.75), (0, -.4, .9), (0, -1, 0)); hand(f, "L", loc(f, -1.15, -.70, 2.45), (0, -.5, .8)); s.pose(f, t)
     def go(t):
         A.upd(); g.location = f.props["handR"].matrix_world.translation + V(.02, -.12, .50); g.rotation_euler = RD(6, 12, 0); st(16); on = T <= t < T + .42; u = (t - T) / .42; q = f.head.matrix_world @ V(0, -.80, mix(1.16, .66, u if u < .5 else 1 - u)); ln.location = q if on else V(0, 0, -60); tw.location = q + V(0, .01, 0) if 0 else V(0, 0, -60)
-    s.hooks.append(go); s.face(f, -9, "squint"); s.face(f, .36, "flat"); s.face(f, .60, "terrified"); s.face(f, T + .45, "dead" if 0 else "terrified_shout"); eye = (.2, -6, 4.2); s.light(eye, (0, 0, 3.9)); s.camk(0, (.25, -5.6, 4.1), (0, 0, 3.55), 40); s.camk(.42, (.2, -5.0, 4.2), (0, 0, 3.85), 42); s.camk(.55, (.16, -3.9, 4.3), (0, 0, 3.98), 44); s.camk(2.6, (.12, -3.4, 4.3), (0, 0, 4.0), 44)
+    s.hooks.append(go); s.face(f, -9, "terrified" if two else "squint"); two or (s.face(f, .36, "flat"), s.face(f, .60, "terrified")); s.face(f, T + .45, "dead" if 0 else "terrified_shout"); eye = (.2, -6, 4.2); s.light(eye, (0, 0, 3.9)); 
+    if two: s.camk(0, (.16, -3.9, 4.2), (0, 0, 3.80), 44); s.camk(2.6, (.12, -3.2, 4.2), (0, 0, 3.82), 44)
+    else: s.camk(0, (.25, -5.6, 4.1), (0, 0, 3.55), 40); s.camk(.42, (.2, -5.0, 4.2), (0, 0, 3.80), 42); s.camk(2.2, (.16, -4.5, 4.2), (0, 0, 3.80), 42)
+def e3(s): s.b = dict(scan=9); e3_(s, 0)
+def e4(s): e3_(s, 1)
 # ---------------------------------------------------------------- the huzz
 def pair(s, fx=-1.0, cx=1.25, y=1., cr=-32, fr=26, code=True): f = CK.make("leo"); bowl(f, code, True); c = CK.make("crush"); g = calc(); A.place(f, dict(pos=(fx, y, 0), rot=fr, seated=False)); A.place(c, dict(pos=(cx, y, 0), rot=cr, seated=False)); return f, c, g
 def stiff(s, f, T_=((0, 0), (3, 0)), salute=False):
@@ -273,7 +277,7 @@ def poster(fn):      # the thing to find on a second look, in the three close sh
     def go(s): [setattr(o, "hide_render", True) or setattr(o, "hide_viewport", True) for r in bpy.data.objects if r.name == "sc_ban" for o in r.children_recursive]; PS.sign("egg", "PICTURE DAY!", 3.6, .85, "#26315A", "#F2C94C", (0, 12.0, 6.85), 0, None, .45, "TODAY", "#F2C94C"); fn(s)
     return go
 for k in ("f3", "g1", "g3"): ALL[k] = poster(ALL[k])
-for k, a in dict(b3=dict(up=.55), f1=dict(snap="meet"), f3=dict(snap=.1), g3=dict(snap="wob"), i1=dict(hit="burst"), i2=dict(hit="slap"), i3=dict(snap="gasp")).items(): ALL[k] = framed(ALL[k], **a)
-KIND = {k: "hall" for k in ALL}; KIND.update({k: "kitchen" for k in ("a1", "a2", "b1", "b2", "b3")}, e2="bath", e3="bath")
+for k, a in dict(b3=dict(up=.55), e4=dict(up=.22), f1=dict(snap="meet"), f3=dict(snap=.1), g3=dict(snap="wob"), i1=dict(hit="burst"), i2=dict(hit="slap"), i3=dict(snap="gasp")).items(): ALL[k] = framed(ALL[k], **a)
+KIND = {k: "hall" for k in ALL}; KIND.update({k: "kitchen" for k in ("a1", "a2", "b1", "b2", "b3")}, e2="bath", e3="bath", e4="bath")
 SHOW = {"a1": ["sh"], "a2": ["mir_g"], "f3": ["calc_t"]}
 if os.path.exists(HERE + "/words16.json"): W.update(json.load(open(HERE + "/words16.json", encoding="utf-8")))

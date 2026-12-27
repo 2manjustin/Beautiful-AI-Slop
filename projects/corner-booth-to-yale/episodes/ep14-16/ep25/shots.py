@@ -127,7 +127,7 @@ def c2(s):      # taller than he is
     s.face(f, -9, "red_uhoh", None, (-4, 0)); s.face(f, .55, "red_terrified", None, (-3, 3)); s.face(f, .95, "red_terrified"); eye = (.2, -6, 4); s.light(eye, (0, 1, 3.5), [(.15, 1.7, 3.9)]); s.camk(0, (.2, -5.3, 3.3), (-.25, .9, 2.95), 42); s.camk(1.3, (.2, -4.9, 4.0), (-.18, .9, 3.45), 42)
 def c3(s):      # machine speed
     f = seat(s); g, sp = guide("page0", .42, 1.75, pics=("page1", "page2")); g.location = (.12, -.45, TZ); k = marker(); buzz(s, f, 0, 99, .02)
-    for i in range(24): t = i * .06; a = (1, -1)[i % 2]; A.zero(f); f.torso.rotation_euler = RD(15, 0, 3 * a); f.head.rotation_euler = RD(6, 0, 3 * a); A.upd(); hand(f, "R", V(.72 + .42 * a, .05 - .30 * min(1, t), TZ + 1.05), (-.3, -.8, -.2), (0, -.2, 1)); hand(f, "L", V(-.92, .25, TZ + .62), (.2, -1, 0), (0, 0, 1), "flat"); s.pose(f, t)
+    for i in range(40): t = i * .06; a = (1, -1)[i % 2]; A.zero(f); f.torso.rotation_euler = RD(15, 0, 3 * a); f.head.rotation_euler = RD(6, 0, 3 * a); A.upd(); hand(f, "R", V(.72 + .42 * a, .05 - .30 * min(1, t), TZ + 1.05), (-.3, -.8, -.2), (0, -.2, 1)); hand(f, "L", V(-.92, .25, TZ + .62), (.2, -1, 0), (0, 0, 1), "flat"); s.pose(f, t)
     s.hooks.append(lambda t: (A.upd(), setattr(k, "location", f.props["handR"].matrix_world.translation + V(-.30, -.52, -.60)), setattr(k, "rotation_euler", RD(-24, 22, 0)), sp("page0" if t < .16 else "page1" if t < .42 else "page2"))); s.face(f, -9, "red_manic"); eye = (.2, -6, 4.6); s.light(eye, (.1, .8, 3.2), [(.15, 1.6, 3.9)]); s.camk(0, (.3, -4.6, 5.0), (.12, .6, 3.02), 40); s.camk(1.0, (.2, -3.9, 4.9), (.12, .6, 3.04), 40)
 def c4(s):      # everything
     f = seat(s); smears(f); g, sp = guide("page2", .10, 1.75); g.rotation_euler = RD(74, 0, 0); k = marker()
@@ -153,6 +153,7 @@ def nap(s, pic_, mood, d0, d1, lid=0.):
     f = seat(s, .22); cheek(s, f, 0); cheek(s, f, 3, 3); buzz(s, f, 0, 99, .008); p = K.get("phone", id="ph", picture=SCR % pic_); p.scale = (1.45,) * 3; p.location = (-.70, -.62, TZ + .02); p.rotation_euler = RD(-8, 0, 10); can("cz").location = (1.45, -.45, TZ)
     s.face(f, -9, mood, None, (-3, 0), lid); eye = (.2, -5, 3.6); s.light(eye, (0, .2, 2.7), [(.15, 0, 2.6)]); s.camk(0, (.2, d0, 3.5), (-.02, .1, 2.62), 42); s.camk(2.2, (.15, d1, 3.45), (-.02, .1, 2.62), 42); return f
 def e1(s): f = nap(s, "al4", "red_dazed", -5.0, -4.4, .35); s.face(f, 1.1, "red_uhoh", None, (-4, 0))
+def e4(s): nap(s, "al4", "red_dazed", -5.0, -4.4, .35); s.C = []; s.camk(0, (-.10, -3.6, 3.3), (-.58, -.50, 2.52), 42); s.camk(2, (-.16, -3.1, 3.2), (-.58, -.50, 2.52), 42)      # the phone, close: four hours
 def e2(s): nap(s, "al3", "red_uhoh", -4.5, -4.3)
 def e3(s): nap(s, "al2", "red_terrified", -4.1, -3.7)
 # ---------------------------------------------------------------- morning: Mom is proud
@@ -239,7 +240,7 @@ def j3(s):      # both hands in his hair
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghij" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
-for k, a in dict(a2=dict(snap="hit"), b2=dict(up=-.15), b3=dict(snap="hit"), c1=dict(hit="slam"), d4=dict(snap=.12), e1=dict(up=.22, left=-.08), e2=dict(up=.22, left=-.08), e3=dict(up=.22, left=-.06), g2=dict(hit="spike"), i1=dict(up=.50, left=-.22), i2=dict(up=.28), i3=dict(left=-.15, hit="thud"), j1=dict(up=.36, left=-.10, snap="wake"), j2=dict(snap="ding"), j3=dict(hit="boom")).items(): ALL[k] = framed(ALL[k], **a)
+for k, a in dict(a2=dict(snap="hit"), b2=dict(up=-.15), b3=dict(snap="hit"), c1=dict(hit="slam"), d4=dict(snap=.12), e1=dict(up=.22, left=-.08), e4=dict(up=.12), e2=dict(up=.22, left=-.08), e3=dict(up=.22, left=-.06), g2=dict(hit="spike"), i1=dict(up=.50, left=-.22), i2=dict(up=.28), i3=dict(left=-.15, hit="thud"), j1=dict(up=.36, left=-.10, snap="wake"), j2=dict(snap="ding"), j3=dict(hit="boom")).items(): ALL[k] = framed(ALL[k], **a)
 KIND = {k: "nite" if k[0] in "abcde" else "room" if k[0] == "j" else "dayf" if k == "g1" else "day" for k in ALL}
 SHOW = {"g1": ["five"]}
 if os.path.exists(HERE + "/words25.json"): W.update(json.load(open(HERE + "/words25.json", encoding="utf-8")))
