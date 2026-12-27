@@ -10,6 +10,11 @@ MID = {"g3": .7, "a1": .5} if EP == "eput" else {}      # where in the shot the 
 def ramp(x, a, b): return np.clip((x - a) / (b - a), 0, 1)
 def skin(s, im):
     """Episode 15: the landlord's skin came out orange (d2) and chalk white (g2): furious red, then pale pink as in the drawings"""
+    if EP in ("eppg", "epqo"):      # Episodes 17 and 18: skin comes out of the school light yellowish, hands in full light nearly white: everyone's skin goes to the peach of the drawings (hue .41, saturation about .30)
+        a = np.asarray(im, np.float32) / 255; H_, W_ = a.shape[:2]; m, n = a.max(-1), a.min(-1); d = np.maximum(m - n, 1e-4); S = d / np.maximum(m, 1e-4); h = (a[..., 1] - a[..., 2]) / d; y = np.arange(H_)[:, None] / H_
+        w = (a[..., 0] >= m - 1e-4) * ramp(m, .50, .66) * ramp(S, .075, .12) * (1 - ramp(S, .42, .50)) * ramp(h, .16, .28) * (1 - ramp(h, .78, .90)) * ramp(y, .17, .21); w = np.asarray(Image.fromarray((w * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.GaussianBlur(1.5)), np.float32) / 255
+        M_ = np.minimum(1, m * 1.035); S2 = S + (.30 - S) * .55 * (S < .30); h2 = h + (.41 - h) * .85; B = M_ * (1 - S2); G = B + h2 * (M_ - B); T = np.stack([M_, G, B], -1); w = w[..., None]
+        return Image.fromarray((np.clip(a * (1 - w) + T * w, 0, 1) * 255 + .5).astype(np.uint8))
     if EP == "eput" and s == "i2":      # Leo's face lies in the shade of the plates
         a = np.asarray(im, np.float32) / 255; H_, W_ = a.shape[:2]; m, n = a.max(-1), a.min(-1); S = (m - n) / np.maximum(m, 1e-4); y, x = np.mgrid[0:H_, 0:W_]; x = x / W_; y = y / H_
         w = ramp(x, .33, .37) * (1 - ramp(x, .76, .80)) * ramp(y, .30, .33) * (1 - ramp(y, .485, .505)) * (a[..., 0] >= m - 1e-4) * ramp(m, .40, .50) * ramp(S, .10, .18) * (1 - ramp(S, .56, .64)); w = np.asarray(Image.fromarray((w * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.GaussianBlur(2)), np.float32)[..., None] / 255
