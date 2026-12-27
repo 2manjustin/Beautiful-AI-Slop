@@ -16,13 +16,13 @@
  "open_loop": {
   "question": "Will Leo keep his twelve red envelopes?",
   "opens": "a1",
-  "second_loop": "h3",
+  "second_loop": "i1",
   "answered": "i3.give"
  },
  "props": [
   {
    "name": "backup envelope",
-   "planted": "h3+0.0",
+   "planted": "i1.rip",
    "returns": "i2+0.0"
   }
  ],
@@ -252,25 +252,11 @@
    }
   },
   {
-   "id": "h1",
-   "beat": "08 Fake Victory",
-   "frames": 86,
-   "visual": "Empty restaurant, lanterns glow; Leo collapses into Booth Four, FAFSA SENT.",
-   "prompt": "Empty restaurant, lanterns glow; Leo collapses into Booth Four, FAFSA SENT.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e13/film/h1/graded",
-    "tests": [
-     "/tmp/e13/film/h1"
-    ]
-   }
-  },
-  {
    "id": "h2",
-   "beat": "08 Fake Victory",
-   "frames": 31,
-   "visual": "A smug smile, one hand goes under the table.",
-   "prompt": "A smug smile, one hand goes under the table.",
+   "beat": "08 Relief",
+   "frames": 33,
+   "visual": "Midnight, Booth Four, FAFSA SENT: a smug smile, one hand goes under the table edge.",
+   "prompt": "Midnight, Booth Four, FAFSA SENT: a smug smile, one hand goes under the table edge.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e13/film/h2/graded",
@@ -280,27 +266,13 @@
    }
   },
   {
-   "id": "h3",
-   "beat": "08 Fake Victory",
-   "frames": 71,
-   "visual": "Under the table: one secret $100 envelope, taped.",
-   "prompt": "Under the table: one secret $100 envelope, taped.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e13/film/h3/graded",
-    "tests": [
-     "/tmp/e13/film/h3"
-    ]
-   }
-  },
-  {
    "id": "i1",
-   "beat": "09 Fresh Disaster",
+   "beat": "08 Relief",
    "frames": 24,
-   "visual": "His hand finds only empty tape.",
-   "prompt": "His hand finds only empty tape.",
+   "visual": "Under the table: his hand grabs empty, ripped tape.",
+   "prompt": "Under the table: his hand grabs empty, ripped tape.",
    "beats": {
-    "rip": 0.3
+    "rip": 0.16
    },
    "pictures": {
     "final": "/tmp/e13/film/i1/graded",
@@ -312,7 +284,7 @@
   {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 67,
+   "frames": 70,
    "visual": "Whip-pan: Grandpa already sits there with the $100 envelope.",
    "prompt": "Whip-pan: Grandpa already sits there with the $100 envelope.",
    "beats": {},
@@ -326,12 +298,12 @@
   {
    "id": "i3",
    "beat": "09 Fresh Disaster",
-   "frames": 95,
-   "visual": "He hands it up to Mom and sips his tea. Hard cut to black.",
-   "prompt": "He hands it up to Mom and sips his tea. Hard cut to black.",
+   "frames": 62,
+   "visual": "He hands it up to Mom and slurps his tea.",
+   "prompt": "He hands it up to Mom and slurps his tea.",
    "beats": {
-    "give": 0.377,
-    "sip": 2.087
+    "give": 0.362,
+    "sip": 1.447
    },
    "pictures": {
     "final": "/tmp/e13/film/i3/graded",
@@ -341,9 +313,23 @@
    }
   },
   {
+   "id": "i4",
+   "beat": "09 Fresh Disaster",
+   "frames": 30,
+   "visual": "Closer: Grandpa over the rim of his cup, dead calm. Hard cut to black",
+   "prompt": "Closer: Grandpa over the rim of his cup, dead calm. Hard cut to black",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e13/film/i4/graded",
+    "tests": [
+     "/tmp/e13/film/i4"
+    ]
+   }
+  },
+  {
    "id": "end",
    "beat": "10 Black",
-   "frames": 15,
+   "frames": 2,
    "visual": "Black.",
    "prompt": "Black.",
    "beats": {},
@@ -450,20 +436,20 @@
   {
    "id": "08_leo",
    "character": "leo",
-   "text": "Midnight. Banquet cleared. Financial aid sent. Good thing you taped one backup hundred under Booth Four.",
-   "delivery": "voice over, exhausted, sly",
+   "text": "Good thing I taped a—",
+   "delivery": "sly, cut off",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
     "voice": "VoiceStudio/voices/leo",
     "language": "English",
     "speed": "natural"
    },
-   "at": "h1+0.15"
+   "at": "h2+0.3"
   },
   {
    "id": "09_gpa",
    "character": "gpa",
-   "text": "Oh, look what I found under your booth. Here—hold this for safekeeping too.",
+   "text": "Oh, look what I found under Booth Four. Here—hold this backup hundred",
    "delivery": "warm, deadpan",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -471,7 +457,20 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "i1+0.95"
+   "at": "i2+0.45"
+  },
+  {
+   "id": "10_gpa",
+   "character": "gpa",
+   "text": "for safekeeping too.",
+   "delivery": "warm, deadpan, after a slurp",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/gpa",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i4+0.06"
   }
  ],
  "sfx": [
@@ -605,9 +604,10 @@
   },
   {
    "sound": "victory_chime",
-   "at": "h1+0.30",
+   "at": "h2+0.05",
    "gain": -8,
-   "bus": "sfx"
+   "bus": "sfx",
+   "until": "i1.rip"
   },
   {
    "sound": "tape_rip",
@@ -635,9 +635,15 @@
   },
   {
    "sound": "xp_shutdown",
-   "at": "end+0.0",
+   "at": "end-0.30",
    "gain": -5,
    "bus": "sfx"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "end-0.12",
+   "gain": -5,
+   "bus": "front"
   },
   {
    "sound": "trap_guzheng",
@@ -648,10 +654,10 @@
   },
   {
    "sound": "guzheng_chord",
-   "at": "h1+0.0",
+   "at": "h2+0.0",
    "gain": -9,
    "bus": "music",
-   "until": "h3.end-0.2"
+   "until": "i1.rip-0.2"
   }
  ],
  "music": [],
@@ -739,10 +745,10 @@
    ]
   },
   {
-   "title": "SECRET STASH: $100",
-   "color": "green",
-   "from": "h2+0.0",
-   "to": "h3.end",
+   "title": "SECRET STASH: $0",
+   "color": "red",
+   "from": "i1.rip",
+   "to": "i1.end",
    "xy": [
     0.5,
     0.16
@@ -752,7 +758,7 @@
    "title": "BALANCE: $0.00",
    "color": "red",
    "from": "i2+0.0",
-   "to": "i3.end",
+   "to": "i4.end",
    "xy": [
     0.5,
     0.16
@@ -854,28 +860,22 @@
    },
    {
     "line": "08_leo",
-    "text": "FAFSA SENT. ✓",
-    "from": "08_leo:Financial-0.04",
-    "to": "08_leo:Good-0.04"
-   },
-   {
-    "line": "08_leo",
-    "text": "BACKUP $100 UNDER BOOTH.",
-    "from": "08_leo:Good-0.04",
-    "to": "h3.end"
+    "text": "GOOD THING I TAPED A—",
+    "from": "08_leo.start-0.03",
+    "to": "i1.end"
    },
    {
     "line": "09_gpa",
     "text": "HOLD THIS FOR",
     "from": "09_gpa:hold-0.04",
-    "to": "09_gpa:safekeeping-0.04",
+    "to": "i3.end",
     "color": "grandpa"
    },
    {
-    "line": "09_gpa",
+    "line": "10_gpa",
     "text": "SAFEKEEPING TOO.",
-    "from": "09_gpa:safekeeping-0.04",
-    "to": "i3.end",
+    "from": "10_gpa.start-0.03",
+    "to": "i4.end",
     "color": "grandpa"
    }
   ],
@@ -907,9 +907,9 @@
    {
     "line": "08_leo",
     "text": [
-     "BACKUP $100 UNDER BOOTH."
+     "GOOD THING I TAPED A—"
     ],
-    "size": 0.85,
+    "size": 1.0,
     "w": 0.76
    }
   ]

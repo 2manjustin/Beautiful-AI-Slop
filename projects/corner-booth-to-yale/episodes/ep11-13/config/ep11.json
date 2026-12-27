@@ -267,12 +267,12 @@
   {
    "id": "g1",
    "beat": "07 Sprint",
-   "frames": 77,
+   "frames": 50,
    "visual": "Leo bursts out into the night traffic, laptop in his arms.",
    "prompt": "Leo bursts out into the night traffic, laptop in his arms.",
    "beats": {},
    "pictures": {
-    "final": "/tmp/e11/film/g1/graded",
+    "final": "/tmp/e11/film/g1/cut",
     "tests": [
      "/tmp/e11/film/g1"
     ]
@@ -281,7 +281,7 @@
   {
    "id": "g2",
    "beat": "07 Sprint",
-   "frames": 50,
+   "frames": 48,
    "visual": "He slides over the hood of the red sedan at the red light.",
    "prompt": "He slides over the hood of the red sedan at the red light.",
    "beats": {},
@@ -295,7 +295,7 @@
   {
    "id": "g3",
    "beat": "07 Sprint",
-   "frames": 42,
+   "frames": 30,
    "visual": "Through the passenger window he rips open bag #412.",
    "prompt": "Through the passenger window he rips open bag #412.",
    "beats": {
@@ -310,8 +310,8 @@
   },
   {
    "id": "h1",
-   "beat": "08 Fake Victory",
-   "frames": 44,
+   "beat": "07 Sprint",
+   "frames": 42,
    "visual": "The white brick goes into the dashboard outlet.",
    "prompt": "The white brick goes into the dashboard outlet.",
    "beats": {
@@ -326,55 +326,68 @@
   },
   {
    "id": "h3",
-   "beat": "08 Fake Victory",
-   "frames": 88,
+   "beat": "08 Relief",
+   "frames": 62,
    "visual": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
    "prompt": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
    "beats": {
-    "wake": 0.553,
-    "submit": 2.141
+    "submit": 1.408
    },
    "pictures": {
-    "final": "/tmp/e11/film/h3/graded",
+    "final": "/tmp/e11/film/h3/cut",
     "tests": [
      "/tmp/e11/film/h3"
     ]
    }
   },
   {
-   "id": "h5",
-   "beat": "08 Fake Victory",
-   "frames": 29,
-   "visual": "Leo cheers beside the confused driver.",
-   "prompt": "Leo cheers beside the confused driver.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e11/film/h5/graded",
-    "tests": [
-     "/tmp/e11/film/h5"
-    ]
-   }
-  },
-  {
    "id": "i1",
-   "beat": "09 Fresh Disaster",
-   "frames": 78,
+   "beat": "08 Relief",
+   "frames": 56,
    "visual": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
    "prompt": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
    "beats": {
-    "green": 1.05
+    "green": 0.317
    },
    "pictures": {
-    "final": "/tmp/e11/film/i1/graded",
+    "final": "/tmp/e11/film/i1/cut",
     "tests": [
      "/tmp/e11/film/i1"
     ]
    }
   },
   {
+   "id": "i3",
+   "beat": "09 Fresh Disaster",
+   "frames": 54,
+   "visual": "The sedan shoots off through the green light, Leo thrown flat on to the windshield, fireworks behind.",
+   "prompt": "The sedan shoots off through the green light, Leo thrown flat on to the windshield, fireworks behind.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/i3/graded",
+    "tests": [
+     "/tmp/e11/film/i3"
+    ]
+   }
+  },
+  {
+   "id": "i4",
+   "beat": "09 Fresh Disaster",
+   "frames": 54,
+   "visual": "Beside the car: the neon shops fly past, his legs flap in the wind.",
+   "prompt": "Beside the car: the neon shops fly past, his legs flap in the wind.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/i4/graded",
+    "tests": [
+     "/tmp/e11/film/i4"
+    ]
+   }
+  },
+  {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 79,
+   "frames": 65,
    "visual": "The sedan speeds down the avenue with Leo flat on the windshield, holding on to the wipers. Hard cut to black.",
    "prompt": "The sedan speeds down the avenue with Leo flat on the windshield, holding on to the wipers. Hard cut to black.",
    "beats": {},
@@ -388,7 +401,7 @@
   {
    "id": "end",
    "beat": "10 Black",
-   "frames": 15,
+   "frames": 2,
    "visual": "Black.",
    "prompt": "Black.",
    "beats": {},
@@ -482,7 +495,7 @@
   {
    "id": "07_leo",
    "character": "leo",
-   "text": "Two minutes left. You sprint into freezing traffic, slide onto his hood at a red light, and rip open the bag.",
+   "text": "You sprint into traffic, slide onto his hood at a red light, rip Bag Four-Twelve, and jam your charger in.",
    "delivery": "voice over, breathless",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -490,35 +503,53 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "g1+0.1"
+   "at": "g1+0.7"
   },
   {
    "id": "08_leo",
    "character": "leo",
-   "text": "Charger plugged into his dashboard. Screen wakes up. Eleven fifty-nine—scholarship submitted.",
-   "delivery": "voice over, triumphant",
+   "text": "Eleven fifty-nine! Submitted! Happy—",
+   "delivery": "triumphant, cut off",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
     "voice": "VoiceStudio/voices/leo",
     "language": "English",
     "speed": "natural"
    },
-   "at": "h1+0.1"
+   "at": "h3+0.5"
   },
   {
    "id": "09_leo",
    "character": "leo",
-   "text": "Happy New Year! Wait—why's the light green?! STOP DRIVING, I'M STILL ON YOUR HOOD!",
-   "delivery": "hyped, then pure terror",
+   "text": "Wait—why's the light green?!",
+   "delivery": "pure terror",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
     "voice": "VoiceStudio/voices/leo",
     "language": "English",
     "speed": "natural"
    },
-   "at": "i1+0.16"
+   "at": "i1+0.485"
+  },
+  {
+   "id": "10_leo",
+   "character": "leo",
+   "text": "STOP DRIVING, I'M STILL ON YOUR HOOD!",
+   "delivery": "pure terror",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i2+0.22"
   }
  ],
+ "cut_in": {
+  "g1": 27,
+  "i1": 22,
+  "h3": 22
+ },
  "sfx": [
   {
    "sound": "party_horn",
@@ -702,19 +733,13 @@
    "sound": "victory_chime",
    "at": "h3.submit+0.12",
    "gain": -8,
-   "bus": "sfx"
+   "bus": "sfx",
+   "until": "i1.green"
   },
   {
    "sound": "fireworks",
    "at": "h3.submit+0.0",
    "gain": -13,
-   "bus": "sfx",
-   "until": "h5.end-0.2"
-  },
-  {
-   "sound": "fireworks",
-   "at": "i1+0.0",
-   "gain": -14,
    "bus": "sfx",
    "until": "i1.green"
   },
@@ -726,27 +751,48 @@
   },
   {
    "sound": "vroom",
-   "at": "i2+0.02",
-   "gain": -8,
-   "bus": "sfx",
-   "until": "i2.end"
+   "at": "i3+0.0",
+   "gain": -4,
+   "bus": "front",
+   "until": "i4.end"
   },
   {
    "sound": "tire_screech",
-   "at": "i2+0.0",
-   "gain": -10,
+   "at": "i3+0.05",
+   "gain": -7,
    "bus": "sfx"
   },
   {
    "sound": "scream_wind",
-   "at": "i2+0.6",
-   "gain": -16,
+   "at": "i3+0.5",
+   "gain": -13,
+   "bus": "sfx",
+   "until": "i4.end"
+  },
+  {
+   "sound": "fireworks",
+   "at": "i3+0.2",
+   "gain": -15,
+   "bus": "sfx",
+   "until": "i2.end"
+  },
+  {
+   "sound": "vroom",
+   "at": "i2+0.0",
+   "gain": -13,
+   "bus": "sfx",
+   "until": "i2.end"
+  },
+  {
+   "sound": "scream_wind",
+   "at": "i2+0.0",
+   "gain": -17,
    "bus": "sfx",
    "until": "i2.end"
   },
   {
    "sound": "xp_shutdown",
-   "at": "end+0.0",
+   "at": "end-0.30",
    "gain": -5,
    "bus": "sfx"
   },
@@ -755,14 +801,14 @@
    "at": "g1+0.0",
    "gain": -8,
    "bus": "music",
-   "until": "g3.end"
+   "until": "h1.end"
   },
   {
    "sound": "triumph",
-   "at": "h1+0.0",
+   "at": "h3+0.0",
    "gain": -9,
    "bus": "music",
-   "until": "h5.end-0.2"
+   "until": "i1.green-0.2"
   }
  ],
  "music": [],
@@ -773,8 +819,8 @@
    "why": "no music in the hook"
   },
   {
-   "before": "i1",
-   "seconds": 0.2,
+   "before": "i3",
+   "seconds": 1.75,
    "why": "hard stop before the last beat"
   }
  ],
@@ -843,7 +889,7 @@
    "title": "CLOCK: 11:59 PM",
    "color": "red",
    "from": "g1+0.0",
-   "to": "g3.end",
+   "to": "h1.end",
    "xy": [
     0.5,
     0.16
@@ -853,7 +899,7 @@
    "title": "SCHOLARSHIP: SENT ✓",
    "color": "green",
    "from": "h3.submit+0.14",
-   "to": "h5.end",
+   "to": "i1.green",
    "xy": [
     0.5,
     0.16
@@ -862,7 +908,7 @@
   {
    "title": "SPEED: 45 MPH",
    "color": "red",
-   "from": "i2+0.5",
+   "from": "i3+0.4",
    "to": "i2.end",
    "xy": [
     0.5,
@@ -956,38 +1002,38 @@
    {
     "line": "07_leo",
     "text": "SPRINT INTO TRAFFIC.",
-    "from": "07_leo:You-0.04",
-    "to": "07_leo:and-0.04"
+    "from": "07_leo.start-0.03",
+    "to": "g3+0.0"
    },
    {
     "line": "07_leo",
-    "text": "RIP OPEN BAG #412.",
-    "from": "07_leo:and-0.04",
-    "to": "g3.end"
+    "text": "JAM CHARGER IN.",
+    "from": "07_leo:jam-0.04",
+    "to": "h1.end"
    },
    {
     "line": "08_leo",
-    "text": "11:59 PM.",
-    "from": "08_leo:Eleven-0.04",
-    "to": "08_leo:submitted-0.04"
+    "text": "11:59 PM!",
+    "from": "08_leo.start-0.03",
+    "to": "08_leo:Submitted-0.04"
    },
    {
     "line": "08_leo",
-    "text": "SUBMITTED. ✓",
-    "from": "08_leo:submitted-0.04",
-    "to": "h5.end"
+    "text": "SUBMITTED! HAPPY—",
+    "from": "08_leo:Submitted-0.04",
+    "to": "i1.green"
    },
    {
-    "line": "09_leo",
+    "line": "10_leo",
     "text": "STOP DRIVING!!",
-    "from": "09_leo:STOP-0.04",
-    "to": "09_leo:I'M-0.04",
+    "from": "10_leo.start-0.03",
+    "to": "10_leo:I'M-0.04",
     "color": "yell"
    },
    {
-    "line": "09_leo",
+    "line": "10_leo",
     "text": "STILL ON YOUR HOOD!!",
-    "from": "09_leo:I'M-0.04",
+    "from": "10_leo:I'M-0.04",
     "to": "i2.end",
     "color": "yell"
    }
@@ -1018,7 +1064,15 @@
     "w": 0.76
    },
    {
-    "line": "09_leo",
+    "line": "08_leo",
+    "text": [
+     "SUBMITTED! HAPPY—"
+    ],
+    "size": 1.15,
+    "w": 0.76
+   },
+   {
+    "line": "10_leo",
     "text": [
      "STILL ON YOUR HOOD!!"
     ],

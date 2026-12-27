@@ -11,7 +11,7 @@ def build(ep, K):
     def ix(i, k): k, n = (k.split("#") + ["1"])[:2]; return [j for j, w in enumerate(W[i][0]) if pl(w[0]) == pl(k)][int(n) - 1]
     w = lambda i, k, e=1: W[i][0][ix(i, k)][e]; shots, at, bt, st = [], {}, {}, {}
     for name, i, lead, tail, S in K.BEATS:
-        n = round((lead + W[i][1] + tail) * FPS) if i else round(.5 * FPS); c = [0] + [round((lead + w(i, k) + d) * FPS) for _, k, d in S[1:]] + [n]
+        n = round((lead + W[i][1] + tail) * FPS) if i else round((tail or .5) * FPS); c = [0] + [round((lead + w(i, k) + d) * FPS) for _, k, d in S[1:]] + [n]
         if i: at[i] = f"{S[0][0]}+{lead}"
         for (s, _, _), a, b in zip(S, c, c[1:]): shots.append(dict(id=s, beat=name, frames=b - a, visual=K.VIS[s])); bt[s] = {}; st[s] = (i, a / FPS - lead if i else 0)
     T = lambda s, k, d=0, e=1: round(w(st[s][0], k, e) - st[s][1] + d, 3); L = {s["id"]: s["frames"] / FPS for s in shots}
@@ -22,7 +22,7 @@ def build(ep, K):
     F = d["captions"]["fixed"]
     for i, a, b, k, end, col, start, mid in K.CAPS:      # line, first text, second text, word where the second starts, end, colour, word where the first starts, end of the first
         c = {"color": col} if col else {}; k_ = f"{i}:{k}-0.04"
-        F.extend([dict(line=i, text=a, **{"from": f"{i}:{start}-0.04" if start else f"{i}.start-0.03", "to": mid or k_}, **c), dict(line=i, text=b, **{"from": k_, "to": end}, **c)])
+        F.extend([dict(line=i, text=a, **{"from": f"{i}:{start}-0.04" if start else f"{i}.start-0.03", "to": mid or k_}, **c), dict(line=i, text=b, **{"from": k_, "to": end}, **c)][:2 if b else 1])
     import finish_kit as FK
     for q in F:
         z = 1.25

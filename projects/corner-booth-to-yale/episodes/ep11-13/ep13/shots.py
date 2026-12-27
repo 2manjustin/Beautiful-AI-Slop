@@ -172,6 +172,7 @@ def ladle(name="ladle"):
     g=SK.empty(name,(0,0,0)); w=FS.pmat("s13_wood2","#B9783F",.55,.15); E.cyl(name+"_s",.055,1.7,(0,0,.65),w,g,seg=14,bevel=.02); o=E.sphere(name+"_b",1,(0,0,1.62),w,g,seg=22); o.scale=(.27,.27,.17); o=E.sphere(name+"_d",1,(0,0,1.74),FS.pmat("s13_wood3","#7E4B22",.6,.1),g,seg=18); o.scale=(.20,.20,.07); return g
 def mom_g(s,close):
     kset(s,.15); m=CK.make("mom"); A.place(m,dict(pos=(0,-.4,0),rot=6,seated=False)); G=ice(s=.80); L_=ladle(); pass
+    SK._mesh('safenote',[(x,2.06,z) for x,z in ((-2.42,4.18),(-1.30,4.18),(-1.30,5.47),(-2.42,5.47))],[(0,1,2,3)],K.pic(SCR%'safekeeping',.35,.7),None,None,[(0,0),(1,0),(1,1),(0,1)])      # background joke on the fridge
     SK.block("g_tab",(2.6,1.6,1.55),(-2.35,-2.2,.775),FS.pmat("s13_steel2","#A9B4BC",.35,.2,metallic=.4),None,.05); lap("fafsa68",at_=(-2.25,-2.2,1.55),rot=16,open=106); T=s.b.get("tuck",.25); T2=s.b.get("point",1.6)
     for i,(t,u,v) in enumerate(((0,0,0),(T,1,0),(T+.15,.9,0),(T2-.12,1,0),(T2,1,1),(T2+.12,1,.9),(T2+.5,1,1),(T2+.75,1,.86),(T2+1.0,1,1),(6,1,1))):
         A.zero(m); m.torso.rotation_euler=RD(3+3*v,0,-6*v); m.head.rotation_euler=RD(2,0,-16*v); A.upd(); hand(m,"R",loc(m,mix(.6,.78,u),-.98,mix(2.5,2.0,u)),(-.75,-.2,-.25),(0,-1,.1)); hand(m,"L",loc(m,mix(-1.05,-1.05,v),mix(-.7,-1.25,v),mix(2.2,3.05,v)),(-.35*v,-.9,.15) if v else (0,-.7,.6)); s.pose(m,t)
@@ -184,11 +185,7 @@ def g1(s): mom_g(s,0)
 def g2(s): s.b.setdefault("tuck",.01); mom_g(s,1)
 # ---------------------------------------------------------------- Booth Four at midnight
 def booth(s,at_=(-.88,.10,TZ)): f=seat(s); g,sp=lap("sent",at_=at_,rot=22,open=108); lanterns([(-1.6,2.6,5.3,.8),(2.3,2.5,5.5,.8)]); return f
-def h1(s):      # falls into the booth: FAFSA sent
-    f=booth(s); T=.35
-    for t,l,z in ((0,-10,.55),(T,16,0),(T+.2,8,0),(1.2,10,0),(2.4,14,0),(5,12,0)): A.zero(f); f.root.location.z+=z; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-l*.3+(8 if t>1 else 0),0,8); A.upd(); hand(f,"R",V(1.25,.75,TZ+.20+z),(-.3,-1,0),(0,0,1),"flat"); hand(f,"L",V(-.55,1.10,TZ+.20+z) if t>=T else V(-1.2,.9,3.2),(.3,-1,0),(0,0,1),"flat"); s.pose(f,t)
-    s.face(f,-9,"exhausted"); eye=(.4,-6,4.0); s.light(eye,(.15,2,3.6),[(.15,1.9,3.8),(-.9,.1,2.4)]); s.camk(0,(.2,-5.6,3.9),(-.1,1.2,3.15),35); s.camk(4,(.1,-4.8,3.8),(-.1,1.2,3.15),35)
-def h2(s):      # smug: one hand goes under the table
+def h2(s):      # midnight, FAFSA sent, smug: one hand goes under the table
     f=booth(s)
     for t,p,l,z in ((0,V(1.25,.75,2.1),8,0),(.35,V(1.45,.55,1.95),6,-10),(.7,V(1.35,.80,1.35),12,-14),(1.2,V(1.1,.95,1.30),14,8),(4,V(1.05,.95,1.32),14,10)): A.zero(f); f.torso.rotation_euler=RD(l,3,0); f.head.rotation_euler=RD(2,-5,z); A.upd(); hand(f,"R",p,(-.5,-.8,0),(0,0,1)); hand(f,"L",V(-.45,1.05,2.05),(.4,-1,0),(0,0,1),"flat"); s.pose(f,t)
     s.face(f,-9,"weak_smile",gaze=(1.5,0)); s.face(f,.6,"proud",gaze=(0,0)); eye=(.5,-4.6,3.9); s.light(eye,(.15,2,3.7),[(.15,1.9,3.9)]); s.camk(0,(.55,-3.8,3.8),(.2,1.7,3.35),42); s.camk(3,(.5,-3.2,3.8),(.2,1.7,3.45),42)
@@ -200,8 +197,6 @@ def under(s,envl):
     T_=[]
     for x,z,a in ((-.30,-.12,24),(.30,-.12,-24)): o=SK.block("tape",(.50,.02,.17),(x,-.05,z),tp,g,.006); o.rotation_euler=(0,rad(a),0); T_.append((o,a))
     P5.lamp("ul","AREA",(1.2,-3.6,1.0),46,(1,.82,.6),1.0,(.3,-.7,1.4)); return g,e,T_
-def h3(s):      # the backup hundred, taped under Booth Four
-    f=seat(s); s.pose(f,0); g,e,T_=under(s,1); s.light((.4,-3.6,.9),(.35,-.8,1.4),[(.35,-.8,1.3)]); s.hooks.append(lambda t:setattr(e.rotation_euler,"y",rad(3*math.sin(t*5)))); s.camk(0,(.75,-3.7,.62),(.35,-.95,1.22),38); s.camk(2.4,(.55,-3.0,.62),(.35,-.95,1.22),38)
 # ---------------------------------------------------------------- fresh disaster
 def i1(s):      # his hand finds only tape
     f=seat(s); g,e,T_=under(s,0); T=s.b.get("rip",.30)
@@ -216,12 +211,14 @@ def last(s,close):
         A.zero(g); g.torso.rotation_euler=RD(4+4*u,0,-34); g.head.rotation_euler=RD(-8 if k else 0,0,-10); A.upd(); hand(g,"L" if 0 else "R",H0.lerp(H1,u) if t<T+.3 else V(-.95,-.75,2.1),(-.2,-.3,.9),(.8,-.4,0)); hand(g,"L",loc(g,-.42,-1.0,1.42) if 0 else (g.head.matrix_world@V(.05,-.95,.62) if k else V(-1.0,.55,2.35)),(.3,-.6,.4)); s.pose(g,t)
     for t,u in ((0,0),(T-.3,0),(T,1),(T+.25,1),(T+.6,.3),(9,.3)): A.zero(m); m.torso.rotation_euler=RD(2+8*u,0,16*u); m.head.rotation_euler=RD(6,0,24); A.upd(); hand(m,"R",H1+V(-.20,-.12,.42) if u==1 else loc(m,.62,-1.05,2.75),(.8,.4,.2) if u==1 else (0,-.6,.7)); hand(m,"L",loc(m,-1.0,-.25,1.9),(0,-.5,-.6)); s.pose(m,t)
     def go(t): A.upd(); a=g.props["handR"].matrix_world.translation; b=m.props["handR"].matrix_world.translation; e.location=(a+V(.05,-.10,.05) if t<T+.10 else b+V(.10,-.12,-.42)); e.rotation_euler=RD(0,-6,34); c=g.props["handL"].matrix_world.translation; cp.location=c+V(.10,-.10,-.10); cp.rotation_euler=RD(0,0,0)
-    s.hooks.append(go); s.pose(f,0); s.face(f,-9,"disbelief"); talk(s,g,"serene","1309"); s.face(g,S_-.05,"sipping_closed"); s.face(g,S_+1.05,"serene"); s.face(m,-9,"satisfied")
+    s.hooks.append(go); s.pose(f,0); s.face(f,-9,"disbelief"); talk(s,g,"serene","1310" if close==2 else "1309"); s.face(g,S_-.05,"sipping_closed"); s.face(g,S_+1.05,"serene"); s.face(m,-9,"satisfied")
     eye=(2.7,-4.6,3.9); s.light(eye,(-1.9,-.2,3.6),[(-2.0,.1,3.8),(-3.2,-2.2,3.8)])
-    if close: s.camk(0,(2.3,-4.7,3.9),(-2.05,-.75,3.3),36); s.camk(4,(1.9,-4.3,3.9),(-2.05,-.7,3.35),36)
+    if close==2: s.camk(0,(.9,-3.2,3.7),(-2.05,.05,3.35),46); s.camk(2,(.6,-2.8,3.7),(-2.05,.1,3.4),46)
+    elif close: s.camk(0,(2.3,-4.7,3.9),(-2.05,-.75,3.3),36); s.camk(4,(1.9,-4.3,3.9),(-2.05,-.7,3.35),36)
     else: s.camk(0,(2.6,-4.2,3.8),(1.2,2.2,3.6),36); s.camk(.20,(2.6,-4.2,3.8),(-1.75,-.15,3.3),36); s.camk(3,(2.2,-3.7,3.8),(-1.75,-.15,3.35),37)
 def i2(s): last(s,0)
 def i3(s): last(s,1)
+def i4(s): s.b.update(sip=-1.0,give=-5.); last(s,2)
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__==__name__}
 KIND={k:"room" for k in ALL}; KIND.update(a1=None,a2=None,c2=None,**{k:"kitchen" for k in ("e1","e2","f1","f2","g1","g2")})
 if __name__=="__main__":

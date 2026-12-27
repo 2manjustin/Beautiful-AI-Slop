@@ -255,11 +255,13 @@
   },
   {
    "id": "h1",
-   "beat": "08 Fake Victory",
-   "frames": 101,
-   "visual": "Leo collapses into Booth Four under the YALE pennant.",
-   "prompt": "Leo collapses into Booth Four under the YALE pennant.",
-   "beats": {},
+   "beat": "08 Relief",
+   "frames": 47,
+   "visual": "Warm Booth Four under the YALE pennant: Leo lifts the steaming teacup to his lips.",
+   "prompt": "Warm Booth Four under the YALE pennant: Leo lifts the steaming teacup to his lips.",
+   "beats": {
+    "lift": 0.85
+   },
    "pictures": {
     "final": "/tmp/e12/film/h1/graded",
     "tests": [
@@ -268,27 +270,13 @@
    }
   },
   {
-   "id": "h2",
-   "beat": "08 Fake Victory",
-   "frames": 63,
-   "visual": "Closer: frozen hands around hot tea.",
-   "prompt": "Closer: frozen hands around hot tea.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e12/film/h2/graded",
-    "tests": [
-     "/tmp/e12/film/h2"
-    ]
-   }
-  },
-  {
    "id": "i1",
    "beat": "09 Fresh Disaster",
-   "frames": 81,
+   "frames": 45,
    "visual": "A yellow city snowplow blasts past and buries the lot under a wall of slush.",
    "prompt": "A yellow city snowplow blasts past and buries the lot under a wall of slush.",
    "beats": {
-    "pass": 0.15
+    "pass": -0.2
    },
    "pictures": {
     "final": "/tmp/e12/film/i1/graded",
@@ -300,11 +288,11 @@
   {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 85,
+   "frames": 148,
    "visual": "Mom shoves the same red shovel into Leo's face. Hard cut to black.",
    "prompt": "Mom shoves the same red shovel into Leo's face. Hard cut to black.",
    "beats": {
-    "shove": 1.558
+    "shove": 4.008
    },
    "pictures": {
     "final": "/tmp/e12/film/i2/graded",
@@ -316,7 +304,7 @@
   {
    "id": "end",
    "beat": "10 Black",
-   "frames": 15,
+   "frames": 2,
    "visual": "Black.",
    "prompt": "Black.",
    "beats": {},
@@ -423,15 +411,15 @@
   {
    "id": "08_leo",
    "character": "leo",
-   "text": "Three hours later. Lot spotless. Sixty cards memorized. Finally—hot tea in Booth Four.",
-   "delivery": "voice over, exhausted, relieved",
+   "text": "Lot spotless! Finally, hot—",
+   "delivery": "relieved, cut off",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
     "voice": "VoiceStudio/voices/leo",
     "language": "English",
     "speed": "natural"
    },
-   "at": "h1+0.12"
+   "at": "h1+0.22"
   },
   {
    "id": "09_mom",
@@ -444,7 +432,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "i1+0.4"
+   "at": "i2+0.15"
   }
  ],
  "sfx": [
@@ -575,19 +563,20 @@
    "sound": "victory_chime",
    "at": "h1+0.05",
    "gain": -8,
-   "bus": "sfx"
+   "bus": "sfx",
+   "until": "h1.end"
   },
   {
    "sound": "truck_horn",
    "at": "i1+0.0",
-   "gain": -4,
+   "gain": -1,
    "bus": "front"
   },
   {
    "sound": "slush_splash",
-   "at": "i1+0.45",
-   "gain": -6,
-   "bus": "sfx"
+   "at": "i1+0.40",
+   "gain": -3,
+   "bus": "front"
   },
   {
    "sound": "whoosh",
@@ -603,7 +592,7 @@
   },
   {
    "sound": "xp_shutdown",
-   "at": "end+0.0",
+   "at": "end-0.30",
    "gain": -5,
    "bus": "sfx"
   },
@@ -619,7 +608,7 @@
    "at": "h1+0.0",
    "gain": -10,
    "bus": "music",
-   "until": "h2.end-0.2"
+   "until": "h1.end-0.2"
   }
  ],
  "music": [],
@@ -710,10 +699,20 @@
    "title": "LOT: 100% ✓",
    "color": "green",
    "from": "h1+0.0",
-   "to": "h2.end",
+   "to": "h1.end",
    "xy": [
     0.5,
     0.16
+   ]
+  },
+  {
+   "title": "CARDS: 60 / 60 ✓",
+   "color": "green",
+   "from": "h1+0.0",
+   "to": "h1.end",
+   "xy": [
+    0.5,
+    0.225
    ]
   },
   {
@@ -820,15 +819,15 @@
    },
    {
     "line": "08_leo",
-    "text": "LOT SPOTLESS.",
-    "from": "08_leo:Lot-0.04",
-    "to": "08_leo:Sixty-0.04"
+    "text": "LOT SPOTLESS!",
+    "from": "08_leo.start-0.03",
+    "to": "08_leo:Finally-0.04"
    },
    {
     "line": "08_leo",
-    "text": "60/60 MEMORIZED. ✓",
-    "from": "08_leo:Sixty-0.04",
-    "to": "h2.end"
+    "text": "FINALLY, HOT—",
+    "from": "08_leo:Finally-0.04",
+    "to": "h1.end"
    },
    {
     "line": "09_mom",
@@ -868,14 +867,6 @@
      "BOILING SOUP STOCK."
     ],
     "size": 1.15,
-    "w": 0.76
-   },
-   {
-    "line": "08_leo",
-    "text": [
-     "60/60 MEMORIZED. ✓"
-    ],
-    "size": 1.2,
     "w": 0.76
    }
   ]

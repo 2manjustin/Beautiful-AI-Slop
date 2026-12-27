@@ -1,13 +1,13 @@
 import plan,sys,os,time,json,math,random
-HERE=os.path.dirname(os.path.abspath(__file__)); UP=os.path.dirname(HERE); import tempfile; os.environ.setdefault("BRICK_WORK",tempfile.gettempdir()+"/bw"); sys.path.insert(0,os.path.abspath(UP+"/../../../../characters_and_sets"))
+os.environ.setdefault("BRICK_WORK","/tmp/bw"); sys.path.insert(0,"/home/user/Beautiful-AI-Slop/characters_and_sets")
 from PIL import ImageFont,Image,ImageDraw
-_tt=ImageFont.truetype; IB=UP+"/fonts/Inter-Bold.otf"; IX=UP+"/fonts/Inter-ExtraBold.otf"; SF=UP+"/fonts/LiberationSerif-Bold.ttf"
+_tt=ImageFont.truetype; IB="/usr/share/fonts/opentype/inter/Inter-Bold.otf"; IX="/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"; SF="/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
 ImageFont.truetype=lambda font=None,size=10,*a,**k: _tt((SF if "georgia" in str(font) else IX if "ariblk" in str(font) else IB) if str(font).startswith('C:') or not os.path.exists(str(font)) else font,size,*a,**k)
 import load_kit as L
 from load_kit import *
 from mathutils import Vector as Ve, Matrix
 import numpy as np
-HERE=os.path.dirname(os.path.abspath(__file__)); sys.path+=[UP+"/places",UP+"/cast"]
+HERE=os.path.dirname(os.path.abspath(__file__)); sys.path+=[HERE+"/places",HERE+"/cast"]
 import places_ep5 as P5, places_ep6 as P6, places_ep7 as P7, places_ep8 as P8
 import cast_ep7 as C7; C6=C7.C6; C5=C7.C5; C7.TEX=L.PICTURES
 rad=math.radians; V=lambda *a:Ve(a); RD=lambda *a:tuple(rad(q) for q in a); SCR=HERE+"/scr/%s.png"
@@ -44,6 +44,10 @@ class Shot:
             a=[k for k in s.C if k[0]<=t] or s.C[:1]; b=[k for k in s.C if k[0]>t]; a=a[-1]; u=sm((t-a[0])/(b[0][0]-a[0])) if b else 0; b=b[0] if b else a
             s.cam.location=a[1].lerp(b[1],u); s.tgt.location=a[2].lerp(b[2],u); s.cam.data.lens=mix(a[3],b[3],u)
             if t>=s.b.get('punch',99): s.cam.data.lens*=s.b['zoom']; s.tgt.location=s.tgt.location+V(*s.b['aim'])   # tighter picture inside a long shot
+            for T,k in s.b.get('snaps',()): s.cam.data.lens*=1+k*(1-(1-min(1,max(0,(t-T)/.18)))**3)      # fast zoom on to a punchline
+            for T,px in s.b.get('hits',()):      # damped shake on an impact, px of the 1080x1920 picture
+                n=(t-T)*30
+                if 0<=n<5: d=s.tgt.location-s.cam.location; q=px*(1-n/5)*d.length/(s.cam.data.lens/36*1920); r=d.cross(V(0,0,1)).normalized(); s.tgt.location=s.tgt.location+r*(q*math.cos(n*2.5))+r.cross(d).normalized()*(-q*.8*math.cos(n*2.5+.6))
         for h in s.hooks: h(t)
         A.upd()
     def render(s,name,only,pct=50,samples=6):
