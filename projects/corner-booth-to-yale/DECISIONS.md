@@ -140,3 +140,9 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
 | Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
 | Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
+
+## 2026-12-27: second opinion on scripts
+| Point | Valid now | Evidence |
+|---|---|---|
+| Claude may talk with Gemini about scripts | Asked for: "I want claude to use gemini to set up for you guys to talka about scripting stuff". Gemini advises, the user approves every change of words. Built in `studio/second_opinion/` | user, 2026-12-27, Gemini thread |
+| Free or paid tier, and sending unpublished scripts to Google | **Free tier.** Chosen after being told that Google may use and read the scripts: "The free student plan". No paid use | user, 2026-12-26 23:25 New York time, Gemini thread |

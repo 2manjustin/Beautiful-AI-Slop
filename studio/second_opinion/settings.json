@@ -1,0 +1,9 @@
+{
+ "model": "gemini-3.8-flash",
+ "free_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
+ "paid_ok": false,
+ "scripts_may_be_sent": true,
+ "permission": "Justin, 2026-12-26 (New York), asked free plan (Google may use and read the scripts) or paid plan: 'The free student plan'. Paid use is not allowed.",
+ "rules": "leo_rules.md",
+ "max_output_tokens": 16000
+}
