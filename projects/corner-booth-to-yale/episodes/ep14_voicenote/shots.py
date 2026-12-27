@@ -110,10 +110,14 @@ def b2(s):      # a normal guy: "hey"
     g = SK.empty("heyb", (0, 0, 0)); SK.block("hey_b", (1.45, .16, .74), (0, 0, 0), own("vn_green", "#19B35A", .7, "#19B35A"), g, .07); txt("hey", .56, WHITE(), g, (0, -.10, .04)); SK._mesh("hey_t", [(-.55, -.02, -.30), (-.20, -.02, -.30), (-.62, -.02, -.62)], [(0, 1, 2)], own("vn_green", "#19B35A", .7, "#19B35A"), g)
     s.hooks.append(lambda t: (setattr(g, "location", V(1.35, .55, 4.55 + .03 * math.sin(t * 4))), setattr(g, "scale", (max(.001, sm((t - T + .05) / .12) * (1 + .25 * math.exp(-max(0, t - T) * 12) * math.sin(max(0, t - T) * 30))),) * 3))); s.face(f, -9, "smile"); s.face(f, T + .1, "smirk"); eye = (.2, -8, 4.1); s.light(eye, (0, 1, 3.4)); s.camk(0, (.35, -6.6, 4.0), (.30, 1, 3.40), 38); s.camk(1.8, (.3, -6.1, 4.0), (.32, 1, 3.44), 38); creep(s)
 def b3(s):      # SEEN BY 14/40
-    f = seat(s); N_ = [f"seen{n}" for n in (1, 3, 6, 9, 12, 14)]; P = Phone(N_, (0, 0, 0), 1.95, id="ph", rot=(-5, 0, 0)); T = s.b.get("rise", .1); E_ = min(1.5, s.len - .7); at = (.15, .30, TZ - .30); H = holdup(s, f, P, at, 0, .30)
+    f = seat(s); N_ = [f"seen{n}" for n in (1, 2, 3, 4, 5, 6)]; P = Phone(N_, (0, 0, 0), 1.95, id="ph", rot=(-5, 0, 0)); T = s.b.get("rise", .1); E_ = max(.5, s.len - .25); at = (.15, .30, TZ - .30); H = holdup(s, f, P, at, 0, .30)
     for t, l, h in ((0, 2, 4), (T, 2, 2), (E_, -4, -4), (4, -8, -6)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, -3); A.upd(); H(0); s.pose(f, t)
     def go(t): t = qt(t); i = max(0, min(5, int((t - T) / (E_ - T) * 6))); P.set(N_[i]); u = ((t - T) / (E_ - T) * 6) % 1 if T < t < E_ else 1; P.g.scale = (1.95 * (1 + .035 * (1 - u)),) * 3
     s.hooks.append(go); s.hooks.append(drops_(f, 4)); s.face(f, -9, "uhoh", None, (0, -4)); s.face(f, T + .5, "terrified", None, (0, -3)); s.face(f, E_, "terrified", "AH"); eye = (.2, -5, 4.2); s.light(eye, (.15, 1.2, 3.5), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -5.2, 4.0), (.15, .8, 3.50), 38); s.camk(E_, (.25, -4.6, 3.95), (.15, .8, 3.50), 38); s.camk(4, (.2, -4.3, 3.95), (.15, .8, 3.50), 38); snap(s, E_)
+def b4(s):      # the counter, close
+    N_ = [f"seen{n}" for n in (7, 9, 10, 11, 12, 13, 14)]; P = macro(s, N_, 2.7); E_ = min(.95, s.len * .6)
+    def go(t): t = qt(t); u = t / E_ * 7; P.set(N_[min(6, int(u))]); P.g.scale = (2.7 * (1 + .03 * (1 - u % 1) * (u < 7)),) * 3
+    s.hooks.append(go); eye = (.3, -6, 4.0); s.light(eye, (.1, -.3, 3.3), [(.1, -.3, 3.4)]); s.camk(0, (.35, -5.8, 3.5), (.12, -.3, 2.76), 40); s.camk(2.4, (.15, -5.0, 3.4), (.12, -.3, 2.74), 40); snap(s, E_, .10)
 
 
 # ---------------------------------------------------------------- 3 the leaked audio
