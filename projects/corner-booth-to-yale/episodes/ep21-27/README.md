@@ -1,5 +1,5 @@
 # Episodes 21 to 27 and Big Game, Small Ring (sp04)
-Shots built on 2026-12-27 from the user's Google Sheet. Lengths are drafts until the real voices are there.
+Shots built on 2026-12-27 from the user's Google Sheet. 22, 23 and 27 are timed to the recorded voices (`scripts/fit11.py` turns the ElevenLabs takes into lines and words). The lengths of 21, 25 and the special are still drafts.
 
 | Folder | Film | Shots | Still open |
 |---|---|---|---|
