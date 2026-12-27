@@ -25,7 +25,7 @@ SFX = [sx("slow_clap", "a1+0.0", -3, "front", until="a1.end"), sx("radar_ping", 
        sx("record_scratch", "d1+0.0", -5, "front"), sx("vine_boom", "d2+0.0", -7, "front"),
        sx("error_buzzer", "e1.err+0.0", -8, "front"), sx("heart_fast", "e1+0.0", -7, until="e3.end"), sx("paper_snatch", "e2.snatch+0.0", -3, "front"), sx("whoosh", "e3.up+0.0", -10),
        sx("sad_strings", "f1+0.0", -9, "music", until="g2.end"), sx("paper_rustle", "f2+0.0", -9), sx("slow_clap", "f3.clap+0.0", -8, until="f4.end"),
-       sx("marker_write", "g2.write+0.0", -5, "front"), sx("class_awe", "g1+0.0", -14), sx("phone_buzz", "g3+0.0", -1, "front"),
+       sx("marker_write", "g2.write+0.0", -5, "front"), sx("crowd_murmur", "g1+0.0", -14, until="g2.end"), sx("phone_buzz", "g3+0.0", -1, "front"),
        sx("victory_chime", "h1+0.0", -8, "front", until="h1.cut"), sx("door_bang", "i1+0.0", 0, "front"), sx("whoosh", "i2+0.0", -10), sx("paper_rip", "i3.grab+0.0", -3, "front"), sx("xp_shutdown", "i4+0.0", -10, "front"), sx("vine_boom", "i4+0.0", -8, "front")]
 HUD = [hud("STEALTH: 95%", "green", "a1+0.0", "a2.end"), hud("FOCUS: 0%", "red", "b1+0.0", "b3.end"), hud("ACT BUSY: 100%", "gold", "c1+0.0", "c2.end"), hud("STEALTH: 0%", "red", "d1+0.0", "d3.end"), hud("PANIC: 99%", "red", "e1+0.0", "e3.end"),
        hud("GASLIGHT: 100%", "gold", "f1+0.0", "f4.end"), hud("14 MISSED CALLS: MOM", "red", "g3+0.0", "g3.end"), hud("GRADE: A+?!", "green", "h1+0.0", "h1.end"), hud("AURA: DELETED", "red", "i3.grab+0.0", "i4.end")]

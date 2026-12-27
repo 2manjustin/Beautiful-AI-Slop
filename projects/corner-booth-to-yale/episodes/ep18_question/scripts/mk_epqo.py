@@ -19,15 +19,15 @@ beats = lambda T, L: dict(a1=dict(jaw=.15, whip=round(L["a1"] - .12, 3)), a2=dic
     d1=dict(lean=.05, bill=.30), d2=dict(tap=.10), d3=dict(look=.10), e1=dict(up=.15), e2=dict(write=.05), e3=dict(write=.0), e4=dict(x=T("e4", "X", 0, 1)), f1=dict(light=T("f1", "light", 0, 1)), f2=dict(crane=.05), f3=dict(write=.0),
     g1=dict(gasp=.05), g2=dict(point=.1), g3=dict(shrug=.15), h1=dict(bump=T("h1", "we're", -.05, 1), flash=round(L["h1"] - .15, 3)), i1=dict(lay=.35), i2=dict(on=.05), i3=dict(freeze=.05), i4=dict(x=T("i4", "X", -.05, 1)))
 LOOP = dict(question="How did menu math break the exam?", opens="a1", second_loop="f1", answered="i4.x"); PROPS = [dict(name="Leo's Question 1", planted="a1+0.0", returns="i1.lay+0.0")]
-SFX = [sx("gasp_one", "a1.jaw+0.0", -6, "front"), sx("page_flip", "a2.flip-0.05", -2, "front"), sx("horror_drone", "a2+0.0", -8, until="b1.end"), sx("vine_boom", "a2.flip+0.1", -6, "front"),
+SFX = [ sx("page_flip", "a2.flip-0.05", -2, "front"), sx("horror_drone", "a2+0.0", -8, until="b1.end"), sx("vine_boom", "a2.flip+0.1", -6, "front"),
        sx("pencils_30", "b2+0.0", -5, until="b2.end"), 
        sx("tense_tick", "c1+0.0", -10, "music", until="c3.end"), sx("page_flip", "c1.flip+0.0", -5, "front"), sx("error_buzzer", "c2.slam+0.0", -7, "front"), sx("vine_boom", "c3.drop+0.0", -7, "front"),
        sx("cash_rustle", "d1.bill+0.0", -5, "front"),
        sx("bluff_beat", "e1+0.0", -9, "music", until="f3.end"), sx("pencil_fast", "e2.write+0.0", -6, "front", until="e3.end"), sx("ting", "e4.x+0.0", -6, "front"),
        sx("ting", "f1.light+0.0", -5, "front"), sx("paper_rustle", "f2.crane+0.0", -8), sx("pencil_fast", "f3.write+0.0", -5, "front", until="f3.end"),
-       sx("class_awe", "g1.gasp+0.0", -11), sx("footsteps", "g3+0.0", -12),
+       sx("crowd_murmur", "g1.gasp+0.0", -11, until="g3.end"), sx("footsteps", "g3+0.0", -12),
        sx("fist_thump", "h1.bump+0.0", -1, "front"), sx("projector_on", "h1.flash-0.07", -2, "front"), sx("projector_hum", "i1+0.0", -14, until="i4.end"), sx("paper_snatch", "i1.lay+0.0", -8, "front"),
-       sx("class_awe", "i2.on+0.0", -9), sx("xp_shutdown", "i3+0.0", -9, "front"), sx("vine_boom", "i4.x+0.0", -5, "front")]
+       sx("crowd_murmur", "i2.on+0.0", -9, until="i4.end"), sx("xp_shutdown", "i3+0.0", -9, "front"), sx("vine_boom", "i4.x+0.0", -5, "front")]
 HUD = [hud("GRADE: IN DANGER", "red", "a1+0.0", "a2.end"), hud("KNOWN WORDS: 0", "red", "b1+0.0", "b3.end"), hud("HOPE: 5%", "red", "c2.slam+0.0", "c3.end"), hud("EGO: TRIGGERED", "gold", "d1.bill+0.0", "d3.end"), hud("BLUFF LEVEL: 100%", "gold", "e1+0.0", "e4.end"),
        hud("RAGEBAIT: 100% ✓", "green", "f2+0.0", "f3.end"), hud("PROJECTOR: WARMING UP", "red", "g1+0.0", "g3.end"), hud("YALE ODDS: UP?!", "green", "h1+0.0", "h1.end"), hud("YALE ODDS: 0.0%", "red", "i3+0.0", "i4.end")]
 CAPS = [("01_leo", "YOUR FAKE", "MENU MATH", "menu", "01_leo:broke-0.04", None, None, None), ("02_leo", "HONOR KIDS: WRITING.", "YOU: BLINKING.", "You", "b3.end", None, "Honor", None), ("03_leo", '"USE YOUR ANSWER', 'FROM QUESTION ONE."', "from", "c3.end", None, "Use", None), ("04_dev", "YOU CAN'T SOLVE", "NUMBER ONE EITHER.", "number", "d3.end", "other", "you#2", None),
