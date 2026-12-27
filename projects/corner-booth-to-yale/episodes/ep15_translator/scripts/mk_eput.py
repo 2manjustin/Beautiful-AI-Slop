@@ -24,9 +24,11 @@ SFX = [sx("confirm_ding", "a1+0.0", -2, "front"), sx("record_scratch", "a1.whip-
        sx("robot_ding", "c1.tap+0.0", -4, "front"), sx("whoosh", "c2.slide+0.0", -10),
        sx("record_scratch", "d1+0.0", -7, "front"), sx("record_scratch", "d1.bray+0.0", -5, "front"), sx("vine_boom", "d2+0.0", -7, "front"), sx("deadline_tick", "d3.slam+0.0", -8, until="e3.end"),
        sx("whoosh", "e1.grab+0.0", -8), sx("court_drop", "e3.tip+0.0", -5, "front"),
-       sx("court_beat", "f1+0.0", -9, "music", until="f4.end"), sx("paper_flip", "f2+0.0", -7, "front"), sx("desk_slap", "f2.slam+0.0", -4, "front"), sx("desk_slap", "f3.photo+0.0", -5, "front"), sx("gavel", "f4.gavel+0.0", -1, "front"),
+       sx("paper_flip", "f2+0.0", -7, "front"), sx("desk_slap", "f2.slam+0.0", -4, "front"), sx("desk_slap", "f3.photo+0.0", -5, "front"), sx("gavel", "f4.gavel+0.0", -1, "front"),
        sx("slurp_own", "g1.sip+0.0", -2, "front"), sx("gulp", "g2.gulp+0.0", -5, "front"), sx("triumph", "g3+0.0", -13, until="g3.end"),
        sx("phone_click", "h1.click+0.0", -3, "front"), sx("napkin_thwap", "i3.slap+0.0", 0, "front"), sx("vine_boom", "i4+0.0", -8, "front")]
+BED = dict(gain=1.5)      # the lofi music dips under one quiet line
+MUSIC = [{"style": "boss", "from": "f1+0.0", "until": "f4.end", "gain": -3}]      # user, 2026-12-27: the music of the past videos, no chatting
 HUD = [hud("RENT SAVED: $600?!", "green", "a1+0.0", "a2.end"), hud("LEASE: 40 PAGES", "red", "b1+0.0", "b3.end"), hud("TRANSLATION: AUTO", "gold", "c1+0.0", "c2.end"), hud("RENT: +200% AT 5 PM", "red", "d3+0.0", "d3.end"), hud("BOOTH 4: AT RISK", "red", "e1+0.0", "e3.end"),
        hud("LAWYER MODE: 100%", "gold", "f1+0.0", "f4.end"), hud("RENT SAVED: $600/MO", "green", "g3+0.0", "g3.end"), hud("REQUEST: $20", "gold", "h1.hand+0.0", "h1.end"), hud("PAYOUT: 1 EGG ROLL", "red", "i3.slap+0.0", "i4.end")]
 CAPS = [("01_leo", "YOU SAVED $600 ON RENT…", "STILL GOT PLAYED.", "still", "a2.end", None, None, None), ("02_leo", "OTHER KIDS:", "GAS MONEY.", "gas", "b3.end", None, "Other", None), ("03_leo", "SHORTCUT:", "GOOGLE TRANSLATE.", "Google", "c2.end", None, None, None), ("04_lan", "CALLED ME A", "GREEDY DONKEY?!", "greedy", "04_lan:I'm-0.04", "yell", "call", None),
