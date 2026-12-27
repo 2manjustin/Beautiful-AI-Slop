@@ -18,694 +18,145 @@
   },
   "episodes": [
     {
-      "id": "ep01",
-      "title": "Booth Four",
-      "status": "finished",
-      "files": {
-        "folder": "episodes/ep01",
-        "script": "episodes/ep01/script.md",
-        "publishing": "episodes/ep01/publishing"
-      },
+      "id": "ep01", "title": "Booth Four", "status": "finished",
+      "files": {"folder": "episodes/ep01", "script": "episodes/ep01/script.md", "publishing": "episodes/ep01/publishing"},
       "stages": {
-        "script": {
-          "status": "done"
-        },
-        "voices": {
-          "status": "approved",
-          "approval": "A-voices"
-        },
-        "stills": {
-          "status": "approved",
-          "approval": "A-ep01-stills"
-        },
-        "motion": {
-          "status": "done"
-        },
-        "finals": {
-          "status": "done"
-        },
-        "sound": {
-          "status": "done"
-        },
-        "captions": {
-          "status": "done"
-        },
-        "assembly": {
-          "status": "done"
-        },
-        "review": {
-          "status": "done"
-        },
-        "publish": {
-          "status": "approved",
-          "approval": "A-ep01-ep02-closed"
-        }
+        "script": {"status": "done"},
+        "voices": {"status": "approved", "approval": "A-voices"},
+        "stills": {"status": "approved", "approval": "A-ep01-stills"},
+        "motion": {"status": "done"},
+        "finals": {"status": "done"},
+        "sound": {"status": "done"},
+        "captions": {"status": "done"},
+        "assembly": {"status": "done"},
+        "review": {"status": "done"},
+        "publish": {"status": "approved", "approval": "A-ep01-ep02-closed"}
       }
     },
     {
-      "id": "ep02",
-      "title": "The Ten-Minute Timer",
-      "status": "finished",
-      "files": {
-        "folder": "episodes/ep02",
-        "script": "episodes/ep02/script.md",
-        "plan": "episodes/ep02/plan.md",
-        "config": "episodes/ep02/config.json",
-        "publishing": "episodes/ep02/publishing"
-      },
+      "id": "ep02", "title": "The Ten-Minute Timer", "status": "finished",
+      "files": {"folder": "episodes/ep02", "script": "episodes/ep02/script.md", "plan": "episodes/ep02/plan.md", "config": "episodes/ep02/config.json", "publishing": "episodes/ep02/publishing"},
       "stages": {
-        "script": {
-          "status": "approved",
-          "approval": "A-v2-brief"
-        },
-        "voices": {
-          "status": "done",
-          "note": "User chose two of Mom's lines (\"B\"). The other four had no objection, which is not an approval."
-        },
-        "stills": {
-          "status": "done"
-        },
-        "motion": {
-          "status": "done"
-        },
-        "finals": {
-          "status": "done"
-        },
-        "sound": {
-          "status": "done"
-        },
-        "captions": {
-          "status": "done"
-        },
-        "assembly": {
-          "status": "done"
-        },
-        "review": {
-          "status": "done",
-          "note": "Whole film 8/9/8/8/9 by an independent reviewer."
-        },
-        "publish": {
-          "status": "approved",
-          "approval": "A-ep01-ep02-closed",
-          "note": "No platform numbers known yet."
-        }
+        "script": {"status": "approved", "approval": "A-v2-brief"},
+        "voices": {"status": "done", "note": "User chose two of Mom's lines (\"B\"). The other four had no objection, which is not an approval."},
+        "stills": {"status": "done"},
+        "motion": {"status": "done"},
+        "finals": {"status": "done"},
+        "sound": {"status": "done"},
+        "captions": {"status": "done"},
+        "assembly": {"status": "done"},
+        "review": {"status": "done", "note": "Whole film 8/9/8/8/9 by an independent reviewer."},
+        "publish": {"status": "approved", "approval": "A-ep01-ep02-closed", "note": "No platform numbers known yet."}
       }
     },
     {
-      "id": "ep03",
-      "title": "The Crab Rangoon Manifesto",
-      "status": "in_progress",
-      "files": {
-        "folder": "episodes/ep03",
-        "script": "episodes/ep03/script.md",
-        "plan": "episodes/ep03/plan.md",
-        "config": "episodes/ep03/config.json",
-        "publishing": "episodes/ep03/publishing"
-      },
+      "id": "ep03", "title": "The Crab Rangoon Manifesto", "status": "in_progress",
+      "files": {"folder": "episodes/ep03", "script": "episodes/ep03/script.md", "plan": "episodes/ep03/plan.md", "config": "episodes/ep03/config.json", "publishing": "episodes/ep03/publishing"},
       "stages": {
-        "script": {
-          "status": "approved",
-          "approval": "A-ep03-script"
-        },
-        "voices": {
-          "status": "approved",
-          "approval": "A-ep03-sound"
-        },
-        "stills": {
-          "status": "done",
-          "note": "Alley stills approved by the user (A-ep03-alley); the rest passed independent review."
-        },
-        "motion": {
-          "status": "done"
-        },
-        "finals": {
-          "status": "done",
-          "note": "All 14 shots passed. 983 frames."
-        },
-        "sound": {
-          "status": "approved",
-          "approval": "A-ep03-sound"
-        },
-        "captions": {
-          "status": "in_progress",
-          "note": "Newer captions are built but nobody has looked at the frames. \"DEGREES?!\" stands alone for 1 second. Seen in chat, not checked on the PC (CHAT-VIDEO-09)."
-        },
-        "assembly": {
-          "status": "in_progress",
-          "note": "Film built. Phone copy is only half written, make it again under 30 MB. Then copy both to samples/ep3_final on the PC."
-        },
-        "review": {
-          "status": "in_progress",
-          "note": "First complete film scored 8/10 and was sent to the user (CHAT-VIDEO-08). The version with new captions still needs a look."
-        },
-        "publish": {
-          "status": "needs_user",
-          "question": "Q-ep03-film",
-          "note": "User was asked to hold the upload until the version with fixed captions arrives (CHAT-VIDEO-08). Cover A approved, title and caption ready. The user uploads."
-        }
+        "script": {"status": "approved", "approval": "A-ep03-script"},
+        "voices": {"status": "approved", "approval": "A-ep03-sound"},
+        "stills": {"status": "done", "note": "Alley stills approved by the user (A-ep03-alley); the rest passed independent review."},
+        "motion": {"status": "done"},
+        "finals": {"status": "done", "note": "All 14 shots passed. 983 frames."},
+        "sound": {"status": "approved", "approval": "A-ep03-sound"},
+        "captions": {"status": "in_progress", "note": "Newer captions are built but nobody has looked at the frames. \"DEGREES?!\" stands alone for 1 second. Seen in chat, not checked on the PC (CHAT-VIDEO-09)."},
+        "assembly": {"status": "in_progress", "note": "Film built. Phone copy is only half written, make it again under 30 MB. Then copy both to samples/ep3_final on the PC."},
+        "review": {"status": "in_progress", "note": "First complete film scored 8/10 and was sent to the user (CHAT-VIDEO-08). The version with new captions still needs a look."},
+        "publish": {"status": "needs_user", "question": "Q-ep03-film", "note": "User was asked to hold the upload until the version with fixed captions arrives (CHAT-VIDEO-08). Cover A approved, title and caption ready. The user uploads."}
       }
     },
     {
-      "id": "ep04",
-      "title": "Projectile Motion",
-      "status": "in_progress",
-      "files": {
-        "folder": "episodes/ep04",
-        "script": "episodes/ep04/script.md",
-        "plan": "episodes/ep04/plan.md",
-        "config": "episodes/ep04/config.json"
-      },
+      "id": "ep04", "title": "Projectile Motion", "status": "in_progress",
+      "files": {"folder": "episodes/ep04", "script": "episodes/ep04/script.md", "plan": "episodes/ep04/plan.md", "config": "episodes/ep04/config.json"},
       "stages": {
-        "script": {
-          "status": "approved",
-          "approval": "A-ep04-script"
-        },
-        "voices": {
-          "status": "in_progress",
-          "note": "Leo takes exist, nobody approved them. The user stopped the voice and sound helpers: do not restart them without the user (CHAT-VIDEO-13). Mom and Customer 2 do not exist. Customer 1 unknown."
-        },
-        "stills": {
-          "status": "in_progress",
-          "note": "First look approved (A-ep04-look). Several later shots were still being built."
-        },
-        "motion": {
-          "status": "in_progress",
-          "note": "Open: c3a, c3b, c4b, c4c, c4d, c5a, c5b, c6a, c6b, c6c, c7a to c7e. c9 waits for a repair, c8c needs a new pose. Leo's resting hands cut into his cuffs. Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12)."
-        },
-        "finals": {
-          "status": "in_progress",
-          "note": "Passed: h1, h2, h3c. h3a: all 58 frames, no final check. h3b: 17 of 46 raw. c8a: 15 of 24, frames 16 to 24 to repair. Seen in chat, not checked on the PC (CHAT-VIDEO-11)."
-        },
-        "sound": {
-          "status": "not_started",
-          "note": "Effects approved (A-effects). The mix must be better than Episode 3's."
-        },
-        "captions": {
-          "status": "not_started"
-        },
-        "assembly": {
-          "status": "not_started"
-        },
-        "review": {
-          "status": "not_started"
-        },
-        "publish": {
-          "status": "not_started"
-        }
+        "script": {"status": "approved", "approval": "A-ep04-script"},
+        "voices": {"status": "in_progress", "note": "Leo takes exist, nobody approved them. The user stopped the voice and sound helpers: do not restart them without the user (CHAT-VIDEO-13). Mom and Customer 2 do not exist. Customer 1 unknown."},
+        "stills": {"status": "in_progress", "note": "First look approved (A-ep04-look). Several later shots were still being built."},
+        "motion": {"status": "in_progress", "note": "Open: c3a, c3b, c4b, c4c, c4d, c5a, c5b, c6a, c6b, c6c, c7a to c7e. c9 waits for a repair, c8c needs a new pose. Leo's resting hands cut into his cuffs. Seen in chat, not checked on the PC (CHAT-VIDEO-11, CHAT-VIDEO-12)."},
+        "finals": {"status": "in_progress", "note": "Passed: h1, h2, h3c. h3a: all 58 frames, no final check. h3b: 17 of 46 raw. c8a: 15 of 24, frames 16 to 24 to repair. Seen in chat, not checked on the PC (CHAT-VIDEO-11)."},
+        "sound": {"status": "not_started", "note": "Effects approved (A-effects). The mix must be better than Episode 3's."},
+        "captions": {"status": "not_started"},
+        "assembly": {"status": "not_started"},
+        "review": {"status": "not_started"},
+        "publish": {"status": "not_started"}
       }
     },
     {
-      "id": "ep05",
-      "title": "County Booth Four",
-      "status": "planned",
-      "files": {
-        "folder": "episodes/ep05",
-        "script": "episodes/ep05/script.md"
-      },
+      "id": "ep05", "title": "County Booth Four", "status": "planned",
+      "files": {"folder": "episodes/ep05", "script": "episodes/ep05/script.md"},
       "stages": {
-        "script": {
-          "status": "approved",
-          "approval": "A-ep05-script",
-          "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."
-        },
-        "voices": {
-          "status": "not_started"
-        },
-        "stills": {
-          "status": "not_started"
-        },
-        "motion": {
-          "status": "not_started"
-        },
-        "finals": {
-          "status": "not_started"
-        },
-        "sound": {
-          "status": "not_started"
-        },
-        "captions": {
-          "status": "not_started"
-        },
-        "assembly": {
-          "status": "not_started"
-        },
-        "review": {
-          "status": "not_started"
-        },
-        "publish": {
-          "status": "not_started"
-        }
+        "script": {"status": "approved", "approval": "A-ep05-script", "note": "The jail lines are fixed by the user (A-ep05-jail). Dad or Grandpa behind Mom is open (Q-ep05-dad)."},
+        "voices": {"status": "not_started"},
+        "stills": {"status": "not_started"},
+        "motion": {"status": "not_started"},
+        "finals": {"status": "not_started"},
+        "sound": {"status": "not_started"},
+        "captions": {"status": "not_started"},
+        "assembly": {"status": "not_started"},
+        "review": {"status": "not_started"},
+        "publish": {"status": "not_started"}
       }
     },
-    {
-      "id": "ep11",
-      "title": "Midnight Rush (SP-01)",
-      "status": "in_progress",
-      "files": {
-        "folder": "episodes/ep11-13"
-      },
-      "stages": {
-        "script": {
-          "status": "in_progress",
-          "note": "The user's script, word for word, with the 1.5 s relief of his sheet of 2026-12-26 evening. All lines get new ElevenLabs voices (user, 2026-12-27, voices settled, lines recorded and fitted, filming on the MacBook); timing and speaking shots wait for them. Lines 1 and 2 follow the user's newer file of 2026-12-26; that choice is Claude's and still to be confirmed by the user."
-        },
-        "voices": {
-          "status": "in_progress",
-          "note": "All lines in the new ElevenLabs voices, fitted to the cut. The user has not judged the films with them yet."
-        },
-        "stills": {
-          "status": "done",
-          "note": "All 24 shots."
-        },
-        "motion": {
-          "status": "done",
-          "note": "All shots built for the new voices."
-        },
-        "finals": {
-          "status": "in_progress",
-          "note": "23 of 25 shots filmed on the MacBook for the new voices and color-matched. Open: f3, g2."
-        },
-        "sound": {
-          "status": "in_progress",
-          "note": "New mix with the repaired background sound (finish kit 43e6afc). The user has not judged it yet."
-        },
-        "captions": {
-          "status": "in_progress",
-          "note": "Rebuilt for the new voices, checks find no fault."
-        },
-        "assembly": {
-          "status": "in_progress",
-          "note": "Preview of 42.4 s, 0 faults. A final needs the user's yes to the opening and the cuts."
-        },
-        "review": {
-          "status": "in_progress",
-          "note": "Outside grades 6, then 6.5 of 10. Repaired after both, third grade follows when all shots are in. Needs 8."
-        },
-        "publish": {
-          "status": "not_started"
-        }
-      }
-    },
-    {
-      "id": "ep12",
-      "title": "Snow Day? Open. (SP-02)",
-      "status": "in_progress",
-      "files": {
-        "folder": "episodes/ep11-13"
-      },
-      "stages": {
-        "script": {
-          "status": "in_progress",
-          "note": "The user's script, word for word, with the 1.5 s relief of his sheet of 2026-12-26 evening. All lines get new ElevenLabs voices (user, 2026-12-27, voices settled, lines recorded and fitted, filming on the MacBook); timing and speaking shots wait for them. Lines 1 and 2 follow the user's newer file of 2026-12-26; that choice is Claude's and still to be confirmed by the user."
-        },
-        "voices": {
-          "status": "in_progress",
-          "note": "All lines in the new ElevenLabs voices, fitted to the cut. The user has not judged the films with them yet."
-        },
-        "stills": {
-          "status": "done",
-          "note": "All shots."
-        },
-        "motion": {
-          "status": "done",
-          "note": "All shots built for the new voices."
-        },
-        "finals": {
-          "status": "in_progress",
-          "note": "Every shot packed for the MacBook (m9 to m13), b2 b3 e1 filmed."
-        },
-        "sound": {
-          "status": "in_progress",
-          "note": "First mix made with the repaired background sound."
-        },
-        "captions": {
-          "status": "in_progress",
-          "note": "Made for the new voices."
-        },
-        "assembly": {
-          "status": "in_progress",
-          "note": "Preview of 43.1 s with stand-in pictures."
-        },
-        "review": {
-          "status": "not_started"
-        },
-        "publish": {
-          "status": "not_started"
-        }
-      }
-    },
-    {
-      "id": "ep13",
-      "title": "Red Envelope Tax (SP-03)",
-      "status": "in_progress",
-      "files": {
-        "folder": "episodes/ep11-13"
-      },
-      "stages": {
-        "script": {
-          "status": "in_progress",
-          "note": "The user's script, word for word, with the 1.5 s relief of his sheet of 2026-12-26 evening. All lines get new ElevenLabs voices (user, 2026-12-27, voices settled, lines recorded and fitted, filming on the MacBook); timing and speaking shots wait for them. Lines 1 and 2 follow the user's newer file of 2026-12-26; that choice is Claude's and still to be confirmed by the user."
-        },
-        "voices": {
-          "status": "in_progress",
-          "note": "All lines in the new ElevenLabs voices, fitted to the cut. The user has not judged the films with them yet."
-        },
-        "stills": {
-          "status": "done",
-          "note": "All shots."
-        },
-        "motion": {
-          "status": "done",
-          "note": "All shots built for the new voices."
-        },
-        "finals": {
-          "status": "in_progress",
-          "note": "Every shot packed for the MacBook (m9 to m11), a2 b2 filmed, b3 is filmed again."
-        },
-        "sound": {
-          "status": "in_progress",
-          "note": "First mix made with the repaired background sound."
-        },
-        "captions": {
-          "status": "in_progress",
-          "note": "Made for the new voices."
-        },
-        "assembly": {
-          "status": "in_progress",
-          "note": "Preview of 43.3 s with stand-in pictures."
-        },
-        "review": {
-          "status": "not_started"
-        },
-        "publish": {
-          "status": "not_started"
-        }
-      }
-    }
+    {"id": "ep11", "title": "Midnight Rush (SP-01)", "status": "in_progress", "files": {"folder": "episodes/ep11-13"}, "stages": {"script": {"status": "in_progress", "note": "The user's script, word for word, with the 1.5 s relief of his sheet of 2026-12-26 evening. All lines get new ElevenLabs voices (user, 2026-12-27, voices settled, lines recorded and fitted, filming on the MacBook); timing and speaking shots wait for them. Lines 1 and 2 follow the user's newer file of 2026-12-26; that choice is Claude's and still to be confirmed by the user."}, "voices": {"status": "in_progress", "note": "All lines in the new ElevenLabs voices, fitted to the cut. The user has not judged the films with them yet."}, "stills": {"status": "done", "note": "All 24 shots."}, "motion": {"status": "done", "note": "All shots built for the new voices."}, "finals": {"status": "in_progress", "note": "23 of 25 shots filmed on the MacBook for the new voices and color-matched. Open: f3, g2."}, "sound": {"status": "in_progress", "note": "New mix with the repaired background sound (finish kit 43e6afc). The user has not judged it yet."}, "captions": {"status": "in_progress", "note": "Rebuilt for the new voices, checks find no fault."}, "assembly": {"status": "in_progress", "note": "Preview of 42.4 s, 0 faults. A final needs the user's yes to the opening and the cuts."}, "review": {"status": "in_progress", "note": "Outside grades 6, then 6.5 of 10. Repaired after both, third grade follows when all shots are in. Needs 8."}, "publish": {"status": "not_started"}}},
+    {"id": "ep12", "title": "Snow Day? Open. (SP-02)", "status": "in_progress", "files": {"folder": "episodes/ep11-13"}, "stages": {"script": {"status": "in_progress", "note": "The user's script, word for word, with the 1.5 s relief of his sheet of 2026-12-26 evening. All lines get new ElevenLabs voices (user, 2026-12-27, voices settled, lines recorded and fitted, filming on the MacBook); timing and speaking shots wait for them. Lines 1 and 2 follow the user's newer file of 2026-12-26; that choice is Claude's and still to be confirmed by the user."}, "voices": {"status": "in_progress", "note": "All lines in the new ElevenLabs voices, fitted to the cut. The user has not judged the films with them yet."}, "stills": {"status": "done", "note": "All shots."}, "motion": {"status": "done", "note": "All shots built for the new voices."}, "finals": {"status": "in_progress", "note": "Every shot packed for the MacBook (m9 to m13), b2 b3 e1 filmed."}, "sound": {"status": "in_progress", "note": "First mix made with the repaired background sound."}, "captions": {"status": "in_progress", "note": "Made for the new voices."}, "assembly": {"status": "in_progress", "note": "Preview of 43.1 s with stand-in pictures."}, "review": {"status": "not_started"}, "publish": {"status": "not_started"}}},
+    {"id": "ep13", "title": "Red Envelope Tax (SP-03)", "status": "in_progress", "files": {"folder": "episodes/ep11-13"}, "stages": {"script": {"status": "in_progress", "note": "The user's script, word for word, with the 1.5 s relief of his sheet of 2026-12-26 evening. All lines get new ElevenLabs voices (user, 2026-12-27, voices settled, lines recorded and fitted, filming on the MacBook); timing and speaking shots wait for them. Lines 1 and 2 follow the user's newer file of 2026-12-26; that choice is Claude's and still to be confirmed by the user."}, "voices": {"status": "in_progress", "note": "All lines in the new ElevenLabs voices, fitted to the cut. The user has not judged the films with them yet."}, "stills": {"status": "done", "note": "All shots."}, "motion": {"status": "done", "note": "All shots built for the new voices."}, "finals": {"status": "in_progress", "note": "Every shot packed for the MacBook (m9 to m11), a2 b2 filmed, b3 is filmed again."}, "sound": {"status": "in_progress", "note": "First mix made with the repaired background sound."}, "captions": {"status": "in_progress", "note": "Made for the new voices."}, "assembly": {"status": "in_progress", "note": "Preview of 43.3 s with stand-in pictures."}, "review": {"status": "not_started"}, "publish": {"status": "not_started"}}}
   ],
   "approvals": [
-    {
-      "id": "A-format",
-      "what": "Vertical video",
-      "strength": "confirmed",
-      "evidence": "User: \"Vertical\" (EXP-02-D-003)"
-    },
-    {
-      "id": "A-v2-brief",
-      "what": "V2 brief: 35 to 45 s, story rules, Episode 2 script",
-      "strength": "confirmed",
-      "evidence": "Pasted by the user as the brief to follow; the finished Episode 2 was uploaded. No line-by-line yes (CHAT-RENDERS-05) (EXP-02-K-020, EXP-02-P-032)"
-    },
-    {
-      "id": "A-open-loop",
-      "what": "Open loop rule",
-      "strength": "confirmed",
-      "evidence": "Review pasted by the user (EXP-02-K-021)"
-    },
-    {
-      "id": "A-checklist",
-      "what": "Pass checklist, redo under 8",
-      "strength": "confirmed",
-      "evidence": "User: \"Yes thats is all good the benchmark redo anythgn below 8\" (EXP-02-K-003)"
-    },
-    {
-      "id": "A-design-b",
-      "what": "Design B's people and faces, C's dumplings",
-      "strength": "confirmed",
-      "evidence": "User message U25 (EXP-04-D-014)"
-    },
-    {
-      "id": "A-base-e",
-      "what": "Design E as base with D's jacket blue and hair white",
-      "strength": "project_notes",
-      "evidence": "Only the handoff file says so (EXP-04-D-015, EXP-02-D-002). Its result, the Episode 1 stills, is confirmed"
-    },
-    {
-      "id": "A-ep01-stills",
-      "what": "12 Episode 1 stills, the quality base",
-      "strength": "confirmed",
-      "evidence": "User: \"I approve alla of these these are amazing!\" (EXP-02-D-006)"
-    },
-    {
-      "id": "A-beauty",
-      "what": "Look \"beauty\" and beauty_v3",
-      "strength": "project_notes",
-      "evidence": "User asked for the most beautiful look and saw before/after pictures; no quoted yes to the locked settings (EXP-02-D-012)"
-    },
-    {
-      "id": "A-voices",
-      "what": "Locked voices: Leo 04, Mom strong_4, Grandpa strong_2",
-      "strength": "confirmed",
-      "evidence": "User in the voice chat (EXP-01-D-006, EXP-01-D-007, EXP-01-D-008)"
-    },
-    {
-      "id": "A-music",
-      "what": "Music style A and its level",
-      "strength": "second_hand",
-      "evidence": "Recorded as the user's choice in the story rules. A was chosen because B was noise (EXP-02-K-056, CHAT-RENDERS-05)"
-    },
-    {
-      "id": "A-effects",
-      "what": "16 effects and organ for Episodes 3 and 4, not all 39 effects",
-      "strength": "second_hand",
-      "evidence": "User: \"the sample sounds sound great!\" as logged (EXP-02-K-056, EXP-02-A-012)"
-    },
-    {
-      "id": "A-ep01-ep02-closed",
-      "what": "Episodes 1 and 2 finished, do not reopen",
-      "strength": "confirmed",
-      "evidence": "User: \"EPisode 1 and 2 are comletly done\" (EXP-02-D-027)"
-    },
-    {
-      "id": "A-ep03-script",
-      "what": "Episode 3 script, \"geeked\" version, \"life\" instead of \"future\"",
-      "strength": "confirmed",
-      "evidence": "User: \"Episode 3 let's do geeked\", \"just do life its fine\" (EXP-02-D-015, EXP-02-D-018)"
-    },
-    {
-      "id": "A-ep03-alley",
-      "what": "Episode 3 alley stills, smoke puff only. The moving shot was not approved separately",
-      "strength": "confirmed",
-      "evidence": "User: \"yes animate the alley scene like this\" (EXP-02-D-017)"
-    },
-    {
-      "id": "A-ep03-sound",
-      "what": "Episode 3 full sound v4 with its voices, for Episode 3 only",
-      "strength": "confirmed",
-      "evidence": "User: \"Episode 3 sounds good enough but lets refine it more further in future episodes\" (EXP-02-D-021)"
-    },
-    {
-      "id": "A-ep03-cover",
-      "what": "Episode 3 cover A",
-      "strength": "confirmed",
-      "evidence": "User: \"I say the cover is A\" (EXP-02-D-022)"
-    },
-    {
-      "id": "A-shout",
-      "what": "Level of Leo's shouting: the \"Shakespeare\" take, every other time",
-      "strength": "confirmed",
-      "evidence": "User message on that take (EXP-02-D-020, EXP-02-K-053)"
-    },
-    {
-      "id": "A-ep04-script",
-      "what": "Episode 4 script with Fix 2",
-      "strength": "confirmed",
-      "evidence": "Script and fix pasted by the user (EXP-02-D-023, EXP-02-P-033)"
-    },
-    {
-      "id": "A-ep04-look",
-      "what": "Episode 4 first look: scream, Leo studying, Booth Two, Dad scrolling, police light",
-      "strength": "second_hand",
-      "evidence": "User: \"episode 4 shots look amazing\" as logged on 22 Dec, 22:13 (EXP-02-D-012, EXP-02-A-019)"
-    },
-    {
-      "id": "A-ep05-jail",
-      "what": "Episode 5 jail lines stay word for word",
-      "strength": "confirmed",
-      "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"
-    },
-    {
-      "id": "A-ep04-length",
-      "what": "Episode 4 may run 45 seconds instead of 43",
-      "strength": "confirmed",
-      "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"
-    },
-    {
-      "id": "A-ep05-script",
-      "what": "Episode 5 script is final; who stands behind Mom is still open",
-      "strength": "confirmed",
-      "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"
-    },
-    {
-      "id": "A-ep05-bleep",
-      "what": "\"Good shit\" in Episode 5 gets a bleep",
-      "strength": "confirmed",
-      "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"
-    }
+    {"id": "A-format", "what": "Vertical video", "strength": "confirmed", "evidence": "User: \"Vertical\" (EXP-02-D-003)"},
+    {"id": "A-v2-brief", "what": "V2 brief: 35 to 45 s, story rules, Episode 2 script", "strength": "confirmed", "evidence": "Pasted by the user as the brief to follow; the finished Episode 2 was uploaded. No line-by-line yes (CHAT-RENDERS-05) (EXP-02-K-020, EXP-02-P-032)"},
+    {"id": "A-open-loop", "what": "Open loop rule", "strength": "confirmed", "evidence": "Review pasted by the user (EXP-02-K-021)"},
+    {"id": "A-checklist", "what": "Pass checklist, redo under 8", "strength": "confirmed", "evidence": "User: \"Yes thats is all good the benchmark redo anythgn below 8\" (EXP-02-K-003)"},
+    {"id": "A-design-b", "what": "Design B's people and faces, C's dumplings", "strength": "confirmed", "evidence": "User message U25 (EXP-04-D-014)"},
+    {"id": "A-base-e", "what": "Design E as base with D's jacket blue and hair white", "strength": "project_notes", "evidence": "Only the handoff file says so (EXP-04-D-015, EXP-02-D-002). Its result, the Episode 1 stills, is confirmed"},
+    {"id": "A-ep01-stills", "what": "12 Episode 1 stills, the quality base", "strength": "confirmed", "evidence": "User: \"I approve alla of these these are amazing!\" (EXP-02-D-006)"},
+    {"id": "A-beauty", "what": "Look \"beauty\" and beauty_v3", "strength": "project_notes", "evidence": "User asked for the most beautiful look and saw before/after pictures; no quoted yes to the locked settings (EXP-02-D-012)"},
+    {"id": "A-voices", "what": "Locked voices: Leo 04, Mom strong_4, Grandpa strong_2", "strength": "confirmed", "evidence": "User in the voice chat (EXP-01-D-006, EXP-01-D-007, EXP-01-D-008)"},
+    {"id": "A-music", "what": "Music style A and its level", "strength": "second_hand", "evidence": "Recorded as the user's choice in the story rules. A was chosen because B was noise (EXP-02-K-056, CHAT-RENDERS-05)"},
+    {"id": "A-effects", "what": "16 effects and organ for Episodes 3 and 4, not all 39 effects", "strength": "second_hand", "evidence": "User: \"the sample sounds sound great!\" as logged (EXP-02-K-056, EXP-02-A-012)"},
+    {"id": "A-ep01-ep02-closed", "what": "Episodes 1 and 2 finished, do not reopen", "strength": "confirmed", "evidence": "User: \"EPisode 1 and 2 are comletly done\" (EXP-02-D-027)"},
+    {"id": "A-ep03-script", "what": "Episode 3 script, \"geeked\" version, \"life\" instead of \"future\"", "strength": "confirmed", "evidence": "User: \"Episode 3 let's do geeked\", \"just do life its fine\" (EXP-02-D-015, EXP-02-D-018)"},
+    {"id": "A-ep03-alley", "what": "Episode 3 alley stills, smoke puff only. The moving shot was not approved separately", "strength": "confirmed", "evidence": "User: \"yes animate the alley scene like this\" (EXP-02-D-017)"},
+    {"id": "A-ep03-sound", "what": "Episode 3 full sound v4 with its voices, for Episode 3 only", "strength": "confirmed", "evidence": "User: \"Episode 3 sounds good enough but lets refine it more further in future episodes\" (EXP-02-D-021)"},
+    {"id": "A-ep03-cover", "what": "Episode 3 cover A", "strength": "confirmed", "evidence": "User: \"I say the cover is A\" (EXP-02-D-022)"},
+    {"id": "A-shout", "what": "Level of Leo's shouting: the \"Shakespeare\" take, every other time", "strength": "confirmed", "evidence": "User message on that take (EXP-02-D-020, EXP-02-K-053)"},
+    {"id": "A-ep04-script", "what": "Episode 4 script with Fix 2", "strength": "confirmed", "evidence": "Script and fix pasted by the user (EXP-02-D-023, EXP-02-P-033)"},
+    {"id": "A-ep04-look", "what": "Episode 4 first look: scream, Leo studying, Booth Two, Dad scrolling, police light", "strength": "second_hand", "evidence": "User: \"episode 4 shots look amazing\" as logged on 22 Dec, 22:13 (EXP-02-D-012, EXP-02-A-019)"},
+    {"id": "A-ep05-jail", "what": "Episode 5 jail lines stay word for word", "strength": "confirmed", "evidence": "User: \"No keep it the way it is cuz leo is 18\" (EXP-02-D-025)"},
+    {"id": "A-ep04-length", "what": "Episode 4 may run 45 seconds instead of 43", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep05-script", "what": "Episode 5 script is final; who stands behind Mom is still open", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"},
+    {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"}
   ],
   "open_questions": [
-    {
-      "id": "Q-ep03-film",
-      "episode": "ep03",
-      "question": "What do you think of the Episode 3 film you got, and did you hold the upload?",
-      "until_answered": "Treat it as not uploaded. Finish the fixed captions version, then send it (CHAT-VIDEO-08)."
-    },
-    {
-      "id": "Q-ep03-reach",
-      "episode": "ep03",
-      "question": "The words geeked, sober and skunk may limit how far apps spread Episode 3. Post it as it is?",
-      "until_answered": "The script words stay. Remind the user before the upload (CHAT-VIDEO-10)."
-    },
-    {
-      "id": "Q-ep04-voices",
-      "episode": "ep04",
-      "question": "May the Episode 4 voice work start again, and do Leo's shouted lines and the two customer voices sound right?",
-      "until_answered": "No full voice set until the user has heard samples (EXP-02-S-005)."
-    },
-    {
-      "id": "Q-ep04-baby",
-      "episode": "ep04",
-      "question": "How strongly should the baby shake in Episode 4?",
-      "until_answered": "Keep the approved first look (EXP-02-S-011)."
-    },
-    {
-      "id": "Q-ep04-look2",
-      "episode": "ep04",
-      "question": "Do you like the second look for Episode 4?",
-      "until_answered": "Use the first look, which was approved (EXP-02-S-011)."
-    },
-    {
-      "id": "Q-ep05-dad",
-      "episode": "ep05",
-      "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?",
-      "until_answered": "No Dad figure exists for the family. Do not design one unasked."
-    },
-    {
-      "id": "Q-leo-age",
-      "question": "Is Leo 17 or 18? The brief says 17, you later said 18.",
-      "until_answered": "Do not state his age in new texts (EXP-02-C-002)."
-    },
-    {
-      "id": "Q-real-names",
-      "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?",
-      "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."
-    },
-    {
-      "id": "Q-self-approval",
-      "question": "May Claude approve single shots itself at 8 or more, as in Episodes 1 and 2, for all later episodes?",
-      "until_answered": "See projects/USER_RULES.md: look, voice sample and cover go to the user (EXP-03-C-004)."
-    },
-    {
-      "id": "Q-numbers",
-      "question": "What are the numbers for Episodes 1 and 2 now (stayed to watch, average viewed, views)?",
-      "until_answered": "Nobody knows yet if the shorter format works better (EXP-02-C-012)."
-    },
-    {
-      "id": "Q-temp-folder",
-      "question": "When may the 60 GB Blender work folder be copied out of the Windows temporary folder?",
-      "until_answered": "User said \"Not now\" (CHAT-VOICE-01), later \"not now\" to 369 old scenes (CHAT-RENDERS-02). Run no cleanup tool on that PC. Ask again before Episode 4 work."
-    },
-    {
-      "id": "Q-name",
-      "question": "Should the restaurant be called Golden Lantern? It is already on the counter sign.",
-      "until_answered": "Keep the sign as it is (EXP-02-S-011)."
-    },
-    {
-      "id": "Q-profile",
-      "question": "Which profile picture do you want: red, lanterns or phone panic?",
-      "until_answered": "None is approved (EXP-02-A-021)."
-    },
-    {
-      "id": "Q-stickers",
-      "question": "Are the laptop stickers and the poster fine?",
-      "until_answered": "Keep them. The odds sticker must not give an ending away (EXP-02-S-011, EXP-02-D-030)."
-    },
-    {
-      "id": "Q-second-mac",
-      "question": "Is there a second MacBook to render on?",
-      "until_answered": "Use the PC and the one MacBook (EXP-02-S-011)."
-    },
-    {
-      "id": "Q-old-copy",
-      "question": "May the old project copy on drive C be deleted?",
-      "until_answered": "Delete nothing. Work on D (EXP-02-S-011, EXP-02-D-029)."
-    },
-    {
-      "id": "Q-elevenlabs",
-      "question": "Your pasted briefs name ElevenLabs settings. Do we stay with the free local voices?",
-      "until_answered": "Free local voices (EXP-02-C-001)."
-    },
-    {
-      "id": "Q-mandarin",
-      "question": "Can a native speaker check Mom's Mandarin?",
-      "until_answered": "Say openly that it is unchecked (EXP-01-S-004)."
-    },
-    {
-      "id": "Q-voice-app",
-      "question": "Do you still want the voice app with its own window?",
-      "until_answered": "Do not build it (EXP-01-S-002)."
-    }
+    {"id": "Q-ep03-film", "episode": "ep03", "question": "What do you think of the Episode 3 film you got, and did you hold the upload?", "until_answered": "Treat it as not uploaded. Finish the fixed captions version, then send it (CHAT-VIDEO-08)."},
+    {"id": "Q-ep03-reach", "episode": "ep03", "question": "The words geeked, sober and skunk may limit how far apps spread Episode 3. Post it as it is?", "until_answered": "The script words stay. Remind the user before the upload (CHAT-VIDEO-10)."},
+    {"id": "Q-ep04-voices", "episode": "ep04", "question": "May the Episode 4 voice work start again, and do Leo's shouted lines and the two customer voices sound right?", "until_answered": "No full voice set until the user has heard samples (EXP-02-S-005)."},
+    {"id": "Q-ep04-baby", "episode": "ep04", "question": "How strongly should the baby shake in Episode 4?", "until_answered": "Keep the approved first look (EXP-02-S-011)."},
+    {"id": "Q-ep04-look2", "episode": "ep04", "question": "Do you like the second look for Episode 4?", "until_answered": "Use the first look, which was approved (EXP-02-S-011)."},
+    {"id": "Q-ep05-dad", "episode": "ep05", "question": "The script says Dad/Grandpa nods behind Mom. Which one is it?", "until_answered": "No Dad figure exists for the family. Do not design one unasked."},
+    {"id": "Q-leo-age", "question": "Is Leo 17 or 18? The brief says 17, you later said 18.", "until_answered": "Do not state his age in new texts (EXP-02-C-002)."},
+    {"id": "Q-real-names", "question": "The Yale name and crest, Yelp and TikTok are real names. No rights check was made. Is that all right with you?", "until_answered": "Keep the script's words. Tell the user before the next upload (EXP-04-C-010)."},
+    {"id": "Q-self-approval", "question": "May Claude approve single shots itself at 8 or more, as in Episodes 1 and 2, for all later episodes?", "until_answered": "See projects/USER_RULES.md: look, voice sample and cover go to the user (EXP-03-C-004)."},
+    {"id": "Q-numbers", "question": "What are the numbers for Episodes 1 and 2 now (stayed to watch, average viewed, views)?", "until_answered": "Nobody knows yet if the shorter format works better (EXP-02-C-012)."},
+    {"id": "Q-temp-folder", "question": "When may the 60 GB Blender work folder be copied out of the Windows temporary folder?", "until_answered": "User said \"Not now\" (CHAT-VOICE-01), later \"not now\" to 369 old scenes (CHAT-RENDERS-02). Run no cleanup tool on that PC. Ask again before Episode 4 work."},
+    {"id": "Q-name", "question": "Should the restaurant be called Golden Lantern? It is already on the counter sign.", "until_answered": "Keep the sign as it is (EXP-02-S-011)."},
+    {"id": "Q-profile", "question": "Which profile picture do you want: red, lanterns or phone panic?", "until_answered": "None is approved (EXP-02-A-021)."},
+    {"id": "Q-stickers", "question": "Are the laptop stickers and the poster fine?", "until_answered": "Keep them. The odds sticker must not give an ending away (EXP-02-S-011, EXP-02-D-030)."},
+    {"id": "Q-second-mac", "question": "Is there a second MacBook to render on?", "until_answered": "Use the PC and the one MacBook (EXP-02-S-011)."},
+    {"id": "Q-old-copy", "question": "May the old project copy on drive C be deleted?", "until_answered": "Delete nothing. Work on D (EXP-02-S-011, EXP-02-D-029)."},
+    {"id": "Q-elevenlabs", "question": "Your pasted briefs name ElevenLabs settings. Do we stay with the free local voices?", "until_answered": "Free local voices (EXP-02-C-001)."},
+    {"id": "Q-mandarin", "question": "Can a native speaker check Mom's Mandarin?", "until_answered": "Say openly that it is unchecked (EXP-01-S-004)."},
+    {"id": "Q-voice-app", "question": "Do you still want the voice app with its own window?", "until_answered": "Do not build it (EXP-01-S-002)."}
   ],
   "files_needed": [
-    {
-      "id": "EXP-02-F-156",
-      "path": "D:/AI slop for claude/studio/build/ep03/final/ep03.mp4",
-      "what": "Episode 3 film with better captions",
-      "state": "caption frames not looked at"
-    },
-    {
-      "id": "EXP-02-F-155",
-      "path": "D:/AI slop for claude/samples/ep3_final/episode3_final.mp4",
-      "what": "Episode 3, first complete film",
-      "state": "fallback, keep it"
-    },
-    {
-      "id": "EXP-02-F-157",
-      "path": "D:/AI slop for claude/studio/build/ep03/final/ep03_phone.mp4",
-      "what": "Episode 3 phone copy",
-      "state": "damaged, make again"
-    },
-    {
-      "id": "EXP-02-F-158",
-      "path": "D:/AI slop for claude/samples/ep3_final/episode3_cover.png",
-      "what": "Episode 3 cover A",
-      "state": "approved"
-    },
-    {
-      "id": "EXP-02-F-185",
-      "path": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals",
-      "what": "Episode 3 finished frames",
-      "state": "complete"
-    },
-    {
-      "id": "EXP-02-F-186",
-      "path": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals",
-      "what": "Episode 4 frames so far",
-      "state": "in progress"
-    },
-    {
-      "id": "EXP-02-F-177",
-      "path": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/leo_voice",
-      "what": "Episode 4 Leo takes",
-      "state": "not heard by the user"
-    },
-    {
-      "id": "EXP-02-F-181",
-      "path": "D:/AI slop for claude/project_backup/episode4_look",
-      "what": "Episode 4 cast and places",
-      "state": "verified"
-    },
-    {
-      "id": "EXP-02-F-150",
-      "path": "D:/AI slop for claude/VoiceStudio/voices",
-      "what": "Locked voice clips",
-      "state": "approved"
-    },
-    {
-      "id": "EXP-02-F-187",
-      "path": "Windows temporary folder, .../scratchpad/swarm/look4",
-      "what": "Blender work folder",
-      "state": "AT RISK. The current kit was copied to project_backup/current_kit_2026-12-23 (seen in chat, CHAT-VIDEO-04)"
-    }
+    {"id": "EXP-02-F-156", "path": "D:/AI slop for claude/studio/build/ep03/final/ep03.mp4", "what": "Episode 3 film with better captions", "state": "caption frames not looked at"},
+    {"id": "EXP-02-F-155", "path": "D:/AI slop for claude/samples/ep3_final/episode3_final.mp4", "what": "Episode 3, first complete film", "state": "fallback, keep it"},
+    {"id": "EXP-02-F-157", "path": "D:/AI slop for claude/studio/build/ep03/final/ep03_phone.mp4", "what": "Episode 3 phone copy", "state": "damaged, make again"},
+    {"id": "EXP-02-F-158", "path": "D:/AI slop for claude/samples/ep3_final/episode3_cover.png", "what": "Episode 3 cover A", "state": "approved"},
+    {"id": "EXP-02-F-185", "path": "D:/AI slop for claude/render_work/swarm/look4/E3_v3/finals", "what": "Episode 3 finished frames", "state": "complete"},
+    {"id": "EXP-02-F-186", "path": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/finals", "what": "Episode 4 frames so far", "state": "in progress"},
+    {"id": "EXP-02-F-177", "path": "D:/AI slop for claude/render_work/swarm/look4/E4_v3/leo_voice", "what": "Episode 4 Leo takes", "state": "not heard by the user"},
+    {"id": "EXP-02-F-181", "path": "D:/AI slop for claude/project_backup/episode4_look", "what": "Episode 4 cast and places", "state": "verified"},
+    {"id": "EXP-02-F-150", "path": "D:/AI slop for claude/VoiceStudio/voices", "what": "Locked voice clips", "state": "approved"},
+    {"id": "EXP-02-F-187", "path": "Windows temporary folder, .../scratchpad/swarm/look4", "what": "Blender work folder", "state": "AT RISK. The current kit was copied to project_backup/current_kit_2026-12-23 (seen in chat, CHAT-VIDEO-04)"}
   ]
 }
