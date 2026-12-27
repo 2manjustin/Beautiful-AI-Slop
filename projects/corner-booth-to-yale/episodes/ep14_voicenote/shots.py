@@ -19,10 +19,10 @@ def sn(x): return (math.floor(x * 30) + .5) / 30      # a jump falls between two
 def qt(t): return round(t * 30) / 30
 def creep(s, k=.05): s.hooks.append(lambda t: setattr(s.cam.data, "lens", s.cam.data.lens * (1 + k * t / s.len)))      # slow push in, no shot stands still
 def snap(s, t0, k=.13): s.hooks.append(lambda t: setattr(s.cam.data, "lens", s.cam.data.lens * (1 + k * sm((t - t0) / .18))))      # fast zoom on a punchline
-def kick(s, t0, a=.012):
-    """the camera shakes for 0.15 s after a hit; a = share of the picture's width"""
+def kick(s, t0, a=.008):
+    """the camera shakes for 0.15 s after a hit; a = share of the picture's width. Steps from picture to picture, so no picture is doubled"""
     def go(t):
-        u = t - t0
+        u = (round(t * 30) - math.ceil(t0 * 30 - 1e-6)) / 30
         if 0 <= u < .24: w = a * (s.tgt.location - s.cam.location).length * 20.2 / s.cam.data.lens * math.exp(-u * 13); d = V(math.cos(u * 88), 0, math.sin(u * 113 + 1)) * w; s.cam.location += d; s.tgt.location += d
     s.hooks.append(go)
 
@@ -251,11 +251,13 @@ def h2(s):      # she smiles
 # ---------------------------------------------------------------- 9 forty kids
 def chop(name, k=1.):
     g = SK.empty(name, (0, 0, 0)); m = FS.pmat("vn_chop", "#E3B066", .5, .15); [setattr(E.cyl(name + "_s", .035, 1.35, (x, 0, .30), m, g, seg=10, bevel=.008), "rotation_euler", RD(0, x * 40, 0)) for x in (-.07, .07)]; g.scale = (k,) * 3; return g
-def forty(s, front=True, leo=None):
-    """Booth Four full of kids: on the bench, on both sides, behind it and in the aisle. Every second one bangs chopsticks, the others hold up a phone with the pinned voice note"""
+def forty(s, front=True, leo=None, column=False):
+    """Booth Four full of kids: on the bench, on both sides, behind it and in the aisle. Every second one bangs chopsticks, the others hold up a phone with the pinned voice note. column = the wooden column with the pennant is in the picture (x -1.1 to 3.1, y 3.4 to 4.9): nobody stands inside it"""
     P_ = [(-1.55, .75, 40), (1.9, .75, -40), (-1.35, 2.25, 14), (1.65, 2.25, -14), (-2.75, 1.7, 34), (3.05, 1.7, -34), (-2.5, 3.6, 16), (-.95, 3.9, 6), (.55, 4.1, 0), (2.0, 3.8, -10), (3.4, 3.5, -20), (-3.9, 2.9, 30), (-3.6, 5.2, 14), (-2.0, 5.6, 8), (-.4, 5.8, 0), (1.2, 5.7, -4), (2.8, 5.5, -12), (4.4, 4.9, -22)]; H_ = [0, 0, .25, .25, 0, 0, .9, 1.05, 1.15, 1.0, .9, .3, 1.7, 1.8, 1.9, 1.8, 1.7, 1.3]; G = []
     if leo is not None: P_, H_ = P_[5:], H_[5:]
-    for i, ((x, y, r_), z) in enumerate(zip(P_, H_)):
+    for i, (xyr, z) in enumerate(zip(P_, H_)):
+        x, y, r_ = xyr
+        if column and 3.4 < y < 4.9 and -2 < x < 4: continue
         f = kid(i, (x, y, z), r_, ("huge_grin", "grin", "huge_grin", "smile")[i % 4]); f.root.location.z = z; A.upd(); q, o = ("R", "L") if i % 2 else ("L", "R"); a = 1 if q == "R" else -1; hand(f, q, loc(f, a * .85, -.85, 3.55 if i % 3 else 3.1), (0, -.3, 1), (0, -1, 0)); hand(f, o, loc(f, -a * .8, -.9, 2.5), (0, -.6, .6), (0, -1, 0)); A.upd(); G.append(f)
         if i % 3 == 1: p = Phone(("pinned",), (0, 0, 0), .95, id=f"kp{i}"); s.hooks.append(lambda t, p=p, f=f, q=q, r_=r_: (setattr(p.g, "location", f.props["hand" + q].matrix_world.translation + V(0, -.20, .05)), setattr(p.g, "rotation_euler", RD(-4, 0, r_ * .4))))
         else: c = chop(f"ch{i}"); s.hooks.append(lambda t, c=c, f=f, q=q, i=i: (setattr(c, "location", f.props["hand" + q].matrix_world.translation + V(0, -.12, .05)), setattr(c, "rotation_euler", RD(0, 18 * math.sin(t * 15 + i), 0))))
@@ -269,7 +271,7 @@ def i1(s):      # wall to wall
 def i2(s):      # Mom
     G = forty(s); m = momcook(s, (.15, -2.6, 0), 0, 1.3); eye = (.3, -9, 4.4); s.light(eye, (.15, -2.4, 3.6), [(.15, -2.6, 3.8)] + [tuple(f.head.matrix_world.translation) for f in G]); s.camk(0, (.4, -9.2, 4.2), (.32, -2.4, 3.50), 36); s.camk(2.2, (.32, -8.2, 4.15), (.36, -2.4, 3.58), 36); snap(s, .05, .12)
 def i4(s):      # chopsticks on the table, all together
-    G = forty(s, leo=1); T_ = [(-.62, 1.72, 1.3, 8, True), (.98, 1.72, 1.3, -8, True), (-2.15, .95, 0, 40, False), (2.45, .95, 0, -40, False)]; D = [(-.45, .35), (.80, .35), (-.80, -.25), (1.15, -.25)]
+    G = forty(s, leo=1, column=True); T_ = [(-.62, 1.72, 1.3, 8, True), (.98, 1.72, 1.3, -8, True), (-2.15, .95, 0, 40, False), (2.45, .95, 0, -40, False)]; D = [(-.45, .35), (.80, .35), (-.80, -.25), (1.15, -.25)]
     for i, ((x, y, z, r_, sit), (tx, ty)) in enumerate(zip(T_, D)):
         f = kid((0, 1, 6, 3)[i] + 20, (x, y, z), r_, "huge_grin", sit); q, o = ("R", "L") if x < 0 else ("L", "R"); a = 1 if q == "R" else -1; c = chop(f"tc{i}", .8)
         for n in range(int(s.len / .1) + 3): t = n * .1; u = n % 2; A.zero(f); f.torso.rotation_euler.x = rad(6 + 5 * u); f.head.rotation_euler = RD(-5 + 6 * u, (-1) ** (n // 4) * 4, 0); A.upd(); hand(f, q, V(tx, ty, TZ + (.72 if u else 1.15)), (0, -.3, 1), (0, -1, 0)); hand(f, o, loc(f, -a * .95, -.75, (2.5 if u else 2.9) - z * .5), (0, -.5, .8), (0, -1, 0)); s.pose(f, t)
