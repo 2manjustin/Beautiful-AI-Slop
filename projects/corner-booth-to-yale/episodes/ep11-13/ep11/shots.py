@@ -307,13 +307,19 @@ def arm_only(s,f,d,q):
     for o in [*[o for o in f.root.children_recursive if o not in own_],*d.root.children_recursive]: o.hide_render=True; o.hide_viewport=o.type=="MESH"
     f.show=lambda *a,**k:None; d.show=lambda *a,**k:None; s.F={}; hide("red_fh","red_fb","red_fs","red_hp","red_rs","red_bback","red_bench","red_lining","red_dome")
 def cable(b0,p,name="cab"): tube(name,[b0,b0+V(.25,.30,.05),V((b0.x+p.x)/2+.35,p.y+.75,(b0.z+p.z)/2),p+V(.15,.45,.0),p],.035,FS.pmat("e11_white","#F3F3F0",.35,.25))
+def cab2(b,g,name="cab"):
+    """white cable from the plugged brick, around its right side and up into the side of the laptop, in front of everything so that it is seen"""
+    b0=b+V(.05,.27,.30); p=g.location+V(.34,.80,.05); return tube(name,[b0,b0+V(.10,.16,-.10),V(max(b0.x,p.x)+.10,(b0.y+p.y)/2+.08,b0.z+.02),V(max(b0.x,p.x)+.10,p.y-.07,(b0.z+p.z)/2+.04),p+V(.16,.03,-.10),p+V(.08,.06,.02),p],.045,FS.pmat("e11_white","#F3F3F0",.35,.25))
 def h1(s):      # the brick goes into the outlet
     C,d,f,g,sp,b,out=inside(s,"batt59a",("batt59b","wake")); T=s.b.get("plug",.55); 
     for t,x in ((0,1.25),(T-.14,.95),(T,.42),(T+.12,.47),(T+.32,.42),(T+.65,1.7),(9,1.9)): A.zero(f); A.upd(); f.torso.rotation_euler.x=rad(14); A.upd(); hand(f,"L",out+V(x+.30,.16,.02),(-1,0,0),(0,0,1)); s.pose(f,t)
     def go(t): A.upd(); h=f.props["handL"].matrix_world.translation; b.location=(out.x+.42,out.y,out.z-.36) if t>=T else (max(out.x+.42,h.x-.28),out.y,out.z-.36+(h.z-out.z)*.3); sp("wake" if t>T+.02 else "batt59a" if t%.3<.18 else "batt59b")
-    s.hooks.append(go); arm_only(s,f,d,"L"); eye=P7.at(C,2.6,.4,4.0); s.light(eye,out); s.C=[]; s.camk(0,P7.at(C,2.3,.55,3.75),out+V(0,.05,.42),30); s.camk(1.4,P7.at(C,1.9,.6,3.55),out+V(0,.05,.36),30); low_end(); [s.hooks.append(rocket_burst(f'sfp{i}',FW[i%5],(-72,RY+y,z),-.3+i*.42,3.1,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((1.5,11),(9,12),(-3,12.2),(5,10.5)))]
+    s.hooks.append(go); K_=int(T*30)+2; CAB=[]
+    for k in range(K_+1): s.at(min(k/30,T+.01)) if k<K_ else None; CAB.append(cab2(b.location.copy() if k<K_ else V(out.x+.42,out.y,out.z-.36),g,f"cab{k:02d}"))      # one cable for every picture until the brick is in
+    s.hooks.append(lambda t:[setattr(o,"hide_render",i!=min(K_,round(t*30-.25)) ) for i,o in enumerate(CAB)])
+    arm_only(s,f,d,"L"); eye=P7.at(C,2.6,.4,4.0); s.light(eye,out); s.C=[]; s.camk(0,P7.at(C,2.3,.55,3.75),out+V(0,.05,.42),30); s.camk(1.4,P7.at(C,1.9,.6,3.55),out+V(0,.05,.36),30); low_end(); [s.hooks.append(rocket_burst(f'sfp{i}',FW[i%5],(-72,RY+y,z),-.3+i*.42,3.1,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((1.5,11),(9,12),(-3,12.2),(5,10.5)))]
 def h3(s):      # wakes up, the finger slams SUBMIT
-    C,d,f,g,sp,b,out=inside(s,"wake",("submit","press","sent")); cable(b.location+V(0,.17,.1),g.location+V(.3,.85,.05)); T0=s.b.get("wake",.45); T=s.b.get("submit",1.25); scr=g.location+V(.50,0,.52)
+    C,d,f,g,sp,b,out=inside(s,"wake",("submit","press","sent")); cab2(b.location,g); T0=s.b.get("wake",.45); T=s.b.get("submit",1.25); scr=g.location+V(.50,0,.52)
     for t,x,z in ((0,1.6,-.4),(T-.25,1.0,.25),(T-.08,.85,.30),(T,.18,.17),(T+.12,.20,.17),(T+.26,1.2,-.7),(3,1.8,-1.3)): A.zero(f); f.torso.rotation_euler.x=rad(12); A.upd(); A.point_hand(f,"L"); f.set_hand("L","point"); f.reach("L",scr+V(x+.42,.42,z-.30)); f.orient_hand("L",(-1,-.1,.05),(0,0,1)); s.pose(f,t)
     s.hooks.append(lambda t:sp("wake" if t<T0 else "submit" if t<T else "press" if t<T+.14 else "sent")); arm_only(s,f,d,"L"); hide("red_roof"); eye=P7.at(C,2.6,.4,4.4); s.light(eye,scr); low_end(); [s.hooks.append(rocket_burst(f'sfe{i}',FW[(i+1)%5],(-72,RY+y,z),-.7+i*.55,3.8,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((2,13.5),(8,15),(-5,15)))]; [s.hooks.append(rocket_burst(f'sfh{i}',FW[i%5],(-72,RY+y,z),T-.1+i*.2,4.6,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((-6,14.5),(5,16),(-1,11.5),(-9,16.5),(7,12.5),(0,16)))]; s.hooks.append(lambda t:None)
     s.camk(0,P7.at(C,2.2,.75,4.0),g.location+V(.2,0,.62),30); s.camk(3,P7.at(C,1.9,.85,3.8),g.location+V(.2,0,.72),30)

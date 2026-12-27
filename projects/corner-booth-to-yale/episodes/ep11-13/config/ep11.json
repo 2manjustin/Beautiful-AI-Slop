@@ -54,6 +54,7 @@
    "who": [
     "leo"
    ],
+   "camera": false,
    "prompt": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
    "beats": {},
    "pictures": {
@@ -421,10 +422,10 @@
    ],
    "prompt": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
    "beats": {
-    "submit": 1.341
+    "submit": 1.17
    },
    "pictures": {
-    "final": "/tmp/e11/film/h3/cut",
+    "final": "/tmp/e11/film/h3/graded",
     "tests": [
      "/tmp/e11/film/h3"
     ]
@@ -641,9 +642,7 @@
    "at": "i3+0.72"
   }
  ],
- "cut_in": {
-  "h3": 24
- },
+ "cut_in": {},
  "sfx": [
   {
    "sound": "party_horn",
