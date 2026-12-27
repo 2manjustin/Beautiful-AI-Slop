@@ -14,6 +14,7 @@ Load only what the task needs. Do not read whole folders.
 | Continue, or asks "where are we" | skill `resume-production` |
 | Find or compare ideas, hooks, trends | skill `find-ideas` |
 | Check a script or turn an approved script into settings | skill `write-script-notes` |
+| Ask Gemini for a second opinion on a script | `studio/second_opinion/README.md` |
 | Create or repair a character | skill `design-character` |
 | Make or check voices | skill `voice-lines` |
 | Make stills, motion or final frames in Blender | skill `render-shots` |

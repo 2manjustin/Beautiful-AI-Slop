@@ -18,6 +18,7 @@ answer is not approved.
 3. Check with `knowledge/story/script-checklist.md`. For a doubt, read `knowledge/story/story-rules.md` and
    `knowledge/story/anti-patterns.md`.
 4. Time it: count each spoken line at natural speed, add silences and wordless action. Say it is an estimate.
+   Optional second opinion: when `studio/second_opinion/settings.json` allows it, ask Gemini as `studio/second_opinion/README.md` says. Mark what came from Gemini.
 5. Answer in this order:
    - What works. One or two lines.
    - **The opening question** as you understand it, and the second at which it is answered.

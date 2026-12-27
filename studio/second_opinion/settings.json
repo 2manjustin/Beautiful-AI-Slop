@@ -1,0 +1,9 @@
+{
+ "model": "gemini-3.8-flash",
+ "free_models": ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
+ "paid_ok": false,
+ "scripts_may_be_sent": false,
+ "permission": "Fill in Justin's words and the date when scripts_may_be_sent or paid_ok becomes true.",
+ "rules": "leo_rules.md",
+ "max_output_tokens": 16000
+}

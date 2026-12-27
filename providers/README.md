@@ -11,6 +11,7 @@ The user's rule: free and local only. Status words: **in use**, **standby** (fre
 | Chatterbox | Voice conversion only; its speech was rejected | standby | `providers/chatterbox.md` |
 | VoxCPM2 | Directed acting | standby | `providers/voxcpm2.md` |
 | Roblox Studio | Another way to make a blocky look | untested | `providers/roblox-studio.md` |
+| Gemini | Second opinion on scripts, online | free tier, scripts only | `providers/gemini.md` |
 | Higgsfield | Paid pictures and video | forbidden | `providers/higgsfield.md` |
 | ElevenLabs | Paid voices | forbidden | `providers/elevenlabs.md` |
 
