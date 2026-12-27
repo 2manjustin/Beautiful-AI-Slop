@@ -90,13 +90,13 @@ def a3(s):      # the whole family is already at the table and looks at him
     f, m, g = family(s, 1.12, -.86); dinner(s)
     for t, z, y in ((0, 0, 0), (.25, 0, 0), (.45, -30, 0), (3, -28, 0)): A.zero(m); m.torso.rotation_euler.x = rad(3); m.head.rotation_euler = RD(0, 0, -z); A.upd(); rest(m, "L"); hand(m, "R", loc(m, .22, -1.22, 2.12), (-.6, -.7, 0)); s.pose(m, t)
     for t, l in ((0, 8), (.45, 8), (.62, -8), (.9, -4), (3, -4)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-l * .4, 0, -4); A.upd(); hand(f, "L", loc(f, -.52, -1.05, 2.25), (.4, -.8, 0)); rest(f, "R"); s.pose(f, t)      # arms in front of him: beside him they went through Mom's sleeve
-    s.face(m, -9, "smile"); s.face(f, -9, "red_uhoh"); s.face(f, .5, "red_terrified"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (.4, -7.6, 4.3), (-.45, 1.2, 3.75), 36); s.camk(1.6, (.3, -6.7, 4.2), (-.42, 1.2, 3.78), 37)
+    s.face(m, -9, "smile"); s.face(f, -9, "red_uhoh"); s.face(f, .5, "red_terrified"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (2.6, -7.4, 4.7), (-.50, 1.1, 3.55), 38); s.camk(1.6, (2.1, -6.8, 4.5), (-.46, 1.1, 3.62), 38)
 # ---------------------------------------------------------------- stakes
 def b1(s):      # other kids: in bed, door locked
     f = seat(s); p = K.get("phone", id="ph", picture=SCR % "room"); p.scale = (1.75,) * 3
     for t, z in ((0, .0), (1.8, .05), (3, .06)): A.zero(f); f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4); A.upd(); hand(f, "R", V(.80, .50, 2.20 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
-    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.74 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.9, 4.0), (.15, 1, 3.22), 44); s.camk(2.2, (.2, -3.3, 4.0), (.15, 1, 3.18), 44)
-def b4(s): b1(s); s.C = []; s.camk(0, (.24, -1.85, 2.56), (.16, .20, 2.40), 40); s.camk(2, (.22, -1.65, 2.60), (.16, .20, 2.48), 40)      # the phone, very close: in bed, door locked
+    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.74 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (-2.5, -3.6, 4.7), (.15, .9, 3.10), 42); s.camk(2.2, (-2.0, -3.1, 4.5), (.15, .9, 3.12), 42)
+def b4(s): b1(s); s.C = []; s.camk(0, (.24, -1.85, 2.56), (.16, .20, 2.40), 40); s.camk(.42, (.23, -1.78, 2.58), (.16, .20, 2.43), 40); s.camk(.60, (.20, -2.3, 4.55), (.15, .9, 3.40), 42); s.camk(2, (.18, -2.1, 4.60), (.15, .9, 3.44), 42)      # the phone, very close: in bed, door locked
 def b2(s):      # Mom pats the free place beside her, smiling
     m = CK.make("mom"); A.place(m, s.S["marks"]["booth4_leo"]); m.root.location.x -= .85; T = s.b.get("pat", .3); dinner(s)
     for i in range(24): t = i * .12; k = 1 if t >= T and i % 2 == 0 else 0; A.zero(m); m.torso.rotation_euler = RD(4, 4, 0); m.head.rotation_euler = RD(0, 5, 12); A.upd(); hand(m, "R", V(.92, .95, 2.25 + .32 * k), (.75, -.6, -.1), (0, 0, 1), "flat"); rest(m, "L"); s.pose(m, t)
@@ -110,12 +110,12 @@ def b3(s):      # squeezed right next to her
 def c1(s):      # upright like a robot
     f = seat(s); T = .25; dinner(s)
     for t, l, y in ((0, 16, -8), (T, 16, -8), (T + .10, -5, 0), (T + .2, 0, 0), (3, 0, 0)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-l * .5, y, 0); A.upd(); rest(f, "L"); rest(f, "R"); s.pose(f, t)
-    s.face(f, -9, "red_dazed"); s.face(f, T, "red_terrified"); s.face(f, T + .5, "red_smile"); eye = (.2, -5, 4.1); s.light(eye, (.15, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (.25, -3.6, 4.0), (.15, 1.4, 3.75), 40); s.camk(1.8, (.2, -2.6, 4.0), (.15, 1.4, 3.80), 42)
+    s.face(f, -9, "red_dazed"); s.face(f, T, "red_terrified"); s.face(f, T + .5, "red_smile"); eye = (.2, -5, 4.1); s.light(eye, (.15, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (-1.7, -3.8, 2.7), (.15, 1.4, 3.50), 42); s.camk(1.8, (-1.1, -3.0, 2.8), (.15, 1.4, 3.65), 42)
 def wave_(f, s, t, k, b, l=0, near=False): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(0, 3 * b * k, 0); A.upd(); hand(f, "L", loc(f, -.52, -1.05, 2.25), (.4, -.8, 0)) if near else rest(f, "L"); p0 = loc(f, .95, -.75, TZ + .2); hand(f, "R", p0.lerp(loc(f, 1.28 + .16 * b, -.75, 3.55), k), (.30 * b, -.05, 1) if k > .5 else (0, -1, .2), (0, 1, 0) if k > .5 else (0, 0, 1), "slab"); s.pose(f, t)
 def c2(s):      # the hand goes up in jerks, then waves like a machine
     f = seat(s); T = s.b.get("up", .15); dinner(s); wave_(f, s, 0, 0, 0); wave_(f, s, T, 0, 0); wave_(f, s, T + .12, .55, 0); wave_(f, s, T + .30, .55, 0); wave_(f, s, T + .42, 1, 0)
     for i in range(12): wave_(f, s, T + .60 + i * .18, 1, (-1) ** i)
-    s.face(f, -9, "red_smile"); s.face(f, T + .42, "red_grin"); s.face(f, 1.3, "red_uhoh"); s.face(f, 1.7, "red_grin"); eye = (.2, -6, 4.1); s.light(eye, (.4, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (.45, -4.8, 4.1), (.38, 1.2, 3.68), 38); s.camk(2.4, (.4, -4.0, 4.1), (.38, 1.2, 3.72), 38)
+    s.face(f, -9, "red_smile"); s.face(f, T + .42, "red_grin"); s.face(f, 1.3, "red_uhoh"); s.face(f, 1.7, "red_grin"); eye = (.2, -6, 4.1); s.light(eye, (.4, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (3.1, -4.4, 3.9), (.62, 1.1, 3.62), 39); s.camk(2.4, (2.7, -4.0, 3.9), (.64, 1.1, 3.68), 39)
 def c4(s):      # close: the hand beside his face will not stop, his eyes follow it
     f = seat(s); [wave_(f, s, i * .18, 1, (-1) ** i) for i in range(16)]; s.face(f, -9, "red_grin")
     for i in range(6): s.face(f, .25 + i * .36, "red_uhoh" if i % 3 == 1 else "red_grin", None, (4 if i % 2 else 7, 2))
@@ -124,7 +124,7 @@ def c3(s):      # still waving; Mom and Grandpa have stopped eating
     f, m, g = family(s, 1.14, -.92); T = s.b.get("look", .35); dinner(s)
     for i in range(16): wave_(f, s, i * .18, 1, (-1) ** i, near=True)
     for t, z in ((0, 26), (T, 26), (T + .2, 34), (3, 34)): A.zero(m); m.torso.rotation_euler = RD(3 + (3 if t > T else 0), -3, 0); m.head.rotation_euler = RD(-2, 6 if t > T else 0, z); A.upd(); rest(m, "L"); hand(m, "R", loc(m, .22, -1.22, 2.12), (-.6, -.7, 0)); s.pose(m, t)
-    s.face(f, -9, "red_grin"); s.face(f, 1.2, "red_uhoh"); s.face(m, -9, "flat"); s.face(m, T + .2, "deadpan"); s.face(g, -9, "satisfied"); s.face(g, T, "flat"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (.60, -7.2, 4.3), (.60, 1.2, 3.68), 34); s.camk(2.6, (.55, -6.7, 4.2), (.60, 1.2, 3.70), 34)
+    s.face(f, -9, "red_grin"); s.face(f, 1.2, "red_uhoh"); s.face(m, -9, "flat"); s.face(m, T + .2, "deadpan"); s.face(g, -9, "satisfied"); s.face(g, T, "flat"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (2.7, -8.2, 5.3), (-.30, 1.0, 3.35), 38); s.camk(2.6, (2.3, -7.7, 5.1), (-.28, 1.0, 3.42), 38)
 # ---------------------------------------------------------------- questions: closer every time
 def momface(s, line, d0, d1, lean, mood="deadpan"):
     m = CK.make("mom"); A.place(m, s.S["marks"]["booth4_leo"]); m.root.location.x -= .5
@@ -136,7 +136,7 @@ def leoface(s, line, d0, d1, mood):
     talk(s, f, mood, line, (-3, 0)); eye = (.1, -5, 4.1); s.light(eye, (.25, 1.4, 3.8), [(.25, 1.7, 3.9)]); s.camk(0, (.2, d0, 4.0), (.25, 1.6, 3.90), 44); s.camk(1.5, (.2, d1, 4.0), (.25, 1.6, 3.92), 44); return f
 def d1(s): momface(s, "2404", -3.8, -2.7, 14)
 def d2(s): leoface(s, "2405", -2.5, -2.2, "red_uhoh")
-def d3(s): momface(s, "2406", -2.4, -2.0, 18)
+def d3(s): momface(s, "2406", -2.4, -2.0, 18); s.C = []; s.camk(0, (.9, -2.5, 2.7), (-.36, 1.1, 3.72), 46); s.camk(1.5, (.7, -2.0, 2.7), (-.34, 1.1, 3.80), 46)
 def d4(s):      # a gulp, then the worst answer
     f = leoface(s, "2407", -1.7, -1.1, "red_terrified"); s.face(f, -9, "red_uhoh"); m = own("s24_sweat", "#7CC8F2", .25, "#9ED8F8"); D = [E.sphere("sweat", .06, (x, -.63, .7), m, f.head, seg=12) for x in (-.46, .48, -.38)]; [setattr(o, "scale", (.8, .5, 1.3)) for o in D]
     s.hooks.append(lambda t: [setattr(o, "location", V(o.location.x, -.63, .82 - .60 * ((t * .9 + i * .37) % 1))) for i, o in enumerate(D)])
