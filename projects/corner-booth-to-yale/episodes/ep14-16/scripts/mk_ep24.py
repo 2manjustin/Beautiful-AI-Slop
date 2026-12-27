@@ -28,4 +28,5 @@ MORE = [("03_leo", "ACT NORMAL.", "act", "03_leo:Say-0.04", None), ("03_leo", "S
 CAMERA = False      # all moves are filmed
 ROOMS = dict(f="kitchen", g="kitchen", h="kitchen"); EGG = dict(shot="g2", what="0 DISHES BY LEO", seconds=1.0)
 WHO = dict(a="leo", b1="leo", b2="mom", b3="leo mom", c="leo", c3="leo mom grandpa", d1="mom", d2="leo", d3="mom", d4="leo", e="leo", f="leo", f3="leo mom", g1="mom", g2="leo listener", h1="leo", h3="leo", h2="mom", i1="leo", i2="grandpa listener", i3="grandpa leo")
+MUSIC = [{"style": "boss", "from": "f1+0.0", "until": "f3.end", "gain": -3}]      # the music of the first episodes, and the arcade piece where it gets wild (user, 2026-12-27)
 if __name__ == "__main__": import sys; Z.build(24, sys.modules["__main__"])
