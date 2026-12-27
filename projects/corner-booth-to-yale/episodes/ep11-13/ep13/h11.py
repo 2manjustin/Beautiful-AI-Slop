@@ -215,8 +215,10 @@ def e1(s):      # the cord comes up: nothing on its end
 def e2(s):      # 1%
     g,sp=lap("batt1a",pics=("batt1b",)); blink(s,sp,"batt1a","batt1b",.30,.18); s.light((.15,3.6,3.3),(.15,.6,2.4),[]); s.camk(0,(-.05,2.75,3.0),(.15,.45,2.42),46); s.camk(.9,(.12,2.5,2.9),(.15,.45,2.42),44)
 def e3(s):      # screams, both hands in his hair
-    f=seat(s); f.torso.rotation_euler.x=rad(6)
-    for i in range(10): t=i*.2; A.zero(f); f.torso.rotation_euler.x=rad(7+2*(i%2)); f.head.rotation_euler=RD(-7,0,(8,-8)[i%2]); A.upd(); M=f.head.matrix_world; [hand(f,q,M@V(x*(f.hw/2+.42),-.02,f.CH+f.hh*.80),(-x*.55,.1,1),(x,-.3,0),"flat") for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    f=seat(s); A.zero(f); f.torso.rotation_euler.x=rad(8); f.head.rotation_euler=RD(-7,0,0); A.upd(); M=f.head.matrix_world
+    for q,x in (("R",1),("L",-1)): hand(f,q,M@V(x*(f.hw/2+.42),.10,f.CH+f.hh*.80),(-x*.55,.1,1),(x,-.3,0),"flat")
+    A.upd(); base=A.snap(f)      # the arms are set once, only head and body tremble: set for every pose, an elbow flips in front of the jaw
+    for i in range(10): A.load(f,base); f.torso.rotation_euler.x=rad(7+2*(i%2)); f.head.rotation_euler=RD(-7,0,(5,-5)[i%2]); s.pose(f,i*.2)
     talk(s,f,"terrified_shout","1105"); eye=(.3,-4,4); s.light(eye,(.15,2,3.9),[(.15,1.8,3.9)]); s.camk(0,(.3,-4.2,4.0),(.15,2,3.85),42); s.camk(.25,(.25,-2.9,4.0),(.15,2,3.9),42); s.camk(2,(.2,-2.3,4.0),(.15,2,3.92),42)
 # ---------------------------------------------------------------- kitchen
 def fire(s,pw): bpy.data.objects["p6_k_top"].data.energy=620; s.hooks.append(lambda t:(P6.flame_at(s.S,t,pw(t)),P6.steam_at(s.S,t,.5)))
