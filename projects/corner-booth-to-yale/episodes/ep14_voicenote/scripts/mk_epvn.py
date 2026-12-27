@@ -17,6 +17,7 @@ VIS = dict(a1="Extreme close-up: a glowing blue 0:15 voice note rockets into AP 
     i1="Hard cut: Booth Four packed wall to wall with kids banging chopsticks, Mom in front with a ladle.", i4="Kids bang chopsticks on the table.", i2="Mom, furious.", i3="Leo squashed in the crowd, every phone shows the pinned voice note, Grandpa calmly sips tea. Hard cut to black.",)
 beats = lambda T, L: dict(a1=dict(whip=round(L["a1"] - .12, 3), land=.42), a2=dict(ping=.35), b1=dict(slip=T("b1", "note", -.10, 1), send=T("b1", "hits", .0, 1)), b2=dict(hey=T("b2", "hey", 0, 1)), b3=dict(rise=.10), c1=dict(play=.12), c2=dict(wink=.45), c3=dict(sink=.12), d1=dict(slam=.14, red=.20), d2=dict(mash=.05), d3=dict(fall=.0),
     e1=dict(yell=.05), e2=dict(flinch=.10), e3=dict(hit=T("e3", "PIN", 0, 1), tack=T("e3", "MESSAGE", .10, 1)), f1=dict(turn=.45), f2=dict(pulse=.10), f3=dict(hide=.10), g1=dict(slide=.05), g2=dict(peace=.20), g3=dict(shake=.05), h1=dict(tap=.22), i1=dict(bang=.0), i3=dict(sip=T("i3", "free", 0, 1)))
+MUSIC = [{"style": "boss", "from": "d1+0.0", "until": "e2.flinch", "gain": -5}]      # lofi under the rest, as in the past episodes
 TWIST = "i1"; CAMERA = False      # push, zoom and shake are filmed
 ROOMS = dict(b2="school", e1="kitchen", f="school", g="school", h="school"); EGG = dict(shot="f3", what="notice on the locker door: LOST, LEO'S DIGNITY, LAST SEEN: AP CALC", seconds=2.0)
 WHO = dict(e1="mom", g1="dev leo", g2="classmates listener", g3="dev leo", h="cru", i1="mom kids", i2="mom", i4="kids listener", i3="leo gpa listener")
@@ -24,10 +25,10 @@ LOOP = dict(question="What happens to Leo when the whole class hears it?", opens
 SFX = [sx("send_whoosh", "a1+0.0", -3, "front"), sx("phone_ding", "a1.land+0.0", -2, "front"), sx("vine_boom", "a2+0.0", -5, "front"), sx("whoosh", "a1.whip-0.04", -9),
        sx("send_whoosh", "b1.send+0.0", -7), sx("send_whoosh", "b2.hey-0.05", -10), sx("ping_rain", "b3.rise+0.0", -6, "front", until="b4.end"),
        sx("phone_beep", "c1+0.02", -7), sx("vine_boom", "c3+0.02", -5, "front"),
-       sx("panic_beat", "d1+0.0", -9, "music", until="e1-0.05"), sx("error_buzzer", "d1.red+0.0", -4, "front"), sx("pop_rain", "d2+0.05", -7, "front", until="d3.end"),
+       sx("error_buzzer", "d1.red+0.0", -4, "front"), sx("pop_rain", "d2+0.05", -7, "front", until="d3.end"),
        sx("record_scratch", "e2.flinch+0.0", -6, "front"), sx("tack_thwack", "e3.tack+0.0", -1, "front"),
        sx("heart_thump", "f1+0.10", -6, until="f2.end"), sx("locker_creak", "f3+0.0", -5, "front"),
-       sx("hype_beat", "g1+0.0", -9, "music", until="g3.end"), sx("sneaker_squeak", "g1.slide+0.0", -7, "front"), sx("cheer", "g2+0.0", -8, until="g3.end"),
+       sx("speedrun", "g1+0.0", -3, "music", until="g3.end"), sx("sneaker_squeak", "g1.slide+0.0", -7, "front"), sx("cheer", "g2+0.0", -8, until="g3.end"),
        sx("warm_chord", "h1+0.0", -8, "music", until="h2.end-0.2"),
        sx("ding_dong", "i1-0.22", -3, "front"), sx("ding_dong", "i1+0.18", -5, "front"), sx("ding_dong", "i1+0.56", -8, "front"), sx("chop_bang", "i1+0.0", -8, until="i3.end"), sx("slurp_own", "i3.sip+0.0", -2, "front")]
 HUD = [hud("UNSEND: EXPIRED", "red", "a1+0.0", "a2.end"), hud("SEEN BY: 14 / 40", "red", "b4+0.95", "b4.end"), hud("AURA: -5000", "red", "c1+0.0", "c3.end"), hud("BURYING: 40%...", "gold", "d2+0.0", "d3.end"), hud("AURA: -9999", "red", "e3.hit+0.0", "e3.end"),
