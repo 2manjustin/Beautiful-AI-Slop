@@ -222,13 +222,13 @@ def f1(s):      # sprints out, the salt bucket swings from his left hand, cards 
     f,b,g=sprint(s); n=34
     for i in range(n):
         t=i*.09; a=swing(t,.72); A.zero(f); run(f,t,(-6.7,-15.0,.05),(-1.6,-27.0,.05),2.6,per=.44); f.root.rotation_euler.z=rad(18); f.head.rotation_euler=RD(-8,0,-10+6*a); A.upd(); hand(f,"L",loc(f,-1.5,-.75-.55*a,2.65+.55*a),(-.3,-.8,.2)); hand(f,"R",loc(f,1.22,-.85,4.0+.15*a),(0,0,1),(0,1,0)); s.pose(f,t)
-    def go(t): A.upd(); a=swing(t,.72); card_in(g,f,"R",6*a,8); grip(b,eul(0,-20-38*a,108),fist(f,"L")+V(0,-.05,-.04),(0,0,1.36))
+    def go(t): A.upd(); a=swing(t,.72); card_in(g,f,"R",6*a,8); grip(b,eul(0,20+38*a,108),fist(f,"L")+V(0,-.05,-.04),(0,0,1.36))
     s.hooks.append(go); salt(s,lambda t:V(mix(-6.7,-1.6,t/2.6)-1.35,mix(-15,-27,t/2.6)-1.9,2.25),.15,64,(-.25,-1,.75),rate=.038); talk(s,f,"shouting"); eye=(-3,-38,4); s.light(eye,(-4,-21,2.5)); s.face_light(f,(-3,-34,4),100); s.camk(0,(-4.6,-33.0,3.0),(-6.4,-15,3.0),32); s.camk(2.7,(-3.6,-40.2,3.2),(-1.9,-26,2.9),32)
 def f2(s):      # flash cards up, the bucket in the other hand, the car comes sliding from behind
     f,b,g=sprint(s); C,d=hatch(s,9,-26,0)
     for i in range(16):
         t=i*.17; a=1 if i%2 else -1; A.zero(f); f.torso.rotation_euler=RD(8,4*a,-8); f.head.rotation_euler=RD(-4,0,-12); f.root.rotation_euler.z=rad(24); f.root.location=V(-3.6,-24.2,.05+.10*(i%2)); f.legs["L"].rotation_euler.x=rad(20*a); f.legs["R"].rotation_euler.x=rad(-20*a); A.upd(); hand(f,"R",loc(f,1.22,-.85,4.05+.12*a),(0,0,1),(0,1,0)); hand(f,"L",loc(f,-1.30,-1.0+.35*a,2.45+.4*a),(-.3,-.8,.2)); s.pose(f,t)
-    def go(t): A.upd(); a=-math.cos(math.pi*t/.17); card_in(g,f,"R",5*a,14); grip(b,eul(0,-18-32*a,114),fist(f,"L")+V(0,-.05,-.04),(0,0,1.36)); P7.place(C,mix(14,5.6,sm(t/2)),mix(-27.5,-22,sm(t/2)),mix(-30,40,t/2)); C["obj"].location.z=.08; P7.roll(C,-t*6,0)
+    def go(t): A.upd(); a=-math.cos(math.pi*t/.17); card_in(g,f,"R",5*a,14); grip(b,eul(0,18+32*a,114),fist(f,"L")+V(0,-.05,-.04),(0,0,1.36)); P7.place(C,mix(14,5.6,sm(t/2)),mix(-27.5,-22,sm(t/2)),mix(-30,40,t/2)); C["obj"].location.z=.08; P7.roll(C,-t*6,0)
     s.hooks.append(go); salt(s,lambda t:V(-4.9,-26.0,2.0),.0,56,(-.25,-1,.75)); talk(s,f,"shouting","1206"); s.face(d,-9,"huge_joy"); eye=(-3,-35,4); s.light(eye,(-3,-24,3)); s.face_light(f,(-3.4,-32,4),90); s.camk(0,(-3.3,-34.6,3.9),(-3.15,-24,3.2),34); s.camk(2.5,(-3.4,-33.2,3.8),(-3.2,-24,3.3),34)
 def f3(s):      # the bumper stops two inches from the glass
     lot(s,bank=False,ice=1); C,d=hatch(s,1.9,-24,-90); T=s.b.get("stop",.95); r=random.Random(4); m=SN(); [setattr(E.sphere("mound",1,(x,-14.9,0),m,None,seg=24),"scale",(1.6,.9,1.0)) for x in (-3.2,7.2,10,13)]; f=outside_leo(s,5.0,-14.6,-66); b=bucket(f); g=SK._mesh("fc",[(-.62,0,0),(.62,0,0),(.62,0,.88),(-.62,0,.88)],[(0,1,2,3)],K.pic(SCR%"mito",.85,.6),SK.empty("fcg",(0,0,0)),None,[(0,0),(1,0),(1,1),(0,1)]).parent; SK.block("fcb",(1.26,.03,.90),(0,.03,.44),FS.pmat("s12_card","#FBFAF4",.8,0),g,.004)
