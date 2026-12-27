@@ -42,4 +42,4 @@ WHO = dict(d1="tea leo", d2="tea", d3="leo listener", f1="leo", f2="leo", f3="te
 EGG = dict(shot="g3", what="14 MISSED CALLS, MOM", seconds=.9)
 if __name__ == "__main__": import sys; Z.build("pg", sys.modules["__main__"])
 if __name__ == "__main__":      # the color step (post15.py) has already made the school cool; the kit must not cool it a second time
-    import json; _f = "config/eppg.json"; _j = json.load(open(_f)); [c.update(tone=False) for c in _j["shots"] if c.get("room") == "school"]; json.dump(_j, open(_f, "w"), ensure_ascii=False, indent=1)
+    import json; _f = "config/eppg.json"; _j = json.load(open(_f)); [c.update(tone=False) for c in _j["shots"] if c.get("room") == "school"]; [f.update(box=[80, 1336, 880, 1420], plate=True) for f in _j["captions"]["fixed"] if f["line"] == "06_leo" and f["text"] in ("EXTRA CRISPY", "GENERAL TSO'S,")]; json.dump(_j, open(_f, "w"), ensure_ascii=False, indent=1)

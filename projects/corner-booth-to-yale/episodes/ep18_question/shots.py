@@ -126,7 +126,8 @@ def f1(s):      # his eyes light up
     s.hooks.append(lambda t: [(setattr(g, "location", V(x * .60, -d.hd / 2 - .10, d.CH + d.hh * .70)), setattr(g, "scale", (max(.01, .72 * sm((t - T) / .12) * (1 + .22 * math.sin(t * 16 + x))),) * 3), setattr(g, "rotation_euler", RD(0, 90 * t * x, 0))) for g, x in G]); s.face(d, -9, "confused", None, (-5, -2)); s.face(d, T, "huge_joy" if 0 else "huge_grin", None, (-4, 0)); eyeline(s, (.35, -6.2, 4.3), (.2, -4.9, 4.2), 1.3, (.2, -7, 4.3), (0, 0, 3.38), 39)
 def f2(s):      # cranes his neck
     f, d = pairup(s); C_ = s.b.get("crane", .05); sh = Sheet(("m6",), .92, "e1"); flat(sh, -1.36, .02, 6, -62); flat(Sheet(("d1",), .78, "e2"), 1.42, 0, -6); scribbles(f, s, .38, lean=9, head=(5, 0, -8))
-    for i in range(12): t = i * .1; u = sm((t - C_) / .3); b = (-1) ** i; A.zero(d); d.torso.rotation_euler = RD(10 * u, -15 * u, -14 * u); d.head.rotation_euler = RD(6, 6 * u, -26 * u + 2 * b); A.upd(); hand(d, "L", V(.55, -.88, DT + .24), (.2, -.9, 0), (0, 0, 1)); hand(d, "R", V(1.72 + .07 * b, -.86, DT + .40), (-.7, -.6, 0), (.2, 0, 1)); s.pose(d, t)
+    for i in range(12): t = i * .1; u = sm((t - C_) / .3); b = (-1) ** i; A.zero(d); d.torso.rotation_euler = RD(10 * u, -15 * u, -14 * u); d.head.rotation_euler = RD(6, 6 * u, -26 * u + 2 * b); A.upd(); hand(d, "L", V(.55, -.88, DT + .24), (.2, -.9, 0), (0, 0, 1)); hand(d, "R", V(1.78 + .08 * b, -.84 + .05 * math.sin(t * 5), DT + .52), (-.75, -.5, -.1), (.2, 0, 1)); s.pose(d, t)
+    p = pen(.85, "#2F7A4B", "pencil_d"); s.hooks.append(lambda t: (A.upd(), setattr(p, "location", d.props["handR"].matrix_world.translation + V(-.34, -.22, -.42)), setattr(p, "rotation_euler", RD(0, 14, 0))))      # he copies while he looks: the green pencil of f3
     s.face(f, -9, "smirk"); s.face(d, -9, "locked_in", None, (-6, -2)); eyeline(s, (.15, -9.2, 4.7), (.05, -8.0, 4.6), 1., (.1, -8, 4.4), (-.02, 0, 3.10), 37)
 def f3(s): page(s, DEV, s.len, "#2F7A4B", DSLEEVE, DSKIN)
 

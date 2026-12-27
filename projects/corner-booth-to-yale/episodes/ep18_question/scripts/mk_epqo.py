@@ -45,4 +45,5 @@ EGG = dict(shot="i2", what="$12.95 CRAB RANGOON / 2 EGG ROLLS = X", seconds=1.0)
 if __name__ == "__main__": import sys; Z.build("qo", sys.modules["__main__"])
 if __name__ == "__main__":      # the color step (post15.py) has already made the school cool; the kit must not cool it a second time
     import json; _f = "config/epqo.json"; _j = json.load(open(_f)); [c.update(tone=False) for c in _j["shots"] if c.get("room") == "school"]; [f.update(box=[80, 1338, 497, 1420]) for f in _j["captions"]["fixed"] if f["text"] in ("YOUR FAKE", "MENU MATH") and f["line"] == "01_leo"]      # beside "= X", so that CRAB RANGOON on the page stays readable
+    _c = _j["captions"]["fixed"]; _y = next(f for f in _c if f["text"] == "YOU: BLINKING."); _i = _c.index(_y); _c[_i:_i + 1] = [dict(_y, text="YOU:", to="02_leo:blink-0.04"), dict(_y, text="BLINKING.", **{"from": "02_leo:blink-0.04"})]      # each half stands while its own words are spoken
     json.dump(_j, open(_f, "w"), ensure_ascii=False, indent=1)
