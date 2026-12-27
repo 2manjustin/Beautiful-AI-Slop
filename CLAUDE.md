@@ -37,7 +37,7 @@ Full list with evidence: `projects/USER_RULES.md`.
 | Folder | Content |
 |---|---|
 | `projects/<slug>/` | One series: state, decisions, rules, characters, look, voices, episodes |
-| `studio/` | Reusable tools: `pipeline` (sound, captions, final file), `voice`, `film` (Roblox Studio, used since Episode 8), `scenes` (read its README before building or repairing shots), `preflight.py` (find mistakes before card time) and `render` (Blender queue and review tools, plus the figures and rooms of Corner Booth to Yale) |
+| `studio/` | Reusable tools: `finish` (sound, texts, camera moves, checks and final file of Leo Episode 11 and later; read its README), `pipeline` (the older version of the same, up to Episode 10), `voice`, `film` (Roblox Studio, used since Episode 8), `scenes` (read its README before building or repairing shots), `preflight.py` (find mistakes before card time) and `render` (Blender queue and review tools, plus the figures and rooms of Corner Booth to Yale) |
 | `TOOLBOX.md` | Front page of the complete kit: `blender-kit/` (figures, sets, scenes as really used), `pipeline/` (repaired program, not yet used for a real episode), and guides for characters, voice, sound, quality, setup and a new episode |
 | `knowledge/` | Reusable lessons: story, research, production, audio, publishing |
 | `providers/` | One page per outside tool: allowed or not, limits |

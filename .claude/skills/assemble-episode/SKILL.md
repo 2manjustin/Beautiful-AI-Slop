@@ -5,6 +5,8 @@ description: Build the sound mix, captions, on-screen panels, preview and final 
 
 # Assemble an episode
 
+**Corner Booth to Yale, Episode 11 and later: use `studio/finish/README.md` instead of the commands below.**
+
 Commands and first setup: `studio/pipeline/README.md`. Every field and time format: `studio/pipeline/HANDOFF.md`. `EP` = `series/episode`.
 
 ## First
