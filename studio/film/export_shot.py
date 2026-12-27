@@ -68,7 +68,8 @@ for f in range(F0,F1+1):
     for o in objs:
         if '_shown' in o.name: FACE.setdefault(o.name,[]).append(facepic(o))
         e=o.evaluated_get(dg);mats.setdefault(o.name,[]).append(e.matrix_world.copy());hid.setdefault(o.name,[]).append(bool(o.hide_render or not o.visible_get(view_layer=VL) and o.hide_viewport))
-        if o.name not in keep and not hid[o.name][-1] and (f in(F0,F1) or (f-F0)%(6*NS)==0):
+        q=mats[o.name]      # a part that hides or moves can be in the picture for a moment only (flash, pop-up): look every time, else every 6th picture
+        if o.name not in keep and not hid[o.name][-1] and (f in(F0,F1) or (f-F0)%(6*NS)==0 or any(hid[o.name]) or len(q)>1 and (q[-1].translation-q[-2].translation).length>.02):
             c,r=look(o,dg)
             if seen(cm,c,r*1.05+.05): keep.add(o.name)
 objs=[o for o in objs if o.name in keep];say('objects in view',len(objs),'of',len(mats))

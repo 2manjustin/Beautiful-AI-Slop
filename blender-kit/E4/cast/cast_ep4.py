@@ -73,9 +73,13 @@ def paint(cid, ex="smile", lid=0., gaze=(0, 0), mo=None, browup=0.):
     return q.im
 
 
+def safe_save(im, p):
+    """several Blenders share this folder: the picture appears under its name only when it is complete"""
+    q = f"{p}.{os.getpid()}.png"; im.save(q); os.replace(q, p)
 def show(f, ex="smile", viseme=None, lid=0., gaze=(0, 0), smile=0., browup=0.):
     """face for a still; may be called again and again (the picture before it is taken away)"""
-    who = paint if f.cid in MINE else family_paint; mo = CF.VISEMES.get(viseme, viseme) if viseme is not None else None; mo = (*mo[:2], smile) if mo else None; p = f"{TEX}/face_{f.cid}_{hashlib.md5(repr((ex, mo, lid, tuple(gaze), browup, VER)).encode()).hexdigest()[:8]}.png"; who(f.cid, ex, lid, gaze, mo, browup).save(p)
+    who = paint if f.cid in MINE else family_paint; mo = CF.VISEMES.get(viseme, viseme) if viseme is not None else None; mo = (*mo[:2], smile) if mo else None; p = f"{TEX}/face_{f.cid}_{hashlib.md5(repr((ex, mo, lid, tuple(gaze), browup, VER)).encode()).hexdigest()[:8]}.png"
+    if not os.path.exists(p): safe_save(who(f.cid, ex, lid, gaze, mo, browup), p)
     for o in f.faces.pop(("shown", False), []): bpy.data.objects.remove(o, do_unlink=True)
     src = next(iter(f.faces.values()))[0]; o = src.copy(); o.data = src.data.copy(); o.name = f"{f.name}_shown"; E._link(o, src.parent); o.matrix_parent_inverse = src.matrix_parent_inverse; mt = src.data.materials[0].copy(); o.data.materials.clear(); o.data.materials.append(mt); im = bpy.data.images.load(p, check_existing=False)
     for nd in mt.node_tree.nodes:

@@ -50,11 +50,25 @@ def feel(s, f, *K, line=None, chat=None, every=.13):
     """faces: (second, mood[, mouth[, gaze]]). line = the mouth follows the measured words; chat = (from, to) flaps in drafts without words"""
     for k in K: s.face(f, k[0], k[1], k[2] if len(k) > 2 else None, k[3] if len(k) > 3 else (0, 0))
     M_ = sorted((k[0], k[1]) for k in K); mood = lambda t: [m for q, m in M_ if q <= t + 1e-6][-1] if M_ and M_[0][0] <= t + 1e-6 else M_[0][1]
-    if line and W.get(line):
+    if not line and chat and W.get(getattr(s, "line", None)):      # the real words of this line that fall inside the draft flapping
+        lo, hi = chat[0] - .3, chat[1] + .02
+        for i, (w, a, b) in enumerate(W[s.line]["words"]):
+            a, b = a + s.off, min(b + s.off, hi)
+            if b - a < .03 or b <= max(lo, 0): continue
+            a = max(a, 0); n = max(1, round((b - a) / every)); [s.face(f, a + (b - a) * j / n, mood(a + (b - a) * j / n), VS[(i * 2 + j) % 6]) for j in range(n)]
+            nx = W[s.line]["words"][i + 1][1] + s.off if i + 1 < len(W[s.line]["words"]) else 99
+            if nx - b > .05: s.face(f, b, mood(b))
+    elif line and W.get(line):
         for i, (w, a, b) in enumerate(W[line]["words"]):
             n = max(1, round((b - a) / every)); [s.face(f, s.off + a + (b - a) * j / n, mood(s.off + a), VS[(i * 2 + j) % 6]) for j in range(n)]; nx = W[line]["words"][i + 1][1] if i + 1 < len(W[line]["words"]) else 99
             if nx - b > .05: s.face(f, s.off + b, mood(s.off + b))
     elif chat: [s.face(f, chat[0] + i * every, mood(chat[0] + i * every), VS[i % 6]) for i in range(int((chat[1] - chat[0]) / every))]; s.face(f, chat[1], mood(chat[1]))
+def voiced(shots, ep):
+    """after the voices are recorded: shots a1.. speak line epNN01, b1.. line epNN02 and so on; feel(chat=..) then uses the measured words"""
+    def one(k, fn):
+        def go(s): s.line = f"{ep}{ord(k[0]) - 96:02d}"; return fn(s)
+        go.__module__ = fn.__module__; return go
+    return {k: one(k, fn) for k, fn in shots.items()}
 def cam(s, K, faces=(), eye=None):
     """K = [(second, eye, at, lens)]; light from `eye` (default: the last camera, further away) on `at`; faces = points that nothing may cover"""
     e, a = eye or K[-1][1], K[-1][2]; s.light(e, a, faces); [s.camk(*k) for k in K]
@@ -78,8 +92,8 @@ def jolt(s, f, T, a=.10): s.hooks.append(lambda t: setattr(f.root.location, "z",
 # ---------------------------------------------------------------- props
 def glasses(f, col="#2A2526"):
     """square reading glasses, low on the nose"""
-    g = SK.empty("rg", (0, -f.hd / 2 - .07, f.CH + f.hh * .47), f.head); m = FS.pmat("st_rg" + col, col, .3, .4)
-    for x in (-1, 1): [SK.block("rg_b", (w, .05, h), (x * .27 + a, 0, b), m, g, .015) for w, h, a, b in ((.40, .045, 0, .14), (.40, .045, 0, -.14), (.045, .30, .19, 0), (.045, .30, -.19, 0))]; SK.block("rg_t", (.045, .62, .045), (x * (f.hw / 2 + .02), .30, .08), m, g, .01); SK.block("rg_h", (abs(f.hw / 2 - .44), .045, .045), (x * (.44 + f.hw / 2) / 2, 0, .08), m, g, .01)
+    g = SK.empty("rg", (0, -f.hd / 2 - .07, f.CH + f.hh * .37), f.head); m = FS.pmat("st_rg" + col, col, .3, .4)
+    for x in (-1, 1): [SK.block("rg_b", (w, .05, h), (x * .27 + a, 0, b), m, g, .015) for w, h, a, b in ((.40, .035, 0, .13), (.40, .035, 0, -.13), (.035, .28, .19, 0), (.035, .28, -.19, 0))]; SK.block("rg_t", (.045, .62, .045), (x * (f.hw / 2 + .02), .30, .08), m, g, .01); SK.block("rg_h", (abs(f.hw / 2 - .44), .045, .045), (x * (.44 + f.hw / 2) / 2, 0, .08), m, g, .01)
     SK.block("rg_m", (.16, .05, .045), (0, 0, .04), m, g, .015); return g
 def tv(pics, at=(X, .55, TZ), k=1., rot=0, id="tv", stand=True):
     """flat TV 3.2 x 1.8 on a foot, screen to -y. returns (group, set(name))"""
@@ -184,7 +198,7 @@ def claps(s, f, dt=.17, ph=0, **o):
     act(s, f, beat(int(s.len / dt) + 3, dt, lambda i, q: dict(nod=2 * q, dz=.03 * (q > 0), H=("t", .10 if (i + ph) % 2 else .48, -1.12, .86, (-.45, -.6, .65), (1, 0, 0), "flat"))), **o)
 def write(s, f, q, path, T, D, pen_col="#E3121C", tip=(0, 0, 0)):
     """a hand with a pen follows path(u) (world points), from second T for D seconds"""
-    p = SK.empty("wpen", (0, 0, 0)); m = FS.pmat("st_pen" + pen_col, pen_col, .35, .3); E.cyl("wp_b", .055, .95, (0, 0, .62), m, p, seg=16, bevel=.01); E.cyl("wp_t", .03, .16, (0, 0, .07), FS.pmat("st_nib", "#14161C", .5, .2), p, seg=12); p.rotation_euler = RD(-34, 26, 0); s.hooks.append(lambda t: setattr(p, "location", path(min(1, max(0, (t - T) / D))))); return p
+    p = SK.empty("wpen", (0, 0, 0)); m = FS.pmat("st_pen" + pen_col, pen_col, .35, .3); E.cyl("wp_b", .055, .95, (0, 0, .62), m, p, seg=16, bevel=.01); E.cyl("wp_t", .03, .16, (0, 0, .07), FS.pmat("st_nib", "#14161C", .5, .2), p, seg=12); p.rotation_euler = RD(34, 26, 0); s.hooks.append(lambda t: setattr(p, "location", path(min(1, max(0, (t - T) / D))))); return p
 
 
 # ---------------------------------------------------------------- party, school radio and Big Game props (Episodes 21, 25 and the Big Game special)

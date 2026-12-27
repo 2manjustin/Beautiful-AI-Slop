@@ -411,7 +411,7 @@ def red(f):
                     d = np.sqrt(((u - e * F["ex"]) / (F["rx"] * 1.45)) ** 2 + ((v - F["ey"]) / (F["ry"] * 1.32)) ** 2); lum = im[..., :3].mean(-1); m = np.clip((1 - d) * 8, 0, 1) * np.clip((120 - lum) / 50, 0, 1) * (im[..., 3] > 40)
                     im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([238., 14, 22]) * m[..., None]
                     if more: m = np.clip((1.12 - d) * 8, 0, 1) * np.clip((im[..., 1] - 205) / 25, 0, 1) * (im[..., 3] > 40); im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([255., 128, 118]) * m[..., None]
-                Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(q)
+                z = f"{q}.{os.getpid()}.png"; Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(z); os.replace(z, q)
             n.image = bpy.data.images.load(q, check_existing=False)
         return o
     f.show = go; return f
@@ -435,9 +435,9 @@ class Phone:
     def set(s, n): [setattr(o, "hide_render", k != n) for k, L_ in s.O.items() for o in L_]
     def l(s, u, v, d=0): return V((u - .5) * .41, -.042 - d, .905 - v * .85)
     def p(s, u, v, d=0): A.upd(); return s.g.matrix_world @ s.l(u, v, d)
-def thumb(name="thumb", k=1., sweat=3):
+def thumb(name="thumb", k=1., sweat=3, cuff=("vn_cuffw", "#F3EFE4"), sleeve=("vn_blue_s", "#1E56C8")):
     """Leo's thumb seen huge: tip at the zero point, runs down (-z), its pad looks to +y (towards the screen)"""
-    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("vn_skin", SKINC, .42, .15, sss=.1); SK.block(name + "_t", (.46, .40, .95), (0, 0, -.40), m, g, .19, 6); SK.block(name + "_h", (.62, .52, 1.3), (.04, -.02, -1.32), m, g, .20, 5); SK.block(name + "_n", (.27, .05, .30), (0, -.20, -.20), FS.pmat("vn_nail", "#FBD3B8", .25, .4), g, .024, 4); SK.block(name + "_c", (.92, .78, .40), (.05, -.02, -2.05), FS.pmat("vn_cuffw", "#F3EFE4", .6, .1), g, .10); SK.block(name + "_s", (1.02, .88, 2.2), (.06, -.02, -3.25), FS.pmat("vn_blue_s", "#1E56C8", .6, .1), g, .16)
+    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("vn_skin", SKINC, .42, .15, sss=.1); SK.block(name + "_t", (.46, .40, .95), (0, 0, -.40), m, g, .19, 6); SK.block(name + "_h", (.62, .52, 1.3), (.04, -.02, -1.32), m, g, .20, 5); SK.block(name + "_n", (.27, .05, .30), (0, -.20, -.20), FS.pmat("vn_nail", "#FBD3B8", .25, .4), g, .024, 4); SK.block(name + "_c", (.92, .78, .40), (.05, -.02, -2.05), FS.pmat(*cuff, .6, .1), g, .10); SK.block(name + "_s", (1.02, .88, 2.2), (.06, -.02, -3.25), FS.pmat(*sleeve, .6, .1), g, .16)
     w = own("s16_sweat", "#7CC8F2", .25, "#9ED8F8"); r = random.Random(3)
     for i in range(sweat): o = E.sphere(name + "_d", .05, ((-.12, .15, -.02, .2)[i % 4], -.215 - .04 * (i % 2 == 0) * 0, (-.52, -.66, -.86, -1.1)[i % 4]), w, g, seg=14); o.scale = (.9, .5, 1.35)
     g.scale = (k,) * 3; return g
