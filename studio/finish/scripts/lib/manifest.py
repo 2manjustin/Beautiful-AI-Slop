@@ -73,6 +73,8 @@ class Episode:
         whole = lambda t: t if t.count('"') % 2 == 0 else t.replace('"', "")      # a quote cut into two bursts leaves single quote marks: gone
         out = sorted((dict(q, text=whole(R.clean(q["text"])), t0=round(q["t0"], 3), t1=round(q["t1"] - .001, 3), color=R.COLORS[q["tone"]]) for q in out), key=lambda q: q["t0"])
         for a, b in zip(out, out[1:]): a["t1"] = min(a["t1"], b["t0"])
+        for q in out:      # "up": captions that would cover the joke in the picture stand at the top instead
+            if q["text"] in s.d.get("captions", {}).get("up", []): q["box"] = R.CAPTION_UP
         return [q for q in out if q["text"] and q["t1"] > q["t0"]]
     def graphics(s): return [dict(g, t0=s.t(g["from"]), t1=s.t(g["to"])) for g in s.d.get("graphics", [])]      # own pictures on top: {"file", "from", "to", "xy": [centre x, y], "w": width 0-1}
     def hud(s): return [dict({k: v for k, v in p.items() if k not in ("from", "to")}, t0=s.t(p["from"]), t1=min(s.length, s.t(p["to"]))) for p in s.d["hud_states"]]

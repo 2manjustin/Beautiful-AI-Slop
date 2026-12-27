@@ -18,6 +18,7 @@ All numbers (zones, colours, loudness, word lists) are in `scripts/lib/rules.py`
 | `ROOMS = dict(f="school", e1="kitchen")` | Room tone per place (booth4, kitchen, counter, school, street, none). School pictures are also graded cool blue-gray |
 | `EGG = dict(shot="f2", what="..", seconds=1.0)` | The hidden joke |
 | `CAMERA = False` or `STILL = ["d1"]` | No added push, zoom or shake. **Needed for shots that already use the scene tool kinetics (branch of Episodes 15, 17 and 18)**, or the moves are doubled |
+| `UP = ["DUMPLING BABY PHOTO"]` | These captions (exact text on the screen) stand at the top, because the usual place would hide the joke in the picture |
 | `SILENT = ["h2"]` | Silence is the punchline here |
 | `BED = dict(bpm=128, key=33, gain=0)` or `False` | The driving beat. Sounds with bus "music" take its place while they play |
 

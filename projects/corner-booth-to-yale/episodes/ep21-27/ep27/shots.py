@@ -48,8 +48,8 @@ def b3(s):
 
 # ---------------------------------------------------------------- 3 flip it
 def c1(s):
-    room_for(); gallery(s, skip=(1, 2, 5, 6)); f = stand("leo", 1.25, .75, 24); g, _ = frame(("ph_dumpling",), .80, 1.0, "#D9A53A", "hero", back="ph_pot"); g.scale = (1.55,) * 3; q = V(-.45, .95, 4.25); T = s.b["spin"]; turn = lambda k: 180 * (math.floor(k) + sm((k % 1 - .39) / .22)); D = max(.6, s.len - T - .25); u = lambda t: sm((t - T) / D); s.hooks.append(lambda t: (setattr(g, "location", q), setattr(g, "rotation_euler", RD(0, 0, turn(5 * u(t)))))); PA.tube("cord", [(-.45, .95, 5.1), (-.45, .95, 9)], [.025] * 2, FS.pmat("e11_dark", "#33363D", .4, .2), None, 8, 8)
-    act(s, f, [(0, dict(lean=4)), (T - .08, dict(lean=8, R=DOWN)), (T + .08, dict(lean=12, R=DOWN)), (T + .3, dict(lean=-4, R=DOWN)), (s.len, dict(lean=6))], R=DOWN, L=("w", .38, .45, 4.15, (-.7, -.3, .6))); sweat(s, f, 4); feel(s, f, (-9, "frantic"), (T + .15, "manic"), (T + D * .8, "uhoh")); pc(s, (.6, -6.9, 4.7), (.6, -6.1, 4.6), (.60, .9, 4.0), 38, faces=[(1.5, .8, 3.9), (-.3, 1, 4.3)])
+    room_for(); gallery(s, skip=(1, 2, 5, 6)); f = stand("leo", 1.25, -2.35, 24); g, _ = frame(("ph_dumpling",), .80, 1.0, "#D9A53A", "hero", back="ph_pot"); g.scale = (1.55,) * 3; q = V(-.45, -2.15, 4.25); T = s.b["spin"]; turn = lambda k: 180 * (math.floor(k) + sm((k % 1 - .39) / .22)); D = max(.6, s.len - T - .25); u = lambda t: sm((t - T) / D); s.hooks.append(lambda t: (setattr(g, "location", q), setattr(g, "rotation_euler", RD(0, 0, turn(5 * u(t)))))); PA.tube("cord", [(-.45, -2.15, 5.1), (-.45, -2.15, 9)], [.025] * 2, FS.pmat("e11_dark", "#33363D", .4, .2), None, 8, 8)
+    act(s, f, [(0, dict(lean=4)), (T - .08, dict(lean=8, R=DOWN)), (T + .08, dict(lean=12, R=DOWN)), (T + .3, dict(lean=-4, R=DOWN)), (s.len, dict(lean=6))], R=DOWN, L=("w", .56, -2.65, 4.05, (-.7, -.3, .6))); sweat(s, f, 4); feel(s, f, (-9, "frantic"), (T + .15, "manic"), (T + D * .8, "uhoh")); pc(s, (.6, -10.0, 4.7), (.6, -9.2, 4.6), (.60, -2.2, 4.0), 38, faces=[(1.5, -2.3, 3.9), (-.3, -2.1, 4.3)])
 def c2(s): g, _ = frame(("ph_pot",), .80, 1.0, "#D9A53A", "hero"); g.scale = (2.45,) * 3; g.location = (X, -.1, TZ + 1.50); s.hooks.append(lambda t: setattr(g, "rotation_euler", RD(-6, 5 * math.exp(-t * 5) * math.sin(t * 26), 0))); s.light((.3, -6, 4), (X, 0, 3), [(X, -.2, 3.2)]); s.camk(0, (.35, -6.0, 3.7), (X, -.1, 3.30), 42); s.camk(s.len, (.24, -4.8, 3.6), (X, -.1, 3.45), 42)
 def horror(s, f): act(s, f, beat(int(s.len / .1) + 3, .1, lambda i, q: dict(roll=2.5 * q, lean=-3, nod=-2, H=("l", 1.12, -.80, 3.35, (0, -.3, .95), (0, -1, 0), "flat"))))
 def c3(s): gallery(s); f = stand("leo", .15, -2.6, 0); horror(s, f); feel(s, f, (-9, "terrified", "OH")); sweat(s, f, 4); pc(s, (.35, -8.0, 4.0), (.2, -7.0, 3.95), (.15, -2.6, 3.75), 40, faces=[(.15, -2.6, 3.9)])
@@ -70,7 +70,7 @@ def d3(s): exhibit(s, "ph_bath", -1, "#C01019")
 
 # ---------------------------------------------------------------- 5 cover everything
 def e1(s):
-    gallery(s, 3); c = her(s); act(s, c, [(0, dict(yaw=-24)), (s.len * .8, dict(yaw=24, lean=-6))], H=("t", .60, -.8, .9, (-.2, -.3, .9), (0, -1, 0))); feel(s, c, (-9, "disbelief")); f = stand("leo", -3.0, -1.9, 0); D = s.len * .95
+    gallery(s); c = her(s); act(s, c, [(0, dict(yaw=-24)), (s.len * .8, dict(yaw=24, lean=-6))], H=("t", .60, -.8, .9, (-.2, -.3, .9), (0, -1, 0))); feel(s, c, (-9, "disbelief")); f = stand("leo", -3.0, -1.9, 0); D = s.len * .95
     act(s, f, [(i * .1, dict(dx=6.1 * min(1, i * .1 / D), tilt=5 - 4 * (i % 2), lean=6, yaw=14, nod=4, dz=.07 * (i % 2), step=32 * (-1) ** (i // 2), H=("t", .56, -1.0, .55, (-.3, -.6, .7), (0, -1, 0)))) for i in range(int(D / .1) + 3)]); m = bigm(k=.95); m2 = bigm("bm2", k=.95); hold(s, f, m, "B", (.10, -.42, .18), (-4, 9, 0)); hold(s, f, m2, "B", (-.12, -.36, .22), (-4, -8, 0)); feel(s, f, (-9, "terrified")); sweat(s, f, 4); pc(s, (.4, -9.0, 4.6), (.3, -8.4, 4.5), (X, .5, 3.65), 34, faces=[])
 def e2(s):
     room_for(); G, C, _ = gallery(s, 12); T = s.b["slap"]; Q = [c.location.copy() for c in C]; R_ = [tuple(math.degrees(a) for a in c.rotation_euler) for c in C]; when_ = [T + .35 * (i // 4) + .05 * (i % 4) for i in range(12)]
@@ -99,7 +99,7 @@ def g3(s): gallery(s, 12); f = stand("leo", .15, -2.6, 0); T = s.b["sigh"]; act(
 
 # ---------------------------------------------------------------- 8 which menu
 def h1(s):
-    gallery(s, 12); f = stand("leo", .15, -2.6, 0); T = s.b["freeze"]; act(s, f, [(0, dict(nod=-6, dz=.06, R=("t", .05, -1.04, .62, (-1, -.05, .25), (0, -1, 0), "flat"))), (T - .08, dict(nod=2, dz=0, lean=4, R=("t", .05, -1.04, .58, (-1, -.05, .25), (0, -1, 0), "flat"))), (T + .14, dict(lean=-6, nod=-2, R=DOWN)), (T + .45, dict(lean=9, nod=2)), (s.len, dict(lean=13))], L=mir(DOWN)); feel(s, f, (-9, "satisfied"), (T, "uhoh"), (T + .5, "terrified"), chat=(.02, s.b["cut"])); pc(s, (.4, -8.7, 4.0), (.2, -6.0, 3.95), (.15, -2.6, 3.7), 40, faces=[(.15, -2.6, 3.9)])
+    gallery(s, 12); f = stand("leo", .15, -2.6, 0); T = s.b["freeze"]; act(s, f, [(0, dict(nod=-6, dz=.06, R=("h", .10, -.86, 1.12, (-1, -.1, .25), (0, -1, 0), "flat"))), (T - .08, dict(nod=2, dz=0, lean=4, R=("h", .86, -.80, .92, (-.8, -.2, .5), (0, -1, 0), "flat"))), (T + .14, dict(lean=-6, nod=-2, R=DOWN)), (T + .45, dict(lean=9, nod=2)), (s.len, dict(lean=13))], L=mir(DOWN)); feel(s, f, (-9, "satisfied"), (T, "uhoh"), (T + .5, "terrified"), chat=(.02, s.b["cut"])); pc(s, (.4, -8.7, 4.0), (.2, -6.0, 3.95), (.15, -2.6, 3.7), 40, faces=[(.15, -2.6, 3.9)])
 
 
 # ---------------------------------------------------------------- 9 five thousand menus

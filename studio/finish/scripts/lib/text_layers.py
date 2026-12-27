@@ -38,7 +38,7 @@ def words(text, box, colors, biggest, stroke_px, one_line_from=0, lines=2):
     s = Image.new("RGBA", (W, H), (0, 0, 0, 255)); s.putalpha(sh.filter(ImageFilter.GaussianBlur(3)))
     for i, (l, y) in enumerate(zip(L, base)): b.text((W / 2, m + y), l, font=f, anchor="ms", fill=rgb(colors[min(i, len(colors) - 1)]) + (255,), stroke_width=sw, stroke_fill=(0, 0, 0, 255))
     return Image.alpha_composite(s, im), round((x0 + x1 - W) / 2), round((y0 + y1 - H) / 2)
-def caption(q): return words(q["text"], R.CAPTION, (q["color"],), 100, 9, 74)
+def caption(q): return words(q["text"], q.get("box") or R.CAPTION, (q["color"],), 100, 9, 74)
 def headline(text): return words(text, R.HEADLINE, ("#FFFFFF", "#FFD400"), 108, 9)
 @lru_cache(128)
 def pill(title, color, row, bar=None, left=None):

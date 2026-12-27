@@ -27,7 +27,7 @@ def zones(E, add):
     """real drawn pixels, not planned ones"""
     B = []; head = R.clean(E.d.get("headline", "")); bad = []
     if head: L, x, y = T.headline(head); b = T.box(L, x, y); B.append((0, R.HEADLINE_TO, b, "headline")); inside(b, R.HEADLINE) or bad.append(f"headline {b}")
-    for q in E.captions(): b = T.box(*T.caption(q)); B.append((q["t0"], q["t1"], b, q["text"])); inside(b, R.CAPTION) or bad.append(f"caption '{q['text']}' {b}")
+    for q in E.captions(): b = T.box(*T.caption(q)); B.append((q["t0"], q["t1"], b, q["text"])); inside(b, q.get("box") or R.CAPTION) or bad.append(f"caption '{q['text']}' {b}")
     H_ = E.hud(); ts = sorted({t for p in H_ for t in (p["t0"], p["t1"] - 1e-3)} | {R.HEADLINE_TO - 1e-3, R.HEADLINE_TO}); two = 0
     for a, z in zip(ts, ts[1:] + [E.length]):
         on = T.huds(H_, a, head)
