@@ -2,15 +2,27 @@
 
 Who speaks, and with what. General lessons: `knowledge/audio/README.md`. Tools: `studio/voice/README.md`. **Production is paused; make no new takes until the user says "continue".**
 
-## New voices since 2026-12-27: use these for every film without final voices
-| Character | The user picked | Clip (not in this repository) | Middle pitch |
-|---|---|---|---|
-| Leo | "Leo B" | `leo_2b.wav` | 267 Hz, shouting included |
-| Mom | "Mom A" | `mom_1a.wav` | 432 Hz, shouting |
-| Devon | "Devon A" | `dev_1a.wav` | 356 Hz, excited |
+## ElevenLabs voices since 2026-12-27: use these for every film that is not finished
+Model `eleven_v4`, moods as tags in square brackets, no speed or pitch change afterwards.
 
-- The clips are in the project files, `voices-free/new_samples/qwen/`, with the exact words in `transcripts.txt`, and on the PC in `render_work/swarm/look4/NV1/takes/`. Descriptions and seeds: `voices-free/job/nv1.py`.
-- Language setting English for all three, also Mom: her accent comes from the clip.
+| Character | ElevenLabs voice | Voice id | Chosen by |
+|---|---|---|---|
+| Leo | Leo (Corner Booth), made for this series | `cMNjgVZVFmU0nlxo1GwW` | user: "Leo 7 is the best audio for me" |
+| Mom | Mom (Corner Booth), made for this series | `MDmMt3AbCPRibzXsaKY4` | user, tapped "Mom 2" |
+| Devon | Sheldon | `ujcXHLWtGPYXnqBoMBgg` | user, tapped "Devon B: Sheldon" |
+| Teacher | Eugene | `QI6dMUTCXXVqw27WrlQs` | Claude |
+| Strict hallway teacher | Strict Teacher (Corner Booth), made for this series | `Dt4b3VdAKNjeTOq26jrX` | Claude |
+| Landlord | Connery | `BIDecpCwOWfm9O9hqJ2Q` | Claude |
+| Crush | Jessica | `cgSgspJ2msm6clMCkdW9` | Claude |
+| Grandpa | Yung-Lung Chen | `PyMZFI2sitc2HbXqPlKW` | Claude |
+| Mei | Candy | `Nggzl2QAXh3OijoXD116` | Claude |
+| Customer | Callum | `N2lVS1w4EtoT3dr4eOWO` | Claude |
+| Auntie | Nanshan | `Matg04jUTsP0BubgVXev` | Claude |
+
+- Takes, word times and listening videos are in the project files, not here. Notes: `voices-elevenlabs/casting_and_notes.md` there.
+- Spoken spellings that worked: A-Pee Kalk, Why-Fye, two A-M, General So's, huz, low mane.
+- A line faster than 3.0 words a second is slowed down with "…" between phrases and a calmer tag, then recorded again. "Slow" or "sighing" tags can make short lines drag; ask for "quick" there.
+- The free Qwen voices Leo B, Mom A and Devon A, picked earlier the same day, are a reserve: `voices-free/new_samples/qwen/` in the project files.
 - The tools in `studio/voice` and `cast.json` still name the old voices.
 
 ## Old voices: only for films already finished with them

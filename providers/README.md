@@ -12,6 +12,6 @@ The user's rule: free and local only. Status words: **in use**, **standby** (fre
 | VoxCPM2 | Directed acting | standby | `providers/voxcpm2.md` |
 | Roblox Studio | Another way to make a blocky look | untested | `providers/roblox-studio.md` |
 | Higgsfield | Paid pictures and video | forbidden | `providers/higgsfield.md` |
-| ElevenLabs | Paid voices | forbidden | `providers/elevenlabs.md` |
+| ElevenLabs | Paid voices | forbidden, except voices for Corner Booth to Yale since 2026-12-27 (the user bought a subscription) | `providers/elevenlabs.md` |
 
 A tool can be replaced without touching a series: pictures reach the builder as numbered PNG frames, voices as WAV files.

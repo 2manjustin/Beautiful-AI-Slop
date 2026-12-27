@@ -18,12 +18,14 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Pennant and crest read YALE | confirmed | EXP-04-D-005 |
 | Whole film from our own Blender renderer, one look | confirmed | EXP-04-D-009, EXP-02-K-030 |
 | Voices of the first films: Leo 04, Mom strong_4, Grandpa strong_2. Replaced on 2026-12-27 for every film without final voices | confirmed | EXP-01-D-006 to D-008 |
-| New voices: Leo B (`leo_2b`), Mom A (`mom_1a`), Devon A (`dev_1a`). Invented from written descriptions with Qwen3-TTS VoiceDesign; no recording of a person was used | confirmed: the user tapped "Leo B", "Mom A", "Devon A" after listening | voice thread, 2026-12-27 04:01 to 04:05 UTC |
-| ElevenLabs auditions were liked (Ivy, Anatoly, Sheldon) but are not used: "without the use of el3even labs". Tortoise was tried next to Qwen; no Tortoise voice was picked | confirmed | voice thread, 2026-12-27 |
+| **Voices since 2026-12-27: ElevenLabs.** "Let's redo the voices and let's do Eleven labs I bought the subscription". Leo = the voice made for him, sample 7 ("Leo 7 is the best audio for me"); Mom = the voice made for her with an Asian accent, sample 2 (tapped "Mom 2"); Devon = Sheldon (tapped "Devon B: Sheldon" in the first audition round). Used for every film that is not finished | confirmed | voice thread, 2026-12-27 |
+| The other ElevenLabs voices (teacher, strict hallway teacher, landlord, crush, Mei, Grandpa, customer, auntie) | Claude's choice; the user has not commented | voice thread, 2026-12-27 |
+| Record and render all waiting films with these voices: "Alright lets render all of these videos now beacsue we use elven labs for audio now" | confirmed; allows ElevenLabs credits for the voices of these films only | project chat, 2026-12-27 06:21 UTC |
+| Free Qwen voices Leo B, Mom A, Devon A (picked 04:01 to 04:05 UTC) | replaced the same day by ElevenLabs; kept as a reserve | voice thread, 2026-12-27 |
 | Mandarin allowed in Mom's voice, captions in English | confirmed | EXP-01-D-009 |
 | Shouting: mad, own pitch, one phrase, about every second line | confirmed | EXP-02-D-020 |
 | Music style A, light mix, own sound effects | second-hand. A won because B was noise; 16 of 39 effects were heard | EXP-02-K-056, CHAT-RENDERS-05 |
-| Free local tools although the pasted briefs name ElevenLabs | user's rule; applying it to the briefs is Claude's reading | EXP-02-D-014, C-001 |
+| Free local tools although the pasted briefs name ElevenLabs. Since 2026-12-27 ElevenLabs is allowed for voices, see above | user's rule; applying it to the briefs is Claude's reading | EXP-02-D-014, C-001 |
 | One settings file per episode. "3 to 5 times faster" was a goal and was never measured | confirmed as a request | EXP-02-D-013, C-012 |
 | Two computers share rendering | confirmed | EXP-02-D-004 |
 | Listening tool Earshot only helps, it never judges | Claude | EXP-02-D-026 |

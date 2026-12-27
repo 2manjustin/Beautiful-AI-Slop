@@ -8,7 +8,7 @@ EXP ids: `migration/inbox/`. CHAT ids: `migration/chat-recovery/current-producti
 Evidence: EXP-02-K-006 (checklist confirmed by the user), EXP-03-K-005, EXP-04-D-002.
 
 - Post or upload anything. The user uploads.
-- Spend money or credits. No paid service, no Higgsfield credits, no ElevenLabs (EXP-02-K-005, EXP-01-C-010). ElevenLabs settings inside pasted briefs do not change this (EXP-02-C-001).
+- Spend money or credits. No paid service, no Higgsfield credits, no ElevenLabs (EXP-02-K-005, EXP-01-C-010). ElevenLabs settings inside pasted briefs do not change this (EXP-02-C-001). Exception since 2026-12-27: ElevenLabs voices for Corner Booth to Yale; the user bought the subscription.
 - Change a word, beat or ending of a script (EXP-02-K-010). Report problems as suggestions.
 - Delete the user's files.
 - Download or install software on their PC. Never type passwords.
