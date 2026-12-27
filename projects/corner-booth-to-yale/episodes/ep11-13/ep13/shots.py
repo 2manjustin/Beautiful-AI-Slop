@@ -136,7 +136,7 @@ def d1(s):      # the duck platter past the turning tables
     clear(s,-9.8,-.6,-8.6,1.4); L_=[rtable(-7.7,-2.9,4,5,(),-3.4),rtable(-2.4,-2.9,6,5,(),-3.4)]; spin(s,[a for a,_ in L_],150); bob(s,[q for _,G in L_ for q in G]); f=CK.make("leo"); A.place(f,dict(pos=(-5.2,0,0),rot=0,seated=False)); apron(f,0); base=V(-5.2,-3.9,0); d=duck(); d.scale=(.80,)*3; lanterns([(-7.4,-3.2,5.5,1.),(-3.0,-3.4,5.7,1.),(-5.2,1.4,5.6,1.1)])
     Z=s.len+.1
     for i in range(int(Z/.10)+1): t=i*.10; A.load(f,A.snap(f)); A.zero(f); run(f,t,base,V(-5.2,-6.3,0),Z*1.05); f.root.location.x=-5.2+.35*math.sin(t*4); f.torso.rotation_euler.y=rad(7*math.sin(t*4+.8)); A.upd(); hand(f,"R",loc(f,1.30,-1.0,4.95),(0,-.3,1),(0,1,0),"flat"); hand(f,"L",loc(f,-1.5,-.75,2.45),(-.35,-1,.1)); s.pose(f,t)
-    s.hooks.append(lambda t:(A.upd(),setattr(d,"location",f.props["handR"].matrix_world.translation+V(.24,-.02,.56)),setattr(d,"rotation_euler",RD(5*math.sin(t*9),6*math.cos(t*7),180)))); s.face(f,-9,"focused"); s.face(f,.7,"frantic"); eye=(-5.0,-12.6,4.4); s.light(eye,(-5.2,-3,3.8),[(-5.2,-3,4)]); s.camk(0,(-4.8,-12.55,4.8),(-5.0,-1,3.3),29); s.camk(2.4,(-4.8,-12.55,4.7),(-4.95,-4.5,3.5),28)
+    s.hooks.append(lambda t:(A.upd(),setattr(d,"location",f.props["handR"].matrix_world.translation+V(.30,-.02,.86)),setattr(d,"rotation_euler",RD(5*math.sin(t*9),6*math.cos(t*7),180)))); s.face(f,-9,"focused"); s.face(f,.7,"frantic"); eye=(-5.0,-12.6,4.4); s.light(eye,(-5.2,-3,3.8),[(-5.2,-3,4)]); s.camk(0,(-4.8,-12.55,4.8),(-5.0,-1,3.3),29); s.camk(2.4,(-4.8,-12.55,4.7),(-4.95,-4.5,3.5),28)
 def d2(s):      # tax numbers behind the register
     [setattr(o,"hide_render",True) or setattr(o,"hide_viewport",True) for o in bpy.data.objects if o.name.startswith("hood")]      # it hung right in front of the lens
     f=CK.make("leo"); A.place(f,dict(pos=(-12.35,.55,-.25),rot=90,seated=False)); g,sp=lap("fafsa52",at_=(-10.85,.55,CT),rot=-90,pics=("fafsa60","fafsa68"),open=106); T=s.b.get("up",1.0); s.hooks.append(lambda t:sp("fafsa52" if t<T*.55 else "fafsa60" if t<T else "fafsa68")); d=duck(); d.location=(-10.9,2.35,CT); d.rotation_euler.z=rad(250); d.scale=(.8,)*3
@@ -156,8 +156,8 @@ def auntie_hold(d,G,p,tw=0): hand(d,"R",p+V(.88,.05,.42),(-.8,0,.5),(0,-.2,1)); 
 def e1(s):      # Auntie marches out of the walk-in with the frozen brick held high
     D=kset(s); d=CK.make("auntie"); A.place(d,dict(pos=(FX,FY,0),rot=14,seated=False)); G=ice(s=.92); P0,P1=V(FX+.05,FY-.3,0),V(-2.1,-1.7,0); Z=max(.8,s.len*.75)
     for i in range(int((s.len+.3)/.1)+1):
-        t=i*.1; u=min(1,t/Z); A.zero(d); d.root.location=P0.lerp(P1,u)+V(0,0,.10*abs(math.sin(t*11))*(u<1)); d.root.rotation_euler.z=rad(20*(1-u)+10); w=math.sin(t*11)*(28 if u<1 else 0); d.legs["R"].rotation_euler.x=rad(w); d.legs["L"].rotation_euler.x=rad(-w); d.torso.rotation_euler.x=rad(3); d.head.rotation_euler=RD(-2,0,10*math.sin(t*4)); A.upd(); auntie_hold(d,G,loc(d,0,-.45,5.0)); s.pose(d,t)
-    s.hooks.append(lambda t:(A.upd(),setattr(G,"location",(d.props["handR"].matrix_world.translation+d.props["handL"].matrix_world.translation)/2+V(0,-.05,.12)),setattr(G,"rotation_euler",(0,0,d.root.rotation_euler.z)))); s.puff=[]; talk(s,d,"confused","1305"); s.face_light(d,(-.8,-8,4.6),150); d.root.location=P1; A.upd(); s.face_light(d,(-1.3,-5.7,4.4),110); lamp((-1.9,-5.6,5.3),(-2.1,-1.7,3.9),130); s.camk(0,(-1.4,-6.2,3.9),(-3.2,1,4.2),25); s.camk(1.8,(-1.2,-6.3,3.9),(-2.4,-1,4.2),25)
+        t=i*.1; u=min(1,t/Z); A.zero(d); d.root.location=P0.lerp(P1,u)+V(0,0,.10*abs(math.sin(t*11))*(u<1)); d.root.rotation_euler.z=rad(20*(1-u)+10); w=math.sin(t*11)*(28 if u<1 else 0); d.legs["R"].rotation_euler.x=rad(w); d.legs["L"].rotation_euler.x=rad(-w); d.torso.rotation_euler.x=rad(3); d.head.rotation_euler=RD(-2,0,10*math.sin(t*4)); A.upd(); auntie_hold(d,G,loc(d,0,-.62,5.35)); s.pose(d,t)
+    s.hooks.append(lambda t:(A.upd(),setattr(G,"location",(d.props["handR"].matrix_world.translation+d.props["handL"].matrix_world.translation)/2+V(0,-.05,.50)),setattr(G,"rotation_euler",(0,0,d.root.rotation_euler.z)))); s.puff=[]; talk(s,d,"confused","1305"); s.face_light(d,(-.8,-8,4.6),150); d.root.location=P1; A.upd(); s.face_light(d,(-1.3,-5.7,4.4),110); lamp((-1.9,-5.6,5.3),(-2.1,-1.7,3.9),130); s.camk(0,(-1.4,-6.2,3.9),(-3.2,1,4.2),25); s.camk(1.8,(-1.2,-6.3,3.9),(-2.4,-1,4.2),25)
 def e2(s):      # close: the brick beside her confused face
     D=kset(s); d=CK.make("auntie"); A.place(d,dict(pos=(-2.1,-1.7,0),rot=8,seated=False)); G=ice(s=.92)
     for i in range(12): t=i*.24; k=i%2; A.zero(d); d.torso.rotation_euler=RD(4+2*k,0,0); d.head.rotation_euler=RD(-4,4*(1 if k else -1),(-14,10)[(i//2)%2]); A.upd(); p=loc(d,.05,-1.05,1.72+.06*k); auntie_hold(d,G,p); s.pose(d,t)
@@ -211,13 +211,15 @@ def h2(s):      # midnight, FAFSA sent, smug: one hand goes under the table
     s.face(f,-9,"weak_smile",gaze=(1.5,0)); s.face(f,.6,"proud",gaze=(0,0)); eye=(.5,-4.6,3.9); s.light(eye,(.15,2,3.7),[(.15,1.9,3.9)]); s.camk(0,(.15,-4.4,3.7),(-.36,1.7,3.05),33); s.camk(3,(.10,-4.0,3.7),(-.36,1.7,3.1),33)
 def under(s,envl):
     """below the table, looking up at its underside: two strips of tape, torn through in the middle, nothing left in them"""
-    gone("rest_seat_opp"); g=SK.empty("tapeg",(.20,-.50,TZ-.30)); tp=own("s13_tape","#D5DBE4",.35,"#C3CAD6"); wd=FS.pmat("s13_under","#6B3A1E",.6,.1); SK.block("u_top",(4.2,3.4,.10),(.15,.1,TZ-.10),wd,None,.02); T_=[]
+    gone("rest_seat_opp"); g=SK.empty("tapeg",(.20,-.50,TZ-.30)); tp=own("s13_tape","#EFE3BE",.35,"#E2D3A6"); wd=FS.pmat("s13_under","#6B3A1E",.6,.1); SK.block("u_top",(4.2,3.4,.10),(.15,.1,TZ-.10),wd,None,.02); T_=[]
     def ribbon(n_,pts,w=.13):      # thin strip through these points, lies in the direction of y
         me=bpy.data.meshes.new(n_); N=len(pts); me.from_pydata([(0,0,0)]*(2*N),[],[(i,i+1,N+i+1,N+i) for i in range(N-1)]); me.materials.append(tp); o=bpy.data.objects.new(n_,me); bpy.context.scene.collection.objects.link(o); o.parent=g
         def put(P): me.vertices.foreach_set("co",[c for q in (-w,w) for p in P for c in (p[0],p[1]+q,p[2])]); me.update()
         put(pts); return put
     curl=lambda x,y,d,k=1.: [(x+d*(-.62+.62*u if u<1 else .34*math.sin((u-1)*2.6)),y+.05*max(0,u-1)*k,-.02 if u<1 else -.02-.17*k*(1-math.cos((u-1)*2.6))) for u in [q/6 for q in range(13)]]
     ribbon("tape_a",curl(-.12,-.42,1)); ribbon("tape_b",curl(-.02,.02,1,.7)); ribbon("tape_c",curl(.62,.02,-1,.8)); T_.append(ribbon("tape_d",curl(.62,-.42,-1)))      # the last one is the strip his fingers pull at
+    rd=own("s13_scrap","#D3222A",.45,"#C81E26"); gd=own("s13_scrapg","#F2C14E",.4,"#E8B53A"); jag=[(-.36,-.04),(.30,-.04),(.30,-.13),(.21,-.17),(.16,-.15),(.08,-.25),(.01,-.24),(-.07,-.36),(-.12,-.34),(-.21,-.47),(-.27,-.46),(-.36,-.56)]      # torn corner of the envelope that hung here
+    for m_,y,k,dx,dz in ((gd,-.40,1.10,.0,.01),(rd,-.43,1.,.0,.0)): SK._mesh("scrap",[(.30+dx+x*k,y,z*k+dz) for x,z in jag],[tuple(range(len(jag)))],m_,g)
     P5.lamp("ul","AREA",(1.2,-3.6,1.0),46,(1,.82,.6),1.0,(.3,-.7,1.4)); return g,None,T_
 # ---------------------------------------------------------------- fresh disaster
 def i1(s):      # his hand finds only tape
@@ -233,17 +235,17 @@ def last(s,close):
     K0=[(0,0,0),(T-.35,0,0),(T-.17,.5,0),(T,1,0),(T+.2,1,0),(T+.45,.15,0),(S_-.45,.15,0),(S_-.32,.15,.02),(S_,.15,1),(S_+.8,.15,1),(S_+1.2,.15,.1)] if close==1 else [(q*.4,0,0) for q in range(10)] if not close else [(q*.35,0,.9+.1*(q%2)) for q in range(5)]
     for n,(t,u,k) in enumerate(K0):
         w=(n%2) if close!=1 else 0; A.zero(g); g.torso.rotation_euler=RD(4+4*u+3*w,0,-34+2*w); g.head.rotation_euler=RD(-6*k+3*w*(close==0),(3 if w else -3)*(close==0),-10+4*w*(close==0)); A.upd(); lip=g.head.matrix_world@V(0,-.90,.10)
-        if close==2: hand(g,"L",loc(g,-1.05,-.15,1.35))
-        elif close and t>=T+.3: hand(g,"L",loc(g,-.95,-.55,1.55))
+        if close==2: hand(g,"L",V(-2.05,-.95,1.62))
+        elif close and t>=T+.3: hand(g,"L",V(-1.05,-.50,TZ+.16),(.75,.55,0),(0,0,1),"flat")      # rests on the table
         else: hand(g,"L",H0.lerp(H1,u)+V(0,0,.05*w))
-        hand(g,"R",CT0.lerp(lip+V(0,0,-.40),max(0,k))+HC); s.pose(g,t)
+        hand(g,"R",CT0.lerp(lip+(V(0,0,-.92) if close==2 else V(0,0,-.40)),max(0,k))+HC); s.pose(g,t)
     for t,u in ((0,0),(T-.3,0),(T,1),(T+.25,1),(T+.6,.3),(9,.3)): A.zero(m); m.torso.rotation_euler=RD(2+8*u,0,16*u); m.head.rotation_euler=RD(6,0,24); A.upd(); hand(m,"R",H1+V(-.45,-.12,.20) if u==1 else loc(m,.62,-1.05,2.45),(.8,.4,.2) if u==1 else (0,-.6,.7)); hand(m,"L",loc(m,-1.0,-.25,1.9),(0,-.5,-.6)); s.pose(m,t)
     def go(t):
         A.upd(); a=fist(g,"L"); b=fist(m,"R"); u=sm((t-T+.35)/.35); e.location=a+fw*.24+V(0,0,mix(.34,.0,u)) if t<T+.10 else b+V(.10,-.16,-.30); e.rotation_euler=RD(0,-6,40); [setattr(o,"hide_render",close==2) for o in zs(e) if o.type=="MESH"]
         cp.location=fist(g,"R")-HC if close==2 or t>S_-.33 else CT0
     s.hooks.append(go); s.pose(f,0); s.face(f,-9,"disbelief"); talk(s,g,"serene","1310" if close==2 else "1309"); s.face(g,S_-.05,"sipping_closed"); s.face(g,S_+1.05,"serene"); s.face(m,-9,"satisfied")
     eye=(2.7,-4.6,3.9); s.light(eye,(-1.9,-.2,3.6),[(-2.0,.1,3.8),(-3.2,-2.2,3.8)])
-    if close==2: s.camk(0,(.9,-3.2,3.7),(-2.05,.05,3.25),42); s.camk(2,(.6,-2.8,3.7),(-2.05,.1,3.3),42)
+    if close==2: s.camk(0,(2.7,-4.7,3.9),(-1.0,1.0,3.35),29); s.camk(2,(2.6,-4.55,3.9),(-1.0,1.0,3.38),29)
     elif close: s.camk(0,(2.3,-4.9,3.9),(-2.45,-.75,3.2),30); s.camk(4,(1.9,-4.6,3.9),(-2.45,-.7,3.25),30)
     else: s.camk(0,(2.6,-4.2,3.8),(1.2,2.2,3.6),36); s.camk(.20,(2.6,-4.2,3.8),(-1.60,-.15,3.15),35); s.camk(3,(2.2,-3.7,3.8),(-1.60,-.15,3.2),36)
 def i2(s): last(s,0)
