@@ -1,5 +1,5 @@
 """post11.py EP ZIPDIR KEYDIR [--test] [SHOT..] : filmed zips -> gentle light match with the Blender reference picture + look of Episodes 7 to 10 -> whip blur, black end -> /tmp/eNN/film/SHOT/graded/0001.png
-ZIPDIR has ID.zip (film) or, with --test, ID/0001.jpg.. ; KEYDIR/ID/key.png is the reference. /tmp/film/epNN/tone.json (optional): {"g1": 1.1} brightness by eye per shot"""
+ZIPDIR has ID.zip (film) or, with --test, ID/0001.jpg.. ; KEYDIR/ID/key.png is the reference. /tmp/film/epNN/tone.json (optional): {"g1": 1.1} brightness by eye per shot; {"neutral": ["a2"]} keeps the filmed colors and matches brightness only"""
 import sys, os, io, json, zipfile, glob; import numpy as np; from PIL import Image; from concurrent.futures import ProcessPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H + "/lib", os.environ.get("BEAUTY", "/mnt/user-data/uploads/AI slop for claude/render_work/swarm/look4/BEAUTY")]; import manifest as M, post
 EP, Z, KEY = sys.argv[1:4]; E = M.Episode(EP); TEST = "--test" in sys.argv; W0 = f"/tmp/film/{EP}/"; OUT = lambda s: f"/tmp/e{EP[2:]}/film/{s}/" + ("graded_test/" if TEST else "graded/"); TMP = W0 + "tmp/"; CORR = .6
@@ -11,6 +11,7 @@ def curve(s):
     for c in range(3):
         u, v = np.quantile(a[:, c], q), np.quantile(b[:, c], q); _, p, k = min((np.abs(np.clip(k * u ** p, 0, 1) - v).mean(), p, k) for p in np.linspace(.6, 1.3, 36) for k in np.linspace(.8, 1.3, 26)); y = (1 + (k - 1) * CORR) * x ** (1 + (p - 1) * CORR)
         T += [int(min(255, max(0, round(v * 255)))) for v in np.where(y > .85, .85 + .15 * np.tanh((y - .85) / .15), y)]
+    if s in TONE.get("neutral", []): T = [round((T[i] + T[256 + i] + T[512 + i]) / 3) for i in range(256)] * 3      # one curve for all colors: frost and snow stay white
     g = 1 / TONE.get(s, 1); return [int(round(255 * (v / 255) ** g)) for v in T]
 def one(j):
     s, n, T = j; i = int(os.path.basename(n)[:-4]); t = f"{TMP}{s}_{i}"; raw(s, n).point(T).save(t + ".bmp"); post.grade(t + ".bmp", t + ".png", "look"); im = Image.open(t + ".png").convert("RGB"); im.load(); os.remove(t + ".bmp"); os.remove(t + ".png"); W, Ht = im.size
