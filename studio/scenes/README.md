@@ -5,6 +5,7 @@ Nothing here lowers quality: the final pictures are still filmed and graded as b
 | File | What it does |
 |---|---|
 | `look.py` | Checks every shot, draws test pictures side by side, and puts the mistakes under them in `look/sheet.jpg` |
+| `arms.py EPISODE_FOLDER [SHOT ...]` | Finds arms that flip: names every arm that turns more than 32 degrees between two pictures (`look.py` does not see it; found Mom's broken arm in Episode 17, December 27, 2026). Repair a walk by swinging the shoulder instead of `hand()` |
 | `check.py` | The check itself: rays from the camera, no drawing needed |
 | `fastkit.py` | Keeps finished hands, light guests and fused shapes on disk. Same shapes, same picture |
 | `library/` | Rooms of Episodes 5 to 8, the cast, and the moves, props and effects of Episodes 10 to 13. An episode starts with `from moves import *` |
