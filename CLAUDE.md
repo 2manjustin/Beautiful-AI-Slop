@@ -23,6 +23,8 @@ Load only what the task needs. Do not read whole folders.
 | Mix sound, captions, final video file | skill `assemble-episode` |
 | Title, caption, cover, upload pack, numbers after posting | skill `publish-and-learn` |
 | Start another series | skill `new-project` |
+| Know what people said about a topic in the last 30 days | skill `last30days`, free sources only |
+| Instagram: hook scores, caption check, carousel, stories, profile, week plan, replies, numbers | the `ig-` skills. They never post. For Leo episodes the rulebook and `write-script-notes` win |
 
 ## Rules that always apply
 Full list with evidence: `projects/USER_RULES.md`.

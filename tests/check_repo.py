@@ -6,6 +6,7 @@ ROOT = os.path.abspath(sys.argv[sys.argv.index("--root") + 1] if "--root" in sys
 SKIP_DIRS = {".git", "build", "__pycache__", "node_modules", ".venv", "venv"}
 ARCHIVE = ("migration/inbox/",)                       # read-only sources: stored exactly as they came
 COPIES = ("projects/", "studio/render/")              # may hold byte-exact copies whose old paths point to the PC
+VENDOR = (".claude/skills/last30days/",)             # program by someone else, kept as published: example links, addresses and names in it are not ours
 TEXT = (".md", ".json", ".csv", ".py", ".sh", ".txt", ".srt", ".toml", ".yml", ".yaml", ".html")
 SECRETS = {"private key": r"-----BEGIN [A-Z ]*PRIVATE KEY", "GitHub token": r"gh[pousr]_[A-Za-z0-9]{30,}|github_pat_\w{30,}",
            "cloud key": r"AKIA[0-9A-Z]{16}|AIza[0-9A-Za-z_-]{35}", "API key": r"\bsk-(?:ant-|proj-)?[A-Za-z0-9_-]{24,}|\bhf_[A-Za-z0-9]{30,}|xox[baprs]-[0-9A-Za-z-]{10,}",
@@ -44,7 +45,7 @@ def syntax():
 
 def references():
     tops = {f.split("/")[0] for f in ALL} | {".claude"}; n = 0
-    for f in (x for x in LIVE if x.endswith(".md") and "/chat-recovery/files/" not in x and "/originals/" not in x):
+    for f in (x for x in LIVE if x.endswith(".md") and "/chat-recovery/files/" not in x and "/originals/" not in x and not x.startswith(VENDOR)):
         text = re.sub(r"(?s)```.*?```", "", read(f))
         for m in re.finditer(r"\]\(([^)\s]+)\)", text):
             t = m[1].split("#")[0]
@@ -92,9 +93,9 @@ def privacy():
         if not f.endswith(TEXT): continue
         t = read(f)
         for k, r in SECRETS.items():
-            if re.search(r, t): fail("possible secret", f"{f}: {k}")
+            if re.search(r, t) and not (k == "password in code" and f.startswith(VENDOR)): fail("possible secret", f"{f}: {k}")
         for k, r in PERSONAL.items():
-            if re.search(r, t): fail("personal data", f"{f}: {k}")
+            if re.search(r, t) and not f.startswith(VENDOR): fail("personal data", f"{f}: {k}")
         if not f.startswith(ARCHIVE + COPIES) and re.search(r"Users[/\\]+(?!<|\$|%|you|YOU|\.)[A-Za-z]+[/\\]", t): warn("Windows user name in a path", f)
 
 
