@@ -18,3 +18,5 @@ Shots built on 2026-12-27 from the user's Google Sheet. Lengths are drafts until
 4. Run `studio/scenes/look.py` in `epNN` again, then export with `studio/film` (its README).
 
 Pictures on phones, papers and screens: `node uiNN.js` in the episode folder. Shared props and short hands: `studio/scenes/library/stage.py`.
+
+**Lamps stand still on film.** `export_shot.py` takes every lamp as it is in the middle of the shot. The party lights of ep21 keep one mix of colours, the spotlight of ep23 d1 and the flashlight of ep21 c2 are on from the start, the light from the door in epsp04 h1 stays off. A flash needs a white card in front of the camera (ep27 a1).
