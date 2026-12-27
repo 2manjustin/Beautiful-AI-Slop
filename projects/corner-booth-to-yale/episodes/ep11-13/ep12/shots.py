@@ -97,7 +97,7 @@ def hatch(s,x,y,rot,driver=True):
         if o.type=="MESH":
             for sl in o.material_slots:
                 if sl.material==m: sl.material=g
-    SK.block("hat_back",(1.6,3.9,1.75),(3.35,0,3.05),g,C["body"],.22); SK.block("hat_bw",(.06,2.9,1.0),(4.17,0,3.35),FS.pmat("e11_dark","#33363D",.4,.2),C["body"],.05); SK.block("hat_sun",(1.25,1.7,.05),(.25,-.55,4.70),FS.pmat("e11_dark","#33363D",.4,.2),C["body"],.03)
+    SK.block("hat_back",(1.6,3.9,1.75),(3.35,0,3.05),g,C["body"],.22); SK.block("hat_bw",(.06,2.9,1.0),(4.17,0,3.35),FS.pmat("e11_dark","#33363D",.4,.2),C["body"],.05); SK.block("hat_sun",(1.62,1.36,.17),(.42,-.45,4.83),FS.pmat("e11_dark","#33363D",.4,.2),C["body"],.03)
     [setattr(o,"hide_render",True) for o in C["obj"].children_recursive if "_plate" in o.name]; P7.head(C,1.); P7.brake(C,.4); d=None; A.upd()
     if driver:
         d=CK.make("customer2"); q=P7.seat(C); v=P7.at(C,0,.42)-V(*C["obj"].location); q["pos"]=(q["pos"][0]+v.x,q["pos"][1]+v.y,*q["pos"][2:]); A.place(d,q); A.upd(); P7.ride(C,d); nolegs(d); s.pose(d,0)
@@ -202,7 +202,7 @@ def e1(s):      # the green hatchback spins in
     for i in range(10): t=i*.24; hand(d,"R",P7.at(C,.1,-.6,5.6+.3*(i%2)),(0,.3*(1 if i%2 else -1),1),(-1,0,0)); s.pose(d,t)
     s.hooks.append(lambda t:(lambda p:(P7.place(C,p[0],p[1],p[2]),C["obj"].location.__setitem__(2,.08),P7.roll(C,-t*6,0)))(spin_path(t))); s.face(d,-9,"huge_joy"); eye=(-6,-40,8); s.light(eye,(4,-24,1.5)); s.camk(0,(-4.0,-39.5,8.2),(8.0,-27,1.8),27); s.camk(2.2,(-3.0,-39.0,7.4),(3.9,-23.5,2.2),27)
 def e2(s):      # he waves through the sunroof
-    lot(s,ice=1); C,d=hatch(s,0,0,0,False); d=CK.make("customer2"); A.place(d,dict(pos=(.3,-.45,2.45),rot=-5,seated=False)); nolegs(d); A.upd(); P7.ride(C,d); P7.place(C,3,-25,-60); A.upd()
+    lot(s,ice=1); C,d=hatch(s,0,0,0,False); d=CK.make("customer2"); A.place(d,dict(pos=(.42,-.45,2.80),rot=0,seated=False)); nolegs(d); A.upd(); P7.ride(C,d); P7.place(C,3,-25,-60); A.upd()
     for i in range(12): t=i*.2; a=1 if i%2 else -1; A.zero(d); d.head.rotation_euler=RD(-4,6*a,38-76*sm(t/2.2)); A.upd(); hand(d,"R",loc(d,1.35+.40*a,-.35,4.3),(.3*a,0,1),(0,1,0)); hand(d,"L",loc(d,-1.35,-.25,2.75),(-.3,-1,0)); s.pose(d,t)
     s.hooks.append(lambda t:(P7.place(C,mix(6.0,3.4,min(1,t/2)),mix(-26.5,-25.2,min(1,t/2)),-55+110*sm(t/2.2)),C["obj"].location.__setitem__(2,.08),P7.roll(C,-t*6,0))); talk(s,d,"huge_joy","1205"); eye=(-3,-36,6); s.light(eye,(4,-25,4)); s.face_light(d,(3,-36,7),90); s.camk(0,(1.5,-37.4,7.0),(5.6,-26,4.5),33); s.camk(2.2,(1.2,-36.0,6.8),(3.6,-25.2,4.7),33)
 def bucket(f,q="R"):
@@ -274,15 +274,15 @@ def i1(s):      # the city plow buries the lot
         for o,u,vy,vz,vx in D: tt=T+u; k=t-tt; z=.8+vz*k-9*k*k; o.location=(X(tt)-6.4+vx*k,-24.6+vy*k,z); o.hide_render=not(k>0 and z>0)
     s.hooks.append(go); s.kind="street"; eye=(-5,-46,8); s.light(eye,(-4,-22,2)); s.camk(0,(-2.5,-47,7.2),(-3.6,-20,4.4),30); s.camk(2.2,(-3.0,-44.5,6.8),(-4.0,-20,4.0),30)
 def i2(s):      # the same red shovel, the blade flat into his face
-    m=CK.make("mom"); A.place(m,dict(pos=(-1.45,-2.6,0),rot=36,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(1.35,-2.7,0),rot=-36,seated=False)); q=shovel(); T=s.b.get("shove",1.8); A.zero(f); A.upd(); qa=eul(0,4,216)
-    S0=loc(m,.62,-1.25,2.75); B1=loc(f,-.10,-.90,2.86); H1=loc(m,.50,-1.15,2.55); Z=(H1-B1).normalized(); Y=(loc(f,0,1,0)-loc(f,0,0,0)); Y=(Y-Z*Y.dot(Z)).normalized(); X=Y.cross(Z); qb=Matrix((X,Y,Z)).transposed().to_quaternion(); R1=B1+Z*1.62; U=lambda t:sm((t-T+.30)/.30)
+    m=CK.make("mom"); A.place(m,dict(pos=(-1.45,-2.6,0),rot=36,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(1.35,-2.7,0),rot=-36,seated=False)); q=shovel(); K=.84; q.scale=(K,)*3; T=s.b.get("shove",1.8); A.zero(f); A.upd(); qa=eul(0,4,216)
+    S0=loc(m,.62,-1.25,2.75*K); B1=loc(f,-.10,-1.08,2.62); H1=loc(m,-1.22,-1.02,2.30); Z=(H1-B1).normalized(); Y=(loc(f,0,1,0)-loc(f,0,0,0)); Y=(Y-Z*Y.dot(Z)).normalized(); X=Y.cross(Z); qb=Matrix((X,Y,Z)).transposed().to_quaternion(); R1=B1+Z*1.62*K; U=lambda t:sm((t-T+.30)/.30)
     def sho(t):
         u=U(t); k=.10*math.exp(-(t-T)*7)*math.cos((t-T)*30) if t>T else 0; return qa.slerp(qb,u),S0.lerp(R1,u)+V(.10*math.sin(math.pi*u),-1.0*math.sin(math.pi*u),-.25*math.sin(math.pi*u))+Z*k
     for t in (0,.35,.9,1.6,2.4,3.2,T-.45,T-.30,T-.24,T-.18,T-.12,T-.06,T,T+.1,T+.25,6):
         if t!=0 and t<=0: continue
-        u=U(t); p=.35<=t<=T-.45; w=sm((t-T+.02)/.08); Q,L_=sho(t); A.zero(m); m.torso.rotation_euler=RD(2+10*u,0,0); m.head.rotation_euler=RD(0,0,-34 if p and t<2 else 0); A.upd(); hand(m,"R",L_+Q@V(0,0,mix(-.05,.55,u)),(-.3,-.8,.2))
+        u=U(t); p=.35<=t<=T-.45; w=sm((t-T+.02)/.08); Q,L_=sho(t); A.zero(m); m.torso.rotation_euler=RD(2+10*u,0,0); m.head.rotation_euler=RD(0,0,-34 if p and t<2 else 0); A.upd(); hand(m,"R",L_+Q@V(0,0,mix(.40,.20,u)),(-.3,-.8,.2))
         if p and t<2: A.point_hand(m,"L"); m.set_hand("L","point"); m.reach("L",loc(m,-1.75,-.75,3.1)); m.orient_hand("L",m.root.matrix_world.to_3x3()@V(-1,-.4,.05),(0,0,1))
-        else: hand(m,"L",L_+Q@V(0,0,mix(-.75,1.30,u)),(.3,-.8,.2))
+        else: hand(m,"L",L_+Q@V(0,0,mix(-.30,1.95*K,u**.5)),(.3,-.8,.2))
         s.pose(m,t); A.zero(f); f.torso.rotation_euler.x=rad(2-12*w); f.head.rotation_euler=RD(-6*w,0,20 if p and t<2 else 0); A.upd(); [hand(f,k,loc(f,x*mix(1.1,1.62,w),mix(-.4,-.15,w),mix(1.9,2.7,w)),(0,-.5,-.5) if w<.5 else (x*.4,-.3,.7)) for k,x in (("R",1),("L",-1))]; s.pose(f,t)
     def go(t): Q,L_=sho(t); grip(q,Q,L_,(0,0,0))
     s.hooks.append(go); talk(s,m,"deadpan","1209"); s.face(f,-9,"exhausted"); s.face(f,.5,"disbelief"); s.face(f,T-.22,"terrified"); eye=(0,-9.6,4); s.light(eye,(0,-2.6,3.2),[(-1.4,-2.9,3.8),(1.3,-3.0,4)]); s.camk(0,(.2,-12.6,4.1),(.05,-2.6,2.95),37); s.camk(5,(.3,-11.8,4.0),(.22,-2.6,3.0),37)
