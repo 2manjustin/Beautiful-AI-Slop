@@ -4,8 +4,8 @@ from PIL import Image
 import rules as R
 PUSH, SNAP, SNAP_T, SHAKE_T, SHAKE_PX = (.03, .06), .13, .18, .15, 12
 def plan(E):
-    """moves of every shot in shot seconds. "camera": false in a shot switches them off, "snap": [..] sets own moments (times as everywhere), "focus": [x, y] what the zoom aims at"""
-    out = {c["id"]: dict(push=min(PUSH[1], max(PUSH[0], .025 * c["length"])), snap=[], shake=[], focus=c.get("focus", (.5, .42)), length=c["length"], own=c.get("camera") is False) for c in E.shots}
+    """moves of every shot in shot seconds. "camera": false in a shot switches them off except its own "snap", "snap": [..] sets own moments (times as everywhere), "focus": [x, y] what the zoom aims at"""
+    out = {c["id"]: dict(push=min(PUSH[1], max(PUSH[0], .025 * c["length"])), snap=[], shake=[], focus=c.get("focus", (.5, .42)), length=c["length"], own=c.get("camera") is False, asked=bool(c.get("snap"))) for c in E.shots}
     def at(t, k):
         for c in E.shots:
             if c["start"] - 1e-3 <= t < c["start"] + c["length"] - 1e-3: out[c["id"]][k].append(round(t - c["start"], 4))
@@ -20,7 +20,8 @@ def plan(E):
     return out
 def state(m, t):
     """zoom and shift in pixels at shot second t"""
-    if m["own"]: return 1., 0., 0.
+    if m["own"] and not m["asked"]: return 1., 0., 0.
+    if m["own"]: m = dict(m, push=0, shake=[])      # a shot with its own moves gets only the snap that its table asks for
     z = 1 + m["push"] * min(1, t / max(.1, m["length"]))
     for a in m["snap"]:
         u = max(0, min(1, (t - a) / SNAP_T)); z *= 1 + SNAP * (1 - (1 - u) ** 3)
