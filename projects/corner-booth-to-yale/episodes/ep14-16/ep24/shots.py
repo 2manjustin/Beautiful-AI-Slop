@@ -110,7 +110,7 @@ def b3(s):      # squeezed right next to her
 # ---------------------------------------------------------------- act normal
 def c1(s):      # upright like a robot
     f = seat(s); T = .25; dinner(s)
-    for t, l, y in ((0, 16, -8), (T, 16, -8), (T + .10, -5, 0), (T + .2, 0, 0), (3, 0, 0)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-l * .5, y, 0); A.upd(); rest(f, "L"); rest(f, "R"); s.pose(f, t)
+    play(s, f, [(0, "slump", dict(tilt=-5)), (T, "slump", dict(tilt=-5)), (T + .13, "attention", dict(R="table", L="table", nod=-4)), (T + .55, "attention", dict(R="table", L="table", look=-14)), (T + .95, "attention", dict(R="table", L="table", look=12))])
     s.face(f, -9, "red_dazed"); s.face(f, T, "red_terrified"); s.face(f, T + .5, "red_smile"); eye = (.2, -5, 4.1); s.light(eye, (.15, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (-1.7, -3.8, 2.7), (.15, 1.4, 3.50), 42); s.camk(1.8, (-1.1, -3.0, 2.8), (.15, 1.4, 3.65), 42)
 def wave_(f, s, t, k, b, l=0, near=False): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(0, 3 * b * k, 0); A.upd(); hand(f, "L", loc(f, -.52, -1.05, 2.25), (.4, -.8, 0)) if near else rest(f, "L"); p0 = loc(f, .95, -.75, TZ + .2); hand(f, "R", p0.lerp(loc(f, 1.28 + .16 * b, -.75, 3.55), k), (.30 * b, -.05, 1) if k > .5 else (0, -1, .2), (0, 1, 0) if k > .5 else (0, 0, 1), "slab"); s.pose(f, t)
 def c2(s):      # the hand goes up in jerks, then waves like a machine
@@ -127,19 +127,19 @@ def c3(s):      # still waving; Mom and Grandpa have stopped eating
     for t, z in ((0, 26), (T, 26), (T + .2, 34), (3, 34)): A.zero(m); m.torso.rotation_euler = RD(3 + (3 if t > T else 0), -3, 0); m.head.rotation_euler = RD(-2, 6 if t > T else 0, z); A.upd(); rest(m, "L"); hand(m, "R", loc(m, .22, -1.22, 2.12), (-.6, -.7, 0)); s.pose(m, t)
     s.face(f, -9, "red_grin"); s.face(f, 1.2, "red_uhoh"); s.face(m, -9, "flat"); s.face(m, T + .2, "deadpan"); s.face(g, -9, "satisfied"); s.face(g, T, "flat"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (2.4, -9.9, 5.5), (.18, 1.0, 3.35), 38); s.camk(2.6, (2.0, -9.3, 5.3), (.20, 1.0, 3.42), 38)
 # ---------------------------------------------------------------- questions: closer every time
-def momface(s, line, d0, d1, lean, mood="deadpan"):
+def momface(s, line, d0, d1, beats, mood="deadpan"):
     m = CK.make("mom"); A.place(m, s.S["marks"]["booth4_leo"]); m.root.location.x -= .5
-    for t, u in ((0, 0), (.25, .6), (2, 1)): A.zero(m); m.torso.rotation_euler = RD(lean * u, 5, 0); m.head.rotation_euler = RD(-lean * .7 * u, 6 * u, 10); A.upd(); rest(m, "L"); hand(m, "R", loc(m, .62, -1.0, 2.35), (-.3, -.8, .2)); s.pose(m, t)
+    play(s, m, beats)
     talk(s, m, mood, line); eye = (.2, -5, 4.1); s.light(eye, (-.4, 1.2, 3.7), [(-.4, 1.5, 3.9)]); s.camk(0, (-.36, d0, 4.0), (-.42, 1.2, 3.86), 44); s.camk(1.5, (-.40, d1, 4.0), (-.34, 1.1, 3.88), 44)
-def leoface(s, line, d0, d1, mood):
+def leoface(s, line, d0, d1, mood, beats):
     f = seat(s, .1); shake(f, s, 0, 9, .012)
-    for t, h in ((0, 0), (2, 3)): A.zero(f); f.torso.rotation_euler.x = rad(-3); f.head.rotation_euler = RD(0, 0, -8 + h); A.upd(); rest(f, "L"); rest(f, "R"); s.pose(f, t)
+    play(s, f, beats)
     talk(s, f, mood, line, (-3, 0)); eye = (.1, -5, 4.1); s.light(eye, (.25, 1.4, 3.8), [(.25, 1.7, 3.9)]); s.camk(0, (.2, d0, 4.0), (.25, 1.6, 3.90), 44); s.camk(1.5, (.2, d1, 4.0), (.25, 1.6, 3.92), 44); return f
-def d1(s): momface(s, "2404", -3.8, -2.7, 14)
-def d2(s): leoface(s, "2405", -2.5, -2.2, "red_uhoh")
-def d3(s): momface(s, "2406", -2.4, -2.0, 18); s.C = []; s.camk(0, (.9, -2.5, 2.7), (-.36, 1.1, 3.72), 46); s.camk(1.5, (.7, -2.0, 2.7), (-.34, 1.1, 3.80), 46)
+def d1(s): momface(s, "2404", -4.0, -3.3, [(0, "table", dict(look=8)), (.32, "lean", dict(tilt=5, look=8)), (.85, "lean", dict(tilt=-3, look=4)), (1.3, "point", dict(L="table", look=6))])
+def d2(s): leoface(s, "2405", -5.0, -4.4, "red_uhoh", [(0, "recoil", dict(look=-6)), (.35, "shrug", dict(tilt=5, look=-6)), (.80, "shrug", dict(tilt=-5, look=8)), (1.2, "chest", dict(look=-6))])
+def d3(s): momface(s, "2406", -2.4, -2.0, [(0, "lean", dict(look=6)), (.28, "slam", dict(tilt=6, look=2)), (.75, "slam", dict(tilt=-4, look=8))]); s.C = []; s.camk(0, (.9, -2.5, 2.7), (-.36, 1.1, 3.72), 46); s.camk(1.5, (.7, -2.0, 2.7), (-.34, 1.1, 3.80), 46)
 def d4(s):      # a gulp, then the worst answer
-    f = leoface(s, "2407", -1.7, -1.1, "red_terrified"); s.face(f, -9, "red_uhoh"); m = own("s24_sweat", "#7CC8F2", .25, "#9ED8F8"); D = [E.sphere("sweat", .06, (x, -.63, .7), m, f.head, seg=12) for x in (-.46, .48, -.38)]; [setattr(o, "scale", (.8, .5, 1.3)) for o in D]
+    f = leoface(s, "2407", -1.7, -1.1, "red_terrified", [(0, "table", dict(look=-8)), (.35, "recoil", dict(look=-8)), (.8, "table", dict(look=-4))]); s.face(f, -9, "red_uhoh"); m = own("s24_sweat", "#7CC8F2", .25, "#9ED8F8"); D = [E.sphere("sweat", .06, (x, -.63, .7), m, f.head, seg=12) for x in (-.46, .48, -.38)]; [setattr(o, "scale", (.8, .5, 1.3)) for o in D]
     s.hooks.append(lambda t: [setattr(o, "location", V(o.location.x, -.63, .82 - .60 * ((t * .9 + i * .37) % 1))) for i, o in enumerate(D)])
 # ---------------------------------------------------------------- one bite
 def spoonful(s, f, t, k, h=0): A.zero(f); f.torso.rotation_euler.x = rad(8 - 4 * k); f.head.rotation_euler = RD(6 - 6 * k + h, 0, 0); A.upd(); hand(f, "R", V(.95, .15, 2.75).lerp(f.head.matrix_world @ V(.84, -.70, .19), k), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", V(-.62, .35, TZ + .34), (.7, -.5, 0), (0, 0, 1)); s.pose(f, t)
@@ -205,8 +205,8 @@ def h1(s):      # the most suspicious sentence of all: arms wide open
     play(s, f, [(0, "stand", dict(nod=4)), (.26, "recoil", dict(look=-8)), (.52, "shrug", dict(tilt=5)), (1.00, "shrug", dict(tilt=-6, look=10, turn=6)), (1.42, "chest", dict(tilt=5, dy=-.15))])
     talk(s, f, "red_grin", "2411"); eye = (.2, -6, 4.3); s.light(eye, (0, 1, 3.6)); s.camk(0, (.25, -5.6, 4.3), (0, 1.1, 3.66), 42); s.camk(2.2, (.1, -4.7, 4.2), (0, 1.1, 3.74), 42)
 def h3(s):      # the second half, very close: the smile that nobody believes
-    f = leok(s, 0, 1.2); [(A.zero(f), setattr(f.head, "rotation_euler", RD(-2, 5, h)), A.upd(), [hand(f, q, loc(f, x * 1.18, -.95, 3.05), (x * .30, -.45, .8), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))], s.pose(f, t)) for t, h in ((0, 0), (.5, 5), (3, -3))]
-    talk(s, f, "red_grin", "2411"); eye = (.2, -5, 4.3); s.light(eye, (0, 1, 3.8)); s.camk(0, (.15, -3.0, 4.2), (0, 1.1, 3.76), 42); s.camk(1.8, (.10, -2.3, 4.2), (0, 1.1, 3.78), 42)
+    f = leok(s, 0, 1.2); play(s, f, [(0, "chest", dict(tilt=5)), (.40, "shrug", dict(tilt=-5, look=6)), (.95, "chest", dict(tilt=5, look=-5, nod=5))])
+    talk(s, f, "red_grin", "2411"); eye = (.2, -5, 4.3); s.light(eye, (0, 1, 3.8)); s.camk(0, (.15, -5.6, 4.2), (0, 1.1, 3.76), 42); s.camk(1.8, (.10, -4.8, 4.2), (0, 1.1, 3.78), 42)
 def h2(s):      # she says it the only way she can
     m = CK.make("mom"); A.place(m, dict(pos=(0, 1.35, 0), rot=0, seated=False)); T = s.b.get("give", .25); g = fruit("fruit", .92)
     for t, u in ((0, 0), (T, 0), (T + .22, 1.05), (T + .4, 1), (3, 1)): A.zero(m); m.torso.rotation_euler.x = rad(2 + 5 * u); m.head.rotation_euler = RD(0, 5, 4 - 6 * u); A.upd(); [hand(m, q, loc(m, x * .82, -.70 - .45 * u, 2.46 + .18 * u), (-x * .35, -.8, .15), (0, 0, 1)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
@@ -214,7 +214,7 @@ def h2(s):      # she says it the only way she can
 # ---------------------------------------------------------------- fresh disaster
 def i1(s):      # passed: both fists up
     f = seat(s); L0 = f.root.location.copy(); T = s.b.get("fists", .4); fr = fruit("fruit", .8); fr.location = (.15, -.25, TZ)
-    for t, l, a, z in ((0, 3, 0, 0), (T - .08, 8, 0, 0), (T + .10, -8, 1, .35), (T + .30, -4, 1, 0), (T + .5, -7, 1, .22), (T + .7, -4, 1, 0), (2, -4, 1, 0)): A.zero(f); f.root.location = L0 + V(0, 0, z); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-l * .5, 0, 0); A.upd(); [hand(f, q, loc(f, x * (.95 if not a else 1.25), -.8 if not a else -.35, 2.2 if not a else 4.15), (0, -.6, .6) if not a else (0, 0, 1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
+    play(s, f, [(0, "lean"), (T - .10, "slump", dict(nod=-8)), (T + .10, "throw", dict(amount=1.3)), (T + .40, "fists", dict(tilt=6)), (T + .62, "throw", dict(tilt=-6)), (T + .92, "fists", dict(tilt=-6)), (T + 1.14, "throw", dict(tilt=5))])
     s.face(f, -9, "red_disbelief"); talk(s, f, "red_huge_joy", "2413", frm=T - .1); eye = (.3, -6.4, 4.1); s.light(eye, (.15, 1.4, 3.8), [(.15, 1.8, 3.9)]); s.camk(0, (.4, -5.0, 4.1), (.15, 1.4, 3.72), 38); s.camk(T, (.4, -5.8, 4.1), (.15, 1.4, 3.9), 36); s.camk(1.6, (.35, -6.0, 4.1), (.15, 1.4, 3.92), 36)
 def last(s, two):
     f = seat(s); g = red(CK.make("grandpa")); A.place(g, s.S["marks"]["booth4_left"]); fo = foil("foil", .95 if not two else .82, 1., half=2 if not two else 0, brownie=False, tape=not two); fo.location = (-1.02, -.40, TZ); fo.rotation_euler.z = rad(40); c = cake("half", 2); cp = P7.tea_cup("cup"); B = s.b.get("bite", .8); S_ = s.b.get("sip", .05); W = s.b.get("wide", .45)

@@ -120,7 +120,7 @@ def crowd(L_, mood="grin"):
 # ---------------------------------------------------------------- hook
 def a1(s):      # Mom's shears close on Leo's fringe, the lock falls
     T, Q = s.b.get("whip", .5), s.b.get("snip", .12); f = CK.make("leo"); bowl(f); A.place(f, dict(pos=(-.30, -2.35, 0), rot=6, seated=False)); m = CK.make("mom"); A.place(m, dict(pos=(3.05, -2.2, 0), rot=-40, seated=False)); g, st = shears("sh", "#D8262C", 1.0, metal=.1); tf = tuft("lock", .62, 9, 3)
-    for t in (0, 2): A.zero(f); f.torso.rotation_euler.x = rad(2); f.head.rotation_euler = RD(0, 0, 0); A.upd(); [hand(f, q, loc(f, x * 1.1, -.35, 1.75), (0, -.3, -1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
+    for t, u in ((0, 0), (Q + .02, 0), (Q + .15, 1), (Q + .32, .8)): A.zero(f); f.torso.rotation_euler = RD(2 - 7 * u, -4 * u, 0); f.head.rotation_euler = RD(3 * u, -3 * u, 0); A.upd(); [hand(f, q, loc(f, x * (1.1 + .05 * u), -.35 - .45 * u, 1.75 + .95 * u), (0, -.4, -1 + 1.8 * u)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)      # he flinches at the snip
     for t in (0, 2): A.zero(m); m.torso.rotation_euler = RD(4, 0, 0); A.upd(); hand(m, "L", V(1.68, -3.42, 4.14), (-1, -.1, .15), (0, -.2, 1)); hand(m, "R", loc(m, 1.0, -.4, 1.9), (0, -.4, -1)); s.pose(m, t)
     def go(t):
         k = sm((t - Q) / .07); st(mix(26, 0, k)); g.location = V(1.02, -3.52, mix(4.36, 4.14, k)); g.rotation_euler = RD(4, -84, 0); u = max(0, t - Q - .04); tf.location = V(-.62 - .1 * u, -3.36, 4.16 - 6 * u * u); tf.rotation_euler = RD(176 + 60 * u, -8 + 120 * u, 0)
