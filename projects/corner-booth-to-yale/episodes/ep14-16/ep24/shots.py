@@ -102,6 +102,10 @@ def c2(s):      # the hand goes up in jerks, then waves like a machine
     f = seat(s); T = s.b.get("up", .15); dinner(s); wave_(f, s, 0, 0, 0); wave_(f, s, T, 0, 0); wave_(f, s, T + .12, .55, 0); wave_(f, s, T + .30, .55, 0); wave_(f, s, T + .42, 1, 0)
     for i in range(12): wave_(f, s, T + .60 + i * .18, 1, (-1) ** i)
     s.face(f, -9, "red_smile"); s.face(f, T + .42, "red_grin"); s.face(f, 1.3, "red_uhoh"); s.face(f, 1.7, "red_grin"); eye = (.2, -6, 4.1); s.light(eye, (.4, 1.3, 3.7), [(.15, 1.7, 3.9)]); s.camk(0, (.45, -4.8, 4.1), (.38, 1.2, 3.68), 38); s.camk(2.4, (.4, -4.0, 4.1), (.38, 1.2, 3.72), 38)
+def c4(s):      # close: the hand beside his face will not stop, his eyes follow it
+    f = seat(s); [wave_(f, s, i * .18, 1, (-1) ** i) for i in range(16)]; s.face(f, -9, "red_grin")
+    for i in range(6): s.face(f, .25 + i * .36, "red_uhoh" if i % 3 == 1 else "red_grin", None, (4 if i % 2 else 7, 2))
+    eye = (.3, -5, 4.1); s.light(eye, (.4, 1.4, 3.8), [(.15, 1.7, 3.9)]); s.camk(0, (.80, -3.5, 4.0), (.72, 1.3, 3.70), 42); s.camk(2.4, (.76, -2.9, 4.0), (.70, 1.3, 3.72), 42)
 def c3(s):      # still waving; Mom and Grandpa have stopped eating
     f, m, g = family(s, .95, -.80); T = s.b.get("look", .35); dinner(s)
     for i in range(16): wave_(f, s, i * .18, 1, (-1) ** i)
