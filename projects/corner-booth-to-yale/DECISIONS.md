@@ -30,6 +30,11 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Episodes 11 and 12 open with the words of the script file "Episodes 1 to 19"; all other lines are the same in both versions | confirmed: the user picked "Opening from the file" | thread of Episodes 11 to 13, 2026-12-26 04:51 UTC |
 | Episode 13 opens with the words of the same file | Claude, following the choice for 11 and 12 | 2026-12-26 |
 | Scenes built in Blender, filmed in Roblox Studio on the PC ("lets keep making it the new way") | confirmed | project chat, 2026-12-26 04:25 UTC |
+| Auntie of Episode 13 looks like `episodes/ep11-13/auntie/approved.png` | confirmed: "Yes, use this Auntie" | thread of Episodes 11 to 13, 2026-12-26 06:36 UTC |
+| Covers: Episode 11 = B "50 ORDERS. 2% BATTERY.", Episode 12 = A "SNOW DAY? NOT FOR ME." (`episodes/ep11-13/publishing/ep11_B.jpg`, `ep12_A.jpg`) | confirmed: "11 B and 12A" | project chat, 2026-12-26 07:28 UTC |
+| Voice of Auntie in Episode 13 = version 4, take `1305_aun_qd` (`episodes/ep11-13/auntie/voice_line_1305.wav`) | confirmed: "Do aunie voice 4" | thread of Episodes 11 to 13, 2026-12-26 07:55 UTC |
+| New numbers: Midnight Rush = SP-01 (was 11), Snow Day? Open. = SP-02 (was 12), Red Envelope Tax = SP-03 (was 13) | confirmed: "Use htese as refrence and relabel the episodes of what we have so far" | project chat, 2026-12-26 15:58 UTC |
+| SP-01, SP-02, SP-03: lines 1 and 2 follow the user's script file of 2026-12-26 (all other lines are the same); the old recordings are kept | Claude's choice from the user's file, not yet confirmed by the user; tell them with the finished films | project chat, 2026-12-26 15:59 UTC |
 | All production paused until "continue". Copying or uploading files is not a restart | confirmed | EXP-02-D-028, CHAT-VIDEO-01 |
 | Copying the big Blender work folder: "Not now" | confirmed; a delay, not a no | CHAT-VOICE-01 |
 

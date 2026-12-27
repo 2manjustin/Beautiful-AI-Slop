@@ -30,7 +30,7 @@ def shake(f,s,t0,t1,amp=.03,step=1/12,seed=1):
     """trembling: small random offsets of the whole figure"""
     r=random.Random(seed); K_=[(r.uniform(-amp,amp),r.uniform(-amp,amp)) for _ in range(99)]
     def go(t):
-        if t0<=t<t1: a=K_[int((t-t0)/step)]; f.root.location=f.root.location+V(a[0],a[1],0)
+        if t0<=t<t1: k=(t-t0)/step; i=int(k)%98; u=(1-math.cos(math.pi*(k-int(k))))/2; a=[x+(y-x)*u for x,y in zip(K_[i],K_[i+1])]; f.root.location=f.root.location+V(a[0],a[1],0)      # glides, never jumps: a jump inside one picture doubles the face
     s.hooks.append(go)
 # ---------------------------------------------------------------- props
 def own(n,c,e,base): return P7.own_glow(n,c,e,base)
@@ -75,8 +75,8 @@ def brick(cord=True,name="brick"):
 def cord(name="cord",L_=2.2):
     """loose cable that hangs from the hand: root = the plug end in the hand, swings around it"""
     g=SK.empty(name,(0,0,0)); w=FS.pmat("e11_white","#F3F3F0",.35,.25); dk=FS.pmat("e11_dark","#33363D",.4,.2)
-    SK.block(name+"_plug",(.26,.17,.36),(0,0,-.22),w,g,.05); SK.block(name+"_tip",(.14,.09,.16),(0,0,-.46),FS.pmat("kit_steel","#B9BBC0",.25,.2,metallic=.8),g,.02)
-    [setattr(o,"location",o.location+V(0,0,-.95)) for o in g.children]; tube(name+"_c",[(0,0,-1.0),(.06,0,-.62),(-.03,0,-.25),(0,0,.10),(-.12,.03,.36),(-.34,.05,.40),(-.52,.06,.18),(-.60,.07,-.25),(-.48,.08,-.75),(-.44,.08,-1.25),(-.56,.08,-1.75),(-.72,.08,-L_)],.045,w,g); return g
+    SK.block(name+"_plug",(.20,.15,.34),(0,0,-.22),dk,g,.05); SK.block(name+"_tip",(.13,.07,.18),(0,0,-.46),FS.pmat("kit_steel","#B9BBC0",.25,.2,metallic=.8),g,.02)
+    [setattr(o,"location",o.location+V(0,0,-.35)) for o in g.children]; tube(name+"_c",[(0,0,-.39),(.03,0,-.25),(0,0,-.05),(0,0,.14),(-.12,.03,.36),(-.34,.05,.40),(-.52,.06,.18),(-.60,.07,-.25),(-.48,.08,-.75),(-.44,.08,-1.25),(-.56,.08,-1.75),(-.72,.08,-L_)],.045,w,g); return g
 def tenner(name="ten"):
     im=Image.new("RGB",(1290,600),(222,236,214)); d=ImageDraw.Draw(im); d.rounded_rectangle([18,18,1271,581],24,outline=(38,110,62),width=22); d.ellipse([430,90,860,510],outline=(38,110,62),width=14); f=ImageFont.truetype(IX,300); d.text((645,300),"$10",(24,92,48),f,anchor="mm")
     f=ImageFont.truetype(IX,120); [d.text(p,"10",(24,92,48),f,anchor="mm") for p in ((130,110),(1160,110),(130,490),(1160,490))]; p=SCR%"ten"; im.save(p)
@@ -148,7 +148,7 @@ def b3(s):      # the wall of white bags comes down on Booth Four, fireworks in 
         if a: [hand(f,q,loc(f,x*1.25,-.75,3.55+.1*math.sin(t*9)),(x*.2,-.2,1),(0,1,0)) for q,x in (("R",1),("L",-1))]
         s.pose(f,t)
     s.face(f,-9,"terrified_shout"); r=random.Random(4); P=[(-1.35,.1,TZ),(-.55,-.75,TZ),(.45,-.85,TZ),(1.35,-.1,TZ),(-1.05,-.5,TZ+.95),(-.1,-.75,TZ+.95),(.95,-.6,TZ+.95),(-1.45,.6,TZ+.92),(1.5,.7,TZ),(-.6,-.62,TZ+1.88),(.5,-.75,TZ+1.88),(1.45,.25,TZ+.95)]
-    for i,(o,p) in enumerate(zip(rows(P,s=.82),P)): s.hooks.append(drop(o,-.30+.075*i,(p[0]*1.25,p[1]-.1,p[2]+3.4+.2*(i%3)),p,30,(r.uniform(-50,50),r.uniform(-40,40),r.uniform(-60,60)),.07,(0,0,r.uniform(-18,18))))
+    for i,(o,p) in enumerate(zip(rows(P,s=.82),P)): s.hooks.append(drop(o,-.95+.10*i,(p[0]*1.25,p[1]-.1,p[2]+3.4+.2*(i%3)),p,30,(r.uniform(-50,50),r.uniform(-40,40),r.uniform(-60,60)),.07,(0,0,r.uniform(-18,18))))
     eye=(.5,-7.2,4.6); s.light(eye,(.6,1.6,3.3),[(.15,1.7,3.9),(2.6,3.2,4.4)]); s.camk(0,(.9,-7.4,4.7),(1.05,1.5,3.7),31); s.camk(1.2,(.75,-6.7,4.6),(1.05,1.5,3.75),31)
 def b2(s):      # friends partying on the phone in his hand
     f=seat(s); p=K.get("phone",id="ph",picture=SCR%"party"); p.scale=(1.5,)*3; f.torso.rotation_euler.x=rad(4); f.head.rotation_euler=RD(12,0,-4)
@@ -156,41 +156,43 @@ def b2(s):      # friends partying on the phone in his hand
     s.hooks.append(lambda t:(setattr(p,"location",V(.16,.36,2.02+.05*sm(t/1.8))),setattr(p,"rotation_euler",RD(-6,0,-3)))); s.face(f,-9,"sad",None,(0,-2)); eye=(.2,-5,4); s.light(eye,(.15,1.2,3.4),[(.15,1.9,3.9)]); s.camk(0,(.25,-3.0,3.5),(.15,1,3.35),46); s.camk(1.6,(.2,-2.3,3.35),(.15,1,3.2),46)
 def b1(s):      # YALE SCHOLARSHIP CLOSES 12:00 AM under fifty bags; the printer keeps going
     g,sp=lap("closes",at_=(.15,.80,TZ)); P=[(-1.35,.35,TZ),(1.65,.35,TZ),(-1.45,-.45,TZ),(1.75,-.45,TZ),(-.75,-.75,TZ),(.15,-.85,TZ),(1.05,-.75,TZ),(-1.35,.1,TZ+.93),(1.65,.1,TZ+.93),(-.8,-.7,TZ+.93),(.15,-.8,TZ+.93),(1.1,-.7,TZ+.93),(-1.0,-.45,TZ+1.86),(-.1,-.6,TZ+1.86),(.75,-.55,TZ+1.86),(1.55,-.35,TZ+1.86),(-.5,-.5,TZ+2.79),(.45,-.5,TZ+2.79),(1.25,-.45,TZ+2.79),(-1.35,1.02,TZ),(1.72,1.05,TZ)]
-    O=rows(P,s=.80,seed=8); [s.hooks.append(drop(o,t0,(p[0],p[1],p[2]+2.6),p,26,(20,15,40),.06,(0,0,8))) for o,p,t0 in ((O[17],P[17],.25),(O[16],P[16],.65),(O[20],P[20],1.05))]
+    P=[(*p,180) for p in P]; O=rows(P,s=.80,seed=8); [s.hooks.append(drop(o,t0,(p[0],p[1],p[2]+2.6),p[:3],26,(20,15,220),.06,(0,0,188))) for o,p,t0 in ((O[17],P[17],.25),(O[16],P[16],.65),(O[20],P[20],1.05))]
     eye=(.2,5.2,4.4); s.light(eye,(.15,.2,2.8),[(.15,.3,2.4)]); s.camk(0,(.45,4.45,3.7),(.15,.5,2.95),40); s.camk(3.0,(.25,3.7,3.35),(.15,.5,2.70),40)
 MP=(-9.35,3.05); LP=(-11.7,1.35)
 def pair(s):
     f=CK.make("leo"); A.place(f,dict(pos=(LP[0],LP[1],0),rot=82,seated=False)); m=CK.make("mei"); A.place(m,dict(pos=(MP[0],MP[1],.55),rot=38,seated=False)); SK.block("stool_box",(1.5,1.3,.55),(MP[0],MP[1],.275),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.05); specs(m); return f,m
 def c1(s):      # $10 slapped into Mei's hand
-    f,m=pair(s); n=tenner(); T=s.b.get("slap",.30); H=V(-10.15,1.95,2.95); f.torso.rotation_euler.x=rad(3); hand(f,"R",loc(f,1.0,-.9,3.7),(1,0,.6)); hand(f,"L",loc(f,-1.0,-.8,2.6),(1,0,0)); s.pose(f,0); hand(m,"R",H+V(.12,.18,-.12),(-.5,-.8,0),(0,0,-1),"flat"); hand(m,"L",loc(m,-.85,-.35,1.5),(0,-.4,-1),(0,-1,0)); m.head.rotation_euler=RD(-8,0,-10); s.pose(m,0)
-    for t,dz,l in ((T,0,14),(T+.10,.04,13),(T+.7,.02,14),(2.4,.03,13)): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler.x=rad(-6); A.upd(); hand(f,"R",H+V(-.10,-.12,.24+dz),(.6,.7,-.2),(-.2,0,1)); hand(f,"L",loc(f,-1.3,-.7,2.5+.4*(t>T+.2)),(-.6,-.5,0)); s.pose(f,t)
-    hand(m,"R",H+V(.10,.16,-.22),(-.5,-.8,0),(0,0,-1),"flat"); s.pose(m,T+.03); hand(m,"R",H+V(.12,.18,-.10),(-.5,-.8,0),(0,0,-1),"flat"); s.pose(m,T+.18); s.pose(m,2.4)
+    f,m=pair(s); n=tenner(); T=s.b.get("slap",.30); H=V(-10.15,1.95,2.95); f.torso.rotation_euler.x=rad(3); hand(f,"R",loc(f,1.0,-.9,3.7),(1,0,.6)); hand(f,"L",loc(f,-1.0,-.8,2.6),(1,0,0)); s.pose(f,0); hand(m,"R",loc(m,.85,-.35,1.5),(0,-.4,-1),(0,-1,0)); hand(m,"L",H+V(.34,.20,-.36),(-.3,-.9,0),(0,0,1),"flat"); m.head.rotation_euler=RD(-8,0,-10); s.pose(m,0)
+    for t,dz,l in ((T,0,14),(T+.10,.04,13),(T+.7,.02,14),(2.4,.03,13)): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler.x=rad(-6); A.upd(); hand(f,"R",H+V(-.05,-.50,.02+dz),(.3,.95,-.2),(-.2,0,1)); hand(f,"L",loc(f,-1.3,-.7,2.5+.4*(t>T+.2)),(-.6,-.5,0)); s.pose(f,t)
+    hand(m,"L",H+V(.34,.20,-.50),(-.3,-.9,0),(0,0,1),"flat"); s.pose(m,T+.03); hand(m,"L",H+V(.34,.20,-.36),(-.3,-.9,0),(0,0,1),"flat"); s.pose(m,T+.18); s.pose(m,2.4)
     def note(t):
-        A.upd(); a=f.props["handR"].matrix_world.translation; b=m.props["handR"].matrix_world.translation; n.matrix_world=Matrix.Translation((a if t<T else (a+b)/2)+V(.32,-.42,-.45 if t<T else -.28))@Matrix.Rotation(rad(90),4,"Z")@Matrix.Rotation(rad(-14),4,"X")
+        A.upd(); a=f.props["handR"].matrix_world.translation; b=m.props["handR"].matrix_world.translation; n.matrix_world=Matrix.Translation(a+V(.70,.24,-.30 if t<T else -.24))@Matrix.Rotation(rad(90),4,"Z")@Matrix.Rotation(rad(-14),4,"X")
     s.hooks.append(note); talk(s,f,"frantic","1103"); s.face(m,-9,"smile"); s.face(m,T,"surprised" if "surprised" in CF.MOODS else "shock"); s.face(m,T+.35,"huge_grin")
     rows([(-10.75,-.35,CT,90),(-10.75,-1.3,CT,90),(-10.75,-.8,CT+.93,90),(-10.75,-2.2,CT,90)],s=.8); eye=(-4.4,2.0,4.4); s.light(eye,(-10.6,2.1,3.4),[(-11.4,1.4,4.3),(-9.5,3,3.8)]); s.camk(0,(-3.9,2.3,4.3),(-10.4,2.42,3.35),35); s.camk(2.2,(-4.7,2.3,4.25),(-10.4,2.42,3.42),35)
 def c2(s):      # points at the wall of bags
     f,m=pair(s); P=[(-10.75,y,CT+.93*k,90) for k in range(3) for y in (-.25,-1.12,-2.0)]; rows(P,s=.80)
     for i in range(12):
         t=i*.18; A.zero(f); f.torso.rotation_euler=RD(10+4*(i%2),0,-10); f.head.rotation_euler=RD(-4,0,22 if i%4<2 else -16); A.upd(); A.point_hand(f,"L"); f.set_hand("L","point"); f.reach("L",V(-10.35,.55-.25*(i%2),3.0+.10*(i%2))); f.orient_hand("L",(.1,-1,-.1),(0,0,1)); hand(f,"R",loc(f,1.25,-.55,2.5),(0,-1,0)); s.pose(f,t)
-    A.zero(m); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.2,1),(0,1,0)); hand(m,"L",loc(m,-.95,-.45,1.9),(0,-.2,1),(0,1,0)); s.pose(m,0); s.pose(m,3); s.face(m,-9,"huge_grin"); talk(s,f,"shouting","1103"); eye=(-4.6,1.2,4.2); s.light(eye,(-10.8,.6,3.4),[(-11.4,1.4,4.3),(-9.5,3,3.8)]); s.camk(0,(-3.9,1.3,4.35),(-10.7,1.45,3.45),34); s.camk(2.4,(-4.4,1.3,4.3),(-10.7,1.45,3.5),34)
+    A.zero(m); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.2,1),(0,1,0)); hand(m,"L",loc(m,-.95,-.45,1.9),(0,-.2,1),(0,1,0)); s.pose(m,0); s.pose(m,3); s.face(m,-9,"huge_grin"); talk(s,f,"shouting","1103"); eye=(-4.6,1.2,4.2); s.light(eye,(-10.8,.6,3.4),[(-11.4,1.4,4.3),(-9.5,3,3.8)]); s.camk(0,(-3.7,.75,4.35),(-10.7,.95,3.45),36); s.camk(2.4,(-4.2,.75,4.3),(-10.7,.95,3.5),36)
 def d1(s):      # the brick goes in, CLACK
     m=CK.make("mei"); A.place(m,dict(pos=(-11.85,1.75,1.75),rot=90,seated=False)); specs(m); G=bag("b412",(-10.72,1.75,CT),90,.86,False,"412"); b=brick(); st,cl=stapler(); T0=s.b.get("in",.42); T=s.b.get("clack",1.0); top=CT+.99
-    for t,z,h in ((0,.40,0),(.18,.75,0),(T0,.45,8),(T0+.12,.75,0),(T-.18,.62,0),(T,.30,12),(T+.10,.46,2),(2.2,.42,0)):
-        A.zero(m); m.torso.rotation_euler.x=rad(6+h*.5); m.head.rotation_euler.x=rad(4+h*.4); A.upd(); c=V(-10.85,.45 if t<.1 else .95 if t<.3 else 1.75,top+z); hand(m,"R",c+V(-.05,.10 if t<T0+.05 else .30,0) if t<=T0 else V(-10.8,2.05+max(0,z-.46)*2.6,top+min(z,.5)),(1,0,-.4)); hand(m,"L",V(-10.9,1.15,CT+.95),(1,.3,0),(0,-1,0)); s.pose(m,t)
+    for t,y,z,h in ((0,2.72,.72,0),(.22,2.70,.86,-4),(.45,2.72,.74,0),(T0-.34,2.68,.74,0),(T0-.15,1.88,.76,-6),(T0-.08,1.88,.72,-4),(T0+.04,1.88,.34,6),(T0+.14,2.35,.62,2),(T0+.22,2.10,.70,2),(T,1.95,.30,12),(T+.10,1.95,.46,2),(2.2,1.95,.42,0)):
+        A.zero(m); m.torso.rotation_euler.x=rad(4+(h if h>0 else 2.2*h)*.5); m.head.rotation_euler=RD(4+h*.6,0,14 if t<T0-.3 else 0); A.upd(); hand(m,"R",V(-10.88,y,top+z),(1,0,-.4)); hand(m,"L",V(-10.9,1.15,CT+.95),(1,.3,0),(0,-1,0)); s.pose(m,t)
     def go(t):
         A.upd(); p=m.props["handR"].matrix_world.translation; 
-        if t<T0: b.location=(p.x+.18,p.y-.12,p.z-.55); st.location=(-10.7,3.1,CT); st.rotation_euler=(0,0,rad(70)); b.rotation_euler=RD(0,0,90)
-        else: b.location=(-10.72,1.75,max(CT+.2,p.z-.5-9*(t-T0))); [setattr(o,"hide_render",t>T0+.15) for o in b.children]
+        if t<T0: b.location=(mix(-10.86,-10.70,min(1,max(0,(p.y-1.9)/.6))),p.y-.10,p.z-.60); st.location=(-10.7,3.1,CT); st.rotation_euler=(0,0,rad(70)); b.rotation_euler=RD(0,0,90)
+        else: b.location=(-10.86,1.76,max(CT+.2,p.z-.6-9*(t-T0)))
+        [setattr(o,"hide_render",t>T0+.10 or ("_c" in o.name and b.location.z<top+.12)) for o in b.children]
         if t>T0+.10: st.location=(-10.72,1.95,max(top-.03,p.z-.42)); st.rotation_euler=RD(0,0,180)
         cl(1 if T-.02<=t<T+.12 else 0)
     s.hooks.append(go); talk(s,m,"huge_grin","1104"); rows([(-10.75,3.5,CT,90),(-10.75,0,CT,90)],s=.8); eye=(-5.6,1.7,4.6); s.light(eye,(-11,1.7,3.6),[(-11.4,1.75,4.6)]); s.camk(0,(-5.2,1.0,5.4),(-11,1.75,3.85),38); s.camk(1.6,(-5.9,1.3,5.3),(-11,1.75,3.85),38)
 def d2(s):      # out of the door into the customer's hands, seen from the pavement
+    sw=FS.pmat("e11_pave","#8E8A86",.85,.03); [SK.block(f"pave{i}",(3.92,3.62,.05),(-15.4+4*(i%4),-15.24-3.7*(i//4),.012),sw,None,.015) for i in range(8)]; SK.block("pave_r",(24,7,.03),(-8,-24.4,.008),FS.pmat("e11_asph","#3B3D44",.9,.02),None,0)      # concrete instead of the diner floor
     PL.front_door(s.S); PL.outside(s.S); PL.door_open(s.S,112); m=CK.make("mei"); A.place(m,dict(pos=(-6.30,-15.0,0),rot=-52,seated=False)); specs(m); c=CK.make("customer1"); A.place(c,dict(pos=(-9.40,-15.1,0),rot=58,seated=False)); G=bag("b412",(0,0,0),0,.92,False,"412"); T=s.b.get("give",.45)
     P0,P1=V(-7.30,-15.7,1.9),V(-7.90,-15.85,2.2)
     for t,u in ((0,-1.),(T,1.),(T+.12,1.),(T+.5,2.),(2.4,2.)):
         A.zero(m); m.root.location=V(-6.30,-15.0,0)+V(.75,.35,0)*max(0,-u); m.torso.rotation_euler.x=rad(6 if 0<u<2 else 0); A.upd(); q0=P0.lerp(P1,max(0,min(1,(u+1)/2)))+V(.75,.35,0)*max(0,-u)
-        if u<2: [hand(m,q,q0+V(.50,.10*x,.45-.2*(x<0)),(-1,-.3,0),(0,0,1)) for q,x in (("R",1),("L",-1))]
+        if u<2: [hand(m,q,q0+V(.50,.16*x,.12-.10*(x<0)),(-1,-.3,0),(0,0,1)) for q,x in (("R",1),("L",-1))]
         else: hand(m,"R",loc(m,.55,-.75,3.1),(0,0,1),(0,1,0),"flat"); hand(m,"L",loc(m,-.9,-.2,1.5))
         s.pose(m,t); A.zero(c); [hand(c,q,(P1 if u>-1 else P1+V(-.35,0,-.4))+V(-.55,.12*x,.45-.2*(x<0))+(V(-.45,.05,.1) if u==2 else V(0,0,0)),(1,-.3,0),(0,0,1)) for q,x in (("R",1),("L",-1))]; s.pose(c,t)
     s.hooks.append(lambda t:(setattr(G,"location",(P0+V(.75,.35,0)).lerp(P1,sm(t/T)) if t<T+.12 else P1.lerp(P1+V(-.45,.05,.1),sm((t-T-.12)/.38))),setattr(G,"rotation_euler",RD(0,0,12))))
@@ -213,7 +215,7 @@ def e2(s):      # 1%
     g,sp=lap("batt1a",pics=("batt1b",)); blink(s,sp,"batt1a","batt1b",.30,.18); s.light((.15,3.6,3.3),(.15,.6,2.4),[]); s.camk(0,(-.05,2.75,3.0),(.15,.45,2.42),46); s.camk(.9,(.12,2.5,2.9),(.15,.45,2.42),44)
 def e3(s):      # screams, both hands in his hair
     f=seat(s); f.torso.rotation_euler.x=rad(6)
-    for i in range(10): t=i*.2; A.zero(f); f.torso.rotation_euler.x=rad(7+2*(i%2)); f.head.rotation_euler=RD(-7,0,(8,-8)[i%2]); A.upd(); M=f.head.matrix_world; [hand(f,q,M@V(x*(f.hw/2+.16),-.42,f.CH+f.hh*.22),(-x*.25,.1,1),(x,-.3,0),"flat") for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    for i in range(10): t=i*.2; A.zero(f); f.torso.rotation_euler.x=rad(7+2*(i%2)); f.head.rotation_euler=RD(-7,0,(8,-8)[i%2]); A.upd(); M=f.head.matrix_world; [hand(f,q,M@V(x*(f.hw/2+.20),-.30,f.CH+f.hh*.62),(-x*.35,.1,1),(x,-.3,0),"flat") for q,x in (("R",1),("L",-1))]; s.pose(f,t)
     talk(s,f,"terrified_shout","1105"); eye=(.3,-4,4); s.light(eye,(.15,2,3.9),[(.15,1.8,3.9)]); s.camk(0,(.3,-4.2,4.0),(.15,2,3.85),42); s.camk(.25,(.25,-2.9,4.0),(.15,2,3.9),42); s.camk(2,(.2,-2.3,4.0),(.15,2,3.92),42)
 # ---------------------------------------------------------------- kitchen
 def fire(s,pw): bpy.data.objects["p6_k_top"].data.energy=620; s.hooks.append(lambda t:(P6.flame_at(s.S,t,pw(t)),P6.steam_at(s.S,t,.5)))
@@ -223,11 +225,12 @@ def f1(s):      # Mom points out of the window
         t=i*.22; A.zero(m); m.torso.rotation_euler=RD(6+3*(i%2),0,-10); m.head.rotation_euler=RD(-2,0,(-26 if i%4<2 else 12)); A.upd(); A.point_hand(m,"L"); m.set_hand("L","point"); m.reach("L",loc(m,-1.75-.14*(i%2),-1.2,3.55+.10*(i%2))); m.orient_hand("L",loc(m,-6,-3.2,4.0)-loc(m,-1.75,-1.2,3.55),(0,0,1)); hand(m,"R",loc(m,1.05,-.35,1.95),(0,-.6,-.6)); s.pose(m,t)
     talk(s,m,"shouting","1106"); eye=(.9,-6.0,4.3); s.face_light(m,eye,130); s.camk(0,(.9,-6.0,4.4),(1.95,1.6,3.5),36); s.camk(1.4,(1.0,-5.5,4.3),(2.0,1.6,3.55),36)
 def f3(s):      # grabs his sleeve, the wok shoots up
+    b0=bpy.data.objects['k8_bowl0']; b0.location.x+=.12; b0.location.y-=.5      # out of the way of Mom's forearm
     m=CK.make("mom"); A.place(m,dict(pos=(1.55,1.7,0),rot=-30,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(-1.15,1.55,0),rot=-58,seated=False)); T=s.b.get("grab",.22); fire(s,lambda t:.5+.7*sm((t-.35)/.2))
     for t,x,l,k in ((0,-.75,8,0),(T,-1.05,16,1),(T+.14,-.90,-4,1),(T+.5,-.98,8,1),(T+.8,-.88,-2,1),(2.4,-.90,4,1)):
-        A.zero(f); f.root.location.x=x; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-3,0,46 if k and t>T else 10); A.upd(); hand(f,"L",loc(f,-1.15,-1.0,2.8),(0,-1,.2)); hand(f,"R",loc(f,1.3,.25,2.35),(.2,0,-1)); s.pose(f,t); e=f.elbows["R"].matrix_world.translation.copy() if k else V(.15,1.0,2.9)
-        A.zero(m); m.torso.rotation_euler=RD(8 if k else 2,0,-8); m.head.rotation_euler=RD(2,0,-8); A.upd(); hand(m,"L",e+V(.10,-.18,.10),(-1,-.1,0),(0,-.3,1)); hand(m,"R",loc(m,1.1,-.5,3.1+.2*k),(.2,-.2,1),(0,1,0)); s.pose(m,t)
-    talk(s,m,"shouting","1106"); s.face(f,-9,"frantic"); s.face(f,T+.05,"terrified"); eye=(.8,-6.4,4.3); [s.face_light(q,eye,140) for q in (m,f)]; s.camk(0,(1.0,-6.2,4.5),(.55,1.5,3.35),27); s.camk(2,(1.0,-5.7,4.4),(.6,1.5,3.4),27)
+        A.zero(f); f.root.location.x=x; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-3,0,46 if k and t>T else 10); A.upd(); hand(f,"L",loc(f,-1.15,-1.0,2.8),(0,-1,.2)); e=V(x+.98,.62,2.90); hand(f,"R",e+V(.05,0,0) if k else loc(f,1.3,.25,2.35),(1,-.1,-.1) if k else (.2,0,-1)); s.pose(f,t)
+        A.zero(m); m.torso.rotation_euler=RD(8 if k else 2,0,-8); m.head.rotation_euler=RD(2,0,-8); A.upd(); hand(m,"L",e+V(-.16,-.34,.12),(-1,.25,-.25),(0,-1,.4)); hand(m,"R",loc(m,1.05,-.35,1.75),(0,-.6,-.6)); s.pose(m,t)
+    talk(s,m,"shouting","1106"); s.face(f,-9,"frantic"); s.face(f,T+.05,"terrified"); eye=(.8,-6.4,4.3); [s.face_light(q,eye,140) for q in (m,f)]; s.camk(0,(1.2,-6.2,4.5),(.66,1.5,3.35),31); s.camk(2,(1.1,-5.7,4.4),(.70,1.5,3.4),31)
 # ---------------------------------------------------------------- street
 RY=-28.6; SX=-17.5      # the lane, and where the traffic light hangs
 def hide(*names):
@@ -255,8 +258,17 @@ def run(f,t,p0,p1,T,arms=True,per=.34):
 def sky_fire(s,x0,x1,y,z,n=5,t0=-.3,every=.32,R=4.5,seed=1,face_=(0,-1,0)):
     r=random.Random(seed)
     for i in range(n): s.hooks.append(rocket_burst(f"sf{seed}_{i}",FW[i%5],(mix(x0,x1,(i*.618+.15)%1),y,z+r.uniform(-1,1)*R*.5),t0+i*every,R*r.uniform(.8,1.1),16,1.3,face_,1.6))
+def low_end():
+    """the house across the end of the street becomes a low shop, so that there is sky for the fireworks above it"""
+    A.upd()
+    for o in bpy.data.objects:
+        if o.name.startswith("nbE-1_") and o.type=="MESH":
+            if o.name=="nbE-1_b": o.scale.z*=.36; o.location.z*=.36
+            elif o.matrix_world.translation.z>5.8: o.hide_render=True
 def f2(s):      # red tail lights pull away
-    C,d=red_car(s,9.7,-23.6,small=.80); hide("post2","hyd","suv"); 
+    C,d=red_car(s,9.7,-23.6,small=.80); hide("post2","hyd","suv"); tl=own("tail_on","#F0100A",.9,"#E0120C"); dk=FS.pmat("e11_dark","#33363D",.4,.2)
+    [SK.block(f"tl{x}",(.10,1.05,.46),(4.40,x*1.45,1.55),tl,C["body"],.04) for x in (1,-1)]; SK.block("boot",(.03,2.6,.05),(4.36,0,1.98),dk,C["body"],.01); SK.block("boot_h",(.10,.55,.10),(4.40,0,1.72),dk,C["body"],.03)
+
     def go(t): u=sm(t/1.6); P7.place(C,9.7-17*(t/1.15)**1.5,mix(-23.6,RY,sm(t/1.0)),20*math.sin(math.pi*min(1,t/1.0))); P7.brake(C,.4); P7.roll(C,-17*(t/1.15)**1.5,0)
     s.hooks.append(go); s.light((22,-24,4),(6,-25,1.5)); s.camk(0,(19.5,-25.0,3.2),(8.5,-24.4,1.7),40); s.camk(1.4,(18.5,-25.5,3.0),(2,-27,1.8),44)
 def g1(s):      # bursts out into the traffic, laptop in his arms
@@ -275,17 +287,17 @@ def g2(s):      # slides over the bonnet at the red light
     talk(s,f,"terrified_shout"); s.face(d,-9,"surprised" if "surprised" in CF.MOODS else "shock"); eye=(-21,-24.5,3.4); s.light(eye,(-11,-28,2)); s.face_light(f,(-20,-27,4),90,-1); s.face_light(d,(-20,-28,4),60); s.camk(0,(-22.6,-26.2,3.0),(-11.2,-28.7,4.35),27.5); s.camk(1.9,(-21.8,-25.4,3.0),(-11.2,-28.3,4.35),27.5)
 def g3(s):      # through the passenger window: rips bag #412 open
     C,d=red_car(s,-9.5,driver=False); [setattr(o,"hide_render",True) for o in [C["doors"]["driver"],*C["doors"]["driver"].children_recursive]]; hide("red_pb-1","red_pa-1","red_gr-1","red_wheel","red_rimw","red_hubw","red_spw"); G=bag("b412",tuple(P7.at(C,.55,.75,.86)),0,.95,False,"412"); f=CK.make("leo"); p=P7.at(C,.55,3.15,0); A.place(f,dict(pos=(p.x,p.y,-.43),rot=0,seated=False)); T=s.b.get("rip",.45); R_=[o for o in G.children_recursive if o.name.endswith("_roll") or "_slip" in o.name or "_sl" in o.name or "_stp" in o.name]; b=brick(); c=G.location+V(0,0,1.05)
-    for t,q,w,l in ((0,V(0,.55,.75),.75,16),(.2,V(0,.05,.1),.35,30),(T,V(0,.0,.12),.38,32),(T+.12,V(0,.05,.62),1.0,24),(T+.4,V(0,0,.40),.5,28),(2.4,V(0,.05,.85),.42,24)):
+    for t,q,w,l in ((0,V(0,.06,.26),.46,30),(.2,V(0,.05,.1),.35,31),(T,V(0,.0,.12),.38,32),(T+.12,V(0,.05,.50),.9,29),(T+.4,V(0,0,.40),.5,28),(2.4,V(0,.05,.85),.42,24)):
         A.zero(f); f.torso.rotation_euler.x=rad(l); f.root.location.z=-.75; f.head.rotation_euler.x=rad(-l*.6); A.upd(); [hand(f,k,c+q+V(x*w,0,0),(-x*.5,-1,-.3),(0,0,1)) for k,x in (("R",1),("L",-1))]; s.pose(f,t)
     hm={o:o.matrix_world.copy() for o in R_ if o.parent==G}; 
     def go(t):
         for i,o in enumerate(hm): u=max(0,t-T); o.location=o.location if 0 else V(*home[o])+V((.9 if i%2 else -.8)*u*2.2,-.6*u,2.6*u-5*u*u); o.rotation_euler=(3*u,5*u*(1 if i%2 else -1),0)
-        A.upd(); h=(f.props["handR"].matrix_world.translation+f.props["handL"].matrix_world.translation)/2; b.location=(h.x-.0,h.y-.42,h.z-.02) if t>T+.42 else c+V(0,0,-.75); b.rotation_euler=RD(0,0,0); [setattr(o,"hide_render",t<T+.30) for o in b.children]
+        A.upd(); h=(f.props["handR"].matrix_world.translation+f.props["handL"].matrix_world.translation)/2; u=sm((t-T-.14)/.26); q=V(h.x,h.y-.36,h.z-.05); b.location=(c+V(0,0,-.75)).lerp(q,u); b.rotation_euler=RD(0,0,0); [setattr(o,"hide_render",t<T+.14 or "_c" in o.name) for o in b.children]
     home={o:tuple(o.location) for o in hm}; s.hooks.append(go); talk(s,f,"frantic"); s.face(f,T+.6,"huge_grin"); eye=(-8.95,-34.5,3.0); s.light(eye,(-8.9,-27,2.4)); s.face_light(f,eye,120); s.camk(0,(-9.1,-36.6,3.4),(-8.95,-27,2.85),52); s.camk(2,(-9.0,-35.6,3.3),(-8.95,-27,2.85),54)
 def inside(s,pic,pics=()):
     """Leo on the passenger seat, laptop on the dashboard, no windscreen so that the fireworks read"""
     C,d=red_car(s,-9.5); hide("suv","red_ms","red_mb","red_mg","post3","post4","red_wiper"); f=CK.make("leo"); q=P7.at(C,.55,1.12); A.place(f,dict(pos=(q.x,q.y,-.43),rot=-90,seated=True,seat=-.43+.82)); p=P7.at(C,-1.02,.95,2.60); g,sp=lap(pic,at_=tuple(p),rot=90,pics=pics,open=100); out=P7.at(C,-.525,.95,2.16)
-    SK.block("outl",(.05,.62,.46),out,FS.pmat("e11_grey","#C9CBCF",.5,.1),None,.04); [SK.block("outs",(.03,.05,.16),out+V(.03,y,0),FS.pmat("e11_dark","#33363D",.4,.2),None,.01) for y in (-.12,.12)]; b=brick(False); b.rotation_euler=RD(0,0,90); b.location=out+V(.42,0,-.36); return C,d,f,g,sp,b,out
+    SK.block("outl",(.05,.62,.46),out,FS.pmat("e11_grey","#C9CBCF",.5,.1),None,.04); [SK.block("outs",(.03,.05,.16),out+V(.03,y,0),FS.pmat("e11_dark","#33363D",.4,.2),None,.01) for y in (-.12,.12)]; b=brick(False); [o.data.materials.__setitem__(0,FS.pmat('e11_white_night','#A9ABB0',.45,.15)) for o in b.children if o.name.startswith('brick_b')]; b.rotation_euler=RD(0,0,90); b.location=out+V(.42,0,-.36); return C,d,f,g,sp,b,out
 def arm_only(s,f,d,q):
     """close-up from behind the seats: only his one arm comes into the picture"""
     own_={o for o in [f.arms[q],*f.arms[q].children_recursive]}
@@ -293,14 +305,14 @@ def arm_only(s,f,d,q):
     f.show=lambda *a,**k:None; d.show=lambda *a,**k:None; s.F={}; hide("red_fh","red_fb","red_fs","red_hp","red_rs","red_bback","red_bench","red_lining","red_dome")
 def cable(b0,p,name="cab"): tube(name,[b0,b0+V(.25,.30,.05),V((b0.x+p.x)/2+.35,p.y+.75,(b0.z+p.z)/2),p+V(.15,.45,.0),p],.035,FS.pmat("e11_white","#F3F3F0",.35,.25))
 def h1(s):      # the brick goes into the outlet
-    C,d,f,g,sp,b,out=inside(s,"batt1a",("batt1b","wake")); T=s.b.get("plug",.55); 
+    C,d,f,g,sp,b,out=inside(s,"batt59a",("batt59b","wake")); T=s.b.get("plug",.55); 
     for t,x in ((0,1.25),(T-.14,.95),(T,.42),(T+.12,.47),(T+.32,.42),(T+.65,1.7),(9,1.9)): A.zero(f); A.upd(); f.torso.rotation_euler.x=rad(14); A.upd(); hand(f,"L",out+V(x+.30,.16,.02),(-1,0,0),(0,0,1)); s.pose(f,t)
-    def go(t): A.upd(); h=f.props["handL"].matrix_world.translation; b.location=(out.x+.42,out.y,out.z-.36) if t>=T else (max(out.x+.42,h.x-.28),out.y,out.z-.36+(h.z-out.z)*.3); sp("wake" if t>T+.02 else "batt1a" if t%.3<.18 else "batt1b")
-    s.hooks.append(go); arm_only(s,f,d,"L"); eye=P7.at(C,2.6,.4,4.0); s.light(eye,out); s.C=[]; s.camk(0,P7.at(C,2.3,.55,3.75),out+V(0,.05,.42),30); s.camk(1.4,P7.at(C,1.9,.6,3.55),out+V(0,.05,.36),30); sky_fire(s,-45,-44,RY+3,14,1,face_=(1,0,0))
+    def go(t): A.upd(); h=f.props["handL"].matrix_world.translation; b.location=(out.x+.42,out.y,out.z-.36) if t>=T else (max(out.x+.42,h.x-.28),out.y,out.z-.36+(h.z-out.z)*.3); sp("wake" if t>T+.02 else "batt59a" if t%.3<.18 else "batt59b")
+    s.hooks.append(go); arm_only(s,f,d,"L"); eye=P7.at(C,2.6,.4,4.0); s.light(eye,out); s.C=[]; s.camk(0,P7.at(C,2.3,.55,3.75),out+V(0,.05,.42),30); s.camk(1.4,P7.at(C,1.9,.6,3.55),out+V(0,.05,.36),30); low_end(); [s.hooks.append(rocket_burst(f'sfp{i}',FW[i%5],(-72,RY+y,z),-.3+i*.42,3.1,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((1.5,11),(9,12),(-3,12.2),(5,10.5)))]
 def h3(s):      # wakes up, the finger slams SUBMIT
     C,d,f,g,sp,b,out=inside(s,"wake",("submit","press","sent")); cable(b.location+V(0,.17,.1),g.location+V(.3,.85,.05)); T0=s.b.get("wake",.45); T=s.b.get("submit",1.25); scr=g.location+V(.50,0,.52)
-    for t,x,z in ((0,1.6,-.4),(T-.25,1.0,.25),(T-.08,.85,.15),(T,.18,0),(T+.12,.20,0),(T+.26,1.2,-.7),(3,1.8,-1.3)): A.zero(f); f.torso.rotation_euler.x=rad(12); A.upd(); A.point_hand(f,"L"); f.set_hand("L","point"); f.reach("L",scr+V(x+.42,.42,z-.30)); f.orient_hand("L",(-1,-.1,.05),(0,0,1)); s.pose(f,t)
-    s.hooks.append(lambda t:sp("wake" if t<T0 else "submit" if t<T else "press" if t<T+.14 else "sent")); arm_only(s,f,d,"L"); hide("red_roof"); eye=P7.at(C,2.6,.4,4.4); s.light(eye,scr); sky_fire(s,-46,-45,RY+1,13,7,t0=T-.1,every=.16,R=6,face_=(1,0,0)); s.hooks.append(lambda t:None)
+    for t,x,z in ((0,1.6,-.4),(T-.25,1.0,.25),(T-.08,.85,.30),(T,.18,.17),(T+.12,.20,.17),(T+.26,1.2,-.7),(3,1.8,-1.3)): A.zero(f); f.torso.rotation_euler.x=rad(12); A.upd(); A.point_hand(f,"L"); f.set_hand("L","point"); f.reach("L",scr+V(x+.42,.42,z-.30)); f.orient_hand("L",(-1,-.1,.05),(0,0,1)); s.pose(f,t)
+    s.hooks.append(lambda t:sp("wake" if t<T0 else "submit" if t<T else "press" if t<T+.14 else "sent")); arm_only(s,f,d,"L"); hide("red_roof"); eye=P7.at(C,2.6,.4,4.4); s.light(eye,scr); low_end(); [s.hooks.append(rocket_burst(f'sfe{i}',FW[(i+1)%5],(-72,RY+y,z),-.7+i*.55,3.8,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((2,13.5),(8,15),(-5,15)))]; [s.hooks.append(rocket_burst(f'sfh{i}',FW[i%5],(-72,RY+y,z),T-.1+i*.2,4.6,16,1.3,(1,0,0),1.6)) for i,(y,z) in enumerate(((-6,14.5),(5,16),(-1,11.5),(-9,16.5),(7,12.5),(0,16)))]; s.hooks.append(lambda t:None)
     s.camk(0,P7.at(C,2.2,.75,4.0),g.location+V(.2,0,.62),30); s.camk(3,P7.at(C,1.9,.85,3.8),g.location+V(.2,0,.72),30)
 def h5(s):      # both arms up, the driver has no idea
     C,d,f,g,sp,b,out=inside(s,"sent"); g.location=V(0,0,-90); 
@@ -311,17 +323,19 @@ def i1(s):      # on the bonnet, fists up, the light flips to green
     C,d=red_car(s,-11.0); sg,setc=signal(s,-17.6); hide("post3","post4","post1"); f=CK.make("leo"); p=P7.at(C,-2.55,0,1.98); A.place(f,dict(pos=tuple(p),rot=-82,seated=False)); T=s.b.get("green",1.55)
     for i in range(18):
         t=i*.21; A.zero(f); k=t<T+.10; f.root.location=p+V(0,0,.30*abs(math.sin(i*1.57)) if k else 0); f.torso.rotation_euler.x=rad(-4 if k else 8); f.head.rotation_euler=RD(-10 if k else -22,(7,-7)[i%2] if k else 0,0); A.upd()
-        for q,x in (("R",1),("L",-1)): hand(f,q,f.torso.matrix_world@V(x*(.95 if k else 1.15),-.35,(2.35 if k else 1.0)),(0,0,1) if k else (0,-1,.3),(0,1,0) if k else (0,0,1))
+        for q,x in (("R",1),("L",-1)): hand(f,q,f.torso.matrix_world@(V(x*.95,-.35,2.35) if k else V(x*1.25,-.55,.30)),(0,0,1) if k else (0,-1,-.3),(0,1,0) if k else (0,0,1))
         s.pose(f,t)
-    s.hooks.append(lambda t:setc("red" if t<T else "green")); talk(s,f,"huge_joy" if "huge_joy" in CF.MOODS else "huge_grin","1109",upto=T+.08); talk(s,f,"uhoh","1109",frm=T+.08); s.face(d,-9,"smile"); eye=(-26,-31,4); s.light(eye,(-13,-28,4)); s.face_light(f,(-24,-30,5),130); s.face_light(d,(-24,-30,5),60); sky_fire(s,8,16,RY+3,21,8,every=.42,R=6,face_=(-1,-.3,0))
+    s.hooks.append(lambda t:setc("red" if t<T else "green")); talk(s,f,"huge_joy" if "huge_joy" in CF.MOODS else "huge_grin","1109",upto=T+.08); talk(s,f,"uhoh","1109",frm=T+.08); s.face(d,-9,"smile"); eye=(-26,-31,4); s.light(eye,(-13,-28,4)); s.face_light(f,(-24,-30,5),130); s.face_light(d,P7.at(C,-5.0,-2.8,3.2),170); sky_fire(s,8,16,RY+3,21,8,every=.42,R=6,face_=(-1,-.3,0))
     s.camk(0,(-27.0,-32.6,2.4),(-14.6,-28.5,5.6),27); s.camk(3.5,(-25.6,-31.8,2.3),(-14.6,-28.5,5.6),27)
 def i2(s):      # the car takes off, Leo pressed flat on the windscreen, holding on to the wipers
     C,d=red_car(s,24); C["glass"]["ws"].hide_render=False; hide("post3","post4","suv","sedan"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:20-(6*min(t,.4)**2/.8+ (max(0,t-.4)*(3+13*min(1,(t-.4)/.9)) if t>.4 else 0))
     p=P7.at(C,-2.15,0,0); A.place(f,dict(pos=(p.x,p.y,-.43),rot=-90,seated=True,seat=-.43+2.12)); A.upd(); base=A.snap(f)
     for i in range(16):
-        t=i*.21; A.load(f,base); f.torso.rotation_euler=RD(-24,(4,-4)[i%2],0); f.head.rotation_euler=RD(12,(9,-9)[i%2],-14); a=20*math.sin(i*2.1); f.legs["L"].rotation_euler.x+=rad(-14+a); f.legs["R"].rotation_euler.x+=rad(-14-a); A.upd(); [hand(f,q,P7.at(C,-1.35,x*1.45,2.95),(.4,x,.2),(-.6,0,1)) for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+        t=i*.21; A.load(f,base); f.torso.rotation_euler=RD(-40,(4,-4)[i%2],0); f.head.rotation_euler=RD(26,(9,-9)[i%2],-14); a=20*math.sin(i*2.1); f.legs["L"].rotation_euler.x+=rad(-32+a); f.legs["R"].rotation_euler.x+=rad(-32-a); A.upd(); [hand(f,q,P7.at(C,-1.75,x*1.95,3.75+.08*(i%2)),(.1,x*.5,1),(-1,0,.1)) for q,x in (("R",-1),("L",1))]; s.pose(f,t)
+    dk=FS.pmat("e11_mast","#3A3F45",.5,.1,metallic=.2)
+    for x in (1,-1): w=tube(f"wip{x}",[(-1.42,x*1.0,2.44),(-1.55,x*1.45,2.95),(-1.75,x*1.85,3.55),(-1.82,x*2.02,4.45)],.05,dk,C["body"]); w.visible_shadow=False
     A.upd(); f.root.parent=C["body"]; f.root.matrix_parent_inverse=C["body"].matrix_world.inverted(); 
-    s.hooks.append(lambda t:(P7.place(C,X(t),RY+.10*math.sin(t*9),1.2*math.sin(t*7)),P7.roll(C,X(t)-20,0),P7.brake(C,0.))); talk(s,f,"terrified_shout","1109"); s.face(d,-9,"smile"); eye=(X(1)-10,-33,4); s.light(eye,(X(1),-28,3)); A.upd(); LL=[P7.facelight(s.S,f,P7.at(C,-10,-6,4.6),150),P7.facelight(s.S,d,P7.at(C,-10,-3,4),60)]
+    s.hooks.append(lambda t:(P7.place(C,X(t),RY+.10*math.sin(t*9),1.2*math.sin(t*7)),P7.roll(C,X(t)-20,0),P7.brake(C,0.))); talk(s,f,"terrified_shout","1109"); s.face(d,-9,"confused"); eye=(X(1)-10,-33,4); s.light(eye,(X(1),-28,3)); A.upd(); LL=[P7.facelight(s.S,f,P7.at(C,-10,-6,4.6),240),P7.facelight(s.S,d,P7.at(C,-7,-1.2,3.4),80)]
     for o in LL: o.parent=C["obj"]; o.matrix_parent_inverse=C["obj"].matrix_world.inverted()
     [s.hooks.append(rocket_burst(f"if{i}",FW[i%5],(X(.4*i+.3)+17,RY+(6,-3,9,1,-6,4,8,0)[i],15+2*(i%3)),.4*i-.35,4.5,16,1.3,(-1,-.4,0),1.6)) for i in range(8)]
     for i in range(16): t=i*.2; x=X(t); k=sm(t/2.6); s.C.append((t,V(x-11.5-3*k,RY-5.6,3.6),V(x-1.2,RY,2.7),32))

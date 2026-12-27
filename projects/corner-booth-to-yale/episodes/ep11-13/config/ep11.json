@@ -30,11 +30,11 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 27,
+   "frames": 26,
    "visual": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
    "prompt": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
    "beats": {
-    "whip": 0.8
+    "whip": 0.767
    },
    "pictures": {
     "final": "/tmp/e11/film/a1/graded",
@@ -46,7 +46,7 @@
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 49,
+   "frames": 25,
    "visual": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
    "prompt": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
    "beats": {},
@@ -60,7 +60,7 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 92,
+   "frames": 88,
    "visual": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
    "prompt": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
    "beats": {},
@@ -74,7 +74,7 @@
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 53,
+   "frames": 32,
    "visual": "Phone: Devon and friends cheer under disco lights, 2027!!",
    "prompt": "Phone: Devon and friends cheer under disco lights, 2027!!",
    "beats": {},
@@ -88,7 +88,7 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 70,
+   "frames": 26,
    "visual": "Fifty white bags crash down over Booth Four, fireworks in the window.",
    "prompt": "Fifty white bags crash down over Booth Four, fireworks in the window.",
    "beats": {},
@@ -404,7 +404,7 @@
   {
    "id": "01_leo",
    "character": "leo",
-   "text": "New Year's Eve puts restaurant kids belt to ass…",
+   "text": "New Year's Eve puts you belt to ass…",
    "delivery": "voice over, fast, punchy",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -417,7 +417,7 @@
   {
    "id": "02_leo",
    "character": "leo",
-   "text": "…and your Yale scholarship closes at midnight on two percent. Friends are partying at countdowns. You're buried under fifty takeout bags.",
+   "text": "…with your Yale scholarship closing at midnight on two percent. Friends are partying.",
    "delivery": "voice over, dry, urgent",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -769,7 +769,7 @@
  "music_mute_windows": [
   {
    "before": "b1",
-   "seconds": 2.533,
+   "seconds": 1.7,
    "why": "no music in the hook"
   },
   {
@@ -879,24 +879,24 @@
     "line": "01_leo",
     "text": "NEW YEAR'S EVE",
     "from": "01_leo.start-0.03",
-    "to": "01_leo:restaurant-0.04"
+    "to": "a1.end"
    },
    {
     "line": "01_leo",
     "text": "= BELT TO ASS.",
-    "from": "01_leo:restaurant-0.04",
+    "from": "01_leo:belt-0.04",
     "to": "a2.end"
    },
    {
     "line": "02_leo",
     "text": "FRIENDS: PARTYING.",
     "from": "02_leo:Friends-0.04",
-    "to": "02_leo:You're-0.04"
+    "to": "02_leo:partying-0.04"
    },
    {
     "line": "02_leo",
     "text": "YOU: 50 BAGS + 2%.",
-    "from": "02_leo:You're-0.04",
+    "from": "02_leo:partying-0.04",
     "to": "b3.end"
    },
    {
@@ -1024,6 +1024,13 @@
     ],
     "size": 1.1,
     "w": 0.76
+   },
+   {
+    "line": "01_leo",
+    "text": [
+     "= BELT TO ASS."
+    ],
+    "y": 0.545
    }
   ]
  }

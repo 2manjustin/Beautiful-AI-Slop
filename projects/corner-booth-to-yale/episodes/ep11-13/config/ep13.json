@@ -60,7 +60,7 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 76,
+   "frames": 52,
    "visual": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "prompt": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "beats": {},
@@ -74,7 +74,7 @@
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 47,
+   "frames": 39,
    "visual": "Phone: classmates show their holiday gift cash.",
    "prompt": "Phone: classmates show their holiday gift cash.",
    "beats": {},
@@ -88,7 +88,7 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 80,
+   "frames": 50,
    "visual": "Packed Lunar New Year banquet, 200 GUESTS, glowing red lanterns.",
    "prompt": "Packed Lunar New Year banquet, 200 GUESTS, glowing red lanterns.",
    "beats": {},
@@ -162,7 +162,7 @@
   {
    "id": "e1",
    "beat": "05 Backfires",
-   "frames": 60,
+   "frames": 63,
    "visual": "Kitchen: Auntie marches out of the walk-in freezer with the frosty brick held high.",
    "prompt": "Kitchen: Auntie marches out of the walk-in freezer with the frosty brick held high.",
    "beats": {},
@@ -176,7 +176,7 @@
   {
    "id": "e2",
    "beat": "05 Backfires",
-   "frames": 68,
+   "frames": 80,
    "visual": "Closer: the brick beside her confused face.",
    "prompt": "Closer: the brick beside her confused face.",
    "beats": {},
@@ -359,7 +359,7 @@
   {
    "id": "01_leo",
    "character": "leo",
-   "text": "Lunar New Year means getting taxed by Mom…",
+   "text": "Lunar New Year means your cash gets taxed…",
    "delivery": "voice over, fast, panicked",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -372,7 +372,7 @@
   {
    "id": "02_leo",
    "character": "leo",
-   "text": "…and your financial aid form closes at midnight. Normal kids keep their cash. You're dodging the 'safekeeping' scam mid-banquet.",
+   "text": "…with financial aid due tonight. Normal kids keep cash. You're dodging 'safekeeping.'",
    "delivery": "voice over, urgent",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
