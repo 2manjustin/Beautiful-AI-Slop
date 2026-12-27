@@ -145,4 +145,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Point | Valid now | Evidence |
 |---|---|---|
 | Claude may talk with Gemini about scripts | Asked for: "I want claude to use gemini to set up for you guys to talka about scripting stuff". Gemini advises, the user approves every change of words. Built in `studio/second_opinion/` | user, 2026-12-27, Gemini thread |
-| Free or paid tier, and sending unpublished scripts to Google | **Open.** The free tier lets Google use the scripts | asked 2026-12-27 |
+| Free or paid tier, and sending unpublished scripts to Google | **Free tier.** Chosen after being told that Google may use and read the scripts: "The free student plan". No paid use | user, 2026-12-26 23:25 New York time, Gemini thread |
