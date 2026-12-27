@@ -148,3 +148,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Point | Valid now | Evidence |
 |---|---|---|
 | Openings, voices, cuts | The finished files may be made without waiting for a separate yes to each opening, voice and cut. Nothing is posted before the user has watched the film. Changes to script words are not covered | user, 2026-12-27 08:58 UTC, project chat: "yes gp ajead", answering "can I finish all 13 films without waiting for you to approve each opening, voice and cut first?" |
+| Background sound | No customers chatting in any video; the music of the past videos plays instead of the newer beats. Built from the shared kit `finish-kit-music`; own beats of the three specials are out of `mk_ep11.py`, `mk_ep12.py`, `mk_ep13.py` | user, 2026-12-27 14:27 UTC, project chat: "Take out the customer chatting itnn the background its so useless for all of the videos and make it soit has the music in the past in the past videos" |
