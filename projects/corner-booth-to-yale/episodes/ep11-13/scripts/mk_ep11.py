@@ -8,7 +8,7 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "You sprint into traffic, slide onto his hood at a red light, rip Bag Four-Twelve, and jam your charger in.", "voice over, breathless"),
          ("08_leo", "Eleven fifty-nine! Submitted! Happy—", "triumphant, cut off"),
          ("09_leo", "Wait—why's the light green?!", "pure terror"), ("10_leo", "STOP DRIVING, I'M STILL ON YOUR HOOD!", "pure terror")]      # one sentence of the script, spoken in two shots
-FILMED = dict(b2=53, b3=70, e2=52, i3=22)      # pictures filmed already; every other shot is filmed for these voices
+FILMED = dict(b2=53, b3=70, e2=52)      # pictures filmed already; every other shot is filmed for these voices
 WAS = dict(g3=.143, h3=2.141)      # second of the shot: bag rips; SUBMIT is pressed, set below
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .78, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),

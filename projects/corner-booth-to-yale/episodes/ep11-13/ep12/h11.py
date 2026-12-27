@@ -225,14 +225,14 @@ def fire(s,pw): bpy.data.objects["p6_k_top"].data.energy=620; s.hooks.append(lam
 def f1(s):      # Mom points out of the window
     m=CK.make("mom"); A.place(m,dict(pos=(1.75,1.7,0),rot=-14,seated=False)); fire(s,lambda t:.85+.25*sm((t-.6)/.3))
     for i in range(9):
-        t=i*.22; A.zero(m); m.torso.rotation_euler=RD(6+3*(i%2),0,-10); m.head.rotation_euler=RD(-2,0,(-26 if i%4<2 else 12)); A.upd(); A.point_hand(m,"L"); m.set_hand("L","point"); m.reach("L",loc(m,-1.75-.14*(i%2),-1.2,3.55+.10*(i%2))); m.orient_hand("L",loc(m,-6,-3.2,4.0)-loc(m,-1.75,-1.2,3.55),(0,0,1)); hand(m,"R",loc(m,1.05,-.35,1.95),(0,-.6,-.6)); s.pose(m,t)
+        t=i*.22; A.zero(m); m.torso.rotation_euler=RD(6+3*(i%2),0,-10); m.head.rotation_euler=RD(-2,0,(-26 if i%4<2 else 12)); A.upd(); A.point_hand(m,"L"); m.set_hand("L","point"); m.reach("L",loc(m,-1.75-.14*(i%2),-1.2,3.55+.10*(i%2))); m.orient_hand("L",loc(m,-6,-3.2,4.0)-loc(m,-1.75,-1.2,3.55),(0,0,1)); s.pose(m,t)      # the other arm hangs straight: bent, its sleeve looks torn off
     talk(s,m,"shouting","1106"); eye=(.9,-6.0,4.3); s.face_light(m,eye,130); s.camk(0,(.9,-6.0,4.4),(1.95,1.6,3.5),36); s.camk(1.4,(1.0,-5.5,4.3),(2.0,1.6,3.55),36)
 def f3(s):      # grabs his sleeve, the wok shoots up
     b0=bpy.data.objects['k8_bowl0']; b0.location.x+=.12; b0.location.y-=.5      # out of the way of Mom's forearm
     m=CK.make("mom"); A.place(m,dict(pos=(1.55,1.7,0),rot=-30,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(-1.15,1.55,0),rot=-58,seated=False)); T=s.b.get("grab",.22); fire(s,lambda t:.5+.7*sm((t-.35)/.2))
     for t,x,l,k in ((0,-.75,8,0),(T,-1.05,16,1),(T+.14,-.99,12,1),(T+.5,-1.05,17,1),(T+.8,-.99,12,1),(1.5,-1.05,17,1),(2.4,-1.0,13,1)):
         A.zero(f); f.root.location.x=x; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-3,0,62 if k and t>T else 34); A.upd(); hand(f,"L",loc(f,-1.15,-1.0,2.8),(0,-1,.2)); e=V(x+.98,.62,2.90); hand(f,"R",e+V(.05,0,0) if k else loc(f,1.3,.25,2.35),(1,-.1,-.1) if k else (.2,0,-1)); s.pose(f,t)
-        A.zero(m); m.torso.rotation_euler=RD(8 if k else 2,0,-8); m.head.rotation_euler=RD(2,0,-8); A.upd(); hand(m,"L",e+V(-.16,-.34,.12),(-1,.25,-.25),(0,-1,.4)); hand(m,"R",loc(m,1.05,-.35,1.75),(0,-.6,-.6)); s.pose(m,t)
+        A.zero(m); m.torso.rotation_euler=RD(8 if k else 2,0,-8); m.head.rotation_euler=RD(2,0,-8); A.upd(); hand(m,"L",e+V(-.16,-.34,.12),(-1,.25,-.25),(0,-1,.4)); s.pose(m,t)
     talk(s,m,"shouting","1106"); s.face(f,-9,"frantic"); s.face(f,T+.05,"terrified"); eye=(.8,-6.4,4.3); [s.face_light(q,eye,140) for q in (m,f)]; s.camk(0,(1.0,-6.2,4.5),(.22,1.5,3.2),27); s.camk(2,(.9,-5.9,4.4),(.22,1.5,3.25),27.5)
 # ---------------------------------------------------------------- street
 RY=-28.6; SX=-17.5      # the lane, and where the traffic light hangs
@@ -338,14 +338,13 @@ def i1(s):      # on the bonnet, fists up, the light flips to green
     s.hooks.append(lambda t:setc("red" if t<T else "green")); talk(s,f,"huge_joy" if "huge_joy" in CF.MOODS else "huge_grin","1109",upto=T+.08); talk(s,f,"uhoh","1109",frm=T+.08); s.face(d,-9,"smile"); eye=(-26,-31,4); s.light(eye,(-13,-28,4)); s.face_light(f,(-24,-30,5),130); s.face_light(d,P7.at(C,-5.0,-2.8,3.2),170); sky_fire(s,8,16,RY+3,21,8,every=.42,R=6,face_=(-1,-.3,0))
     s.camk(0,(-27.0,-32.6,2.4),(-14.6,-28.5,5.6),27); s.camk(3.5,(-25.6,-31.8,2.3),(-14.6,-28.5,5.6),27)
 def flat_on_glass(s,C,f,d,step=.21,n=16,look=-12):
-    """Leo pressed flat on the windscreen, both hands on the wipers; he travels with the car. The car has to stand at (0, RY)."""
-    C["glass"]["ws"].hide_render=False; hide("red_wiper"); p=P7.at(C,-2.15,0,0); A.place(f,dict(pos=(p.x,p.y,-.43),rot=-90,seated=True,seat=-.43+2.12)); A.upd(); base=A.snap(f)
-    G=lambda x,j=0.:P7.at(C,-2.02-.05*abs(j),x*1.42+.10*j,3.72+.05*abs(j))      # where his fists hold the wipers
+    """Leo pressed flat on the windscreen, both fists around the window posts; he travels with the car. The car has to stand at (0, RY)."""
+    C["glass"]["ws"].hide_render=False; hide("red_wiper"); p=P7.at(C,-2.95,0,0); A.place(f,dict(pos=(p.x,p.y,-.43),rot=-90,seated=True,seat=-.43+2.02)); A.upd(); base=A.snap(f)
+    G=lambda x:P7.at(C,-1.02,x*1.62,3.70)      # his fists hold on to the two red window posts
     for i in range(n):
-        t=i*step; j=(1,-1)[i%2]; A.load(f,base); f.torso.rotation_euler=RD(-50,4*j,0); f.head.rotation_euler=RD(38,9*j,look); a=20*math.sin(i*2.1); f.legs["L"].rotation_euler.x+=rad(-24+a); f.legs["R"].rotation_euler.x+=rad(-24-a); f.legs["L"].rotation_euler.y+=rad(7); f.legs["R"].rotation_euler.y-=rad(7); A.upd(); [hand(f,q,G(x),(.35,x*.35,1),(-1,0,.1)) for q,x in (("R",-1),("L",1))]; s.pose(f,t)
-    dk=FS.pmat("e11_blade","#0E0F12",.45,.1); sv=FS.pmat("e11_arm","#9AA0A8",.35,.2,metallic=.5); IV=C["body"].matrix_world.inverted()
-    for x in (1,-1):      # bent away from the glass by his weight
-        for nm,P_,r,m in (("arm",[P7.at(C,-1.30,x*.62,2.44),G(x)+V(.62,-x*.30,-.62),G(x)+V(.30,-x*.05,-.12),G(x)],.055,sv),("blade",[G(x)+V(.02,-x*.03,-.2),G(x)+V(-.02,x*.10,.5),G(x)+V(.0,x*.36,1.15),G(x)+V(.12,x*.72,1.75)],.085,dk)): w=tube(f"wip_{nm}{x}",P_,r,m); w.parent=C["body"]; w.matrix_parent_inverse=IV
+        t=i*step; j=(1,-1)[i%2]; A.load(f,base); f.torso.rotation_euler=RD(-50,4*j,0); f.head.rotation_euler=RD(38,9*j,look); a=20*math.sin(i*2.1); f.legs["L"].rotation_euler.x+=rad(-24+a); f.legs["R"].rotation_euler.x+=rad(-24-a); f.legs["L"].rotation_euler.y+=rad(7); f.legs["R"].rotation_euler.y-=rad(7); A.upd(); [hand(f,q,G(x),(.35,x*.6,.8),(-1,0,.1)) for q,x in (("R",-1),("L",1))]; s.pose(f,t)
+    d.root.matrix_world=__import__("mathutils").Matrix.Translation(V(0,0,-.42))@d.root.matrix_world; s.P.pop(d.name,None)      # the driver sits lower, his hard hat stays under the roof; his legs would stick out below
+    [setattr(o,"hide_render",True) for q in "LR" for o in [d.legs[q],*d.legs[q].children_recursive]]
     A.upd(); f.root.parent=C["body"]; f.root.matrix_parent_inverse=C["body"].matrix_world.inverted(); s.face(d,-9,"confused")
 def drive(s,C,f,d,X,x0,lights=((-10,-6,4.6,240),(-7,-1.2,3.4,80))):
     """X(t) = where the car is on the street; two face lights travel along"""
