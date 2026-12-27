@@ -109,8 +109,8 @@
         "sound": {"status": "done", "note": "Checked by the program, heard by nobody yet."},
         "captions": {"status": "done"},
         "assembly": {"status": "done"},
-        "review": {"status": "needs_user", "note": "Independent: whole film 8 of 10; after the last repairs four passages 8, 7.5, 7, 7.5, mostly captions over the phone. Upload version sent 2026-12-27; the user must watch it."},
-        "publish": {"status": "needs_user", "note": "Covers A, B, C, title and caption are drafts. The user chooses the cover and uploads."}
+        "review": {"status": "needs_user", "question": "Q-ep14-film", "note": "Independent: whole film 8 of 10; after the last repairs four passages 8, 7.5, 7, 7.5, mostly captions over the phone. Upload version sent 2026-12-27; the user must watch it."},
+        "publish": {"status": "needs_user", "question": "Q-ep14-cover", "note": "Covers A, B, C, title and caption are drafts. The user chooses the cover and uploads."}
       }
     }
   ],
@@ -140,6 +140,8 @@
     {"id": "A-ep05-bleep", "what": "\"Good shit\" in Episode 5 gets a bleep", "strength": "confirmed", "evidence": "User, 2026-12-23: \"Yea those are all fine\", one answer to a list of questions in the project chat"}
   ],
   "open_questions": [
+    {"id": "Q-ep14-film", "episode": "ep14", "question": "Are you happy with The Voice Note, also with the voices?", "until_answered": "Post nothing. Keep the film as it is."},
+    {"id": "Q-ep14-cover", "episode": "ep14", "question": "Which cover for The Voice Note: A, B or C?", "until_answered": "A is only suggested, not approved."},
     {"id": "Q-ep03-film", "episode": "ep03", "question": "What do you think of the Episode 3 film you got, and did you hold the upload?", "until_answered": "Treat it as not uploaded. Finish the fixed captions version, then send it (CHAT-VIDEO-08)."},
     {"id": "Q-ep03-reach", "episode": "ep03", "question": "The words geeked, sober and skunk may limit how far apps spread Episode 3. Post it as it is?", "until_answered": "The script words stay. Remind the user before the upload (CHAT-VIDEO-10)."},
     {"id": "Q-ep04-voices", "episode": "ep04", "question": "May the Episode 4 voice work start again, and do Leo's shouted lines and the two customer voices sound right?", "until_answered": "No full voice set until the user has heard samples (EXP-02-S-005)."},
