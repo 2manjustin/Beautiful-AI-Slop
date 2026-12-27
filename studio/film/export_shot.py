@@ -68,7 +68,7 @@ for f in range(F0,F1+1):
     for o in objs:
         if '_shown' in o.name: FACE.setdefault(o.name,[]).append(facepic(o))
         e=o.evaluated_get(dg);mats.setdefault(o.name,[]).append(e.matrix_world.copy());hid.setdefault(o.name,[]).append(bool(o.hide_render or not o.visible_get(view_layer=VL) and o.hide_viewport))
-        if o.name not in keep and not hid[o.name][-1] and (f in(F0,F1) or (f-F0)%(6*NS)==0):
+        if o.name not in keep and not hid[o.name][-1] and (f==F1 or (f-F0)%NS==0):      # every picture: a phone screen may be visible for only five of them
             c,r=look(o,dg)
             if seen(cm,c,r*1.05+.05): keep.add(o.name)
 objs=[o for o in objs if o.name in keep];say('objects in view',len(objs),'of',len(mats))

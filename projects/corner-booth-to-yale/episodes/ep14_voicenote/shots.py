@@ -89,8 +89,10 @@ def a1(s):      # the voice note rockets into the wrong chat, then the camera wh
         for i, o in enumerate(tr): a = rad(18 + i * 36); k = (t - D) / .30; o.location = p1 + V(math.cos(a) * (.70 + .30 * k), -.06, math.sin(a) * (.34 + .34 * k)) if 0 <= k < 1 else V(0, 0, -60); o.rotation_euler = RD(0, -math.degrees(a), 0); o.scale = (max(.05, 1 - k),) * 3
     s.hooks.append(go); eye = (.3, -6, 4.0); s.light(eye, (.1, -.3, 3.3), [(.1, -.3, 3.4)]); s.camk(0, (.34, -5.3, 3.75), (.10, -.3, 3.52), 41); s.camk(D, (.26, -5.0, 3.72), (.10, -.3, 3.52), 41); s.camk(T, (.22, -4.8, 3.72), (.10, -.3, 3.52), 41); s.camk(T + .12, (.5, -4.2, 3.8), (3.4, .4, 3.6), 42); kick(s, D)
 def a2(s):      # frozen
-    f = seat(s); P = Phone(("seen1", "seen3"), (0, 0, -60), 1.15, id="ph"); T = sn(s.b.get("ping", .35)); s.hooks.append(lambda t: P.set("seen1" if t < T else "seen3")); at = (.15, .62, TZ + .02); H = holdup(s, f, P, at, 0)
-    for t, l, h in ((0, 10, 6), (.10, -5, -5), (T, -3, -2), (T + .1, -6, -5), (2, -5, -3)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 2); A.upd(); H(0); s.pose(f, t)
+    f = seat(s); P = Phone(("seen1", "seen3"), (0, 0, -60), 1.15, id="ph"); T = sn(s.b.get("ping", .35)); s.hooks.append(lambda t: P.set("seen1" if t < T else "seen3")); at = (.15, .46, TZ + .02); H = holdup(s, f, P, at, 0)
+    K_ = ((0, 0, 2), (.10, -5, -5), (T, -3, -2), (T + .1, -6, -5), (2, -5, -3))
+    for t in sorted({k[0] for k in K_} | {i * .05 for i in range(33)}):      # many small steps; leaning forward would push the hands through the phone
+        (t0, l0, h0), (t1, l1, h1_) = next(((a, b) for a, b in zip(K_, K_[1:]) if a[0] <= t <= b[0])); u = sm((t - t0) / (t1 - t0)); l, h = l0 + (l1 - l0) * u, h0 + (h1_ - h0) * u; A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 2); A.upd(); H(0); s.pose(f, t)
     s.face(f, -9, "uhoh"); s.face(f, .08, "terrified"); s.face(f, T, "terrified", "AH"); shake(f, s, .10, 9, .018); s.hooks.append(drops_(f, 3)); eye = (.2, -6, 4.2); s.light(eye, (.15, 1.2, 3.5), [(.15, 1.7, 3.9)]); s.camk(0, (-1.6, -4.4, 4.0), (-1.6, 1.0, 3.55), 40); s.camk(.12, (.25, -4.3, 4.05), (.15, 1.0, 3.42), 40); s.camk(2, (.18, -3.3, 4.0), (.15, 1.1, 3.50), 40); kick(s, sn(.10))
 
 
