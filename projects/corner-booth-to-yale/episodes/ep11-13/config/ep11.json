@@ -443,7 +443,7 @@
    "camera": false,
    "prompt": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
    "beats": {
-    "green": 0.07
+    "green": 0.38
    },
    "pictures": {
     "final": "/tmp/e11/film/i1/graded",
@@ -838,7 +838,7 @@
   },
   {
    "sound": "light_click",
-   "at": "i1-0.20",
+   "at": "i1.green-0.03",
    "gain": 0,
    "bus": "front"
   },

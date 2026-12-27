@@ -270,7 +270,8 @@ def low_end():
             elif o.matrix_world.translation.z>5.8: o.hide_render=True
 def f2(s):      # red tail lights pull away
     C,d=red_car(s,9.7,-23.6,small=.80); hide("post2","hyd","suv"); tl=own("tail_on","#F0100A",.9,"#E0120C"); dk=FS.pmat("e11_dark","#33363D",.4,.2)
-    [SK.block(f"tl{x}",(.10,1.05,.46),(4.40,x*1.45,1.55),tl,C["body"],.04) for x in (1,-1)]; SK.block("boot",(.03,2.6,.05),(4.36,0,1.98),dk,C["body"],.01); SK.block("boot_h",(.10,.55,.10),(4.40,0,1.72),dk,C["body"],.03)
+    [bpy.data.objects[n].data.materials.__setitem__(0,tl) for n in ("red_tl","red_tl.001")];      # the car's own round lamps glow
+    SK.block("boot",(.03,2.6,.05),(4.36,0,1.98),dk,C["body"],.01); SK.block("boot_h",(.10,.55,.10),(4.40,0,1.72),dk,C["body"],.03)
 
     def go(t): u=sm(t/1.6); P7.place(C,9.7-17*(t/1.15)**1.5,mix(-23.6,RY,sm(t/1.0)),20*math.sin(math.pi*min(1,t/1.0))); P7.brake(C,.4); P7.roll(C,-17*(t/1.15)**1.5,0)
     s.hooks.append(go); s.light((22,-24,4),(6,-25,1.5)); s.camk(0,(19.5,-25.0,3.2),(8.5,-24.4,1.7),40); s.camk(1.4,(18.5,-25.5,3.0),(2,-27,1.8),44)

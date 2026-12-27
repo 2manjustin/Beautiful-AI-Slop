@@ -8,7 +8,7 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "You sprint into traffic, slide onto his hood at a red light, rip Bag Four-Twelve, and jam your charger in.", "voice over, breathless"),
          ("08_leo", "Eleven fifty-nine! Submitted! Happy—", "triumphant, cut off"),
          ("09_leo", "Wait—why's the light green?!", "pure terror"), ("10_leo", "STOP DRIVING, I'M STILL ON YOUR HOOD!", "pure terror")]      # one sentence of the script, spoken in two shots
-FILMED = dict(b2=53, b3=70, e2=52, f2=52, i3=22)      # pictures filmed already; every other shot is filmed for these voices
+FILMED = dict(b2=53, b3=70, e2=52, i3=22)      # pictures filmed already; every other shot is filmed for these voices
 WAS = dict(g3=.143, h3=2.141)      # second of the shot: bag rips; SUBMIT is pressed, set below
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .78, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),
@@ -40,7 +40,7 @@ def build():
     T = lambda s, k, d=0, e=1: round(w(st[s][0], k, e) - st[s][1] + d, 3)      # second of the shot at which a word starts (e=2: ends)
     L = {s["id"]: s["frames"] / FPS for s in shots}
     bt["a1"] = dict(whip=round(L["a1"] - .10, 3)); bt["c1"] = dict(slap=T("c1", "ten", -.02)); bt["d1"] = {"in": T("d1", "tossed", -.10), "clack": round(max(T("d1", "tossed", -.10) + .42, L["d1"] - .32), 3)}; bt["d2"] = dict(give=.45); bt["e1"] = dict(yank=.24); bt["f3"] = dict(grab=.22); bt["g3"] = dict(rip=WAS["g3"])
-    bt["h1"] = dict(plug=T("h1", "charger", .0)); bt["h3"] = dict(submit=round(WAS["h3"], 3)); bt["i1"] = dict(green=.07)
+    bt["h1"] = dict(plug=T("h1", "charger", .0)); bt["h3"] = dict(submit=round(WAS["h3"], 3)); bt["i1"] = dict(green=.38)      # red long enough to be seen, green just before "Wait"
     for q, k in CUT.items():
         o, g = f"{PIC}/{q}/cut", f"{PIC}/{q}/graded"; os.makedirs(o, exist_ok=True); [os.remove(f"{o}/{f}") for f in os.listdir(o)]
         if L[q] * FPS + k > FILMED[q] + .01: raise SystemExit(f"STOP {q}: {L[q] * FPS + k - FILMED[q]:.0f} pictures more than filmed")
@@ -60,7 +60,7 @@ def build():
              sx("record_scratch", "e1+0.0", -3, "front"), sx("alarm_beep", "e2+0.0", -8, "front"), sx("whoosh", "e3+0.0", -11), sx("tire_chirp", "f2+0.0", -9), sx("wok_whoosh", "f3+0.30", -6, "front"),
              sx("horn", "g1+0.30", -9, "front"), sx("whoosh", "g2+0.35", -8), sx("horn", "g2+0.9", -14), sx("paper_rip", "g3.rip-0.02", -2, "front"),
              sx("plug_ding", "h1.plug", -3, "front"), sx("button_slam", "h3.submit-0.01", -2, "front"), sx("victory_chime", "h3.submit+0.12", -8, until="h3.end"), sx("fireworks", "h3.submit+0.0", -13, until="h3.end"),
-             sx("light_click", "i1-0.20", 0, "front"), sx("vroom", "i3+0.0", -4, "front", until="i4.end"), sx("tire_screech", "i3+0.05", -7), sx("scream_wind", "i3+0.3", -13, until="i4.end"), sx("fireworks", "i3+0.2", -15, until="i2.end"), sx("vroom", "i2+0.0", -13, until="i2.end"), sx("scream_wind", "i2+0.0", -17, until="i2.end"), sx("xp_shutdown", "i2.end-0.45", -9),
+             sx("light_click", "i1.green-0.03", 0, "front"), sx("vroom", "i3+0.0", -4, "front", until="i4.end"), sx("tire_screech", "i3+0.05", -7), sx("scream_wind", "i3+0.3", -13, until="i4.end"), sx("fireworks", "i3+0.2", -15, until="i2.end"), sx("vroom", "i2+0.0", -13, until="i2.end"), sx("scream_wind", "i2+0.0", -17, until="i2.end"), sx("xp_shutdown", "i2.end-0.45", -9),
              sx("trap_auld", "g1+0.0", -8, "music", until="h1.end"), sx("triumph", "h3+0.0", -9, "music", until="h3.end-0.2")],
         music=[], twist=TWIST, bed={}, easter_egg=EGG, relief=["h3"], music_mute_windows=[] if 1 else [dict(before="b1", seconds=99, why="no music in the hook"), dict(before="i3", seconds=round(L["i1"] - bt["i1"]["green"] + .2, 3), why="hard stop before the last beat")], 
         hud_states=[hud("DEC 31 // 2% BATTERY", "red", "a1+0.0", "a2.end"), hud("CLOCK: 11:55 PM // BAGS: 0/50", "red", "b1+0.0", "b3.end"), hud("BAGS: 12 / 50", "cyan", "c1+0.0", "c2.end"), hud("BAGS: 50 / 50 ✓", "green", "d1.clack", "d3.end"), hud("BATTERY: 1% ⚠️", "red", "e1+0.0", "e3.end"), hud("CLOCK: 11:58 PM", "red", "f1+0.0", "f3.end"),
