@@ -246,7 +246,7 @@ def last(s,close):
     for n,(t,u,k) in enumerate(K0):
         w=(n%2) if close!=1 else 0; A.zero(g); g.torso.rotation_euler=RD(4+4*u+3*w,0,-34+2*w); g.head.rotation_euler=RD(-6*k+3*w*(close==0),(3 if w else -3)*(close==0),-10+4*w*(close==0)); A.upd(); lip=g.head.matrix_world@V(0,-.90,.10)
         if close==2: hand(g,"L",V(-2.05,-.95,1.62))
-        elif close and t>=T+.3: hand(g,"L",V(-1.05,-.50,TZ+.16),(.75,.55,0),(0,0,1),"flat")      # rests on the table
+        elif close and t>=T+.3: hand(g,"L",V(-2.05,-.95,1.62))      # rests in his lap, as in the last shot
         else: hand(g,"L",H0.lerp(H1,u)+V(0,0,.05*w))
         hand(g,"R",CT0.lerp(lip+(V(0,0,-.92) if close==2 else V(0,0,-.40)),max(0,k))+HC); s.pose(g,t)
     for t,u in ((0,0),(T-.3,0),(T,1),(T+.25,1),(T+.6,.3),(9,.3)): A.zero(m); m.torso.rotation_euler=RD(2+8*u,0,16*u); m.head.rotation_euler=RD(6,0,24); A.upd(); hand(m,"R",H1+V(-.45,-.12,.20) if u==1 else loc(m,.62,-1.05,2.45),(.8,.4,.2) if u==1 else (0,-.6,.7)); hand(m,"L",loc(m,-1.0,-.25,1.9),(0,-.5,-.6)); s.pose(m,t)

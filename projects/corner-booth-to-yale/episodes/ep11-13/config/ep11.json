@@ -888,23 +888,16 @@
    "at": "i2.end-0.45",
    "gain": -9,
    "bus": "sfx"
-  },
-  {
-   "sound": "trap_auld",
-   "at": "g1+0.0",
-   "gain": -8,
-   "bus": "music",
-   "until": "h1.end"
-  },
-  {
-   "sound": "triumph",
-   "at": "h3+0.0",
-   "gain": -9,
-   "bus": "music",
-   "until": "h3.end-0.2"
   }
  ],
- "music": [],
+ "music": [
+  {
+   "style": "boss",
+   "gain": -5,
+   "from": "g1+0.0",
+   "until": "h1.end"
+  }
+ ],
  "twist": "i1",
  "bed": {},
  "easter_egg": {
@@ -1009,7 +1002,7 @@
   }
  ],
  "graphics": [],
- "headline": "OPEN NEW YEAR'S EVE",
+ "headline": "",
  "captions": {
   "style": "templates/captions.json",
   "fixed": [
@@ -1095,13 +1088,31 @@
     "line": "07_leo",
     "text": "SPRINT INTO TRAFFIC.",
     "from": "07_leo.start-0.03",
-    "to": "g3+0.0"
+    "to": "07_leo:slide-0.04"
    },
    {
     "line": "07_leo",
     "text": "JAM CHARGER IN.",
     "from": "07_leo:jam-0.04",
     "to": "h1.end"
+   },
+   {
+    "line": "07_leo",
+    "text": "SLIDE ONTO HIS HOOD",
+    "from": "07_leo:slide-0.04",
+    "to": "07_leo:at-0.04"
+   },
+   {
+    "line": "07_leo",
+    "text": "AT A RED LIGHT,",
+    "from": "07_leo:at-0.04",
+    "to": "07_leo:rip-0.04"
+   },
+   {
+    "line": "07_leo",
+    "text": "RIP BAG FOUR-TWELVE,",
+    "from": "07_leo:rip-0.04",
+    "to": "07_leo:jam-0.04"
    },
    {
     "line": "08_leo",
