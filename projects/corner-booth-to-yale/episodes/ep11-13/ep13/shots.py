@@ -198,7 +198,17 @@ def mom_g(s,close):
         A.zero(m); m.torso.rotation_euler=RD(3+3*v,0,-6*v); m.head.rotation_euler=RD(2,0,-16*v); A.upd(); hand(m,"R",loc(m,mix(.50,.56,u),-1.15,mix(2.2,1.75,u)),(-.25,-1,.05),(0,0,1),"flat"); hand(m,"L",loc(m,mix(-1.05,-1.05,v),mix(-.7,-1.25,v),mix(2.2,3.05,v)),(-.35*v,-.9,.15) if v else (0,-.7,.6)); s.pose(m,t)
     def go(t):      # the brick stands on her open palm
         A.upd(); u=sm(t/T); G.location=m.props["handR"].matrix_world.translation+V(0,-.16,.14); G.rotation_euler=(0,0,m.root.rotation_euler.z+rad(8*u)); h=m.props["handL"].matrix_world.translation; k=1 if close else sm((t-T2+.12)/.12); d_=V(0,-.15,1).lerp(V(-.80,-.42,-.12),k).normalized(); L_.location=h+V(0,-.10,0)-d_*.25; L_.rotation_mode="QUATERNION"; L_.rotation_quaternion=d_.to_track_quat("Z","Y")
-    s.hooks.append(go); talk(s,m,"deadpan","1307"); s.face_light(m,(.8,-7,4.4),130)
+    if close:      # his hand comes up from the floor with the very last envelope; on "over" it lands on top of the brick
+        f=CK.make("leo"); A.place(f,dict(pos=(-.05,-3.05,-1.40),rot=180,seated=False)); O_=s.b.get("over",.80); eL=env("lastenv","env",.72); P0,P1=V(.02,-2.45,1.95),V(.52,-1.75,2.72)
+        for t,u in ((0,0),(.18,.04),(.36,0),(O_-.30,.05),(O_,1),(O_+.14,1),(O_+.50,-.9),(6,-.9)): A.zero(f); A.upd(); hand(f,"L",P0.lerp(P1,u) if u>=0 else P0+V(.35,-.5,-1.6),(-.1,.55,.85),(0,-.8,.5)); s.pose(f,t)
+        own_=set(zs(f.arms["L"])); [setattr(o,"hide_render",True) or setattr(o,"hide_viewport",o.type=="MESH") for o in f.root.children_recursive if o not in own_]
+        def last_env(t):
+            A.upd(); h=fist(f,"L")+V(-.05,.02,.32)
+            if t<O_+.05: eL.location=h; eL.rotation_euler=RD(-4,4,2)
+            else: eL.location=G.location+V(0,-.02,.66); eL.rotation_euler=RD(-8,5,m.root.rotation_euler.z*57.3+8)
+        LE=last_env
+    else: LE=None
+    s.hooks.append(go); LE and s.hooks.append(LE); talk(s,m,"deadpan","1307"); s.face_light(m,(.8,-7,4.4),130)
     if not close: s.camk(0,(-.62,-6.4,3.7),(-.78,-.8,2.75),22.5); s.camk(3,(-.62,-6.35,3.7),(-.78,-.8,2.75),23)
     else: s.camk(0,(-.1,-6.4,4.0),(-.68,-.4,3.0),28); s.camk(3,(-.2,-6.2,4.0),(-.68,-.4,3.05),29)
 def g1(s): mom_g(s,0)

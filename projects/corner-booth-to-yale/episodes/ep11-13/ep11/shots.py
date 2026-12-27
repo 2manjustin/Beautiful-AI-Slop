@@ -270,7 +270,13 @@ def low_end():
             elif o.matrix_world.translation.z>5.8: o.hide_render=True
 def f2(s):      # red tail lights pull away
     C,d=red_car(s,9.7,-23.6,small=.80); hide("post2","hyd","suv"); tl=own("tail_on","#F0100A",.9,"#E0120C"); dk=FS.pmat("e11_dark","#33363D",.4,.2)
-    [bpy.data.objects[n].data.materials.__setitem__(0,tl) for n in ("red_tl","red_tl.001")];      # the car's own round lamps glow
+    for o in bpy.data.objects:
+        if o.name.split(".")[0] in ("red_tl","red_tr"): o.hide_render=o.hide_viewport=True      # round lamps read as headlights: wide red clusters instead
+    am=own("tail_am","#FF8A1E",.8,"#F07A12"); wh=FS.pmat("e11_rev","#E9E6DE",.4,.2); rd=C["body"]
+    for q in (1,-1):
+        SK.block("tl_f",(.10,.86,.50),(4.40,q*1.17,1.52),dk,rd,.05); SK.block("tl_r",(.12,.50,.40),(4.43,q*1.33,1.52),tl,rd,.03); SK.block("tl_a",(.12,.24,.18),(4.43,q*.91,1.63),am,rd,.02); SK.block("tl_w",(.12,.24,.18),(4.43,q*.91,1.41),wh,rd,.02)
+    SK.block("spoil",(.50,2.7,.10),(3.95,0,2.42),dk,rd,.04); [SK.block("spoil_s",(.20,.12,.42),(3.95,q*1.0,2.20),dk,rd,.02) for q in (1,-1)]      # a rear wing: nobody takes this for a bonnet
+    E.cyl("exh",.11,.5,(4.35,-.95,.62),wh,rd,rot=(0,rad(90),0),seg=18)
     SK.block("boot",(.03,2.6,.05),(4.36,0,1.98),dk,C["body"],.01); SK.block("boot_h",(.10,.55,.10),(4.40,0,1.72),dk,C["body"],.03)
 
     def go(t): u=sm(t/1.6); P7.place(C,9.7-17*(t/1.15)**1.5,mix(-23.6,RY,sm(t/1.0)),20*math.sin(math.pi*min(1,t/1.0))); P7.brake(C,.4); P7.roll(C,-17*(t/1.15)**1.5,0)

@@ -667,23 +667,17 @@
    "at": "i2.end-0.45",
    "gain": -9,
    "bus": "sfx"
-  },
-  {
-   "sound": "dnb_winter",
-   "at": "f1+0.0",
-   "gain": -8,
-   "bus": "music",
-   "until": "f3.stop"
-  },
-  {
-   "sound": "cozy_chord",
-   "at": "h1+0.0",
-   "gain": -10,
-   "bus": "music",
-   "until": "h1.end-0.2"
   }
  ],
- "music": [],
+ "music": [
+  {
+   "style": "boss",
+   "gain": -5,
+   "from": "f1+0.0",
+   "until": "f3.stop"
+  }
+ ],
+ "room_sound": false,
  "twist": "i1",
  "bed": {},
  "easter_egg": {
@@ -798,19 +792,19 @@
   }
  ],
  "graphics": [],
- "headline": "SNOW DAY. STILL OPEN.",
+ "headline": "",
  "captions": {
   "fixed": [
    {
     "line": "01_leo",
-    "text": "SNOW DAY.",
+    "text": "A BLIZZARD CANCELS SCHOOL—",
     "from": "01_leo.start-0.03",
-    "to": "01_leo:not-0.04"
+    "to": "a1.end"
    },
    {
     "line": "01_leo",
-    "text": "STILL OPEN.",
-    "from": "01_leo:not-0.04",
+    "text": "SNOW DAY. STILL OPEN.",
+    "from": "a2+0.0",
     "to": "a2.end"
    },
    {
@@ -871,6 +865,18 @@
     "line": "06_leo",
     "text": "FLASHCARDS RIGHT.",
     "from": "06_leo:yelling-0.04",
+    "to": "06_leo:stopping-0.04"
+   },
+   {
+    "line": "06_leo",
+    "text": "STOPPING HIS BUMPER",
+    "from": "06_leo:stopping-0.04",
+    "to": "06_leo:inches-0.04"
+   },
+   {
+    "line": "06_leo",
+    "text": "INCHES FROM THE GLASS.",
+    "from": "06_leo:inches-0.04",
     "to": "f3.end"
    },
    {
@@ -903,14 +909,28 @@
     "line": "09_mom",
     "text": "SIX FEET OF SLUSH.",
     "from": "09_mom:under-0.04",
-    "to": "09_mom:Grab-0.04",
+    "to": "09_mom:Grab-0.30",
     "color": "mom"
    },
    {
     "line": "09_mom",
     "text": "GRAB THE SHOVEL.",
-    "from": "09_mom:Grab-0.04",
+    "from": "09_mom:Grab-0.30",
     "to": "i2.end",
+    "color": "mom"
+   },
+   {
+    "line": "09_mom",
+    "text": "THE CITY SNOWPLOW",
+    "from": "09_mom:city-0.04",
+    "to": "09_mom:buried-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "09_mom",
+    "text": "BURIED THE DRIVEWAY.",
+    "from": "09_mom:buried-0.04",
+    "to": "09_mom:under-0.04",
     "color": "mom"
    }
   ]

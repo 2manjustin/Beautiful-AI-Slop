@@ -1,6 +1,6 @@
 """mk_ep12.py -> config/ep12.json. Words, captions and HUD are the user's, word for word (script of 2026-12-25, opening of his file of 2026-12-26, ending of his sheet of 2026-12-26 evening with the 1.5 s relief)."""
 import mkkit as Z; from mkkit import sx, hud
-TITLE = "Snow Day? Open."; HEADLINE = "SNOW DAY. STILL OPEN."
+TITLE = "Snow Day? Open."; HEADLINE = ""      # the window sign says it already; one title is enough
 LINES = [("01_leo", "A blizzard cancels school—not your shift…", "voice over, fast, shivering"), ("02_leo", "…with sixty AP Bio cards due tomorrow. Classmates are sleeping. You got handed a shovel.", "voice over, dry, urgent"),
          ("03_leo", "Shoveling takes hours. Genius shortcut: dump two pots of boiling soup stock to melt the ice fast.", "voice over, cocky"), ("04_leo", "Wrong move. Eleven degrees outside—the whole driveway flash-freezes into a hockey rink.", "voice over, horrified"),
          ("05_cus", "My brakes died! Coming in hot for my General Tso's!", "yelling cheerfully"), ("06_leo", "You sprint out tossing rock salt one-handed, yelling flashcards with the other—stopping his bumper inches from the glass.", "voice over, frantic"),
@@ -29,4 +29,11 @@ CAPS = [("01_leo", "SNOW DAY.", "STILL OPEN.", "not", "a2.end", None, None, None
         ("04_leo", "FLASH-FROZE INTO", "A HOCKEY RINK.", "into", "d2.end", None, "the", None), ("05_cus", "BRAKES DIED!", "COMING IN HOT!", "Coming", "e2.end", None, None, None), ("06_leo", "ROCK SALT LEFT.", "FLASHCARDS RIGHT.", "yelling", "06_leo:stopping-0.04", None, "tossing", None),
         ("07_mom", "GOOD CATCH.", "CHOP THE ICE.", "Now", "g1.end", "mom", None, None), ("08_leo", "LOT SPOTLESS!", "FINALLY, HOT—", "Finally", "h1.end", None, None, None), ("09_mom", "SIX FEET OF SLUSH.", "GRAB THE SHOVEL.", "Grab", "i2.end", "mom", "under", None)]
 MORE = [("06_leo", "STOPPING HIS BUMPER", "stopping", "06_leo:inches-0.04", None), ("06_leo", "INCHES FROM THE GLASS.", "inches", "f3.end", None), ("09_mom", "THE CITY SNOWPLOW", "city", "09_mom:buried-0.04", "mom"), ("09_mom", "BURIED THE DRIVEWAY.", "buried", "09_mom:under-0.04", "mom")]
-if __name__ == "__main__": import sys; Z.build(12, sys.modules["__main__"])
+if __name__ == "__main__": 
+    import sys, json; Z.build(12, sys.modules["__main__"]); p = f"{Z.R}/config/ep12.json"; d = json.load(open(p)); F = d["captions"]["fixed"]
+    for q in F:
+        if q["text"] == "SNOW DAY.": q.update(text="A BLIZZARD CANCELS SCHOOL—", **{"from": "01_leo.start-0.03", "to": "a1.end"})      # his spoken words under the sign
+        elif q["text"] == "STILL OPEN.": q.update(text="SNOW DAY. STILL OPEN.", **{"from": "a2+0.0", "to": "a2.end"})
+        elif q["text"] == "SIX FEET OF SLUSH.": q["to"] = "09_mom:Grab-0.30"
+        elif q["text"] == "GRAB THE SHOVEL.": q["from"] = "09_mom:Grab-0.30"      # long enough to read
+    Z.M.dump(p, d)
