@@ -224,20 +224,14 @@ def two(s): f = CK.make("leo"); c = CK.make("crush"); A.place(f, dict(pos=(-1.05
 def h1(s):      # taps his shoulder
     f, c = two(s); c.root.location.x += .60; T = s.b.get("tap", .8); C0 = c.root.location.copy()
     for i in range(24):
-        t = i * .1; u = min(1, t / max(.3, T - .15)); A.zero(c); c.root.location = C0 + V(1.0, 2.6, 0) * (1 - u); walk(c, t if u < 1 else 0, .5, 20); c.torso.rotation_euler = RD(2, 0, 6 * (u >= 1)); c.head.rotation_euler = RD(-3, 4 * math.sin(t * 5), 4); A.upd(); k = sm((t - T + .14) / .12) * (1 if t < T + .35 else 1 - sm((t - T - .35) / .2)); k *= 1 - .35 * (T + .08 < t < T + .2); hand(c, "L", loc(c, -.75, -.75, 2.4).lerp(f.torso.matrix_world @ V(.66, -.74, 1.30), k), (-1, .3, 0), (0, 0, 1)); hand(c, "R", loc(c, .95, -.4, 1.95), (0, -.8, -.3)); s.pose(c, t)
+        t = i * .1; u = min(1, t / max(.2, T - .10)); A.zero(c); c.root.location = C0 + V(.8, .9, 0) * (1 - u); walk(c, t if u < 1 else 0, .5, 20); c.torso.rotation_euler = RD(2, 0, 6 * (u >= 1)); c.head.rotation_euler = RD(-3, 4 * math.sin(t * 5), 4); A.upd(); k = sm((t - T + .14) / .12) * (1 if t < T + .35 else 1 - sm((t - T - .35) / .2)); k *= 1 - .35 * (T + .08 < t < T + .2); hand(c, "L", loc(c, -.75, -.75, 2.4).lerp(f.torso.matrix_world @ V(.66, -.74, 1.30), k), (-1, .3, 0), (0, 0, 1)); hand(c, "R", loc(c, .95, -.4, 1.95), (0, -.8, -.3)); s.pose(c, t)
     for t, u in ((0, 0), (T, 0), (T + .08, 1), (T + .3, .2), (3, 0)): A.zero(f); f.torso.rotation_euler = RD(-2, -4 * u, 0); f.head.rotation_euler = RD(3, -5 * u, 8 + 12 * (t >= T)); A.upd(); [hand(f, q, loc(f, x * (1.0 - .35 * (x > 0) * 0), -.55, 1.95 + .25 * u), (0, -.7, -.2)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
-    talk(s, c, "smile", "08"); s.face(f, -9, "dead"); s.face(f, .35, "worried", None, (5, 0)); s.face(f, T, "terrified"); eye = (.1, -8, 4.1); s.light(eye, (.1, 1, 3.4)); s.camk(0, (.15, -8.0, 4.0), (.30, 1.2, 3.20), 34); s.camk(2.2, (.3, -7.2, 4.0), (.30, 1.0, 3.28), 34)
+    talk(s, c, "smile", "08"); s.face(f, -9, "dead"); s.face(f, T - .12, "terrified"); s.face(f, T + .38, "huge_grin"); eye = (.1, -8, 4.1); s.light(eye, (.1, 1, 3.4)); s.camk(0, (.15, -8.0, 4.0), (.30, 1.2, 3.20), 34); s.camk(2.2, (.3, -7.2, 4.0), (.30, 1.0, 3.28), 34)
 def h2(s):      # she smiles
     f, c = two(s)
     for i in range(10): t = i * .2; b = (-1) ** i; A.zero(c); c.torso.rotation_euler = RD(3, 0, 4); c.head.rotation_euler = RD(-3, 6 + 2 * b, 8); A.upd(); hand(c, "L", loc(c, -.55, -1.0, 2.75 + .04 * b), (-.5, -.7, .5), (0, 0, 1), "slab"); hand(c, "R", loc(c, .70, -.75, 2.2), (-.5, -.6, .2)); s.pose(c, t)
     A.zero(f); f.head.rotation_euler = RD(2, 0, 34); A.upd(); [hand(f, q, loc(f, x, -.5, 1.95), (0, -.7, -.2)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, 0)
-    talk(s, c, "smile", "08"); s.face(f, -9, "terrified"); eye = (-.4, -6, 4.1); s.light(eye, (1.0, 1, 3.6)); s.camk(0, (.5, -5.2, 4.0), (1.32, 1, 3.45), 41); s.camk(1.7, (.8, -4.6, 4.0), (1.36, 1, 3.50), 41)
-def h3(s):      # +10000
-    f, c = two(s); T = s.b.get("glow", .18); m = own("vn_gl", "#FFD23C", 1.6, "#FFD23C"); r = random.Random(5); O = [(SK.block("glit", (.13, .06, .13), (0, 0, -60), m, None, .015), r.uniform(-1.5, 1.5), r.random(), r.uniform(.6, 1.3)) for _ in range(34)]
-    s.hooks.append(lambda t: [(setattr(o, "location", V(-1.05 + (x if abs(x) > .75 else .85 * math.copysign(1, x)), .7, 1.6 + 3.8 * ((t * .7 + p) % 1)) if t > T else V(0, 0, -60)), setattr(o, "rotation_euler", RD(0, 45, 200 * t + 90 * p)), setattr(o, "scale", (k * math.sin(math.pi * ((t * .7 + p) % 1)) + .001,) * 3)) for o, x, p, k in O])
-    for t, u in ((0, 0), (T, 0), (T + .14, 1), (T + .4, .8), (3, 1)): A.zero(f); f.root.location.z += .06 * u; f.torso.rotation_euler = RD(-3 - 5 * u, 0, 0); f.head.rotation_euler = RD(4 - 10 * u, 0, 12); A.upd(); [hand(f, q, loc(f, x * mix(1.0, .92, u), mix(-.5, -.85, u), mix(1.95, 2.75, u)), (-x * .3, -.4, .8), (0, -1, 0)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
-    A.zero(c); c.head.rotation_euler = RD(-3, 7, 4); A.upd(); hand(c, "L", loc(c, -.35, -.95, 2.55), (.6, -.5, .3)); hand(c, "R", loc(c, .42, -.9, 2.35), (-.6, -.5, .3)); s.pose(c, 0); c.head.rotation_euler = RD(-6, 2, 4); s.pose(c, 1.4)
-    talk(s, c, "smile", "08"); s.face(f, -9, "terrified"); s.face(f, T, "huge_grin"); eye = (.2, -6, 4.1); s.light(eye, (-.6, 1, 3.6)); s.camk(0, (.2, -6.2, 4.05), (-1.0, 1, 3.40), 38); s.camk(T + .1, (-.5, -5.5, 4.05), (-1.30, 1, 3.45), 38); s.camk(1.7, (-.7, -4.9, 4.05), (-1.36, 1, 3.48), 38)
+    talk(s, c, "smile", "08"); s.face(f, -9, "huge_grin"); eye = (-.4, -6, 4.1); s.light(eye, (1.0, 1, 3.6)); s.camk(0, (.5, -5.2, 4.0), (1.32, 1, 3.45), 41); s.camk(1.7, (.8, -4.6, 4.0), (1.36, 1, 3.50), 41)
 
 
 # ---------------------------------------------------------------- 9 forty kids
@@ -260,6 +254,13 @@ def i1(s):      # wall to wall
     G = forty(s); m = momcook(s, (.15, -2.6, 0), 0); eye = (.3, -10, 4.6); s.light(eye, (.15, .5, 3.6), [(.15, -2.6, 3.8)] + [tuple(f.head.matrix_world.translation) for f in G]); s.camk(0, (.4, -10.4, 5.4), (.15, 1, 3.45), 37); s.camk(1.4, (.25, -9.4, 5.2), (.15, 1, 3.45), 37)
 def i2(s):      # Mom
     G = forty(s); m = momcook(s, (.15, -2.6, 0), 0, 1.3); eye = (.3, -9, 4.4); s.light(eye, (.15, -2.4, 3.6), [(.15, -2.6, 3.8)] + [tuple(f.head.matrix_world.translation) for f in G]); s.camk(0, (.4, -9.2, 4.2), (.32, -2.4, 3.50), 36); s.camk(2.2, (.32, -8.2, 4.15), (.36, -2.4, 3.58), 36)
+def i4(s):      # chopsticks on the table, all together
+    G = forty(s, leo=1); T_ = [(-.62, 1.72, 1.3, 8, True), (.98, 1.72, 1.3, -8, True), (-2.15, .95, 0, 40, False), (2.45, .95, 0, -40, False)]; D = [(-.45, .35), (.80, .35), (-.80, -.25), (1.15, -.25)]
+    for i, ((x, y, z, r_, sit), (tx, ty)) in enumerate(zip(T_, D)):
+        f = kid((0, 1, 6, 3)[i] + 20, (x, y, z), r_, "huge_grin", sit); q, o = ("R", "L") if x < 0 else ("L", "R"); a = 1 if q == "R" else -1; c = chop(f"tc{i}", .8)
+        for n in range(int(s.len / .1) + 3): t = n * .1; u = n % 2; A.zero(f); f.torso.rotation_euler.x = rad(6 + 5 * u); f.head.rotation_euler = RD(-5 + 6 * u, (-1) ** (n // 4) * 4, 0); A.upd(); hand(f, q, V(tx, ty, TZ + (.72 if u else 1.15)), (0, -.3, 1), (0, -1, 0)); hand(f, o, loc(f, -a * .95, -.75, (2.5 if u else 2.9) - z * .5), (0, -.5, .8), (0, -1, 0)); s.pose(f, t)
+        s.hooks.append(lambda t, c=c, f=f, q=q, a=a: (A.upd(), setattr(c, "location", f.props["hand" + q].matrix_world.translation + V(0, -.10, -.02)), setattr(c, "rotation_euler", RD(168, 10 * a, 0)))); [s.face(f, n * .16, "huge_grin", VS[(n + i) % 6] if n % 3 != 2 else None) for n in range(int(s.len / .16) + 1)]
+    eye = (.2, -6, 4.4); s.light(eye, (.15, 1.2, 3.4), [(x, y, 3.8) for x, y, *_ in T_]); s.camk(0, (.35, -7.0, 4.9), (.15, .9, 3.05), 34); s.camk(1.5, (.2, -6.2, 4.7), (.15, .9, 3.10), 34)
 def i3(s):      # Leo squashed, the pinned note comes back, Grandpa sips
     f = seat(s); G = forty(s, leo=1); g = CK.make("grandpa"); A.place(g, dict(pos=(-2.0, 1.55, 1.3), rot=10, seated=True, seat=1.3)); cp = P7.tea_cup("cup"); P = Phone(("pinned",), (0, 0, 0), 1.9, id="big"); n, wv = vnote("vn", .50); tk = tack("tack", .70); T = s.b.get("sip", .5); k = kid(21, (1.65, 1.35, 0), -16, "huge_grin")
     A.zero(f); f.torso.rotation_euler.x = rad(6); f.head.rotation_euler = RD(2, 0, 0); A.upd(); [hand(f, q, V(.15 + x * .52, .95, TZ - .45), (0, -.8, -.2)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, 0); f.head.rotation_euler = RD(6, 5, 0); s.pose(f, 1.4)
@@ -269,6 +270,6 @@ def i3(s):      # Leo squashed, the pinned note comes back, Grandpa sips
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
-KIND = {k: "room" for k in ALL}; KIND.update({k: "hall" for k in ("b2", "f1", "f2", "f3", "g1", "g2", "g3", "h1", "h2", "h3")}, e1="kitchen")
-SHOW = {"i3": ["cup"]}; FINE = {"h2": ["Leo cropped", "Leo out"], "h3": ["Crush rarely"], "i3": ["kp partly", "Grandpa blocked"]}      # single close-ups of one of the two; the crowd's phones are only background
+KIND = {k: "room" for k in ALL}; KIND.update({k: "hall" for k in ("b2", "f1", "f2", "f3", "g1", "g2", "g3", "h1", "h2")}, e1="kitchen")
+SHOW = {"i3": ["cup"]}; FINE = {"h2": ["Leo cropped", "Leo out"], "i3": ["kp partly", "Grandpa blocked"], "i4": ["kp partly"]}      # single close-ups of one of the two; the crowd's phones are only background
 if os.path.exists(HERE + "/words_vn.json"): W.update(json.load(open(HERE + "/words_vn.json", encoding="utf-8")))
