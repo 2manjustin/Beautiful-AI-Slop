@@ -2,7 +2,7 @@
 import os, sys
 sys.path.insert(0, os.environ.get("SCENE_LIBRARY") or os.path.join(os.path.dirname(os.path.realpath(__file__)), "../../../../../studio/scenes/library"))
 from moves import *
-import base, cast_new
+import base, cast_new, places_school as PS
 _place = base.place
 SK.MOOD["nite"] = dict(SK.MOOD["night"], gain=.27, tint=(.72, .86, 1.25), down=.12, lan=.30, world=(.30, .34, .52), win=.4, rig=(500, 470, 420, (.90, .96, 1.10)))      # 2 AM: the room goes blue and dark, faces stay readable
 SK.STREET["nite"] = "night"
@@ -103,8 +103,8 @@ def a2(s):      # alone in the dark, lit by the laptop
 # ---------------------------------------------------------------- stakes
 def b1(s):      # everyone else is asleep
     f = seat(s); p = K.get("phone", id="ph", picture=SCR % "sleep8"); p.scale = (1.75,) * 3
-    for t, z in ((0, .0), (1.8, .05), (3, .06)): A.zero(f); f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4); A.upd(); hand(f, "R", V(.80, .50, 1.98 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
-    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.52 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.9, 4.0), (.15, 1, 3.22), 44); s.camk(1.8, (.2, -3.1, 4.0), (.15, 1, 3.16), 44)
+    for t, z in ((0, .0), (1.8, .05), (3, .06)): A.zero(f); f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4); A.upd(); hand(f, "R", V(.80, .50, 2.20 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
+    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.74 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.9, 4.0), (.15, 1, 3.22), 44); s.camk(1.8, (.2, -3.1, 4.0), (.15, 1, 3.16), 44)
 def b2(s):      # four empty cans in a row in front of him, he adds the last one
     f = seat(s); C = cans4([(-.95, -.42, TZ), (-.25, -.50, TZ), (.45, -.50, TZ), (1.15, -.42, TZ)], (0., 0., 0., 0.), 1.05); T = .40; buzz(s, f, T + .1, 99, .035); q = C[3]
     for t, k in ((0, 0), (.10, 0), (T, 1), (T + .25, 1), (T + .45, 2), (3, 2)): A.zero(f); f.torso.rotation_euler = RD(5, 0, 0); f.head.rotation_euler = RD(2, 5 * (k == 2), 4); A.upd(); hand(f, "R", (V(1.55, .55, 3.05), V(1.62, -.25, TZ + .62), V(1.35, .85, TZ + .22))[k], (-.8, -.6, 0), (0, 0, 1)); rest(f, "L"); s.pose(f, t)
@@ -131,8 +131,8 @@ def c3(s):      # machine speed
     s.hooks.append(lambda t: (A.upd(), setattr(k, "location", f.props["handR"].matrix_world.translation + V(-.30, -.52, -.60)), setattr(k, "rotation_euler", RD(-24, 22, 0)), sp("page0" if t < .16 else "page1" if t < .42 else "page2"))); s.face(f, -9, "red_manic"); eye = (.2, -6, 4.6); s.light(eye, (.1, .8, 3.2), [(.15, 1.6, 3.9)]); s.camk(0, (.3, -4.6, 5.0), (.12, .6, 3.02), 40); s.camk(1.0, (.2, -3.9, 4.9), (.12, .6, 3.04), 40)
 def c4(s):      # everything
     f = seat(s); smears(f); g, sp = guide("page2", .10, 1.75); g.rotation_euler = RD(74, 0, 0); k = marker()
-    for t, u in ((0, 0), (.14, 1.06), (.26, 1), (2, 1)): A.zero(f); f.torso.rotation_euler.x = rad(4 - 6 * u); f.head.rotation_euler = RD(0, 0, 0); A.upd(); hand(f, "L", V(-.92, .35, TZ + .30 + .30 * u), (.2, -.8, .5), (0, -.3, 1)); hand(f, "R", V(1.22, .35, TZ + .30 + .30 * u), (-.2, -.8, .5), (0, -.3, 1)); s.pose(f, t)
-    s.hooks.append(lambda t: (setattr(g, "location", V(.15, -.15, TZ + .28 + .30 * min(1, t / .14))), setattr(k, "location", V(1.25, -.55, TZ + .12)), setattr(k, "rotation_euler", RD(90, 0, 60)))); s.face(f, -9, "red_huge_joy"); s.face(f, .5, "red_unhinged"); eye = (.2, -6, 4.2); s.light(eye, (.1, .8, 3.4), [(.15, 1.6, 3.9)]); s.camk(0, (.25, -5.2, 4.2), (.15, .9, 3.35), 42); s.camk(1.2, (.2, -4.4, 4.1), (.15, .9, 3.40), 42)
+    for t, u in ((0, 0), (.14, 1.06), (.26, 1), (2, 1)): A.zero(f); f.torso.rotation_euler.x = rad(4 - 6 * u); f.head.rotation_euler = RD(0, 0, 0); A.upd(); hand(f, "L", V(-.92, .35, TZ + .30 + .72 * u), (.2, -.8, .5), (0, -.3, 1)); hand(f, "R", V(1.22, .35, TZ + .30 + .72 * u), (-.2, -.8, .5), (0, -.3, 1)); s.pose(f, t)
+    s.hooks.append(lambda t: (setattr(g, "location", V(.15, -.15, TZ + .28 + .72 * min(1, t / .14))), setattr(k, "location", V(1.25, -.55, TZ + .12)), setattr(k, "rotation_euler", RD(90, 0, 60)))); s.face(f, -9, "red_huge_joy"); s.face(f, .5, "red_unhinged"); eye = (.2, -6, 4.2); s.light(eye, (.1, .8, 3.4), [(.15, 1.6, 3.9)]); s.camk(0, (.25, -5.2, 4.2), (.15, .9, 3.35), 42); s.camk(1.2, (.2, -4.4, 4.1), (.15, .9, 3.40), 42)
 # ---------------------------------------------------------------- the friend
 def d1(s):      # types, hopeful
     f = seat(s); p = K.get("phone", id="ph", picture=SCR % "chat0"); p.scale = (1.35,) * 3
@@ -150,7 +150,7 @@ def d4(s):      # dead stare
 # ---------------------------------------------------------------- bargaining
 def cheek(s, f, t, z=0, e=0): A.zero(f); f.torso.rotation_euler = RD(66, 0, 0); f.head.rotation_euler = RD(-58, 16 + z, 0); A.upd(); hand(f, "R", V(1.62, .35, TZ + .22), (-.1, -1, 0), (0, 0, 1), "flat"); hand(f, "L", V(-1.50, .95, TZ + .22), (.1, -1, 0), (0, 0, 1), "flat"); s.pose(f, t)
 def nap(s, pic_, mood, d0, d1, lid=0.):
-    f = seat(s, .22); cheek(s, f, 0); cheek(s, f, 3, 3); buzz(s, f, 0, 99, .008); p = K.get("phone", id="ph", picture=SCR % pic_); p.scale = (1.45,) * 3; p.location = (-.80, -.62, TZ + .02); p.rotation_euler = RD(-8, 0, 10); can("cz").location = (1.45, -.45, TZ)
+    f = seat(s, .22); cheek(s, f, 0); cheek(s, f, 3, 3); buzz(s, f, 0, 99, .008); p = K.get("phone", id="ph", picture=SCR % pic_); p.scale = (1.45,) * 3; p.location = (-.70, -.62, TZ + .02); p.rotation_euler = RD(-8, 0, 10); can("cz").location = (1.45, -.45, TZ)
     s.face(f, -9, mood, None, (-3, 0), lid); eye = (.2, -5, 3.6); s.light(eye, (0, .2, 2.7), [(.15, 0, 2.6)]); s.camk(0, (.2, d0, 3.5), (-.02, .1, 2.62), 42); s.camk(2.2, (.15, d1, 3.45), (-.02, .1, 2.62), 42); return f
 def e1(s): f = nap(s, "al4", "red_dazed", -5.0, -4.4, .35); s.face(f, 1.1, "red_uhoh", None, (-4, 0))
 def e2(s): nap(s, "al3", "red_uhoh", -4.5, -4.3)
@@ -190,6 +190,7 @@ def g2(s):      # chugs, then the heart races
     s.face(f, -9, "exhausted", "OH"); s.face(f, T, "red_unhinged"); s.face(f, T + .30, "red_terrified_shout"); s.face(f, T + .75, "red_unhinged"); eye = (.2, -5.6, 4.1); s.light(eye, (.15, 1.3, 3.6), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -4.6, 4.0), (.18, 1.2, 3.55), 40); s.camk(T, (.3, -4.3, 4.0), (.18, 1.2, 3.6), 40); s.camk(T + .12, (.2, -2.9, 4.0), (.15, 1.5, 3.80), 42); s.camk(2.4, (.18, -2.5, 4.0), (.15, 1.5, 3.82), 42)
 # ---------------------------------------------------------------- the exam
 def h1(s):      # slides in under the pennant
+    PS.sign("egg", "LEO", 1.45, 1.05, "#FFF6D8", "#8E1A1C", (1.80, 3.28, 4.55), 0, None, .6, "PAID IN RICE", "#C9A24B")      # the thing to find on a second look
     f = seat(s); L0 = f.root.location.copy(); g, sp = lap("starta", at_=(.15, .20, TZ), rot=180); buzz(s, f, 0, 99, .02)
     for t, x, l, y in ((0, -2.0, 4, 20), (.36, .22, 6, -14), (.52, -.05, 10, 6), (.7, 0, 9, 0), (2.2, 0, 11, 0)): A.zero(f); f.root.location = L0 + V(x, 0, .10 * (x < -1)); f.torso.rotation_euler = RD(l, y, 0); f.head.rotation_euler = RD(2, -y * .5, 0); A.upd(); [hand(f, q, loc(f, k * (1.2 if t < .4 else .62), -.9 if t < .4 else -1.15, 2.5 if t < .4 else 2.0), (0, -.9, .2)) for q, k in (("R", 1), ("L", -1))]; s.pose(f, t)
     s.face(f, -9, "red_manic"); s.face(f, .5, "red_locked_in"); eye = (.3, -6.6, 4.1); s.light(eye, (.1, 1.4, 3.7), [(.15, 1.8, 3.9)]); s.camk(0, (.4, -6.4, 4.0), (.05, 1.4, 3.65), 36); s.camk(1.8, (.3, -5.6, 4.0), (.12, 1.4, 3.65), 36)
@@ -238,6 +239,7 @@ def j3(s):      # both hands in his hair
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghij" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
+for k, a in dict(a2=dict(snap="hit"), b2=dict(up=-.15), b3=dict(snap="hit"), c1=dict(hit="slam"), d4=dict(snap=.12), e1=dict(up=.22, left=-.08), e2=dict(up=.22, left=-.08), e3=dict(up=.22, left=-.06), g2=dict(hit="spike"), i1=dict(up=.50, left=-.22), i2=dict(up=.28), i3=dict(left=-.15, hit="thud"), j1=dict(up=.36, left=-.10, snap="wake"), j2=dict(snap="ding"), j3=dict(hit="boom")).items(): ALL[k] = framed(ALL[k], **a)
 KIND = {k: "nite" if k[0] in "abcde" else "room" if k[0] == "j" else "dayf" if k == "g1" else "day" for k in ALL}
 SHOW = {"g1": ["five"]}
 if os.path.exists(HERE + "/words25.json"): W.update(json.load(open(HERE + "/words25.json", encoding="utf-8")))

@@ -415,3 +415,19 @@ def red(f):
             n.image = bpy.data.images.load(q, check_existing=False)
         return o
     f.show = go; return f
+
+
+# ---------------------------------------------------------------- framing for captions, stronger camera
+def framed(fn, up=0., left=0., snap=None, hit=None):
+    """the same shot, reframed: up / left move the picture content that way in world units (captions stand at 63 to 74 % of the height);
+    snap = second or beat name: the camera jumps 13 % closer within .18 s and stays; hit = second or beat name: a short knock of the camera"""
+    def go(s):
+        fn(s); d = V(left, 0, -up); s.C = [(t, e + d, a + d, l) for t, e, a, l in s.C]; T = lambda b: s.b.get(b, .3) if isinstance(b, str) else b
+        if snap is not None: t0 = T(snap); s.hooks.append(lambda t: setattr(s.cam, "location", s.tgt.location.lerp(s.cam.location, 1 - .13 * (1 - (1 - max(0, min(1, (t - t0) / .18))) ** 3))))
+        if hit is not None:
+            t1 = T(hit)
+            def knock(t):
+                u = t - t1
+                if 0 <= u < .35: k = .05 * math.exp(-u * 9); o = V(k * math.sin(u * 95), 0, k * math.cos(u * 80)); s.cam.location += o; s.tgt.location += o
+            s.hooks.append(knock)
+    return go

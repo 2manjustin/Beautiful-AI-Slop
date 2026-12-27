@@ -269,6 +269,11 @@ def i3(s):      # everybody sees it: she laughs beside him and points at the fri
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
+def poster(fn):      # the thing to find on a second look, in the three close shots with the book: of course it is picture day
+    def go(s): [setattr(o, "hide_render", True) or setattr(o, "hide_viewport", True) for r in bpy.data.objects if r.name == "sc_ban" for o in r.children_recursive]; PS.sign("egg", "PICTURE DAY!", 3.6, .85, "#26315A", "#F2C94C", (0, 12.0, 6.85), 0, None, .45, "TODAY", "#F2C94C"); fn(s)
+    return go
+for k in ("f3", "g1", "g3"): ALL[k] = poster(ALL[k])
+for k, a in dict(b3=dict(up=.55), f1=dict(snap="meet"), f3=dict(snap=.1), g3=dict(snap="wob"), i1=dict(hit="burst"), i2=dict(hit="slap"), i3=dict(snap="gasp")).items(): ALL[k] = framed(ALL[k], **a)
 KIND = {k: "hall" for k in ALL}; KIND.update({k: "kitchen" for k in ("a1", "a2", "b1", "b2", "b3")}, e2="bath", e3="bath")
 SHOW = {"a1": ["sh"], "a2": ["mir_g"], "f3": ["calc_t"]}
 if os.path.exists(HERE + "/words16.json"): W.update(json.load(open(HERE + "/words16.json", encoding="utf-8")))

@@ -2,7 +2,7 @@
 import os, sys
 sys.path.insert(0, os.environ.get("SCENE_LIBRARY") or os.path.join(os.path.dirname(os.path.realpath(__file__)), "../../../../../studio/scenes/library"))
 from moves import *
-import base, cast_new
+import base, cast_new, places_school as PS
 class Shot(base.Shot):
     def light(s, eye, at, faces=(), keep=()):
         if s.kind == "kitchen": s.wake(); SK.light(dict(mood="day"), eye, at)
@@ -70,7 +70,7 @@ def a1(s):      # extreme close-up of the foil parcel, then the camera whips awa
     s.camk(0, (.40, -3.4, 3.75), (.10, -.22, 2.44), 46); s.camk(T, (.30, -2.9, 3.5), (.10, -.22, 2.46), 46); s.camk(T + .12, (.6, -2.7, 3.5), (3.2, .6, 3.2), 44)
 def a2(s):      # mid-bite, the eyes go red
     f = seat(s); T = s.b.get("red", .42); fo = foil("foil", .78, 1., half=2, tape=True); fo.location = (.55, -.25, TZ); c = cake("bite", 1); c.scale = (1.15,) * 3
-    for t, l, h, k in ((0, 8, 4, 0), (.14, 12, 6, 1), (T - .05, 8, 0, 1), (T + .10, -6, -6, 0), (T + .45, -2, 0, 0), (2.2, 0, 2, 0)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 4); A.upd(); M = f.head.matrix_world; p = M @ V(-.10, -.95, -.02) if t < T else V(.55, .45, 2.75); hand(f, "R", p + V(.72, .02, -.14), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", loc(f, -1.10, -.10, 1.75), (0, -.5, -.8)); s.pose(f, t)
+    for t, l, h, k in ((0, 8, 4, 0), (.14, 12, 6, 1), (T - .05, 8, 0, 1), (T + .10, -6, -6, 0), (T + .45, -2, 0, 0), (2.2, 0, 2, 0)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 4); A.upd(); M = f.head.matrix_world; p = M @ V(-.10, -.95, -.02) if t < T else V(.55, .45, 3.05); hand(f, "R", p + V(.72, .02, -.14), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", loc(f, -1.10, -.10, 1.75), (0, -.5, -.8)); s.pose(f, t)
     s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.60, -.06, -.12)), setattr(c, "rotation_euler", RD(-18, 0, 6))))
     s.face(f, -9, "satisfied"); s.face(f, T - .10, "uhoh"); s.face(f, T, "red_terrified"); shake(f, s, T + .05, 9, .02); eye = (.2, -6, 4.2); s.light(eye, (.1, 1, 3.3), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -4.9, 4.15), (.12, .9, 3.70), 42); s.camk(T, (.30, -4.5, 4.1), (.12, .9, 3.72), 42); s.camk(T + .12, (.22, -3.9, 4.1), (.10, 1.0, 3.86), 44); s.camk(2.2, (.2, -3.5, 4.05), (.10, 1.0, 3.86), 44)
 def a3(s):      # the whole family is already at the table and looks at him
@@ -81,8 +81,8 @@ def a3(s):      # the whole family is already at the table and looks at him
 # ---------------------------------------------------------------- stakes
 def b1(s):      # other kids: in bed, door locked
     f = seat(s); p = K.get("phone", id="ph", picture=SCR % "room"); p.scale = (1.75,) * 3
-    for t, z in ((0, .0), (1.8, .05), (3, .06)): A.zero(f); f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4); A.upd(); hand(f, "R", V(.80, .50, 1.98 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
-    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.52 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.9, 4.0), (.15, 1, 3.22), 44); s.camk(2.2, (.2, -3.3, 4.0), (.15, 1, 3.18), 44)
+    for t, z in ((0, .0), (1.8, .05), (3, .06)): A.zero(f); f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4); A.upd(); hand(f, "R", V(.80, .50, 2.20 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
+    s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.74 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (.25, -3.9, 4.0), (.15, 1, 3.22), 44); s.camk(2.2, (.2, -3.3, 4.0), (.15, 1, 3.18), 44)
 def b2(s):      # Mom pats the free place beside her, smiling
     m = CK.make("mom"); A.place(m, s.S["marks"]["booth4_leo"]); m.root.location.x -= .85; T = s.b.get("pat", .3); dinner(s)
     for i in range(12): t = i * .12; k = 1 if t >= T and i % 2 == 0 else 0; A.zero(m); m.torso.rotation_euler = RD(4, 4, 0); m.head.rotation_euler = RD(0, 5, 12); A.upd(); hand(m, "R", V(.92, .95, 2.25 + .32 * k), (.75, -.6, -.1), (0, 0, 1), "flat"); rest(m, "L"); s.pose(m, t)
@@ -171,7 +171,10 @@ def g1(s):      # Mom, very close
     m = CK.make("mom"); A.place(m, dict(pos=(.2, 1.9, 0), rot=-4, seated=False))
     for t, l in ((0, 0), (.6, 6), (2, 9)): A.zero(m); m.torso.rotation_euler.x = rad(l); m.head.rotation_euler = RD(-l * .5, 4, -4); A.upd(); hand(m, "L", loc(m, .28, -.92, 2.62), (1, -.15, .1), (0, -1, .1)); hand(m, "R", loc(m, -.28, -1.04, 2.88), (-1, -.15, .1), (0, -1, .1)); s.pose(m, t)
     talk(s, m, "deadpan", "2410"); eye = (.2, -5, 4.2); s.light(eye, (.2, 1.8, 3.8)); s.camk(0, (.35, -2.9, 4.1), (.2, 1.8, 3.86), 42); s.camk(1.6, (.25, -1.9, 4.1), (.2, 1.8, 4.02), 42)
+def egg(s):      # the thing to find on a second look: Mom keeps score on the kitchen wall
+    [gone(n) for n in ("p6_ticket.003", "p6_ticket.004", "p6_panb", "p6_panh")]; PS.sign("egg", "0", 1.25, 1.0, "#FFF6D8", "#C8202A", (-1.62, 4.22, 4.62), 0, None, .7, "DISHES BY LEO", "#C8202A")
 def g2(s):      # frozen, the plate shakes in his hands
+    egg(s)
     z = P8.P6.TABLE["z"]; f = leok(s, 0, 1.2); p = plate1(); shake(f, s, 0, 9, .02); stack("st0", -1.7, -.05, z, 14, .5, .05, 1); stack("st1", 1.75, -.15, z, 11, .5, .05, 2)
     for t in (0, 2): A.zero(f); f.torso.rotation_euler.x = rad(-4); f.head.rotation_euler = RD(2, 0, 6); A.upd(); hand(f, "L", loc(f, -.86, -.98, 2.46), (.45, -.8, .2)); hand(f, "R", loc(f, .86, -.98, 2.46), (-.45, -.8, .2)); s.pose(f, t)
     s.hooks.append(lambda t: (A.upd(), setattr(p, "location", loc(f, 0, -1.42, 2.50)), setattr(p, "rotation_euler", RD(64, 0, 0)))); s.face(f, -9, "red_terrified", None, (4, 0)); s.face(f, .55, "red_uhoh", None, (-4, 0)); s.face(f, .85, "red_terrified"); eye = (.2, -6, 4.3); s.light(eye, (0, 1, 3.6)); s.camk(0, (.2, -4.4, 4.3), (0, 1.1, 3.78), 40); s.camk(1.4, (.1, -3.5, 4.2), (0, 1.1, 3.84), 42)
@@ -205,6 +208,7 @@ def i3(s): last(s, 1)
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
+for k, a in dict(b2=dict(snap="pat"), c3=dict(snap="look"), d1=dict(up=.30), d3=dict(up=.36, snap=.05), d4=dict(up=.1, snap="gulp"), f3=dict(snap="turn"), g1=dict(up=.36), g2=dict(left=-.30, snap="drop"), h2=dict(up=-.12), i1=dict(hit="fists"), i2=dict(up=.15, snap="bite"), i3=dict(up=.38, hit="wide")).items(): ALL[k] = framed(ALL[k], **a)
 KIND = {k: "room" for k in ALL}; KIND.update({k: "kitchen" for k in ("f1", "f2", "f3", "g1", "g2", "h1", "h2")})
 SHOW = {"a1": ["foil_c", "foil_tl"], "a2": ["bite"], "i2": ["half"], "h2": ["fruit"]}
 if os.path.exists(HERE + "/words24.json"): W.update(json.load(open(HERE + "/words24.json", encoding="utf-8")))
