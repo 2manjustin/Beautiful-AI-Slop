@@ -54,14 +54,14 @@ def sound(name, opts):
     if os.path.exists(own): return K.level(K.load(own), -18, .1)
     if name in foley.FX: return foley.fx(name, **opts)
     g = J(ROOT + "/templates/sfx.json").get(name) or sys.exit(f"STOP: no sound '{name}' in templates/sfx.json, assets/sfx_own or lib/foley.py"); kind, f = g.split("."); return K.effect(f, **opts) if kind == "kit" else __import__(kind).fx(f, **opts)      # fx3, fx4 ... = modules in lib/
-def duck(E, n):
+def duck(E, n, low=None):
     """music under speech: -10 dB, down in .08 s before the word, back in .25 s; pauses shorter than .4 s stay down, so nothing pumps"""
     import sound_kit as K, numpy as np; t = np.arange(0, n, 480) / K.SR; g = np.zeros(len(t)); W = sorted((a, b) for l in E.d["vo_lines"] for _, a, b in l["words"]); S = []
     for a, b in W:
         if S and a - S[-1][1] < .4: S[-1][1] = max(b, S[-1][1])
         else: S.append([a, b])
     for a, b in S: g = np.maximum(g, np.clip(np.minimum((t - a + .08) / .08, (b + .25 - t) / .25), 0, 1))
-    return K.db(R.DUCK_DB * np.interp(np.arange(n), np.arange(len(t)) * 480, g))[:, None]
+    return K.db((R.DUCK_DB if low is None else low) * np.interp(np.arange(n), np.arange(len(t)) * 480, g))[:, None]
 def music_layer(E, own):
     """the driving bed from 2.0 s to the last twist without a break; own = [(sound, from, to, gain)] of this episode take its place while they play. Zero in every window"""
     import sound_kit as K, foley, numpy as np; n = K._n(E.length); f = K._n(.004); y = np.zeros((n, 2)); m = E.d.get("bed", {})
@@ -86,7 +86,9 @@ def room_layer(E):
     beds = {k: foley.room(k, E.length) for k in {r[0] for r in runs}}; t = np.arange(n) / K.SR
     for k, x in beds.items(): r = np.sqrt((x ** 2).mean()); beds[k] = x * (K.db(R.ROOM_DB) / r if r > 0 else 0)
     for q, (k, a, b) in enumerate(runs): up = np.clip((t - a + h) / (2 * h), 0, 1) if q else 1.; dn = np.clip((b + h - t) / (2 * h), 0, 1) if q < len(runs) - 1 else 1.; y += beds[k][:n] * np.broadcast_to(np.sin(np.pi / 2 * np.minimum(up, dn)), t.shape)[:, None]
-    return y
+    lift = np.zeros(n)      # where the music is off, the place itself comes up, so that a voice never stands in an empty room
+    for a, z, _ in E.windows(): lift = np.maximum(lift, np.clip(np.minimum((t - a + .25) / .25, (z + .25 - t) / .25), 0, 1))
+    return y * K.db(R.ROOM_LIFT * lift)[:, None] * duck(E, n, R.ROOM_DUCK)
 def master(x, out):
     """layer 5: ffmpeg loudnorm, measured first, then applied: -14 LUFS, true peak -1.5, range 7. Same number of samples"""
     import json, re, subprocess, sound_kit as K, numpy as np; t = out + ".pre.wav"; K.save(t, x); base = f"loudnorm=I={R.LUFS}:TP={R.PEAK}:LRA={R.LRA}"; run = lambda f, *o: subprocess.run(["ffmpeg", "-hide_banner", "-nostdin", "-y", "-i", t, "-af", f, *o], capture_output=True, text=True).stderr
@@ -155,7 +157,7 @@ def mix(E):
     K.save(O + "/voices.wav", S["voice"]); K.save(O + "/music.wav", mu); K.save(O + "/room.wav", rm); K.save(O + "/music_sfx.wav", K.limit((sum(S.values()) - S["voice"] + mu) * g, -1.5))
     W = [dict(why=w, t=round(a, 3), to=round(b, 3), music_peak=float(np.abs(mu[max(0, n_(a)):n_(b)]).max(initial=0))) for a, b, w in E.windows()]
     dump(O + "/timing.json", dict(fps=E.fps, frames=E.frames, shots=[{k: c[k] for k in ("id", "first", "frames", "start", "beats") if k in c} for c in E.shots], lines=[{k: l[k] for k in ("id", "character", "text", "start", "end", "words")} for l in D["vo_lines"]]))
-    dump(O + "/report.json", dict(key=key, lufs=I, true_peak=P, loudnorm=kind, led=led, missing=r["missing"], warnings=r["warnings"], samples=len(y), length=E.length, mute_windows=W, clicks=int(np.size(K.clicks(S["voice"]))), seconds=round(time.time() - t0, 1))); print(f"sound: {E.length:.2f} s, {I:.1f} LUFS, true peak {P:.1f} dBTP, loudnorm {kind}, {len(led)} sounds lead their picture, made in {time.time() - t0:.0f} s -> {O}/mix.wav"); return O
+    dump(O + "/report.json", dict(key=key, lift=r["gain"], lufs=I, true_peak=P, loudnorm=kind, led=led, missing=r["missing"], warnings=r["warnings"], samples=len(y), length=E.length, mute_windows=W, clicks=int(np.size(K.clicks(S["voice"]))), seconds=round(time.time() - t0, 1))); print(f"sound: {E.length:.2f} s, {I:.1f} LUFS, true peak {P:.1f} dBTP, loudnorm {kind}, {len(led)} sounds lead their picture, made in {time.time() - t0:.0f} s -> {O}/mix.wav"); return O
 def ensure(E):
     for i in E.missing:
         l = E.lines[i]

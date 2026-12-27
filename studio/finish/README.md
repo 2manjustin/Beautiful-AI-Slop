@@ -15,7 +15,7 @@ All numbers (zones, colours, loudness, word lists) are in `scripts/lib/rules.py`
 |---|---|
 | `TWIST = "i1"` | Shot of the last disaster. Music is off from 0.2 s before it to the end |
 | `WHO = dict(e1="mom", g="dev leo")` | Who is seen. The check stops the final when someone speaks and neither they nor a `listener` is seen. Voice over and phone audio are exempt |
-| `ROOMS = dict(f="school", e1="kitchen")` | Room tone per place (booth4, kitchen, counter, school, street, none). School pictures are also graded cool blue-gray |
+| `ROOMS = dict(f="school", e1="kitchen")` | Background of the place under the whole film: guests, dishes and wok, school hallway, or cars and horns. It gets louder where the music is off, so set it for every shot. Places (booth4, kitchen, counter, school, street, none). School pictures are also graded cool blue-gray |
 | `EGG = dict(shot="f2", what="..", seconds=1.0)` | The hidden joke |
 | `CAMERA = False` or `STILL = ["d1"]` | No added push, zoom or shake. **Needed for shots that already use the scene tool kinetics (branch of Episodes 15, 17 and 18)**, or the moves are doubled |
 | `SILENT = ["h2"]` | Silence is the punchline here |
@@ -27,6 +27,6 @@ Older tables work unchanged: drawn headlines, HUD positions, the black shot "end
 Final pictures need no text baked in. Do not re-film for captions, counters, the headline, or the school colour.
 
 ## What the check blocks and what it cannot see
-Blocked: tags, follow screens, end cards, rewinds, texts outside their zones or over each other, dead air over 0.8 s without music, loudness off by more than 1, a tail over 0.08 s, music in the mute windows, the wrong person in the picture, the disaster seen too early, black pictures, missing pictures, no yes from the user.
+Blocked: a line that stands in an empty room (no background a phone can play), tags, follow screens, end cards, rewinds, texts outside their zones or over each other, dead air over 0.8 s without music, loudness off by more than 1, a tail over 0.08 s, music in the mute windows, the wrong person in the picture, the disaster seen too early, black pictures, missing pictures, no yes from the user.
 Only a warning: length, word count, talking speed, shots over 2.5 s, a missing Easter egg, a relief over 1.5 s.
 It cannot judge a joke, a voice, a face or an outfit. `studio/finish/tests/test_finish.py` tests the blocking rules.

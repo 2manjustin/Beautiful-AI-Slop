@@ -7,7 +7,8 @@ HUD_X = (80, 1000); HUD_Y = (220, 280); HUD_Y_HEADLINE = (355, 410)      # the s
 COLORS = dict(leo="#FFFFFF", mom="#FFD400", side="#00E5FF", yell="#FF3B30")
 WORDS_MAX = 4; HEADLINE_WORDS = (3, 7)
 # sound
-LUFS, PEAK, LRA = -14., -1.5, 7.; ROOM_DB = -29.; DUCK_DB = -10.; JCUT = .22
+LUFS, PEAK, LRA = -14., -1.5, 7.; ROOM_DB = -29.; ROOM_LIFT = 3.; ROOM_DUCK = -4.; UNDER = -22.; OVER = 6.      # room tone, louder by ROOM_LIFT while the music is off, a little lower under words; OVER: a voice stays at least this far above everything else; UNDER: background under every line, at most this far below the voice, as a phone plays it
+DUCK_DB = -10.; JCUT = .22
 TRIM = .12; GAP_WARN, GAP_FAIL = .4, .8; TAIL_FAIL = .08; HOOK_MUTE = 2.0; TWIST_MUTE = .2
 # cartoon sounds are out; the kit plays the right-hand sound instead and says so
 BANNED = dict(cartoon_pop="phone_tap", pop_rain="tap_rain", whistle_fade="air_swish", slide_whistle="air_swish", boing="binder_thud", bubble_pop="phone_tap", soup_bubble="water")

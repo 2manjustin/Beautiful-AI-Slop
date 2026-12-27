@@ -150,3 +150,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Music | A driving beat without a break under Episode 11 and later. Replaces "no hip-hop beats" there. The user has not judged the new beat yet | user's guide, 2026-12-27; beat by Claude |
 | Before a final | The user says yes to the muted opening and the picture pairs around each cut | user's guide, 2026-12-27 |
 | Leo's jacket, zipped or open | **Open.** The approved figure wears it open, the guide says zipped. Keep it open until the user answers | asked in the thread of Episodes 15, 17 and 18 |
+| Background under every line | "These voices sound good but will sound empty without any background". The finish kit now plays the sound of the place under every line, louder where the music is off, and blocks a final with an empty line. The user has not judged the mix yet | user, 2026-12-27, project chat |

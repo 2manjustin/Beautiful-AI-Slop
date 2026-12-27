@@ -75,7 +75,16 @@ def sound(E, add):
     import numpy as np, sound_kit as S; r = J(O + "report.json"); I, P = S.measure(O + "mix.wav"); add(abs(I - R.LUFS) <= 1, "loudness -14 LUFS, 1 more or less", f"{I:.1f}"); add(P <= -1. + 1e-6, "no clipping", f"true peak {P:.1f} dBTP"); add(abs(r["samples"] / S.SR - E.length) < .03, "sound as long as the picture", f"{r['samples'] / S.SR:.2f} / {E.length:.2f} s")
     bad = [f"{w['why']} at {w['t']:.2f} s" for w in r["mute_windows"] if w["music_peak"] > 1e-4]; add(not bad, "music at zero in the first 2 s and from the last twist", "; ".join(bad)); add(not r["clicks"], "no clicks in the voices", str(r["clicks"]), False)
     G = gaps(E); f = [f"{a:.2f}-{b:.2f} s {k}" for a, b, k, ok in G if b - a > R.GAP_FAIL and k != "music" and not ok]; add(not f, "no dead air over 0.8 s", "; ".join(f)); w = [f"{a:.2f}-{b:.2f} s {k}" for a, b, k, ok in G if not ok and (b - a > R.GAP_FAIL if k == "music" else R.GAP_WARN < b - a <= R.GAP_FAIL)]; add(not w, "no pauses over 0.4 s without music, over 0.8 s with", "; ".join(w), False)
+    e, o = empty(E); add(not e, "background under every line", "; ".join(e)); add(not o, f"voices at least {R.OVER:.0f} dB above the background", "; ".join(o), False)
     v = np.abs(S.load(O + "voices.wav")).max(1); k = np.flatnonzero(v > .02 * v.max()); tail = E.length - k[-1] / S.SR; add(tail <= R.TAIL_FAIL, "film ends on the last word", f"{tail:.2f} s after it")
+def empty(E):
+    """half seconds in which a voice stands in an empty room: room, music and effects together, above 300 Hz because a phone plays nothing below, against the voice of that line"""
+    import numpy as np, sound_kit as S; O = E.build + "/audio/"; hp = lambda x: S.filt(x.mean(1), ("hp", 300)); rms = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9); g = 10 ** (J(O + "report.json").get("lift", 0) / 20); v = hp(S.load(O + "voices.wav")) * g; b = hp(S.load(O + "room.wav") + S.load(O + "music_sfx.wav")); bad, loud = [], []; h = S.SR // 2
+    for l in E.d["vo_lines"]:
+        a, z = S._n(l["start"]), S._n(l["end"]); u = rms(v[a:z]); at = [i / S.SR for i in range(a, max(a + 1, z - h), h) if rms(b[i:i + h]) - u < R.UNDER and not any(c.get("intentional_silence") and c["start"] - .5 < i / S.SR < c["start"] + c["length"] for c in E.shots)]
+        if u - rms(b[a:z]) < R.OVER: loud.append(f"{l['id']} {u - rms(b[a:z]):.1f} dB")
+        if at: bad.append(f"{l['id']} at {at[0]:.1f} s" + (f" and {len(at) - 1} more" if len(at) > 1 else ""))
+    return bad, loud
 def sheets(E, video):
     """for the eye: pairs around every cut and the muted opening, both out of the rendered file"""
     from PIL import Image, ImageDraw; import tempfile; w, h = 216, 384; cuts = [c["first"] for c in E.shots[1:]]; F = sorted({f for c in cuts for f in (c - 1, c)}); P = {}
