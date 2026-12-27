@@ -727,23 +727,17 @@
    "at": "i4.end-0.30",
    "gain": -7,
    "bus": "front"
-  },
-  {
-   "sound": "trap_guzheng",
-   "at": "d1+0.0",
-   "gain": -8,
-   "bus": "music",
-   "until": "d2.end"
-  },
-  {
-   "sound": "guzheng_chord",
-   "at": "h2+0.0",
-   "gain": -9,
-   "bus": "music",
-   "until": "i1.rip-0.2"
   }
  ],
- "music": [],
+ "music": [
+  {
+   "style": "boss",
+   "gain": -5,
+   "from": "d1+0.0",
+   "until": "d2.end"
+  }
+ ],
+ "room_sound": false,
  "twist": "i2",
  "bed": {},
  "easter_egg": {
@@ -789,7 +783,7 @@
   {
    "title": "FAFSA: 68%",
    "color": "cyan",
-   "from": "d1+0.0",
+   "from": "d2.up",
    "to": "d2.end",
    "xy": [
     0.5,
@@ -885,7 +879,31 @@
     "line": "03_leo",
     "text": "\"SAFEKEEPING\" SCAM.",
     "from": "03_leo:safekeeping-0.04",
-    "to": "c2.end"
+    "to": "c1.end"
+   },
+   {
+    "line": "03_leo",
+    "text": "HIDE EVERY ENVELOPE",
+    "from": "03_leo:hide-0.04",
+    "to": "03_leo:behind-0.04",
+    "box": [
+     90,
+     380,
+     990,
+     540
+    ]
+   },
+   {
+    "line": "03_leo",
+    "text": "BEHIND THE DUMPLINGS.",
+    "from": "03_leo:behind-0.04",
+    "to": "c2.end",
+    "box": [
+     90,
+     380,
+     990,
+     540
+    ]
    },
    {
     "line": "04_leo",
@@ -921,9 +939,28 @@
    {
     "line": "06_leo",
     "text": "FOR TEXTBOOKS!!",
-    "from": "06_leo:Put-0.04",
+    "from": "06_leo:need-0.04",
     "to": "f2.end",
-    "color": "yell"
+    "color": "yell",
+    "box": [
+     90,
+     300,
+     990,
+     400
+    ]
+   },
+   {
+    "line": "06_leo",
+    "text": "PUT THAT DOWN!",
+    "from": "06_leo:Put-0.04",
+    "to": "06_leo:need-0.04",
+    "color": "yell",
+    "box": [
+     90,
+     300,
+     990,
+     400
+    ]
    },
    {
     "line": "07_mom",
@@ -936,6 +973,20 @@
     "line": "07_mom",
     "text": "IN MY FREEZER?",
     "from": "07_mom:in-0.04",
+    "to": "07_mom:Hand-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "07_mom",
+    "text": "HAND IT OVER.",
+    "from": "07_mom:Hand-0.04",
+    "to": "07_mom:Finish-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "07_mom",
+    "text": "FINISH YOUR FINANCIAL AID.",
+    "from": "07_mom:Finish-0.04",
     "to": "g2.end",
     "color": "mom"
    },
@@ -950,6 +1001,20 @@
     "text": "A—",
     "from": "08_leo:a-0.04",
     "to": "i1.end"
+   },
+   {
+    "line": "09_gpa",
+    "text": "LOOK WHAT I FOUND",
+    "from": "09_gpa:look-0.04",
+    "to": "09_gpa:under-0.04",
+    "color": "grandpa"
+   },
+   {
+    "line": "09_gpa",
+    "text": "UNDER BOOTH FOUR.",
+    "from": "09_gpa:under-0.04",
+    "to": "i2.end",
+    "color": "grandpa"
    },
    {
     "line": "09_gpa",
