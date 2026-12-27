@@ -2,7 +2,18 @@
 
 Who speaks, and with what. General lessons: `knowledge/audio/README.md`. Tools: `studio/voice/README.md`. **Production is paused; make no new takes until the user says "continue".**
 
-## Locked voices: do not change
+## New voices since 2026-12-27: use these for every film without final voices
+| Character | The user picked | Clip (not in this repository) | Middle pitch |
+|---|---|---|---|
+| Leo | "Leo B" | `leo_2b.wav` | 267 Hz, shouting included |
+| Mom | "Mom A" | `mom_1a.wav` | 432 Hz, shouting |
+| Devon | "Devon A" | `dev_1a.wav` | 356 Hz, excited |
+
+- The clips are in the project files, `voices-free/new_samples/qwen/`, with the exact words in `transcripts.txt`, and on the PC in `render_work/swarm/look4/NV1/takes/`. Descriptions and seeds: `voices-free/job/nv1.py`.
+- Language setting English for all three, also Mom: her accent comes from the clip.
+- The tools in `studio/voice` and `cast.json` still name the old voices.
+
+## Old voices: only for films already finished with them
 | Character | The user picked | Folder | Language setting | Middle pitch |
 |---|---|---|---|---|
 | Leo | `leo_new_voice_04` ("Leos best voice is this please") | `leo/` | English | 182 Hz |

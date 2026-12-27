@@ -17,7 +17,9 @@ What was decided, what was turned down and why. Ids point to entries in `migrati
 | Look "beauty", then beauty_v3, from Episode 2 on | notes. The user asked for maximum beauty and saw samples | EXP-02-D-012 |
 | Pennant and crest read YALE | confirmed | EXP-04-D-005 |
 | Whole film from our own Blender renderer, one look | confirmed | EXP-04-D-009, EXP-02-K-030 |
-| Voices locked: Leo 04, Mom strong_4, Grandpa strong_2 | confirmed | EXP-01-D-006 to D-008 |
+| Voices of the first films: Leo 04, Mom strong_4, Grandpa strong_2. Replaced on 2026-12-27 for every film without final voices | confirmed | EXP-01-D-006 to D-008 |
+| New voices: Leo B (`leo_2b`), Mom A (`mom_1a`), Devon A (`dev_1a`). Invented from written descriptions with Qwen3-TTS VoiceDesign; no recording of a person was used | confirmed: the user tapped "Leo B", "Mom A", "Devon A" after listening | voice thread, 2026-12-27 04:01 to 04:05 UTC |
+| ElevenLabs auditions were liked (Ivy, Anatoly, Sheldon) but are not used: "without the use of el3even labs". Tortoise was tried next to Qwen; no Tortoise voice was picked | confirmed | voice thread, 2026-12-27 |
 | Mandarin allowed in Mom's voice, captions in English | confirmed | EXP-01-D-009 |
 | Shouting: mad, own pitch, one phrase, about every second line | confirmed | EXP-02-D-020 |
 | Music style A, light mix, own sound effects | second-hand. A won because B was noise; 16 of 39 effects were heard | EXP-02-K-056, CHAT-RENDERS-05 |
