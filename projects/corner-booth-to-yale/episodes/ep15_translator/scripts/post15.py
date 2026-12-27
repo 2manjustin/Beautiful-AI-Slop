@@ -6,6 +6,7 @@ EP, Z, KEY = sys.argv[1:4]; E = M.Episode(EP); TEST = "--test" in sys.argv; W0 =
 TONE = json.load(open(W0 + "tone.json")) if os.path.exists(W0 + "tone.json") else {}
 def names(s): return sorted(glob.glob(f"{Z}/{s}/*.jpg") if TEST else [n for n in zipfile.ZipFile(f"{Z}/{s}.zip").namelist() if n.endswith((".jpg", ".png"))])
 def raw(s, n):
+    if EP == "epqo" and s == "a2" and not TEST: n = n[:-8] + f"{round(6 + (int(n[-8:-4]) - 1) * 48 / 53):04d}.jpg"      # starts in the middle of the page flip, so that he is shocked at once; stretched over the same 54 pictures
     im = Image.open(n if TEST else io.BytesIO(zipfile.ZipFile(f"{Z}/{s}.zip").read(n))).convert("RGB")
     if EP == "eppg" and s == "e1" and int(os.path.basename(n)[:-4]) <= 3: im.paste(im.crop((590, 580, 670, 636)), (495, 580))      # the 404 sign before it grows is a dark dot on the wall
     return im
@@ -14,9 +15,13 @@ WARM = {"eppg": ("b1",)}.get(EP, ()); COOL = (.915, .955, .985)      # shots in 
 def ramp(x, a, b): return np.clip((x - a) / (b - a), 0, 1)
 def skin(s, im):
     """Episode 15: the landlord's skin came out orange (d2) and chalk white (g2): furious red, then pale pink as in the drawings"""
+    if EP == "epqo" and s == "d2":      # Devon's pen is green when he copies (f3), so it is green here too
+        a = np.asarray(im, np.float32) / 255; H_, W_ = a.shape[:2]; m, n = a.max(-1), a.min(-1); d = np.maximum(m - n, 1e-4); S = d / np.maximum(m, 1e-4); h = (a[..., 1] - a[..., 2]) / d; y, x = np.mgrid[0:H_, 0:W_]
+        w = (a[..., 0] >= m - 1e-4) * ramp(S, .50, .62) * ramp(h, .60, .68) * (x > .56 * W_) * (x < .92 * W_) * (y > .26 * H_) * (y < .52 * H_); w = np.asarray(Image.fromarray((w * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1)), np.float32)[..., None] / 255
+        im = Image.fromarray((np.clip(a * (1 - w) + (m[..., None] * np.array([.20, .56, .33])) * w, 0, 1) * 255 + .5).astype(np.uint8))
     if EP in ("eppg", "epqo"):      # Episodes 17 and 18: skin comes out of the school light yellowish, hands in full light nearly white: everyone's skin goes to the peach of the drawings (hue .41, saturation about .30)
         a = np.asarray(im, np.float32) / 255; H_, W_ = a.shape[:2]; m, n = a.max(-1), a.min(-1); d = np.maximum(m - n, 1e-4); S = d / np.maximum(m, 1e-4); h = (a[..., 1] - a[..., 2]) / d; y = np.arange(H_)[:, None] / H_
-        w = (a[..., 0] >= m - 1e-4) * ramp(m, .50, .66) * ramp(S, .075, .12) * (1 - ramp(S, .42, .50)) * ramp(h, .16, .28) * (1 - ramp(h, .78, .90)) * ramp(y, .17, .21); w = np.asarray(Image.fromarray((w * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.GaussianBlur(1.5)), np.float32) / 255
+        w = (a[..., 0] >= m - 1e-4) * ramp(m, .50, .66) * ramp(S, .075, .12) * (1 - ramp(S, .42, .50)) * ramp(h, .16, .28) * (1 - ramp(h, .78, .90)) * ramp(y, .17, .21) * (y < (.58 if EP == "epqo" and s == "d2" else 0 if EP == "epqo" and s == "b1" else 2)); w = np.asarray(Image.fromarray((w * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.GaussianBlur(1.5)), np.float32) / 255
         M_ = np.minimum(1, m * 1.035); S2 = S + (.30 - S) * .55 * (S < .30); h2 = h + (.41 - h) * .85; B = M_ * (1 - S2); G = B + h2 * (M_ - B); T = np.stack([M_, G, B], -1); w = w[..., None]
         return Image.fromarray((np.clip(a * (1 - w) + T * w, 0, 1) * 255 + .5).astype(np.uint8))
     if EP == "eput" and s == "i2":      # Leo's face lies in the shade of the plates

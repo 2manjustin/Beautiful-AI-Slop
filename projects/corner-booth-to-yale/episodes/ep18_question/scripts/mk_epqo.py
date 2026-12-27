@@ -42,3 +42,6 @@ ROOMS = {k: "school" for k in "abcdefghi"}
 WHO = dict(d1="dev leo", d2="dev", d3="dev leo", e="leo", g1="tea", g2="tea", g3="listener", h1="dev leo", i1="tea", i2="tea", i3="dev leo listener", i4="dev leo listener")      # d2, e2, e4, g2: hands on the page; i2: what she throws on the screen
 EGG = dict(shot="i2", what="$12.95 CRAB RANGOON / 2 EGG ROLLS = X", seconds=1.0)
 if __name__ == "__main__": import sys; Z.build("qo", sys.modules["__main__"])
+if __name__ == "__main__":      # the color step (post15.py) has already made the school cool; the kit must not cool it a second time
+    import json; _f = "config/epqo.json"; _j = json.load(open(_f)); [c.update(tone=False) for c in _j["shots"] if c.get("room") == "school"]; [f.update(box=[80, 1338, 497, 1420]) for f in _j["captions"]["fixed"] if f["text"] in ("YOUR FAKE", "MENU MATH") and f["line"] == "01_leo"]      # beside "= X", so that CRAB RANGOON on the page stays readable
+    json.dump(_j, open(_f, "w"), ensure_ascii=False, indent=1)

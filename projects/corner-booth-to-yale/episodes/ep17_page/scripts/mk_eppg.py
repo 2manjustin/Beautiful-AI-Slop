@@ -40,3 +40,5 @@ ROOMS = dict(a="school", b2="school", b3="school", c="school", d="school", e="sc
 WHO = dict(d1="tea leo", d2="tea", d3="leo listener", f1="leo", f2="leo", f3="tea listener", f4="leo tea", g="tea", h1="leo tea", i1="mom", i2="mom leo", i3="mom tea", i4="mom leo")      # f2: the receipt he reads from; g2: her hand
 EGG = dict(shot="g3", what="14 MISSED CALLS, MOM", seconds=.9)
 if __name__ == "__main__": import sys; Z.build("pg", sys.modules["__main__"])
+if __name__ == "__main__":      # the color step (post15.py) has already made the school cool; the kit must not cool it a second time
+    import json; _f = "config/eppg.json"; _j = json.load(open(_f)); [c.update(tone=False) for c in _j["shots"] if c.get("room") == "school"]; json.dump(_j, open(_f, "w"), ensure_ascii=False, indent=1)
