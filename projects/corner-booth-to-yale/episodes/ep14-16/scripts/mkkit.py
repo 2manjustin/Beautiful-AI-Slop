@@ -18,7 +18,7 @@ def build(ep, K):
     for s, v in K.beats(T, L).items(): bt[s] = v
     for s in shots: s.update(prompt=s["visual"], beats=bt[s["id"]], pictures=dict(final=f"{PIC}/{s['id']}/graded", tests=[f"{PIC}/{s['id']}"]))
     d = dict(episode=ep, id=n_, title=K.TITLE, fps=FPS, size=[1080, 1920], target_seconds=41.0, max_seconds=47.0, loudness=dict(lufs=-14.0, true_peak=-1.0), open_loop=K.LOOP, props=K.PROPS, shots=shots, vo_lines=[dict(Q[l[0]], at=at[l[0]]) for l in K.LINES], sfx=K.SFX, music=[],
-        music_mute_windows=[dict(before="b1", seconds=99, why="no music in the hook"), dict(before="i1", seconds=.2, why="hard stop before the last beat")], hud_states=K.HUD, graphics=getattr(K, "GRAPHICS", []), headline=K.HEADLINE, captions=dict(style="templates/captions.json", fixed=[], overrides=[]))
+        music_mute_windows=[dict(before="b1", seconds=99, why="no music in the hook"), dict(before=getattr(K, "TWIST", "i1"), seconds=.2, why="hard stop before the last beat")], hud_states=K.HUD, graphics=getattr(K, "GRAPHICS", []), headline=K.HEADLINE, captions=dict(style="templates/captions.json", fixed=[], overrides=[]))
     F = d["captions"]["fixed"]
     for i, a, b, k, end, col, start, mid in K.CAPS:      # line, first text, second text, word where the second starts, end, colour, word where the first starts, end of the first
         c = {"color": col} if col else {}; k_ = f"{i}:{k}-0.04"
