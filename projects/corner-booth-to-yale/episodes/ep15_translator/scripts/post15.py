@@ -5,8 +5,12 @@ H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H + "/lib", os.e
 EP, Z, KEY = sys.argv[1:4]; E = M.Episode(EP); TEST = "--test" in sys.argv; W0 = f"/tmp/film/{EP}/"; OUT = lambda s: f"/tmp/e{EP[2:]}/film/{s}/" + ("graded_test/" if TEST else "graded/"); TMP = W0 + "tmp/"; CORR = .6
 TONE = json.load(open(W0 + "tone.json")) if os.path.exists(W0 + "tone.json") else {}
 def names(s): return sorted(glob.glob(f"{Z}/{s}/*.jpg") if TEST else [n for n in zipfile.ZipFile(f"{Z}/{s}.zip").namelist() if n.endswith((".jpg", ".png"))])
-def raw(s, n): return Image.open(n if TEST else io.BytesIO(zipfile.ZipFile(f"{Z}/{s}.zip").read(n))).convert("RGB")
+def raw(s, n):
+    im = Image.open(n if TEST else io.BytesIO(zipfile.ZipFile(f"{Z}/{s}.zip").read(n))).convert("RGB")
+    if EP == "eppg" and s == "e1" and int(os.path.basename(n)[:-4]) <= 3: im.paste(im.crop((590, 580, 670, 636)), (495, 580))      # the 404 sign before it grows is a dark dot on the wall
+    return im
 MID = {"g3": .7, "a1": .5} if EP == "eput" else {}      # where in the shot the drawing fits (g3 jumps closer in the middle)
+WARM = {"eppg": ("b1",)}.get(EP, ()); COOL = (.915, .955, .985)      # shots in the restaurant; whites of the school before the look
 def ramp(x, a, b): return np.clip((x - a) / (b - a), 0, 1)
 def skin(s, im):
     """Episode 15: the landlord's skin came out orange (d2) and chalk white (g2): furious red, then pale pink as in the drawings"""
@@ -26,12 +30,14 @@ def skin(s, im):
     else: w = (red | (a[..., 1] >= m - 1e-4)) * ramp(S, .03, .07) * (1 - ramp(S, .30, .42)) * ramp(m, .42, .62) * ramp(a[..., 0] - a[..., 2], .02, .06) * ramp(a[..., 0] - a[..., 1], -.03, -.005); G = np.array([1.05, .885, .87])
     w = np.asarray(Image.fromarray((w * 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.GaussianBlur(1.2)), np.float32)[..., None] / 255
     return Image.fromarray((np.clip(a * (1 + w * (G - 1)), 0, 1) * 255 + .5).astype(np.uint8))
+FRONT = {"eppg": ("d2", "f3", "g1", "g2"), "epqo": ("a1", "g1", "g2", "i1", "i2", "i4")}.get(EP, ())      # white board behind the person: darker, or hands and faces turn yellow-white
 def curve(s):
     N = names(s); a, b = [np.asarray(im.resize((270, 480), Image.BOX), float).reshape(-1, 3) / 255 for im in (skin(s, raw(s, N[int(len(N) * MID.get(s, .5))])), Image.open(f"{KEY}/{s}/key.png").convert("RGB"))]; q = np.linspace(.08, .95, 40); x = np.linspace(0, 1, 256); T = []
     for c in range(3):
         u, v = np.quantile(a[:, c], q), np.quantile(b[:, c], q); _, p, k = min((np.abs(np.clip(k * u ** p, 0, 1) - v).mean(), p, k) for p in np.linspace(.6, 1.3, 36) for k in np.linspace(.8, 1.3, 26)); y = (1 + (k - 1) * CORR) * x ** (1 + (p - 1) * CORR)
         T += [int(min(255, max(0, round(v * 255)))) for v in np.where(y > .85, .85 + .15 * np.tanh((y - .85) / .15), y)]
-    g = 1 / TONE.get(s, 1); return [int(round(255 * (v / 255) ** g)) for v in T]
+    school = EP in ("eppg", "epqo") and s not in WARM; T = [round((T[i % 256] + T[256 + i % 256] + T[512 + i % 256]) / 3) for i in range(768)] if school else T; g = 1 / TONE.get(s, (.80 if s in FRONT else .90) if school else 1); L = COOL if school else (1, 1, 1)      # the look brightens and warms; the school stays cool and its white floor keeps its tiles
+    return [int(min(255, round(255 * L[i // 256] * (v / 255) ** g))) for i, v in enumerate(T)]
 def one(j):
     s, n, T = j; i = int(os.path.basename(n)[:-4]); t = f"{TMP}{s}_{i}"; skin(s, raw(s, n)).point(T).save(t + ".bmp"); post.grade(t + ".bmp", t + ".png", "look"); im = Image.open(t + ".png").convert("RGB"); im.load(); os.remove(t + ".bmp"); os.remove(t + ".png"); W, Ht = im.size
     if "whip" in E.shot[s]["beats"]:      # whip-pan: the picture smears sideways while the camera flies

@@ -53,8 +53,8 @@ def bill(s, f, q="L", off=(0, -.30, .10)):
 # ---------------------------------------------------------------- 1 hook
 def a1(s):      # her jaw drops
     m = teach((0, .2), 0); sh = Sheet(("m6",), 1.75); J = s.b.get("jaw", .15); W_ = s.b.get("whip", 1.1)
-    for t, u in ((0, .35), (J, .35), (J + .14, 1), (J + .5, .8), (3, 1)): A.zero(m); m.torso.rotation_euler = RD(6 - 9 * u, 0, 0); m.head.rotation_euler = RD(6 - 7 * u, 0, 4); A.upd(); [hand(m, q, loc(m, x * 1.20, -1.02, 1.74 + .06 * u), (-x * .5, -.4, .6), (x * .4, -1, .1)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
-    s.hooks.append(showing(m, sh, off=(0, -.06, .36))); s.hooks.append(lambda t: setattr(sh.g, "rotation_euler", RD(-6, 2 * math.sin(qt(t) * 23), 0))); s.face(m, -9, "terrified", "AH"); s.light((.2, -7, 4.2), (0, 0, 3.4)); s.camk(0, (.3, -6.9, 4.1), (.02, 0, 3.12), 39); s.camk(W_, (.2, -6.1, 4.1), (.02, 0, 3.15), 39); s.camk(W_ + .10, (-1.2, -5.8, 4.1), (4.4, 0, 3.0), 39)
+    for t, u in ((0, .35), (J, .35), (J + .14, 1), (J + .5, .8), (3, 1)): A.zero(m); m.torso.rotation_euler = RD(6 - 9 * u, 0, 0); m.head.rotation_euler = RD(6 - 7 * u, 0, 4); A.upd(); [hand(m, q, loc(m, x * 1.36, -1.02, 1.74 + .06 * u), (-x * .5, -.4, .6), (x * .4, -1, .1)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
+    s.hooks.append(showing(m, sh, off=(0, -.06, .36))); s.hooks.append(lambda t: setattr(sh.g, "rotation_euler", RD(-6, 2 * math.sin(qt(t) * 23), 0))); s.face(m, -9, "terrified", "OH"); s.light((.2, -7, 4.2), (0, 0, 3.4)); s.camk(0, (.3, -6.9, 4.1), (.02, 0, 3.12), 39); s.camk(W_, (.2, -6.1, 4.1), (.02, 0, 3.15), 39); s.camk(W_ + .10, (-1.2, -5.8, 4.1), (4.4, 0, 3.0), 39)
 def a2(s):      # flips it over, alien symbols
     f = leo(s); sh = Sheet(("q1", "q1g"), 1.18); T = s.b.get("flip", .1); mates(s, [(2, -2.9, 1.4, 0), (3, 3.1, 1.5, 0)], "smile"); C_ = sn(T + .10)
     for t, u in ((0, 0), (T + .2, 1), (2, 1.2)): A.zero(f); f.torso.rotation_euler = RD(6 - 8 * u, 0, 0); f.head.rotation_euler = RD(6 - 8 * u, 0, 0); A.upd(); [hand(f, q, V(x * 1.0, -.98, DT + .10), (-x * .4, -.5, .6), (x * .4, -1, .1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
