@@ -338,13 +338,17 @@ def i1(s):      # on the bonnet, fists up, the light flips to green
     s.hooks.append(lambda t:setc("red" if t<T else "green")); talk(s,f,"huge_joy" if "huge_joy" in CF.MOODS else "huge_grin","1109",upto=T+.08); talk(s,f,"uhoh","1109",frm=T+.08); s.face(d,-9,"smile"); eye=(-26,-31,4); s.light(eye,(-13,-28,4)); s.face_light(f,(-24,-30,5),130); s.face_light(d,P7.at(C,-5.0,-2.8,3.2),170); sky_fire(s,8,16,RY+3,21,8,every=.42,R=6,face_=(-1,-.3,0))
     s.camk(0,(-27.0,-32.6,2.4),(-14.6,-28.5,5.6),27); s.camk(3.5,(-25.6,-31.8,2.3),(-14.6,-28.5,5.6),27)
 def flat_on_glass(s,C,f,d,step=.21,n=16,look=-12):
-    """Leo pressed flat on the windscreen, both fists around the window posts; he travels with the car. The car has to stand at (0, RY)."""
+    """Leo pressed flat on the windscreen, both fists around the wipers; he travels with the car. The car has to stand at (0, RY)."""
     C["glass"]["ws"].hide_render=False; hide("red_wiper"); p=P7.at(C,-2.95,0,0); A.place(f,dict(pos=(p.x,p.y,-.43),rot=-90,seated=True,seat=-.43+2.02)); A.upd(); base=A.snap(f)
-    G=lambda x:P7.at(C,-1.02,x*1.62,3.70)      # his fists hold on to the two red window posts
+    G=lambda x:P7.at(C,-1.16,x*1.42,3.62)      # his fists hold on to the wipers (script: "clinging flat to windshield wiper")
     for i in range(n):
         t=i*step; j=(1,-1)[i%2]; A.load(f,base); f.torso.rotation_euler=RD(-50,4*j,0); f.head.rotation_euler=RD(38,9*j,look); a=20*math.sin(i*2.1); f.legs["L"].rotation_euler.x+=rad(-24+a); f.legs["R"].rotation_euler.x+=rad(-24-a); f.legs["L"].rotation_euler.y+=rad(7); f.legs["R"].rotation_euler.y-=rad(7); A.upd(); [hand(f,q,G(x),(.35,x*.6,.8),(-1,0,.1)) for q,x in (("R",-1),("L",1))]; s.pose(f,t)
-    d.root.matrix_world=__import__("mathutils").Matrix.Translation(V(0,0,-.42))@d.root.matrix_world; s.P.pop(d.name,None)      # the driver sits lower, his hard hat stays under the roof; his legs would stick out below
-    [setattr(o,"hide_render",True) for q in "LR" for o in [d.legs[q],*d.legs[q].children_recursive]]
+    dk=FS.pmat("e11_blade","#0E0F12",.45,.1); sv=FS.pmat("e11_arm","#C2C7CE",.3,.2,metallic=.6); IV=C["body"].matrix_world.inverted()
+    for x in (1,-1):      # the wipers sit on the car: hinge at the foot of the glass, blade up to his fist and a little past it
+        h=P7.at(C,-1.62,x*1.60,2.50); g=G(x)+V(-.02,0,-.02); u=(g-h).normalized(); e=g+V(.62,-x*.10,.86); sd=u.cross(V(-1,0,.5)).normalized()
+        for nm,P_,r,m in (("arm",[h,h.lerp(g,.45)+V(.20,x*.05,-.03),h.lerp(g,.8)+V(.05,0,0)],.05,sv),("blade",[h.lerp(g,.75)+V(.05,0,0),h.lerp(g,.85),g,g.lerp(e,.5)+V(-.10,0,.05),e],.075,dk),("spine",[h.lerp(g,.85),g+V(-.08,0,.06),g.lerp(e,.5)+V(-.18,0,.13),e+V(-.06,0,.08)],.04,sv),("hinge",[h-sd*.16,h,h+sd*.16],.11,dk)): w=tube(f"wip_{nm}{x}",P_,r,m); w.parent=C["body"]; w.matrix_parent_inverse=IV
+    d.root.matrix_world=__import__("mathutils").Matrix.Translation(V(0,0,-.42))@d.root.matrix_world; s.P.pop(d.name,None)      # the driver sits lower, his hard hat stays under the roof; his legs would stick out below, his elbow through the door
+    [setattr(o,"hide_render",True) for q in "LR" for l in (d.legs[q],d.arms[q]) for o in [l,*l.children_recursive]]
     A.upd(); f.root.parent=C["body"]; f.root.matrix_parent_inverse=C["body"].matrix_world.inverted(); s.face(d,-9,"confused")
 def drive(s,C,f,d,X,x0,lights=((-10,-6,4.6,240),(-7,-1.2,3.4,80))):
     """X(t) = where the car is on the street; two face lights travel along"""
