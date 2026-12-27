@@ -31,7 +31,12 @@ def oneface(f):
     f.show=paint;return memo
 FG=[f for f,_ in SHOT.F.values()];ME=[oneface(f) for f in FG]
 for f in FG: f._k=0
-for i in range(N): FS(i)
+if any('.show(' in l for l in open(SH.__file__)):      # a hook may change a face too: go through everything
+    for i in range(N): FS(i)
+else:      # only the faces, without moving the whole scene
+    rest=SHOT.P,SHOT.hooks,SHOT.C;SHOT.P,SHOT.hooks,SHOT.C={},[],[]
+    for i in range(N): SHOT.at((TM[i]-1)/FPS)
+    SHOT.P,SHOT.hooks,SHOT.C=rest
 for f,memo in zip(FG,ME):
     o=f.faces[('shown',False)][0]
     for x in [x for x in S.objects if x!=o and x.name.startswith(f.name+'_shown')]: bpy.data.objects.remove(x,do_unlink=True)
