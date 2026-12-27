@@ -879,7 +879,7 @@
     "line": "01_leo",
     "text": "NEW YEAR'S EVE",
     "from": "01_leo.start-0.03",
-    "to": "01_leo:belt-0.04"
+    "to": "a1.end"
    },
    {
     "line": "01_leo",
@@ -1024,6 +1024,13 @@
     ],
     "size": 1.1,
     "w": 0.76
+   },
+   {
+    "line": "01_leo",
+    "text": [
+     "= BELT TO ASS."
+    ],
+    "y": 0.545
    }
   ]
  }

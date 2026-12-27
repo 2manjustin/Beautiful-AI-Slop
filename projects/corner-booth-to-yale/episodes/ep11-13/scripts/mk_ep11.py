@@ -8,7 +8,7 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "Two minutes left. You sprint into freezing traffic, slide onto his hood at a red light, and rip open the bag.", "voice over, breathless"),
          ("08_leo", "Charger plugged into his dashboard. Screen wakes up. Eleven fifty-nine—scholarship submitted.", "voice over, triumphant"),
          ("09_leo", "Happy New Year! Wait—why's the light green?! STOP DRIVING, I'M STILL ON YOUR HOOD!", "hyped, then pure terror")]
-FILMED = dict(a1=27, a2=49, b1=92, b2=53, b3=70)      # pictures filmed before the wording of lines 1 and 2 changed
+FILMED = dict(a1=27, a2=49, b1=92, b2=53, b3=60)      # pictures filmed before the wording of lines 1 and 2 changed
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .95, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),
          ("04 Backfires", "04_mei", .10, .50, [("d1", None, 0), ("d2", "heavy", -.05), ("d3", "Order", -.05)]), ("05 Crisis Doubles", "05_leo", .30, .16, [("e1", None, 0), ("e2", "Battery's", -.05), ("e3", "where", -.08)]),
@@ -54,7 +54,7 @@ def build():
     if d["end_fade"] is None: d.pop("end_fade")
     F = d["captions"]["fixed"]
     def two(i, a, b, k, end, ca=None, cb=None): F.extend([dict(line=i, text=a, **{"from": f"{i}.start-0.03", "to": f"{i}:{k}-0.04"}, **({"color": ca} if ca else {})), dict(line=i, text=b, **{"from": f"{i}:{k}-0.04", "to": end}, **({"color": cb} if cb else {}))])
-    two("01_leo", "NEW YEAR'S EVE", "= BELT TO ASS.", "belt", "a2.end"); two("02_leo", "FRIENDS: PARTYING.", "YOU: 50 BAGS + 2%.", "partying", "b3.end"); F[-2]["from"] = "02_leo:Friends-0.04"; two("03_leo", "TEN BUCKS TO MEI.", "PACK THESE BAGS!", "Pack", "c2.end"); two("04_mei", "PACKED THAT WHITE BRICK", "INTO ORDER #412!", "into", "d3.end", "mei", "mei")
+    two("01_leo", "NEW YEAR'S EVE", "= BELT TO ASS.", "belt", "a2.end"); F[-2]["to"] = "a1.end"; two("02_leo", "FRIENDS: PARTYING.", "YOU: 50 BAGS + 2%.", "partying", "b3.end"); F[-2]["from"] = "02_leo:Friends-0.04"; two("03_leo", "TEN BUCKS TO MEI.", "PACK THESE BAGS!", "Pack", "c2.end"); two("04_mei", "PACKED THAT WHITE BRICK", "INTO ORDER #412!", "into", "d3.end", "mei", "mei")
     two("05_leo", "THAT'S MY CHARGER!!", "1% BATTERY!!", "Battery's", "e3.end", "yell", "yell"); two("06_mom", "HE JUST DROVE OFF!", "WOK'S BURNING!", "Get", "f3.end", "mom", "mom"); two("07_leo", "SPRINT INTO TRAFFIC.", "RIP OPEN BAG #412.", "and", "g3.end"); F[-2]["from"] = "07_leo:You-0.04"
     two("08_leo", "11:59 PM.", "SUBMITTED. ✓", "submitted", "h5.end"); F[-2]["from"] = "08_leo:Eleven-0.04"; two("09_leo", "STOP DRIVING!!", "STILL ON YOUR HOOD!!", "I'M", "i2.end", "yell", "yell"); F[-2]["from"] = "09_leo:STOP-0.04"
     import finish_kit as K
