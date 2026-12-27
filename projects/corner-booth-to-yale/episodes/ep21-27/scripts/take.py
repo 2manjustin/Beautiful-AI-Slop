@@ -5,7 +5,10 @@ n = sys.argv[1]; P = "/mnt/project-files/"; D = json.load(open(f"/home/user/work
 for s in D["shots"]:
     i, N = s["id"], s["frames"]; whole = sorted(glob.glob(f"{P}ep{n}_{i}.zip") + glob.glob(f"{P}ep{n}_{i}_*.zip"), key=os.path.getmtime); parts = sorted(glob.glob(f"{P}ep{n}_{i}*.zip.p*"))
     v2 = sorted(glob.glob(f"{P}ep{n}_{i}_v[0-9]*.zip*"))      # a shot filmed again: only its newest version counts
-    if v2: top = max(re.search(r"_(v\d+)\.zip", q)[1] for q in v2); v2 = [q for q in v2 if f"_{top}.zip" in q]; whole = [q for q in v2 if q.endswith(".zip")]; parts = [q for q in v2 if ".zip.p" in q]
+    if v2:
+        top = max(re.search(r"_(v\d+)[._]", q)[1] for q in v2); v2 = [q for q in v2 if re.search(rf"_{top}[._]", q)]; parts = [q for q in v2 if ".zip.p" in q]; whole = [q for q in v2 if q.endswith(".zip")]; cut = [q for q in whole if re.search(r"_p\d+\.zip$", q)]
+        if cut:      # one shot in several zips, each with some of the pictures: into one
+            b = io.BytesIO(); w = zipfile.ZipFile(b, "w"); [w.writestr(m, zipfile.ZipFile(q).read(m)) for q in cut for m in zipfile.ZipFile(q).namelist() if not m.endswith("/")]; w.close(); t = f"/tmp/joined_{n}_{i}.zip"; open(t, "wb").write(b.getvalue()); whole = [t]
     if not whole and not parts: miss.append(i); continue
     data = open(whole[-1], "rb").read() if whole else b"".join(open(p, "rb").read() for p in parts)
     try: z = zipfile.ZipFile(io.BytesIO(data)); F = sorted(q for q in z.namelist() if re.search(r"\.(jpe?g|png)$", q, re.I)); bad = z.testzip()
