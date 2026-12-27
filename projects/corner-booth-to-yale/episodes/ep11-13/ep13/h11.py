@@ -348,7 +348,7 @@ def i2(s):      # full speed down the avenue, Leo flat on the windscreen
     [s.hooks.append(rocket_burst(f"if{i}",FW[i%5],(X(.4*i+.3)+17,RY+(6,-3,9,1,-6,4,8,0)[i],15+2*(i%3)),.4*i-.35,4.5,16,1.3,(-1,-.4,0),1.6)) for i in range(8)]
     for i in range(16): t=i*.2; x=X(t); k=sm(t/2.6); s.C.append((t,V(x-11.5-3*k,RY-5.6,3.6),V(x-1.2,RY,2.7),32))
 def i3(s):      # the car shoots off through the green light towards the camera
-    C,d=red_car(s,24); hide("post3","post4","post1","suv","sedan"); sg,setc=signal(s,-17.6); setc("green"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:-11-19*t*t
+    C,d=red_car(s,24); hide("post3","post4","post1","suv","sedan"); sg,setc=signal(s,-17.6); setc("green"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:-11-9*t-14*t*t
     flat_on_glass(s,C,f,d,.17); s.face(f,-9,"disbelief"); s.light((-25,-33,4),(-13,-28,3)); drive(s,C,f,d,X,-11)
     [s.hooks.append(rocket_burst(f"ig{i}",FW[i%5],(12,RY+(4,-5,8,0,-3)[i],15+2.5*(i%3)),.36*i-.4,5.5,16,1.3,(-1,-.2,0),1.6)) for i in range(5)]
     for i in range(12): t=i*.2; s.C.append((t,V(-30.5,RY-5.0,1.9),V(X(t)-1.5,RY,mix(4.4,3.0,sm(t/.9))),mix(33,27,sm(t/.9))))

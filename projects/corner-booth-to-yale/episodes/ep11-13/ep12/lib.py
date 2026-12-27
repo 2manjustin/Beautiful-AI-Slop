@@ -46,7 +46,7 @@ class Shot:
             if t>=s.b.get('punch',99): s.cam.data.lens*=s.b['zoom']; s.tgt.location=s.tgt.location+V(*s.b['aim'])   # tighter picture inside a long shot
             for T,k in s.b.get('snaps',()): s.cam.data.lens*=1+k*(1-(1-min(1,max(0,(t-T)/.18)))**3)      # fast zoom on to a punchline
             for T,px in s.b.get('hits',()):      # damped shake on an impact, px of the 1080x1920 picture
-                n=(t-T)*30
+                n=round(t*30)-round(T*30)      # steps from picture to picture: a shake inside one exposure doubles every edge
                 if 0<=n<5: d=s.tgt.location-s.cam.location; q=px*(1-n/5)*d.length/(s.cam.data.lens/36*1920); r=d.cross(V(0,0,1)).normalized(); s.tgt.location=s.tgt.location+r*(q*math.cos(n*2.5))+r.cross(d).normalized()*(-q*.8*math.cos(n*2.5+.6))
         for h in s.hooks: h(t)
         A.upd()
