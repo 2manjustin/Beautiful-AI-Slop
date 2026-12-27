@@ -6,10 +6,11 @@ Shots built on 2026-12-27 from the user's Google Sheet. 22, 23 and 27 are timed 
 | ep21 | Locked In, Party Of Forty | 28 | shorter first line (user) |
 | ep22 | The Wrong Sink | 24 | film finished, user watches it |
 | ep23 | Where's The Other Two? | 29 | film finished, user watches it |
-| ep25 | No Phones Allowed | 26 of 29 | teacher for d2 to d4, shorter first line (user) |
+| ep24 | (sheet title, 35 s cut) | 27 | all shots built, on the way to the MacBook |
+| ep25 | No Phones Allowed (35 s cut) | 29 | all shots built, on the way to the MacBook |
 | ep27 | Mysterious Era | 26 | film finished, user watches it |
 | epsp04 | Big Game, Small Ring | 24 of 27 | second line and the pictures b1 to b3 (user) |
-| 24, 26 | not started | | second line and the picture at 0:02 (user) |
+| 26 | not started | | on hold (user) |
 
 ## When the voices arrive
 1. Install the finish kit in a work folder (`studio/finish/README.md`), copy `scripts/*.py` there, make the sounds with `python3 scripts/sounds21.py`.

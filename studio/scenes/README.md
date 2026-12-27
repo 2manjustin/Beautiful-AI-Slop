@@ -19,6 +19,14 @@ Run these in the episode's scene folder (`shots.py`, `plan.py`, `scr/`) with the
 
 In `shots.py` two optional lists help: `SHOW = {"d1": ["duck"]}` for props that the viewer must see (also a part of a figure, such as `TEEN_mittR`), and `FINE = {"c2": ["Leo blocked"]}` for a finding that is meant that way. The names are under `keys` in `look/report.json`.
 
+## Acting: figures that do not look stiff
+First version, December 27, 2026. The user has not judged it yet.
+
+- **Switch it on for an episode:** `LIFE = True` in its `plan.py`. Then `library/acting.py` works on every pose given with `s.pose` (also through `act` or `play`): movement flows through a pose, a fast move gets a small wind-up and settles after it, holds breathe, heads nod on spoken words, a change of mood gives a start, eyes blink. Without the switch nothing changes. One shot without it: `s.still = True`.
+- **Give fewer and stronger poses.** Two to four clear poses in a shot, reached in .12 to .18 s and then held at least .25 s. The settle only shows after a fast move with a hold behind it. Hand-made wobbles every tenth of a second are no longer needed.
+- **Whole-body poses:** `from gestures import play` and `play(s, f, [(0, "recoil"), (.20, "slam"), (.84, "throw"), (1.18, "hair")])`. Names: table, lean, slam, slump, recoil, throw, shrug, fists, chest, point, stand, attention, salute, grip, hair, hide. Options: turn, tilt, nod, look, dx, dy, amount, `R=` or `L=` for another gesture of one hand.
+- **Limits:** hands held on a moving thing drift a little with the breathing (use a hook for the thing, or `s.still`). A hand in front of an eye hides it: look at the drafts. A wide gesture needs a wider camera. Arms high beside the head stretch the sleeve; the check reports it. Filming with it is not yet tested.
+
 ## Trembling and other jumps
 A picture is blended from two moments, a quarter picture before and after it. Movement that jumps with every picture must use the nearest picture, `round(t * 30)`, never `int(t * 30)`: otherwise the two moments land in different positions and the face is doubled (13 shots of Episode 12 had to be exported again, December 26, 2026). `library/moves.py: shake` does it right. `look.py` does not see this fault, so film a few test pictures of every trembling shot and zoom in on the face.
 Things that fall need room: check the end position of each one, the check does not find props that pass through each other.

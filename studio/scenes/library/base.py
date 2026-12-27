@@ -31,6 +31,7 @@ rad=math.radians; V=lambda *a:Ve(a); RD=lambda *a:tuple(rad(q) for q in a)
 sm=lambda x:(lambda u:u*u*(3-2*u))(max(0.,min(1.,x))); mix=lambda a,b,u:a+(b-a)*u
 try: FPS = getattr(__import__("plan"), "FPS", 24)      # pictures per second of the episode
 except ImportError: FPS = 24
+LIFE = getattr(sys.modules.get("plan"), "LIFE", False)      # acted movement between the poses, see acting.py
 def place(kind):
     if kind=="room": PL.night_windows(); return SK.restaurant(mood="evening",focus="booth4_leo")
     if kind=="kitchen": return P8.kitchen()
@@ -53,11 +54,15 @@ class Shot:
     def camk(s,t,eye,at,lens=50): s.C.append((t,V(*eye),V(*at),lens))
     def at(s,t):
         if s.env: s.wake()
-        for f,ks in s.P.values():
+        live=LIFE and not getattr(s,"still",False)
+        if live and not hasattr(s,"actors"): import acting; s.actors={n:acting.Actor(f,ks,s.F.get(n,(f,[]))[1]) for n,(f,ks) in s.P.items()}
+        for n,(f,ks) in s.P.items():
+            if live: A.load(f,s.actors[n].state(t)); continue
             ks.sort(key=lambda k:k[0]); a=[k for k in ks if k[0]<=t] or ks[:1]; b=[k for k in ks if k[0]>t]
             A.load(f,A.blend(a[-1][1],b[0][1],sm((t-a[-1][0])/(b[0][0]-a[-1][0])))) if b and a[-1] is not b[0] else A.load(f,a[-1][1])
-        for f,ks in s.F.values():
+        for n,(f,ks) in s.F.items():
             ks.sort(key=lambda k:k[0]); k=([k for k in ks if k[0]<=t+1e-6] or ks[:1])[-1]
+            if live and n in s.actors: k=(*k[:4],s.actors[n].lid(round(t*FPS)/FPS,k[1],k[4]))
             if getattr(f,"_k",0)!=k: v=k[2]; leo=f.cid=="TEEN"; v=None if v in (None,"MBP") else (round(CF.VISEMES[v][0]*.85,3),min(CF.VISEMES[v][1],.1 if leo else .3)); f.show(k[1],v,lid=k[4],gaze=k[3],smile=-2.6 if leo and k[1] not in ("smile","satisfied") else 1. if k[1] in ("smile","satisfied") else -1.); f._k=k
         if s.C:
             a=[k for k in s.C if k[0]<=t] or s.C[:1]; b=[k for k in s.C if k[0]>t]; a=a[-1]; u=sm((t-a[0])/(b[0][0]-a[0])) if b else 0; b=b[0] if b else a
@@ -65,7 +70,7 @@ class Shot:
         for h in s.hooks: h(t)
         A.upd()
     def render(s,name,only,pct=50,samples=6):
-        r=s.sc.render; c=s.sc.cycles; c.device="CPU"; r.use_persistent_data=False; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=1; c.transmission_bounces=1; c.adaptive_threshold=.1; c.samples=samples; c.use_denoising=True; r.use_motion_blur=False; r.resolution_x,r.resolution_y,r.resolution_percentage=540,960,pct; r.image_settings.file_format="PNG"; r.image_settings.compression=15
+        r=s.sc.render; c=s.sc.cycles; c.device="CPU"; r.use_persistent_data=True; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=1; c.transmission_bounces=1; c.adaptive_threshold=.1; c.samples=samples; c.use_denoising=True; r.use_motion_blur=False; r.resolution_x,r.resolution_y,r.resolution_percentage=540,960,pct; r.image_settings.file_format="PNG"; r.image_settings.compression=15
         d=f"{HERE}/frames/{name}"; os.makedirs(d,exist_ok=True); t0=time.time()
         for i in only: s.at((i-1)/FPS); r.filepath=f"{d}/k{i:04d}.png"; bpy.ops.render.render(write_still=True)
         print("DONE",name,round(time.time()-t0),flush=True)
