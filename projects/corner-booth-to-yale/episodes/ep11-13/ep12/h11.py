@@ -281,7 +281,7 @@ def g1(s):      # bursts out into the traffic, laptop in his arms
 def g2(s):      # slides over the bonnet at the red light
     C,d=red_car(s,-9.5); sg,setc=signal(s,-14.2,8.0); hide("post3","post4","post1"); P7.place(s.S["suv"],3.2,RY,0); f=CK.make("leo"); A.place(f,dict(pos=(-12.6,-33,0),rot=180,seated=False)); L_=K.get("laptop",id="glap",picture=SCR%"batt1a",open=4); A.hold(f,L_,"R",at="chest"); A.upd(); base=A.snap(f)
     for i in range(13):
-        t=i*.15; u=t/1.7; A.load(f,base); y=mix(-34.5,-24.4,min(1,u)); f.root.location.y=y; k=sm((y+33)/1.6)*(1-sm((y+26.6)/1.4)); f.root.location.x=-12.35; f.root.location.z=-.43+k*.95
+        q_=max(1,(s.len+.05)/1.9); t=i*.15*q_; u=t/q_/1.7; A.load(f,base); y=mix(-34.5,-24.4,min(1,u)); f.root.location.y=y; k=sm((y+33)/1.6)*(1-sm((y+26.6)/1.4)); f.root.location.x=-12.35; f.root.location.z=-.43+k*.95
         if k<.25: a=math.sin(t*18); f.legs["L"].rotation_euler.x=rad(-40*a); f.legs["R"].rotation_euler.x=rad(40*a); f.torso.rotation_euler.x=rad(12)
         else: f.legs["L"].rotation_euler.x=rad(-84*k); f.legs["R"].rotation_euler.x=rad(-70*k); f.torso.rotation_euler.x=rad(-26*k); f.head.rotation_euler.x=rad(16*k)
         A.upd(); hand(f,"L",loc(f,-1.35,.2,3.2+.5*k),(-.7,.2,.6)); k>.02 and hand(f,"R",f.torso.matrix_world@V(.72,-.95,mix(1.0,.42,k)),(-.5,-.8,0)); f.head.rotation_euler.z=rad(34); s.pose(f,t)

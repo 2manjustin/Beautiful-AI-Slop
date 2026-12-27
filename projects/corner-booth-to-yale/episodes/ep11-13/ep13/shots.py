@@ -91,6 +91,7 @@ def b3(s):      # 200 guests under the red lanterns
     s.face(f,-9,"uhoh"); s.face_light(f,(-4.4,-12.5,4.6),120)
     s.hooks.append(lambda t:setattr(g.rotation_euler,"y",rad(2*math.sin(t*4)))); eye=(-4.4,-12.9,5.6); s.light(eye,(-4.4,-3,2.6),[(-4.4,-4,3)]); s.camk(0,(-4.7,-12.9,5.4),(-4.4,-3.2,3.2),25); s.camk(2.6,(-4.2,-12.3,5.2),(-4.4,-3.2,3.2),26)
 def b1(s):      # behind the register: FAFSA, due 11:59 PM, 12 percent
+    [setattr(o,"hide_render",True) for o in bpy.data.objects if o.name.startswith("kit_soffit")]      # hangs right in front of the lens here
     g,sp=lap("fafsa12a",at_=(-10.95,.55,CT),rot=-90,pics=("fafsa12b",),open=106); blink(s,sp,"fafsa12a","fafsa12b",.46,.30); lanterns([(-8.2,-.7,4.4,.8),(-7.8,1.9,4.6,.8)]); eye=(-12.7,.55,3.5); s.light(eye,(-10.9,.55,2.7),[(-11,.55,2.7)]); s.camk(0,(-12.95,.75,3.55),(-10.9,.55,2.72),33); s.camk(1.6,(-12.75,.62,3.45),(-10.9,.55,2.72),34)
 def _apron_shot(s):      # his apron pocket bulges with red envelopes
     f=CK.make("leo"); A.place(f,dict(pos=(-6.0,-4.6,0),rot=6,seated=False)); apron(f); lanterns([(-8.2,-1.0,5.5,1.1),(-4.4,-.6,5.8,1.1)])

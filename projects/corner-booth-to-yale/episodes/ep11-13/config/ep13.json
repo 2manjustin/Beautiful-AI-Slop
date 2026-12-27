@@ -16,7 +16,7 @@
  "open_loop": {
   "question": "Will Leo keep his twelve red envelopes?",
   "opens": "a1",
-  "second_loop": "i1",
+  "second_loop": "e1",
   "answered": "i3.give"
  },
  "props": [
@@ -30,11 +30,11 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 25,
+   "frames": 29,
    "visual": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
    "prompt": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
    "beats": {
-    "whip": 0.733
+    "whip": 0.867
    },
    "pictures": {
     "final": "/tmp/e13/film/a1/graded",
@@ -47,7 +47,7 @@
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 37,
+   "frames": 40,
    "visual": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
    "prompt": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
    "beats": {},
@@ -67,7 +67,7 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 51,
+   "frames": 69,
    "visual": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "prompt": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "beats": {},
@@ -85,7 +85,7 @@
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 45,
+   "frames": 57,
    "visual": "Phone: classmates show their holiday gift cash.",
    "prompt": "Phone: classmates show their holiday gift cash.",
    "beats": {},
@@ -103,7 +103,7 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 50,
+   "frames": 55,
    "visual": "Packed Lunar New Year banquet, 200 GUESTS, glowing red lanterns.",
    "prompt": "Packed Lunar New Year banquet, 200 GUESTS, glowing red lanterns.",
    "beats": {},
@@ -121,7 +121,7 @@
   {
    "id": "c1",
    "beat": "03 Scheme",
-   "frames": 70,
+   "frames": 95,
    "visual": "Leo glances at Mom, who eyes his apron with her polite smile.",
    "prompt": "Leo glances at Mom, who eyes his apron with her polite smile.",
    "beats": {},
@@ -140,11 +140,11 @@
   {
    "id": "c2",
    "beat": "03 Scheme",
-   "frames": 100,
+   "frames": 114,
    "visual": "In the frosty walk-in freezer he buries the stack behind a box of FROZEN DUMPLINGS.",
    "prompt": "In the frosty walk-in freezer he buries the stack behind a box of FROZEN DUMPLINGS.",
    "beats": {
-    "bury": 1.687
+    "bury": 1.823
    },
    "pictures": {
     "final": "/tmp/e13/film/c2/graded",
@@ -152,7 +152,7 @@
      "/tmp/e13/film/c2"
     ]
    },
-   "room": "none",
+   "room": "kitchen",
    "who": [
     "leo",
     "mom"
@@ -162,7 +162,7 @@
   {
    "id": "d1",
    "beat": "04 Work",
-   "frames": 61,
+   "frames": 98,
    "visual": "Leo balances a huge roast duck platter past spinning Lazy Susans.",
    "prompt": "Leo balances a huge roast duck platter past spinning Lazy Susans.",
    "beats": {},
@@ -180,11 +180,11 @@
   {
    "id": "d2",
    "beat": "04 Work",
-   "frames": 61,
+   "frames": 67,
    "visual": "Behind the register he types tax numbers, FAFSA 68%.",
    "prompt": "Behind the register he types tax numbers, FAFSA 68%.",
    "beats": {
-    "up": 0.657
+    "up": 0.763
    },
    "pictures": {
     "final": "/tmp/e13/film/d2/graded",
@@ -200,7 +200,7 @@
   {
    "id": "e1",
    "beat": "05 Backfires",
-   "frames": 63,
+   "frames": 65,
    "visual": "Kitchen: Auntie marches out of the walk-in freezer with the frosty brick held high.",
    "prompt": "Kitchen: Auntie marches out of the walk-in freezer with the frosty brick held high.",
    "beats": {},
@@ -219,7 +219,7 @@
   {
    "id": "e2",
    "beat": "05 Backfires",
-   "frames": 80,
+   "frames": 73,
    "visual": "Closer: the brick beside her confused face.",
    "prompt": "Closer: the brick beside her confused face.",
    "beats": {},
@@ -238,7 +238,7 @@
   {
    "id": "f1",
    "beat": "06 Dive",
-   "frames": 42,
+   "frames": 49,
    "visual": "Slow motion: Leo drops the tray and dives.",
    "prompt": "Slow motion: Leo drops the tray and dives.",
    "beats": {},
@@ -259,11 +259,11 @@
   {
    "id": "f2",
    "beat": "06 Dive",
-   "frames": 80,
+   "frames": 95,
    "visual": "He misses by two inches as Auntie hands the brick to Mom.",
    "prompt": "He misses by two inches as Auntie hands the brick to Mom.",
    "beats": {
-    "miss": 1.17
+    "miss": 1.517
    },
    "pictures": {
     "final": "/tmp/e13/film/f2/graded",
@@ -282,12 +282,12 @@
   {
    "id": "g1",
    "beat": "07 Mom",
-   "frames": 54,
+   "frames": 72,
    "visual": "Mom tucks the brick under her arm like a football and points a wooden ladle at his laptop.",
    "prompt": "Mom tucks the brick under her arm like a football and points a wooden ladle at his laptop.",
    "beats": {
     "tuck": 0.28,
-    "point": 1.25
+    "point": 1.85
    },
    "pictures": {
     "final": "/tmp/e13/film/g1/graded",
@@ -304,12 +304,12 @@
   {
    "id": "g2",
    "beat": "07 Mom",
-   "frames": 75,
+   "frames": 71,
    "visual": "Closer on Mom.",
    "prompt": "Closer on Mom.",
    "beats": {
     "tuck": 0.01,
-    "point": 0.89
+    "point": 0.86
    },
    "pictures": {
     "final": "/tmp/e13/film/g2/graded",
@@ -325,7 +325,7 @@
   {
    "id": "h2",
    "beat": "08 Relief",
-   "frames": 25,
+   "frames": 36,
    "visual": "Midnight, Booth Four, FAFSA SENT: a smug smile, one hand goes under the table edge.",
    "prompt": "Midnight, Booth Four, FAFSA SENT: a smug smile, one hand goes under the table edge.",
    "beats": {},
@@ -344,7 +344,7 @@
   {
    "id": "i1",
    "beat": "08 Relief",
-   "frames": 19,
+   "frames": 17,
    "visual": "Under the table: his hand grabs empty, ripped tape.",
    "prompt": "Under the table: his hand grabs empty, ripped tape.",
    "beats": {
@@ -365,7 +365,7 @@
   {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 66,
+   "frames": 96,
    "visual": "Whip-pan: Grandpa already sits there with the $100 envelope.",
    "prompt": "Whip-pan: Grandpa already sits there with the $100 envelope.",
    "beats": {},
@@ -384,12 +384,12 @@
   {
    "id": "i3",
    "beat": "09 Fresh Disaster",
-   "frames": 63,
+   "frames": 70,
    "visual": "He hands it up to Mom and slurps his tea.",
    "prompt": "He hands it up to Mom and slurps his tea.",
    "beats": {
-    "give": 0.9,
-    "sip": 1.48
+    "give": 0.72,
+    "sip": 1.713
    },
    "pictures": {
     "final": "/tmp/e13/film/i3/graded",
@@ -407,7 +407,7 @@
   {
    "id": "i4",
    "beat": "09 Fresh Disaster",
-   "frames": 43,
+   "frames": 31,
    "visual": "Closer: Grandpa over the rim of his cup, dead calm. Hard cut to black",
    "prompt": "Closer: Grandpa over the rim of his cup, dead calm. Hard cut to black",
    "beats": {},
@@ -700,7 +700,7 @@
   },
   {
    "sound": "whoosh",
-   "at": "i2-0.0",
+   "at": "i2-0.22",
    "gain": -8,
    "bus": "sfx"
   },

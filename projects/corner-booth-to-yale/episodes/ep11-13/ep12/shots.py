@@ -163,8 +163,13 @@ def d2(s):      # the freeze races across the lot, Leo stands in the middle
         a=r.uniform(0,6.28); q=r.uniform(.4,12.5); o=SK.block("shard",(r.uniform(.12,.3),r.uniform(.12,.3),r.uniform(.5,1.2)),(cx+q*math.cos(a),cy+q*math.sin(a)*.8,0),m,None,.02,taper=(.1,.1)); o.rotation_euler=RD(r.uniform(-25,25),r.uniform(-25,25),0); SH.append((o,q,o.location.copy()))
     f=outside_leo(s,-2.5,-21.0); 
     for i in range(12): t=i*.24; A.zero(f); a=(1 if i%2 else -1); f.torso.rotation_euler=RD(4+6*a,7*a,0); f.head.rotation_euler=RD(10 if i<4 else -4,-6*a,0); f.legs["L"].rotation_euler.x=rad(12*a); f.legs["R"].rotation_euler.x=rad(-12*a); A.upd(); [hand(f,q,loc(f,x*1.7,-.4,2.9+.3*a*x),(x,-.3,.2)) for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    im=ice.data.materials[0]; jr=random.Random(4); JG=[(1. if k%2 else .74)*jr.uniform(.86,1.12) for k in range(72)]; FZ=[]      # the freeze has a jagged edge: one flat star per picture, never past the edge of the lot
+    for n in range(31):
+        R_=1.32*13.5*sm(n/30/.95)+.02; P=[(cx,cy,.082)]+[(max(-16,min(10,cx+R_*j*math.cos(k*math.tau/72))),max(-38,min(-16.3,cy+R_*j*math.sin(k*math.tau/72))),.08) for k,j in enumerate(JG)]
+        me=bpy.data.meshes.new(f"frz{n}"); me.from_pydata(P,[],[(0,k+1,(k+1)%72+1) for k in range(72)]); me.materials.append(im); o=bpy.data.objects.new(f"frz{n}",me); bpy.context.scene.collection.objects.link(o); FZ.append(o)
     def go(t):
-        R_=13.5*sm((t-T)/.95); ice.scale=(max(.01,R_/13.5),)*2+(1,); ice.location=(mix(cx,-3,R_/13.5),mix(cy,-27.15,R_/13.5),.055)
+        R_=13.5*sm((t-T)/.95); n=round((t-T)*30); ice.hide_render=n<=30
+        for k,o in enumerate(FZ): o.hide_render=k!=n and t>.02; o.location.z=0 if k==n else -3      # all under the ground in the first picture: the exporter leaves out what it never sees there
         for o,p in Q: o.hide_render=(p.xy-V(cx,cy,0).xy).length>R_*.95
         for o,q,p in SH: k=max(0,min(1,(R_-q)/1.2)); d=max(0,min(1,(R_-q-3)/5)); o.scale=(1,1,max(.01,k*(1-d*.75))); o.hide_render=k<=0
     s.hooks.append(go); s.face(f,-9,"uhoh"); s.face(f,T+.5,"terrified_shout"); s.face(f,T+1.0,"terrified"); eye=(-2,-38,5); s.light(eye,(-2.5,-22,2)); s.face_light(f,(-2.5,-30,4),80); s.camk(0,(-1.6,-35.0,5.4),(-2.5,-21,1.9),32); s.camk(2.8,(-1.8,-32.0,4.6),(-2.5,-21,2.3),32)

@@ -8,13 +8,13 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "You sprint into traffic, slide onto his hood at a red light, rip Bag Four-Twelve, and jam your charger in.", "voice over, breathless"),
          ("08_leo", "Eleven fifty-nine! Submitted! Happy—", "triumphant, cut off"),
          ("09_leo", "Wait—why's the light green?!", "pure terror"), ("10_leo", "STOP DRIVING, I'M STILL ON YOUR HOOD!", "pure terror")]      # one sentence of the script, spoken in two shots
-FILMED = dict(a1=27, a2=49, b2=53, b3=70, h3=88)      # pictures filmed already; every other shot is filmed for these voices
+FILMED = dict(a1=27, a2=49, b2=53, b3=70, e2=52, f2=52, i3=22, h3=88)      # pictures filmed already; every other shot is filmed for these voices
 WAS = dict(g3=.143, h3=2.141)      # second of the shot: bag rips; second of the filmed shot: SUBMIT is pressed
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .78, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),
          ("04 Backfires", "04_mei", .10, .50, [("d1", None, 0), ("d2", "heavy", -.05), ("d3", "Order", -.05)]), ("05 Crisis Doubles", "05_leo", .30, .16, [("e1", None, 0), ("e2", "Battery's", -.05), ("e3", "where", -.08)]),
-         ("06 Mom", "06_mom", .34, .22, [("f1", None, 0), ("f2", "drove", -.05), ("f3", "Get", -.08)]), ("07 Sprint", "07_leo", .70, .25, [("g1", None, 0), ("g2", "slide", -.12), ("g3", "rip", -WAS["g3"]), ("h1", "and", -.05)]),
-         ("08 Relief", "08_leo", .20, .0, [("h3", None, 0)]), ("09 Fresh Disaster", "09_leo", .40, .0, [("i1", None, 0)]), ("09 Fresh Disaster", "10_leo", .72, .0, [("i3", None, 0), ("i4", "STOP", -.10), ("i2", "I'M", -.12)])]
+         ("06 Mom", "06_mom", .34, .22, [("f1", None, 0), ("f2", "drove", -.05), ("f3", "Get", -.08)]), ("07 Sprint", "07_leo", .50, .25, [("g1", None, 0), ("g2", "slide", -.12), ("g3", "rip", -WAS["g3"]), ("h1", "and", -.05)]),
+         ("08 Relief", "08_leo", .19, .0, [("h3", None, 0)]), ("09 Fresh Disaster", "09_leo", .40, .0, [("i1", None, 0)]), ("09 Fresh Disaster", "10_leo", .72, .0, [("i3", None, 0), ("i4", "STOP", -.10), ("i2", "I'M", -.12)])]
 TWIST = "i1"; EGG = dict(shot="c2", what="note on the kitchen wall: LEO'S DAYS OFF, all crossed out", seconds=1.2)
 ROOMS = dict(a="counter", b="booth4", c="counter", d="counter", d2="street", d3="street", e="booth4", f="kitchen", f2="street", g="street", h="street", i="street")
 WHO = dict(a2="leo", b1="listener", b2="listener", b3="leo", c="leo mei", d="mei", e1="leo", e2="listener", e3="leo", f1="mom", f2="listener", f3="mom leo", g="leo", h="leo", i="leo")
@@ -31,7 +31,7 @@ def build():
     def ix(i, k): k, n = (k.split("#") + ["1"])[:2]; return [j for j, w in enumerate(W[i][0]) if pl(w[0]) == pl(k)][int(n) - 1]
     w = lambda i, k, e=1: W[i][0][ix(i, k)][e]; shots, at, bt, st, CUT = [], {}, {}, {}, {}      # CUT = pictures left out at the beginning of a filmed shot
     for name, i, lead, tail, S in BEATS:
-        n = round((lead + W[i][1] + tail) * FPS) if i else round((tail or .5) * FPS); c = [0] + [round((lead + w(i, k) + d) * FPS) for _, k, d in S[1:]] + [n]
+        n = int((lead + W[i][1] + tail) * FPS + .72) if i else round((tail or .5) * FPS); c = [0] + [round((lead + w(i, k) + d) * FPS) for _, k, d in S[1:]] + [n]
         for j, (q, _, _) in enumerate(S): c[j + 1] = min(c[j + 1], c[j] + FILMED.get(q, 9999))      # never longer than what was filmed
         if name == "08 Relief": CUT["h3"] = max(0, min(FILMED["h3"] - c[-1], round((WAS["h3"] - (lead + w(i, "Submitted") - .06)) * FPS)))      # SUBMIT is pressed at that word, or a little later when the filmed end is short
         if i and c[-1] / FPS < lead + W[i][1] - .01: raise SystemExit(f"STOP {i}: the line is {lead + W[i][1] - c[-1] / FPS:.2f} s longer than its filmed pictures")
