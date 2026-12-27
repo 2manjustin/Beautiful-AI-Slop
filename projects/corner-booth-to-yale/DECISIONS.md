@@ -169,3 +169,4 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Leo's jacket, Episodes 15, 17, 18 | Stays open over the white shirt | User, chose "Keep it open" on the decision card, 2026-12-27 |
 | Episodes 15, 17, 18 with the ElevenLabs voices | Final timing 44.0, 43.4 and 43.6 s; long shots jump closer once (`cuts` in `kinetics.py`). Go to film: "lets render all of these videos now". He sees each film before it posts | User, 2026-12-27; timing by Claude |
 | Openings, voices and cuts of the 13 waiting films | May be finished without a separate yes to each; nothing is posted before he has watched it; script words stay | User: "yes gp ajead", 2026-12-27 08:58 UTC |
+| Episode 15 (The Unpaid Translator), finished film | 44.0 s, outside grade 8 of 10. Filmed sharp (one moment per picture); landlord's skin, Leo's face and brightness corrected by `ep15_translator/scripts/post15.py`. Waits for the user to watch it | Claude, 2026-12-27 |
