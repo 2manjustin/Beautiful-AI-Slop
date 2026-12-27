@@ -228,10 +228,10 @@ def f1(s):      # Mom points out of the window
 def f3(s):      # grabs his sleeve, the wok shoots up
     b0=bpy.data.objects['k8_bowl0']; b0.location.x+=.12; b0.location.y-=.5      # out of the way of Mom's forearm
     m=CK.make("mom"); A.place(m,dict(pos=(1.55,1.7,0),rot=-30,seated=False)); f=CK.make("leo"); A.place(f,dict(pos=(-1.15,1.55,0),rot=-58,seated=False)); T=s.b.get("grab",.22); fire(s,lambda t:.5+.7*sm((t-.35)/.2))
-    for t,x,l,k in ((0,-.75,8,0),(T,-1.05,16,1),(T+.14,-.90,-4,1),(T+.5,-.98,8,1),(T+.8,-.88,-2,1),(2.4,-.90,4,1)):
-        A.zero(f); f.root.location.x=x; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-3,0,46 if k and t>T else 10); A.upd(); hand(f,"L",loc(f,-1.15,-1.0,2.8),(0,-1,.2)); e=V(x+.98,.62,2.90); hand(f,"R",e+V(.05,0,0) if k else loc(f,1.3,.25,2.35),(1,-.1,-.1) if k else (.2,0,-1)); s.pose(f,t)
+    for t,x,l,k in ((0,-.75,8,0),(T,-1.05,16,1),(T+.14,-.99,12,1),(T+.5,-1.05,17,1),(T+.8,-.99,12,1),(1.5,-1.05,17,1),(2.4,-1.0,13,1)):
+        A.zero(f); f.root.location.x=x; f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-3,0,62 if k and t>T else 34); A.upd(); hand(f,"L",loc(f,-1.15,-1.0,2.8),(0,-1,.2)); e=V(x+.98,.62,2.90); hand(f,"R",e+V(.05,0,0) if k else loc(f,1.3,.25,2.35),(1,-.1,-.1) if k else (.2,0,-1)); s.pose(f,t)
         A.zero(m); m.torso.rotation_euler=RD(8 if k else 2,0,-8); m.head.rotation_euler=RD(2,0,-8); A.upd(); hand(m,"L",e+V(-.16,-.34,.12),(-1,.25,-.25),(0,-1,.4)); hand(m,"R",loc(m,1.05,-.35,1.75),(0,-.6,-.6)); s.pose(m,t)
-    talk(s,m,"shouting","1106"); s.face(f,-9,"frantic"); s.face(f,T+.05,"terrified"); eye=(.8,-6.4,4.3); [s.face_light(q,eye,140) for q in (m,f)]; s.camk(0,(1.2,-6.2,4.5),(.66,1.5,3.35),31); s.camk(2,(1.1,-5.7,4.4),(.70,1.5,3.4),31)
+    talk(s,m,"shouting","1106"); s.face(f,-9,"frantic"); s.face(f,T+.05,"terrified"); eye=(.8,-6.4,4.3); [s.face_light(q,eye,140) for q in (m,f)]; s.camk(0,(1.0,-6.2,4.5),(.22,1.5,3.2),27); s.camk(2,(.9,-5.9,4.4),(.22,1.5,3.25),27.5)
 # ---------------------------------------------------------------- street
 RY=-28.6; SX=-17.5      # the lane, and where the traffic light hangs
 def hide(*names):

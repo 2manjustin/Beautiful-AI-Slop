@@ -59,7 +59,7 @@ def deform(o):
     return bool(getattr(d,'shape_keys',None)) or any(m.type in('HOOK','ARMATURE','LATTICE','SOFT_BODY','CLOTH','CAST','WAVE','SIMPLE_DEFORM','SHRINKWRAP') for m in o.modifiers)
 objs=[o for o in S.objects if o.type in('MESH','CURVE','FONT','SURFACE') and not SKIP.search(o.name) and o.visible_camera]
 say('hidden from camera',[o.name for o in S.objects if o.type=='MESH' and not o.visible_camera and not o.hide_render][:12])
-mats={};hid={};cams=[];lights=[];focus=[];keep=set()
+late=set();mats={};hid={};cams=[];lights=[];focus=[];keep=set()
 def look(o,dg):
     e=o.evaluated_get(dg);b=[e.matrix_world@Vector(x) for x in e.bound_box];c=sum(b,Vector())/8;return c,max((x-c).length for x in b)
 for f in range(F0,F1+1):
@@ -68,9 +68,14 @@ for f in range(F0,F1+1):
     for o in objs:
         if '_shown' in o.name: FACE.setdefault(o.name,[]).append(facepic(o))
         e=o.evaluated_get(dg);mats.setdefault(o.name,[]).append(e.matrix_world.copy());hid.setdefault(o.name,[]).append(bool(o.hide_render or not o.visible_get(view_layer=VL) and o.hide_viewport))
-        if o.name not in keep and not hid[o.name][-1] and (f in(F0,F1) or (f-F0)%(6*NS)==0):
+        if o.name not in keep and not hid[o.name][-1] and (f in(F0,F1) or (f-F0)%(6*NS)==0 or any(hid[o.name])):      # a part that is hidden some of the time is looked at in every picture, or a short flash gets lost
             c,r=look(o,dg)
-            if seen(cm,c,r*1.05+.05): keep.add(o.name)
+            if seen(cm,c,r*1.05+.05):
+                keep.add(o.name)
+                if not(f in(F0,F1) or (f-F0)%(6*NS)==0): late.add(o.name)
+                elif o.name in late: late.discard(o.name)
+say('parts only seen between two checks',sorted(late)[:40])
+if os.environ.get('SCAN'): sys.exit(0)
 objs=[o for o in objs if o.name in keep];say('objects in view',len(objs),'of',len(mats))
 FS((F0+F1)//2);dg=bpy.context.evaluated_depsgraph_get()
 def who(o):      # lamps that only light a character: where that character is
