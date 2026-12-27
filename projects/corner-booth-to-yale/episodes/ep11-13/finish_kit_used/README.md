@@ -1,0 +1,1 @@
+The finish kit exactly as used for the three specials on 2026-12-27: kit of the pipeline thread, music update of /finish-kit-music, plus an optional "box" per caption (place away from faces and signs). mk_ep11/12/13.py are in ../scripts.
