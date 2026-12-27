@@ -19,6 +19,10 @@ Run these in the episode's scene folder (`shots.py`, `plan.py`, `scr/`) with the
 
 In `shots.py` two optional lists help: `SHOW = {"d1": ["duck"]}` for props that the viewer must see (also a part of a figure, such as `TEEN_mittR`), and `FINE = {"c2": ["Leo blocked"]}` for a finding that is meant that way. The names are under `keys` in `look/report.json`.
 
+## Trembling and other jumps
+A picture is blended from two moments, a quarter picture before and after it. Movement that jumps with every picture must use the nearest picture, `round(t * 30)`, never `int(t * 30)`: otherwise the two moments land in different positions and the face is doubled (13 shots of Episode 12 had to be exported again, December 26, 2026). `library/moves.py: shake` does it right. `look.py` does not see this fault, so film a few test pictures of every trembling shot and zoom in on the face.
+Things that fall need room: check the end position of each one, the check does not find props that pass through each other.
+
 ## What the check finds
 Face cut off, covered, turned away, too small or never in the picture; something standing in front of the camera; camera inside an object; screens, signs and `SHOW` props that are hidden or cut off; empty picture behind the set (fine for sky); stretched sleeves; dark faces and dark pictures (only when pictures are drawn).
 
