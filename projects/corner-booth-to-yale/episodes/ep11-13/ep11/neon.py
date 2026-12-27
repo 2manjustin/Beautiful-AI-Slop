@@ -25,4 +25,4 @@ def sign_shot(s,lines,tube,w=3.3,h=2.3):
     """the whole first shot: sign large in the picture, small push in, whip-pan at the beat 'whip'"""
     P6.SIGN.update(w=w,h=h,z=5.05); mk,flash=board(lines,tube); P6.sign=mk; P6.sign_at=lambda S,t:None; s.S=P6.window(0,False); s.wake(); X,Y,Z=P6.SIGN["x"],P6.SIGN["y"],P6.SIGN["z"]; T=s.b.get("whip",.95); eye=(X,-5.2,4.9)
     SK.light(s.S,eye,(X,Y,Z)); s.hooks.append(flash); s.hooks.append(lambda t:P6.snow_at(s.S,t*1.6)); s.kind="window"
-    s.camk(0,(X+.25,-5.9,4.75),(X,Y,Z+.10),36); s.camk(T-.06,(X+.05,-6.5,4.85),(X,Y,Z+.08),36); s.camk(T+.10,(X-.4,-6.3,4.4),(X-3.2,Y+1.6,Z-1.6),36)
+    s.camk(0,(X+.25,-5.9,4.75),(X,Y,Z-.24),36); s.camk(T-.06,(X+.05,-6.5,4.85),(X,Y,Z-.26),36); s.camk(T+.10,(X-.4,-6.3,4.4),(X-3.2,Y+1.6,Z-1.6),36)      # sign high in the picture: its last line stays above the caption

@@ -8,7 +8,7 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "You sprint into traffic, slide onto his hood at a red light, rip Bag Four-Twelve, and jam your charger in.", "voice over, breathless"),
          ("08_leo", "Eleven fifty-nine! Submitted! Happy—", "triumphant, cut off"),
          ("09_leo", "Wait—why's the light green?!", "pure terror"), ("10_leo", "STOP DRIVING, I'M STILL ON YOUR HOOD!", "pure terror")]      # one sentence of the script, spoken in two shots
-FILMED = dict(a1=27, a2=49, b2=53, b3=70, e2=52, f2=52, i3=22, h3=88)      # pictures filmed already; every other shot is filmed for these voices
+FILMED = dict(b2=53, b3=70, e2=52, f2=52, i3=22, h3=88)      # pictures filmed already; every other shot is filmed for these voices
 WAS = dict(g3=.143, h3=2.141)      # second of the shot: bag rips; second of the filmed shot: SUBMIT is pressed
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .78, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),
@@ -70,7 +70,7 @@ def build():
     def two(i, a, b, k, end, ca=None, cb=None): F.extend([dict(line=i, text=a, **{"from": f"{i}.start-0.03", "to": f"{i}:{k}-0.04"}, **({"color": ca} if ca else {})), dict(line=i, text=b, **{"from": f"{i}:{k}-0.04", "to": end}, **({"color": cb} if cb else {}))])
     two("01_leo", "NEW YEAR'S EVE", "= BELT TO ASS.", "belt", "a2.end"); F[-2]["to"] = "a1.end"; two("02_leo", "FRIENDS: PARTYING.", "YOU: 50 BAGS + 2%.", "partying", "b3.end"); F[-2]["from"] = "02_leo:Friends-0.04"; two("03_leo", "TEN BUCKS TO MEI.", "PACK THESE BAGS!", "Pack", "c2.end"); two("04_mei", "PACKED THAT WHITE BRICK", "INTO ORDER #412!", "into", "d3.end", "mei", "mei")
     two("05_leo", "THAT'S MY CHARGER!!", "1% BATTERY!!", "Battery's", "e3.end", "yell", "yell"); two("06_mom", "HE JUST DROVE OFF!", "WOK'S BURNING!", "Get", "f3.end", "mom", "mom"); two("07_leo", "SPRINT INTO TRAFFIC.", "JAM CHARGER IN.", "jam", "h1.end"); F[-2]["to"] = "g3+0.0"
-    two("08_leo", "11:59 PM!", "SUBMITTED! HAPPY—", "Submitted", "h3.end"); two("10_leo", "STOP DRIVING!!", "STILL ON YOUR HOOD!!", "I'M", "i2.end", "yell", "yell")
+    two("08_leo", "11:59 PM!", "SUBMITTED! HAPPY—", "Submitted", "h3.end"); two("10_leo", "STOP DRIVING!!", "STILL ON YOUR HOOD!!", "I'M", "i2.end")
     save = lambda: json.dump(d, open(f"{R}/config/ep11.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False); save(); E = M.Episode("ep11")
     save(); print(f"{E.length:.2f} s"); [print(f"  {s['id']:4} {s['start']:6.2f}  {s['length']:.2f}  {s['frames']}  {s['beats']}") for s in E.shots]
 if __name__ == "__main__": build()

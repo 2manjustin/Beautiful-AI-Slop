@@ -1120,15 +1120,13 @@
     "line": "10_leo",
     "text": "STOP DRIVING!!",
     "from": "10_leo.start-0.03",
-    "to": "10_leo:I'M-0.04",
-    "color": "yell"
+    "to": "10_leo:I'M-0.04"
    },
    {
     "line": "10_leo",
     "text": "STILL ON YOUR HOOD!!",
     "from": "10_leo:I'M-0.04",
-    "to": "i2.end",
-    "color": "yell"
+    "to": "i2.end"
    }
   ],
   "overrides": []

@@ -140,7 +140,7 @@ def a2(s):      # Leo up to his chin in white bags, the laptop in front of them 
     s.face(f,-9,"terrified_shout"); s.face(f,.5,"exhausted"); s.face(f,.95,"terrified_shout")
     P=[(-1.45,-.35,TZ),(1.65,-.35,TZ),(-.80,.62,TZ),(.12,.66,TZ),(1.04,.62,TZ),(-1.55,.45,TZ),(1.75,.45,TZ),(-1.5,-.2,TZ+.93),(1.65,-.2,TZ+.93),(-.82,.66,TZ+.93),(1.06,.66,TZ+.93),(-1.75,.6,TZ+.93),(1.95,.6,TZ+.93),(-1.70,.35,TZ+1.86),(1.95,.35,TZ+1.86),(-1.95,.9,TZ+1.86),(2.15,.9,TZ+1.86),(.12,.70,TZ+.93),(-.86,.95,TZ+1.86),(1.10,.95,TZ+1.86)]
     O=rows(P,s=.80,seed=6); [s.hooks.append(drop(o,t0,(p[0]*1.1,p[1],p[2]+2.4),p,28,(20,30,40),.06,(0,0,8))) for o,p,t0 in ((O[13],P[13],.05),(O[14],P[14],.25),(O[15],P[15],.45))]
-    eye=(.3,-7,4.4); s.light(eye,(.12,.9,3.3),[(.12,1.7,3.9)]); s.camk(0,(.40,-5.9,4.5),(.12,.6,2.83),38); s.camk(1.4,(.22,-5.1,4.3),(.12,.6,2.83),38)
+    eye=(.3,-7,4.4); s.light(eye,(.12,.9,3.3),[(.12,1.7,3.9)]); s.camk(0,(.40,-5.9,4.5),(.12,.6,2.55),38); s.camk(1.4,(.22,-5.1,4.3),(.12,.6,2.58),38)      # aimed low: BATTERY stays above the caption
 def b3(s):      # the wall of white bags comes down on Booth Four, fireworks in the window
     f=seat(s); g,sp=lap("batt2a",rot=180); night_window(1.62,4.3,2.7,6.3,3.35,s,0.); A.upd(); base=A.snap(f)
     for t,l,a in ((0,4,0),(.18,-6,1),(.50,-10,1),(.9,-6,1),(1.4,-4,1)):
@@ -216,7 +216,7 @@ def e2(s):      # 1%
     g,sp=lap("batt1a",pics=("batt1b",)); blink(s,sp,"batt1a","batt1b",.30,.18); s.light((.15,3.6,3.3),(.15,.6,2.4),[]); s.camk(0,(-.05,2.75,3.0),(.15,.45,2.42),46); s.camk(.9,(.12,2.5,2.9),(.15,.45,2.42),44)
 def e3(s):      # screams, both hands in his hair
     f=seat(s); f.torso.rotation_euler.x=rad(6)
-    for i in range(10): t=i*.2; A.zero(f); f.torso.rotation_euler.x=rad(7+2*(i%2)); f.head.rotation_euler=RD(-7,0,(8,-8)[i%2]); A.upd(); M=f.head.matrix_world; [hand(f,q,M@V(x*(f.hw/2+.20),-.30,f.CH+f.hh*.62),(-x*.35,.1,1),(x,-.3,0),"flat") for q,x in (("R",1),("L",-1))]; s.pose(f,t)
+    for i in range(10): t=i*.2; A.zero(f); f.torso.rotation_euler.x=rad(7+2*(i%2)); f.head.rotation_euler=RD(-7,0,(8,-8)[i%2]); A.upd(); M=f.head.matrix_world; [hand(f,q,M@V(x*(f.hw/2+.42),-.02,f.CH+f.hh*.80),(-x*.55,.1,1),(x,-.3,0),"flat") for q,x in (("R",1),("L",-1))]; s.pose(f,t)
     talk(s,f,"terrified_shout","1105"); eye=(.3,-4,4); s.light(eye,(.15,2,3.9),[(.15,1.8,3.9)]); s.camk(0,(.3,-4.2,4.0),(.15,2,3.85),42); s.camk(.25,(.25,-2.9,4.0),(.15,2,3.9),42); s.camk(2,(.2,-2.3,4.0),(.15,2,3.92),42)
 # ---------------------------------------------------------------- kitchen
 def fire(s,pw): bpy.data.objects["p6_k_top"].data.energy=620; s.hooks.append(lambda t:(P6.flame_at(s.S,t,pw(t)),P6.steam_at(s.S,t,.5)))
@@ -354,6 +354,7 @@ def i3(s):      # the car shoots off through the green light towards the camera
     for i in range(12): t=i*.2; s.C.append((t,V(-30.5,RY-5.0,1.9),V(X(t)-1.5,RY,mix(4.4,3.0,sm(t/.9))),mix(33,27,sm(t/.9))))
 def i4(s):      # from high above in front: the road races away under him
     C,d=red_car(s,24); hide("post3","post4","suv","sedan"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:24-15*t
+    [setattr(o,"hide_render",True) for o in bpy.data.objects["CUSTOMER1_hat"].children_recursive]      # from above the hard hat pokes through the roof
     flat_on_glass(s,C,f,d,.15); talk(s,f,"disbelief","1110"); s.light((X(1.15)-9,-34,7),(X(1.15),-28,3)); drive(s,C,f,d,X,24,((-9,-4,9,420),(-5,-6,3.4,80)))
     for i in range(14): t=i*.17; x=X(t); q=.12*math.sin(t*13); s.C.append((t,V(x-8.6+1.2*t,RY-2.6+q,10.6-.5*t),V(x-1.2,RY+.1+q,2.5),32))
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v)}
