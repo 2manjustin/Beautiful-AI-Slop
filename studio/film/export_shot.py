@@ -1,5 +1,5 @@
 """export_shot.py SHOT:FRAMES:LINESTART OUT_DIR [subN:SHUTTER]   needs FILM_SCENES = folder with the episode's shots.py and plan.py (else the current folder)
-  KEEPKEY=1 keeps the light reference picture, KEYONLY=1 makes only that, REFAT=n takes the sleeve colours from moment n
+  KEEPKEY=1 keeps the light reference picture, KEYONLY=1 makes only that, WHATNEW=1 names the parts that the check before December 27, 2026 missed, REFAT=n takes the sleeve colours from moment n
   one finished Blender shot -> plain files Roblox Studio can build from (nothing is uploaded, the .blend is never saved).
 OUT/key.png (light reference), OUT/scene.json + OUT/blob.bin: meshes, baked colours, lights, camera and every frame's positions."""
 import bpy,sys,os,json,math,time,glob,re,hashlib
@@ -59,7 +59,8 @@ def deform(o):
     return bool(getattr(d,'shape_keys',None)) or any(m.type in('HOOK','ARMATURE','LATTICE','SOFT_BODY','CLOTH','CAST','WAVE','SIMPLE_DEFORM','SHRINKWRAP') for m in o.modifiers)
 objs=[o for o in S.objects if o.type in('MESH','CURVE','FONT','SURFACE') and not SKIP.search(o.name) and o.visible_camera]
 say('hidden from camera',[o.name for o in S.objects if o.type=='MESH' and not o.visible_camera and not o.hide_render][:12])
-mats={};hid={};cams=[];lights=[];focus=[];keep=set()
+WHATNEW=os.environ.get('WHATNEW')
+mats={};hid={};cams=[];lights=[];focus=[];keep=set();old=set()      # keep = seen at any moment; old = what the check at every 12th moment found, only for WHATNEW
 def look(o,dg):
     e=o.evaluated_get(dg);b=[e.matrix_world@Vector(x) for x in e.bound_box];c=sum(b,Vector())/8;return c,max((x-c).length for x in b)
 for f in range(F0,F1+1):
@@ -68,9 +69,11 @@ for f in range(F0,F1+1):
     for o in objs:
         if '_shown' in o.name: FACE.setdefault(o.name,[]).append(facepic(o))
         e=o.evaluated_get(dg);mats.setdefault(o.name,[]).append(e.matrix_world.copy());hid.setdefault(o.name,[]).append(bool(o.hide_render or not o.visible_get(view_layer=VL) and o.hide_viewport))
-        if o.name not in keep and not hid[o.name][-1] and (f in(F0,F1) or (f-F0)%(6*NS)==0):
+        few=f in(F0,F1) or (f-F0)%(6*NS)==0
+        if not hid[o.name][-1] and (o.name not in keep or few and WHATNEW and o.name not in old):      # every moment: a screen, flash or quick move may last less than .2 s
             c,r=look(o,dg)
-            if seen(cm,c,r*1.05+.05): keep.add(o.name)
+            if seen(cm,c,r*1.05+.05): keep.add(o.name); few and old.add(o.name)
+if WHATNEW: print('NEW',sid,*sorted(keep-old),flush=True); os._exit(0)      # WHATNEW=1 only names the parts that the older check missed
 objs=[o for o in objs if o.name in keep];say('objects in view',len(objs),'of',len(mats))
 FS((F0+F1)//2);dg=bpy.context.evaluated_depsgraph_get()
 def who(o):      # lamps that only light a character: where that character is
