@@ -8,8 +8,8 @@ LINES = [("01_leo", "New Year's Eve puts you belt to ass…", "voice over, fast,
          ("07_leo", "You sprint into traffic, slide onto his hood at a red light, rip Bag Four-Twelve, and jam your charger in.", "voice over, breathless"),
          ("08_leo", "Eleven fifty-nine! Submitted! Happy—", "triumphant, cut off"),
          ("09_leo", "Wait—why's the light green?!", "pure terror"), ("10_leo", "STOP DRIVING, I'M STILL ON YOUR HOOD!", "pure terror")]      # one sentence of the script, spoken in two shots
-FILMED = dict(a1=27, a2=49, b1=92, b2=53, b3=70, g1=77, g2=50, g3=42, h1=44, h3=88)      # pictures filmed before the wording changed
-WAS = dict(g3=.143, h1=.61, h3=2.141)      # second of the filmed shot: bag rips, plug goes in, SUBMIT is pressed
+FILMED = dict(a1=27, a2=49, b2=53, b3=70, h3=88)      # pictures filmed already; every other shot is filmed for these voices
+WAS = dict(g3=.143, h3=2.141)      # second of the shot: bag rips; second of the filmed shot: SUBMIT is pressed
 #        name, line, first word after .. s, room after the last word, [(shot, cut in at this word of the line, + s)]
 BEATS = [("01 Hook", "01_leo", .05, .04, [("a1", None, 0), ("a2", "you", -.05)]), ("02 Stakes", "02_leo", .04, .78, [("b1", None, 0), ("b2", "Friends", -.06), ("b3", "partying", .50)]), ("03 Shortcut", "03_leo", .10, .22, [("c1", None, 0), ("c2", "Pack", -.06)]),
          ("04 Backfires", "04_mei", .10, .50, [("d1", None, 0), ("d2", "heavy", -.05), ("d3", "Order", -.05)]), ("05 Crisis Doubles", "05_leo", .30, .16, [("e1", None, 0), ("e2", "Battery's", -.05), ("e3", "where", -.08)]),
@@ -34,14 +34,13 @@ def build():
         n = round((lead + W[i][1] + tail) * FPS) if i else round((tail or .5) * FPS); c = [0] + [round((lead + w(i, k) + d) * FPS) for _, k, d in S[1:]] + [n]
         for j, (q, _, _) in enumerate(S): c[j + 1] = min(c[j + 1], c[j] + FILMED.get(q, 9999))      # never longer than what was filmed
         if name == "08 Relief": CUT["h3"] = max(0, min(FILMED["h3"] - c[-1], round((WAS["h3"] - (lead + w(i, "Submitted") - .06)) * FPS)))      # SUBMIT is pressed at that word, or a little later when the filmed end is short
-        if name == "07 Sprint": CUT["g1"] = 77 - c[1]
         if i and c[-1] / FPS < lead + W[i][1] - .01: raise SystemExit(f"STOP {i}: the line is {lead + W[i][1] - c[-1] / FPS:.2f} s longer than its filmed pictures")
         if i: at[i] = f"{S[0][0]}+{lead}"
         for (s, _, _), a, b in zip(S, c, c[1:]): shots.append(dict(id=s, beat=name, frames=b - a, visual=VIS[s])); bt[s] = {}; st[s] = (i, a / FPS - lead if i else 0)
     T = lambda s, k, d=0, e=1: round(w(st[s][0], k, e) - st[s][1] + d, 3)      # second of the shot at which a word starts (e=2: ends)
     L = {s["id"]: s["frames"] / FPS for s in shots}
     bt["a1"] = dict(whip=round(L["a1"] - .10, 3)); bt["c1"] = dict(slap=T("c1", "ten", -.02)); bt["d1"] = {"in": T("d1", "tossed", -.10), "clack": round(max(T("d1", "tossed", -.10) + .42, L["d1"] - .32), 3)}; bt["d2"] = dict(give=.45); bt["e1"] = dict(yank=.24); bt["f3"] = dict(grab=.22); bt["g3"] = dict(rip=WAS["g3"])
-    bt["h1"] = dict(plug=WAS["h1"]); bt["h3"] = dict(submit=round(WAS["h3"] - CUT["h3"] / FPS, 3)); bt["i1"] = dict(green=.07)
+    bt["h1"] = dict(plug=T("h1", "charger", .0)); bt["h3"] = dict(submit=round(WAS["h3"] - CUT["h3"] / FPS, 3)); bt["i1"] = dict(green=.07)
     for q, k in CUT.items():
         o, g = f"{PIC}/{q}/cut", f"{PIC}/{q}/graded"; os.makedirs(o, exist_ok=True); [os.remove(f"{o}/{f}") for f in os.listdir(o)]
         if L[q] * FPS + k > FILMED[q] + .01: raise SystemExit(f"STOP {q}: {L[q] * FPS + k - FILMED[q]:.0f} pictures more than filmed")
