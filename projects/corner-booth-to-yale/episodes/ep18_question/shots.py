@@ -151,10 +151,10 @@ def g3(s):      # everybody else is blank
 
 # ---------------------------------------------------------------- 8 fist bump
 def h1(s):
-    f, d = pairup(s, lrot=16, drot=-16); B, F_ = s.b.get("bump", .35), sn(s.b.get("flash", 1.18))
+    f, d = pairup(s, ((9, -3.9, 3.4, 0), (5, 3.9, 3.4, 0)), lrot=16, drot=-16); B, F_ = s.b.get("bump", .35), sn(s.b.get("flash", 1.18))
     for t, u in ((0, 0), (B - .16, -.12), (B, 1), (B + .10, .82), (B + .2, .95), (3, .9)):
         for p, x in ((f, -1), (d, 1)): A.zero(p); p.torso.rotation_euler = RD(5, 7 * x * -1 * max(0, u), 0); p.head.rotation_euler = RD(1, 0, -14 * x); A.upd(); hand(p, "R" if x < 0 else "L", V(x * .75, -.85, DT + .55).lerp(V(x * .66, -1.05, DT + 1.05), u), (-x, -.12, .1), (0, 0, 1), "slab"); hand(p, "L" if x < 0 else "R", V(x * 1.98, -.78, DT + .22), (-x * -.1, -.9, 0), (0, 0, 1)); s.pose(p, t)
-    m = own("qo_star", "#FFD23C", 1.4, "#FFD23C"); g = SK.empty("spark", (0, -1.35, DT + 1.05)); [setattr(SK.block("sp", (.95, .02, .09), (0, 0, 0), m, g, .01), "rotation_euler", RD(0, a, 0)) for a in (0, 45, 90, 135)]; s.hooks.append(lambda t: setattr(g, "scale", (max(.001, math.sin(math.pi * max(0, min(1, (t - B) / .22)))),) * 3))
+    m = own("qo_star", "#FFD23C", 1.4, "#FFD23C"); g = SK.empty("spark", (0, -1.35, DT + 1.05)); [setattr(SK.block("sp", (.95, .02, .09), (0, 0, 0), m, g, .01), "rotation_euler", RD(0, a, 0)) for a in (0, 45, 90, 135)]; s.hooks.append(lambda t: setattr(g, "scale", (lambda k: k if k > .45 else .001)(math.sin(math.pi * max(0, min(1, (t - B) / .22)))) * V(1, 1, 1)))
     eye, at = V(.12, -8.6, 4.5), V(0, 0, 3.12); fl = SK.block("flash", (3, .02, 3), eye + (at - eye).normalized() * 1.0, own("qo_flash", "#FFFFFF", 3., "#FFFFFF"), None, 0); s.hooks.append(lambda t: setattr(fl, "hide_render", t < F_)); talk(s, d, "huge_grin", "08"); [s.face(d, .15 + i * .13, "huge_grin", VS[i % 6]) for i in range(7) if not W]; s.face(f, -9, "smirk"); s.light((.1, -8, 4.4), at); s.camk(0, (.15, -9.4, 4.55), at, 37); s.camk(F_ - .1, eye, at, 37)
 
 
@@ -182,6 +182,6 @@ ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi"
 KIND = {k: "class" for k in ALL}; KIND.update({k: "front" for k in ("a1", "g1", "g2", "i1", "i2", "i4")})
 import kinetics      # camera life and room for the captions: guide of 2026-12-26
 ALL = kinetics.live(ALL, dict(a1=dict(up=.07, hit=("jaw",)), c2=dict(up=.07, hit=("slam",)), c3=dict(up=.05), d1=dict(up=.03), e2=dict(up=.05), e4=dict(up=.10, hit=("x",)), f3=dict(up=.05), g1=dict(up=.08),
-                              h1=dict(hit=("bump",)), i2=dict(up=.07, snap="on"), i3=dict(hit=("freeze",)), i4=dict(up=.03, hit=("x",))))
+                              h1=dict(hit=("bump",)), i2=dict(up=.07, wide=.94, snap="on"), i3=dict(hit=("freeze",)), i4=dict(up=.03, hit=("x",))))
 SHOW = {}; FINE = {}
 if os.path.exists(HERE + "/words_qo.json"): W.update(json.load(open(HERE + "/words_qo.json", encoding="utf-8")))
