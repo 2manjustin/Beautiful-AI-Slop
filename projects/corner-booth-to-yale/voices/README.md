@@ -18,6 +18,8 @@ Model `eleven_v4`, moods as tags in square brackets, no speed or pitch change af
 | Mei | Candy | `Nggzl2QAXh3OijoXD116` | Claude |
 | Customer | Callum | `N2lVS1w4EtoT3dr4eOWO` | Claude |
 | Auntie | Nanshan | `Matg04jUTsP0BubgVXev` | Claude |
+| Ms. Parker, English teacher | Dot | `VWH2c3eNaWZMOIq4VMUS` | Claude |
+| Hyped young customer | Liam (Viral Short-Form Storyteller) | `VCgLBmBjldJmfphyB8sZ` | Claude |
 
 - Takes, word times and listening videos are in the project files, not here. Notes: `voices-elevenlabs/casting_and_notes.md` there.
 - Spoken spellings that worked: A-Pee Kalk, Why-Fye, two A-M, General So's, huz, low mane.
