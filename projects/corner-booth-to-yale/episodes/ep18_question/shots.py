@@ -51,10 +51,11 @@ def bill(s, f, q="L", off=(0, -.30, .10)):
 
 
 # ---------------------------------------------------------------- 1 hook
-def a1(s):      # her jaw drops
-    m = teach((0, .2), 0); sh = Sheet(("m6",), 1.75); J = s.b.get("jaw", .15); W_ = s.b.get("whip", 1.1)
-    for t, u in ((0, .35), (J, .35), (J + .14, 1), (J + .5, .8), (3, 1)): A.zero(m); m.torso.rotation_euler = RD(6 - 9 * u, 0, 0); m.head.rotation_euler = RD(6 - 7 * u, 0, 4); A.upd(); [hand(m, q, loc(m, x * 1.36, -1.02, 1.74 + .06 * u), (-x * .5, -.4, .6), (x * .4, -1, .1)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
-    s.hooks.append(showing(m, sh, off=(0, -.06, .36))); s.hooks.append(lambda t: setattr(sh.g, "rotation_euler", RD(-6, 2 * math.sin(qt(t) * 23), 0))); s.face(m, -9, "terrified", "OH"); s.light((.2, -7, 4.2), (0, 0, 3.4)); s.camk(0, (.3, -6.9, 4.1), (.02, 0, 3.12), 39); s.camk(W_, (.2, -6.1, 4.1), (.02, 0, 3.15), 39); s.camk(W_ + .10, (-1.2, -5.8, 4.1), (4.4, 0, 3.0), 39)
+def a1(s):      # Leo caught in the first frame: his menu exam in his hands, her jaw drops behind him
+    f = leo(s); sh = Sheet(("m6",), 1.24); m = teach((1.62, 1.9), -12); J = s.b.get("jaw", .15); W_ = s.b.get("whip", 1.1); mates(s, [(5, -2.6, 2.2, -10)], "shock")
+    for i in range(12): t = i * .13; b = (-1) ** i; A.zero(f); f.torso.rotation_euler = RD(-1, 0, 1.0 * b); f.head.rotation_euler = RD(1, 0, 2 * b); A.upd(); [hand(f, q, V(x * 1.02, -.98, DT + .30 + .02 * b), (-x * .4, -.5, .6), (x * .4, -1, .1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
+    for t, u in ((0, .5), (J, .5), (J + .14, 1), (J + .5, .85), (3, 1)): A.zero(m); m.torso.rotation_euler = RD(14 - 8 * u, 0, 0); m.head.rotation_euler = RD(8 - 6 * u, 0, 8); A.upd(); [hand(m, q, loc(m, x * 1.0, -.80, 2.45 + .12 * u), (-x * .3, -.5, .7), (0, -1, 0)) for q, x in (("R", 1), ("L", -1))]; s.pose(m, t)
+    s.hooks.append(lambda t: sh.put((0, -1.42, DT + .82 + .012 * math.sin(qt(t) * 60)), (-12, 1.6 * math.sin(qt(t) * 23), 0))); s.hooks.append(drops_(f, 4)); s.face(f, -9, "terrified"); s.face(m, -9, "terrified", "OH"); s.light((.3, -7, 4.3), (0, 0, 3.3)); s.camk(0, (.35, -7.4, 4.4), (.22, 0, 3.20), 39); s.camk(W_, (.30, -6.6, 4.35), (.22, 0, 3.24), 39); s.camk(W_ + .10, (-1.2, -6.0, 4.1), (4.4, 0, 3.0), 39)
 def a2(s):      # flips it over, alien symbols
     f = leo(s); sh = Sheet(("q1", "q1g"), 1.18); T = s.b.get("flip", .1); mates(s, [(2, -2.9, 1.4, 0), (3, 3.1, 1.5, 0)], "smile"); C_ = sn(T + .10)
     for t, u in ((0, 0), (T + .2, 1), (2, 1.2)): A.zero(f); f.torso.rotation_euler = RD(6 - 8 * u, 0, 0); f.head.rotation_euler = RD(6 - 8 * u, 0, 0); A.upd(); [hand(f, q, V(x * 1.0, -.98, DT + .10), (-x * .4, -.5, .6), (x * .4, -1, .1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
@@ -180,7 +181,7 @@ def i4(s):      # = X
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
-KIND = {k: "class" for k in ALL}; KIND.update({k: "front" for k in ("a1", "g1", "g2", "i1", "i2", "i4")})
+KIND = {k: "class" for k in ALL}; KIND.update({k: "front" for k in ("g1", "g2", "i1", "i2", "i4")})
 import kinetics      # camera life and room for the captions: guide of 2026-12-26
 ALL = kinetics.live(ALL, dict(a1=dict(up=.07, hit=("jaw",)), c2=dict(up=.10, wide=.92, hit=("slam",)), c3=dict(up=.05), d1=dict(up=.03), e2=dict(up=.05), e4=dict(up=.10, hit=("x",)), f3=dict(up=.05), g1=dict(up=.12), g2=dict(up=.03),
                               h1=dict(hit=("bump",)), i2=dict(up=.11, wide=.94, snap="on"), i3=dict(hit=("freeze",)), i4=dict(up=.03, hit=("x",))))

@@ -10,11 +10,14 @@ def bard(s, f, T=0., low=0.):
 
 
 # ---------------------------------------------------------------- 1 hook
-def a1(s):      # she wipes a tear and claps, he stands with the tape
-    m = teach((-1.18, -.6), 24); f = leo(s, True, (1.42, .5), -6, False); mates(s, [(5, -3.3, 2.4, -20)], "shock"); tp = Tape(("rec",), 1.); hang(s, f, tp, "L", (-.05, -.62, .16), sway); W_ = s.b.get("whip", 2.)
-    clapping(s, m, 0, .40, 4, .8); s.hooks.append(tear(m)); s.face(m, -9, "smile")
-    for t, u in ((0, 0), (1, 1), (3, 0)): A.zero(f); f.torso.rotation_euler = RD(-3, 0, 2 * u); f.head.rotation_euler = RD(2, 0, 12); A.upd(); ear(f, "L", loc(f, -.92, -.75, 3.55 + .05 * u), (.3, -.5, .8), (-.9, 0, .2)); hand(f, "R", loc(f, 1.05, -.35, 1.80), (0, -.4, -.8)); s.pose(f, t)
-    s.face(f, -9, "confused"); eye = (.2, -8, 4.2); s.light(eye, (0, 0, 3.4)); s.camk(0, (.15, -9.0, 4.15), (.22, 0, 3.05), 38); s.camk(W_, (.15, -8.3, 4.15), (.22, 0, 3.10), 38); s.camk(W_ + .10, (-1.2, -7.8, 4.1), (4.6, 0, 3.0), 38)
+def a1(s):      # Leo caught in the first frame: the graded receipt in his hand, the teacher claps in tears on one side, Mom storms up on the other
+    te = teach((-1.42, 1.5), 12); f = leo(s, True, (-.05, 0), 0, False); m = CK.make("mom"); A.place(m, dict(pos=(1.40, 1.5, 0), rot=-14, seated=False)); tp = Tape(("recB",), 1.42); hang(s, f, tp, "R", (-.02, -.50, .16), lambda t: (2, 3 * math.sin(qt(t) * 21) + 11 * math.exp(-max(0, t - 1.62) * 5) * math.sin(max(0, t - 1.62) * 22), 0)); W_ = s.b.get("whip", 2.)
+    clapping(s, te, 0, .40, 4); s.hooks.append(tear(te)); s.face(te, -9, "smile")
+    for i in range(18): t = i * .18; b = (-1) ** i; u = sm((t - .60) / .15) * (1 - sm((t - 1.75) / .15)); A.zero(f); k = sm((t - 1.60) / .12); f.torso.rotation_euler = RD(-3 + 4 * k, 4 * k, 1.2 * b); f.head.rotation_euler = RD(3, -5 * k, 13 * u + 1.5 * b); A.upd(); hand(f, "R", loc(f, .84, -.98, 2.56 + .03 * b), (-.3, -.5, .8), (0, -1, 0)); hand(f, "L", loc(f, -.80, -.95, 2.30 + .03 * b), (.3, -.5, .8), (0, -1, 0)); s.pose(f, t)
+    M0 = m.root.location.copy(); GR = 1.62      # she leans in at once, then her hand clamps on his shoulder
+    for t in sorted([i * .18 for i in range(18)] + [.09, GR - .08, GR, GR + .06, GR + .14]): b = math.sin(t * 17); a = sm(t / .30); v = sm((t - GR + .08) / .14); A.zero(m); m.root.location = M0 + V(.10 * v, .25 * (1 - a) - .62 * v, 0); m.torso.rotation_euler = RD(2 + 7 * a + 5 * v + 1.5 * b, 0, 0); m.head.rotation_euler = RD(3, 0, 4 * b); A.upd(); ear(m, "R", loc(m, .95, -.55, 3.35 + .10 * b), (-.1, -.4, .9), (.9, 0, .2)); hand(m, "L", loc(m, -.80, -.75, 2.3).lerp(V(.84, -.50, 3.10), v), (-.6, -.7, -.2 * v), (0, -.3 * v, 1)); s.pose(m, t)
+    s.face(m, -9, "furious")      # mouth shut: the voice is Leo's
+    s.face(f, -9, "terrified"); s.face(f, .60, "terrified", None, (5, 0)); s.face(f, 1.75, "terrified"); s.hooks.append(drops_(f, 4)); s.light((.2, -7, 4.3), (0, 0, 3.5)); s.camk(0, (.10, -7.3, 4.1), (.02, 0, 3.22), 38); s.camk(1.62, (.10, -6.9, 4.1), (.02, 0, 3.25), 38); s.camk(1.66, (.24, -6.5, 4.08), (.16, 0, 3.14), 38); s.camk(W_, (.24, -6.2, 4.08), (.16, 0, 3.17), 38); s.camk(W_ + .10, (-1.2, -5.4, 4.1), (4.6, 0, 3.0), 38)
 def a2(s):      # locked in fake eye contact with the desk
     f = leo(s); mates(s, [(2, -2.9, .5, 0), (3, 3.2, .7, 0), (0, -2.0, 3.6, 0)], "smile"); g, _ = pad(.72); g.location = (0, Y0, DT + .06); g.rotation_euler.z = rad(4)
     for t, u in ((0, 0), (.4, .6), (2, 1)): A.zero(f); f.torso.rotation_euler = RD(7 + 3 * u, 0, 0); f.head.rotation_euler = RD(9 + 3 * u, 0, 0); A.upd(); deskhands(f, .92); s.pose(f, t)
@@ -148,5 +151,5 @@ ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi"
 KIND = {k: "class" for k in ALL}; KIND.update(b1="room", **{k: "front" for k in ("d2", "f2", "f3", "g1", "g2", "g3")})
 import kinetics      # camera life and room for the captions: guide of 2026-12-26
 ALL = kinetics.live(ALL, dict(a1=dict(cuts=((1.32, 1.14, (.05, 0, .42)),)), d1=dict(snap="point"), d3=dict(snap="turn"), e1=dict(hit=("err",)), e2=dict(up=.05), f2=dict(up=.10, wide=.78), g1=dict(cuts=((1.98, 1.16, (.10, 0, .45)),)), g2=dict(up=.11, wide=.78), g3=dict(up=.06), i1=dict(hit=("bang",)), i3=dict(snap="grab", hit=("grab",))))
-SHOW = {}; FINE = {}
+SHOW = {}; FINE = {"a1": ["Teacher cropped", "Teacher covered"]}
 if os.path.exists(HERE + "/words_pg.json"): W.update(json.load(open(HERE + "/words_pg.json", encoding="utf-8")))
