@@ -28,4 +28,5 @@ const M=[['🐸','NOPE','#8AD06A'],['🗿','OK.','#B9C3CE'],['🐱','WHY','#FFB3
 for(const k in S)await shot(k,css+S[k]);
 await p.setViewportSize({width:600,height:600});
 for(let i=0;i<M.length;i++)await shot('meme'+i,`<body style="margin:0;width:600px;height:600px;background:${M[i][2]};text-align:center;font-family:Inter,'Noto Color Emoji';font-weight:900;overflow:hidden"><div style="font-size:330px;line-height:410px">${M[i][0]}</div><div style="font-size:${M[i][1].length>5?128:150}px;line-height:150px;color:#fff;-webkit-text-stroke:22px #14161C;paint-order:stroke fill">${M[i][1]}</div></body>`);
+await p.setViewportSize({width:840,height:1080});await shot('lost',`<body style="margin:0;width:840px;height:1080px;background:#fff;text-align:center;font-family:Inter,'Noto Color Emoji';font-weight:900;color:#141414;overflow:hidden"><div style="background:#D8161F;color:#fff;font-size:190px;line-height:250px">LOST</div><div style="font-size:270px;line-height:370px">🫠</div><div style="font-size:128px;line-height:140px">LEO’S<br>DIGNITY</div><div style="font-size:62px;line-height:140px;color:#D8161F">LAST SEEN: AP CALC</div></body>`);
 await b.close()})();

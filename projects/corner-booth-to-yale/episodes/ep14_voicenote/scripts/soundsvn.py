@@ -31,10 +31,10 @@ def ping_rain():      # read receipts come in faster and faster
     while s < 3.0: put(y, ping(76 + (0, 3, 7, 12)[i % 4] + 2 * (i // 8), R.uniform(.6, 1.)), s); s += g; g = max(.065, g * .86); i += 1
     return reverb(y, .12, .6)
 def phone_beep(): t = _t(.20); y = buf(.36); put(y, st(fades(np.sin(TAU * 880 * t) + .3 * np.sin(TAU * 1760 * t), .004, .02)), 0); return y
-def pop(f=500., a=1.): t = _t(.09); return st(fades(chirp(f + f * 1.6 * t / .09) * np.exp(-t * 26), .002, .01) * a)
-def pop_rain():      # memes fly out, quick bubbly pops with paper
+def slap(a=1.): y = buf(.16); put(y, st(nz(.05, .010, ("bp", R.uniform(1400, 2600), .8)) * 1.6 * a), 0); put(y, st(nz(.09, .022, ("hp", 3600)) * .5 * a), .004); t = _t(.08); put(y, st(chirp(110 + 90 * np.exp(-t / .01)) * np.exp(-t / .02) * .7 * a), 0); return y
+def pop_rain():      # pictures slap onto the chat like cards on a table, thumbs tap on glass in between
     y = buf(3.4); s = 0.
-    while s < 3.1: put(y, pop(R.uniform(330, 900), R.uniform(.6, 1.)), s); put(y, st(nz(.04, .008, ("hp", 3200)) * .35), s + .015); s += R.uniform(.06, .12)
+    while s < 3.1: put(y, slap(R.uniform(.6, 1.)), s); put(y, st(modes([(1900, .008, 1), (3300, .005, .5)], .04, R) * .35), s + .045); s += R.uniform(.085, .14)
     return y
 def tack_thwack(): y = buf(.8); put(y, st(nz(.05, .007, ("bp", 2300, .6)) * 3), 0); put(y, kick(1.7), 0); put(y, st(modes([(620, .05, 1), (1480, .06, .7), (2950, .09, .8), (4700, .06, .5)], .4, R) * 1.3), .004); t = _t(.45); put(y, st(np.sin(TAU * (180 + 14 * np.sin(TAU * 27 * t)) * t) * np.exp(-t * 9) * .5), .02); return reverb(y, .12, .6)
 def locker_creak():
