@@ -11,7 +11,7 @@
  "max_seconds": 47.0,
  "loudness": {
   "lufs": -14.0,
-  "true_peak": -1.0
+  "true_peak": -1.5
  },
  "open_loop": {
   "question": "Will Leo keep his twelve red envelopes?",
@@ -30,23 +30,24 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 31,
+   "frames": 25,
    "visual": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
    "prompt": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
    "beats": {
-    "whip": 0.933
+    "whip": 0.733
    },
    "pictures": {
     "final": "/tmp/e13/film/a1/graded",
     "tests": [
      "/tmp/e13/film/a1"
     ]
-   }
+   },
+   "room": "kitchen"
   },
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 34,
+   "frames": 37,
    "visual": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
    "prompt": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
    "beats": {},
@@ -55,12 +56,18 @@
     "tests": [
      "/tmp/e13/film/a2"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "aun",
+    "listener"
+   ],
+   "camera": false
   },
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 52,
+   "frames": 51,
    "visual": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "prompt": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "beats": {},
@@ -69,12 +76,16 @@
     "tests": [
      "/tmp/e13/film/b1"
     ]
-   }
+   },
+   "room": "counter",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 39,
+   "frames": 45,
    "visual": "Phone: classmates show their holiday gift cash.",
    "prompt": "Phone: classmates show their holiday gift cash.",
    "beats": {},
@@ -83,7 +94,11 @@
     "tests": [
      "/tmp/e13/film/b2"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "b3",
@@ -97,12 +112,16 @@
     "tests": [
      "/tmp/e13/film/b3"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "c1",
    "beat": "03 Scheme",
-   "frames": 69,
+   "frames": 70,
    "visual": "Leo glances at Mom, who eyes his apron with her polite smile.",
    "prompt": "Leo glances at Mom, who eyes his apron with her polite smile.",
    "beats": {},
@@ -111,28 +130,39 @@
     "tests": [
      "/tmp/e13/film/c1"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ]
   },
   {
    "id": "c2",
    "beat": "03 Scheme",
-   "frames": 103,
+   "frames": 100,
    "visual": "In the frosty walk-in freezer he buries the stack behind a box of FROZEN DUMPLINGS.",
    "prompt": "In the frosty walk-in freezer he buries the stack behind a box of FROZEN DUMPLINGS.",
    "beats": {
-    "bury": 1.655
+    "bury": 1.687
    },
    "pictures": {
     "final": "/tmp/e13/film/c2/graded",
     "tests": [
      "/tmp/e13/film/c2"
     ]
-   }
+   },
+   "room": "none",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false
   },
   {
    "id": "d1",
    "beat": "04 Work",
-   "frames": 67,
+   "frames": 61,
    "visual": "Leo balances a huge roast duck platter past spinning Lazy Susans.",
    "prompt": "Leo balances a huge roast duck platter past spinning Lazy Susans.",
    "beats": {},
@@ -141,23 +171,31 @@
     "tests": [
      "/tmp/e13/film/d1"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "d2",
    "beat": "04 Work",
-   "frames": 66,
+   "frames": 61,
    "visual": "Behind the register he types tax numbers, FAFSA 68%.",
    "prompt": "Behind the register he types tax numbers, FAFSA 68%.",
    "beats": {
-    "up": 0.587
+    "up": 0.657
    },
    "pictures": {
     "final": "/tmp/e13/film/d2/graded",
     "tests": [
      "/tmp/e13/film/d2"
     ]
-   }
+   },
+   "room": "counter",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "e1",
@@ -171,7 +209,12 @@
     "tests": [
      "/tmp/e13/film/e1"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "aun"
+   ],
+   "camera": false
   },
   {
    "id": "e2",
@@ -185,12 +228,17 @@
     "tests": [
      "/tmp/e13/film/e2"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "aun"
+   ],
+   "camera": false
   },
   {
    "id": "f1",
    "beat": "06 Dive",
-   "frames": 26,
+   "frames": 42,
    "visual": "Slow motion: Leo drops the tray and dives.",
    "prompt": "Slow motion: Leo drops the tray and dives.",
    "beats": {},
@@ -199,23 +247,37 @@
     "tests": [
      "/tmp/e13/film/f1"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "leo",
+    "aun",
+    "mom"
+   ],
+   "camera": false
   },
   {
    "id": "f2",
    "beat": "06 Dive",
-   "frames": 82,
+   "frames": 80,
    "visual": "He misses by two inches as Auntie hands the brick to Mom.",
    "prompt": "He misses by two inches as Auntie hands the brick to Mom.",
    "beats": {
-    "miss": 1.328
+    "miss": 1.17
    },
    "pictures": {
     "final": "/tmp/e13/film/f2/graded",
     "tests": [
      "/tmp/e13/film/f2"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "leo",
+    "aun",
+    "mom"
+   ],
+   "camera": false
   },
   {
    "id": "g1",
@@ -232,29 +294,38 @@
     "tests": [
      "/tmp/e13/film/g1"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "mom"
+   ],
+   "camera": false
   },
   {
    "id": "g2",
    "beat": "07 Mom",
-   "frames": 76,
+   "frames": 75,
    "visual": "Closer on Mom.",
    "prompt": "Closer on Mom.",
    "beats": {
     "tuck": 0.01,
-    "point": 0.86
+    "point": 0.89
    },
    "pictures": {
     "final": "/tmp/e13/film/g2/graded",
     "tests": [
      "/tmp/e13/film/g2"
     ]
-   }
+   },
+   "room": "kitchen",
+   "who": [
+    "mom"
+   ]
   },
   {
    "id": "h2",
    "beat": "08 Relief",
-   "frames": 33,
+   "frames": 25,
    "visual": "Midnight, Booth Four, FAFSA SENT: a smug smile, one hand goes under the table edge.",
    "prompt": "Midnight, Booth Four, FAFSA SENT: a smug smile, one hand goes under the table edge.",
    "beats": {},
@@ -263,12 +334,17 @@
     "tests": [
      "/tmp/e13/film/h2"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "i1",
    "beat": "08 Relief",
-   "frames": 24,
+   "frames": 19,
    "visual": "Under the table: his hand grabs empty, ripped tape.",
    "prompt": "Under the table: his hand grabs empty, ripped tape.",
    "beats": {
@@ -279,12 +355,17 @@
     "tests": [
      "/tmp/e13/film/i1"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 70,
+   "frames": 66,
    "visual": "Whip-pan: Grandpa already sits there with the $100 envelope.",
    "prompt": "Whip-pan: Grandpa already sits there with the $100 envelope.",
    "beats": {},
@@ -293,29 +374,40 @@
     "tests": [
      "/tmp/e13/film/i2"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "gpa",
+    "leo"
+   ]
   },
   {
    "id": "i3",
    "beat": "09 Fresh Disaster",
-   "frames": 62,
+   "frames": 63,
    "visual": "He hands it up to Mom and slurps his tea.",
    "prompt": "He hands it up to Mom and slurps his tea.",
    "beats": {
-    "give": 0.362,
-    "sip": 1.447
+    "give": 0.9,
+    "sip": 1.48
    },
    "pictures": {
     "final": "/tmp/e13/film/i3/graded",
     "tests": [
      "/tmp/e13/film/i3"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "gpa",
+    "mom"
+   ],
+   "camera": false
   },
   {
    "id": "i4",
    "beat": "09 Fresh Disaster",
-   "frames": 30,
+   "frames": 43,
    "visual": "Closer: Grandpa over the rim of his cup, dead calm. Hard cut to black",
    "prompt": "Closer: Grandpa over the rim of his cup, dead calm. Hard cut to black",
    "beats": {},
@@ -324,21 +416,12 @@
     "tests": [
      "/tmp/e13/film/i4"
     ]
-   }
-  },
-  {
-   "id": "end",
-   "beat": "10 Black",
-   "frames": 2,
-   "visual": "Black.",
-   "prompt": "Black.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e13/film/end/graded",
-    "tests": [
-     "/tmp/e13/film/end"
-    ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "gpa"
+   ],
+   "camera": false
   }
  ],
  "vo_lines": [
@@ -457,7 +540,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "i2+0.45"
+   "at": "i2+0.32"
   },
   {
    "id": "10_gpa",
@@ -635,14 +718,14 @@
   },
   {
    "sound": "xp_shutdown",
-   "at": "end-0.30",
-   "gain": -5,
+   "at": "i4.end-0.45",
+   "gain": -9,
    "bus": "sfx"
   },
   {
    "sound": "vine_boom",
-   "at": "end-0.12",
-   "gain": -5,
+   "at": "i4.end-0.30",
+   "gain": -7,
    "bus": "front"
   },
   {
@@ -661,18 +744,17 @@
   }
  ],
  "music": [],
- "music_mute_windows": [
-  {
-   "before": "b1",
-   "seconds": 2.166,
-   "why": "no music in the hook"
-  },
-  {
-   "before": "i1",
-   "seconds": 0.2,
-   "why": "hard stop before the last beat"
-  }
+ "twist": "i2",
+ "bed": {},
+ "easter_egg": {
+  "shot": "g1",
+  "what": "Mom's safekeeping list on the fridge, total $0",
+  "seconds": 1.8
+ },
+ "relief": [
+  "h2"
  ],
+ "music_mute_windows": [],
  "hud_states": [
   {
    "title": "CASH: $600 ⚠️",
@@ -768,7 +850,6 @@
  "graphics": [],
  "headline": "12 RED ENVELOPES. 1 FREEZER.",
  "captions": {
-  "style": "templates/captions.json",
   "fixed": [
    {
     "line": "01_leo",
@@ -860,8 +941,14 @@
    },
    {
     "line": "08_leo",
-    "text": "GOOD THING I TAPED A—",
+    "text": "GOOD THING I TAPED",
     "from": "08_leo.start-0.03",
+    "to": "08_leo:a-0.04"
+   },
+   {
+    "line": "08_leo",
+    "text": "A—",
+    "from": "08_leo:a-0.04",
     "to": "i1.end"
    },
    {
@@ -877,40 +964,6 @@
     "from": "10_gpa.start-0.03",
     "to": "i4.end",
     "color": "grandpa"
-   }
-  ],
-  "overrides": [
-   {
-    "line": "02_leo",
-    "text": [
-     "NORMAL KIDS: KEEP CASH."
-    ],
-    "size": 0.95,
-    "w": 0.76
-   },
-   {
-    "line": "02_leo",
-    "text": [
-     "YOU: SAFEKEEPING SCAM."
-    ],
-    "size": 0.95,
-    "w": 0.76
-   },
-   {
-    "line": "03_leo",
-    "text": [
-     "\"SAFEKEEPING\" SCAM."
-    ],
-    "size": 1.1,
-    "w": 0.76
-   },
-   {
-    "line": "08_leo",
-    "text": [
-     "GOOD THING I TAPED A—"
-    ],
-    "size": 1.0,
-    "w": 0.76
    }
   ]
  }

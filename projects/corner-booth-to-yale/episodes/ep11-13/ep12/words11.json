@@ -1,126 +1,126 @@
 {
 "1201": {
-"take": "placeholder",
+"take": "/tmp/pk/takes/3201_leo_yb.wav",
 "words": [
 [
 "A",
 0.0,
-0.12
+0.05
 ],
 [
 "blizzard",
-0.135,
-0.545
+0.05,
+0.35
 ],
 [
 "cancels",
-0.56,
-0.925
+0.35,
+0.83
 ],
 [
 "school",
-0.94,
-1.26
+0.83,
+1.34
 ],
 [
 "not",
-1.275,
-1.46
+1.34,
+1.39
 ],
 [
 "your",
-1.475,
-1.705
+1.29,
+1.45
 ],
 [
 "shift",
-1.72,
-2.04
+1.45,
+1.93
 ]
 ]
 },
 "1202": {
-"take": "placeholder",
+"take": "/tmp/pk/takes/3202_leo_cd.wav",
 "words": [
 [
 "with",
 0.0,
-0.275
+0.12
 ],
 [
 "sixty",
-0.29,
-0.565
+0.12,
+0.54
 ],
 [
 "AP",
-0.58,
-0.72
+0.54,
+0.86
 ],
 [
 "Bio",
-0.735,
-0.92
+0.86,
+1.18
 ],
 [
 "cards",
-0.935,
-1.21
+1.18,
+1.52
 ],
 [
 "due",
-1.225,
-1.41
+1.52,
+1.72
 ],
 [
 "tomorrow",
-1.425,
-1.88
+1.72,
+2.22
 ],
 [
 "Classmates",
-2.075,
-2.575
+2.58,
+2.96
 ],
 [
 "are",
-2.59,
-2.775
+2.96,
+3.12
 ],
 [
 "sleeping",
-2.79,
-3.245
+3.12,
+3.61
 ],
 [
 "You",
-3.44,
-3.625
+3.98,
+4.06
 ],
 [
 "got",
-3.64,
-3.825
-],
-[
-"handed",
-3.84,
+4.06,
 4.16
 ],
 [
+"handed",
+4.16,
+4.46
+],
+[
 "a",
-4.175,
-4.295
+4.46,
+4.6
 ],
 [
 "shovel",
-4.31,
-4.675
+4.6,
+5.02
 ]
 ]
 },
 "1203": {
-"take": "D:/AI slop for claude/render_work/swarm/look4/E11/voice/takes/1203_leo_sd.wav",
+"take": "/tmp/st/assets/voice_cache/leo_03_leo_2c55a8937121.wav",
 "words": [
 [
 "Shoveling",
@@ -210,7 +210,7 @@
 ]
 },
 "1204": {
-"take": "D:/AI slop for claude/render_work/swarm/look4/E11/voice/takes/1204_leo_sb.wav",
+"take": "/tmp/st/assets/voice_cache/leo_04_leo_f8d58b8385df.wav",
 "words": [
 [
 "Wrong",
@@ -280,7 +280,7 @@
 ]
 },
 "1205": {
-"take": "D:/AI slop for claude/render_work/swarm/look4/E11/voice/takes/1205_cus_qb.wav",
+"take": "/tmp/st/assets/voice_cache/cus_05_cus_86bd5f931b74.wav",
 "words": [
 [
 "My",
@@ -335,7 +335,7 @@
 ]
 },
 "1206": {
-"take": "D:/AI slop for claude/render_work/swarm/look4/E11/voice/takes/1206_leo_sa.wav",
+"take": "/tmp/st/assets/voice_cache/leo_06_leo_0ae16f30b684.wav",
 "words": [
 [
 "You",
@@ -435,7 +435,7 @@
 ]
 },
 "1207": {
-"take": "D:/AI slop for claude/render_work/swarm/look4/E11/voice/takes/1207_mom_md.wav",
+"take": "/tmp/st/assets/voice_cache/mom_07_mom_1ea8a2d83d7a.wav",
 "words": [
 [
 "Good",
@@ -480,32 +480,32 @@
 ]
 },
 "1208": {
-"take": "placeholder",
+"take": "/tmp/pk/takes/3218_leo_la.wav",
 "words": [
 [
 "Lot",
 0.0,
-0.165
+0.22
 ],
 [
 "spotless",
-0.18,
-0.585
+0.22,
+0.93
 ],
 [
 "Finally",
-0.78,
-1.145
+1.15,
+1.7
 ],
 [
 "hot",
-1.16,
-1.325
+1.78,
+1.83
 ]
 ]
 },
 "1209": {
-"take": "D:/AI slop for claude/render_work/swarm/look4/E11/voice/takes/1209_mom_mc.wav",
+"take": "/tmp/st/assets/voice_cache/mom_09_mom_aee9181e8e67.wav",
 "words": [
 [
 "Look",

@@ -140,7 +140,7 @@ def a2(s):      # Leo up to his chin in white bags, the laptop in front of them 
     s.face(f,-9,"terrified_shout"); s.face(f,.5,"exhausted"); s.face(f,.95,"terrified_shout")
     P=[(-1.45,-.35,TZ),(1.65,-.35,TZ),(-.80,.62,TZ),(.12,.66,TZ),(1.04,.62,TZ),(-1.55,.45,TZ),(1.75,.45,TZ),(-1.5,-.2,TZ+.93),(1.65,-.2,TZ+.93),(-.82,.66,TZ+.93),(1.06,.66,TZ+.93),(-1.75,.6,TZ+.93),(1.95,.6,TZ+.93),(-1.70,.35,TZ+1.86),(1.95,.35,TZ+1.86),(-1.95,.9,TZ+1.86),(2.15,.9,TZ+1.86),(.12,.70,TZ+.93),(-.86,.95,TZ+1.86),(1.10,.95,TZ+1.86)]
     O=rows(P,s=.80,seed=6); [s.hooks.append(drop(o,t0,(p[0]*1.1,p[1],p[2]+2.4),p,28,(20,30,40),.06,(0,0,8))) for o,p,t0 in ((O[13],P[13],.05),(O[14],P[14],.25),(O[15],P[15],.45))]
-    eye=(.3,-7,4.4); s.light(eye,(.12,.9,3.3),[(.12,1.7,3.9)]); s.camk(0,(.40,-5.9,4.5),(.12,.6,3.45),38); s.camk(1.4,(.22,-5.1,4.3),(.12,.6,3.45),38)
+    eye=(.3,-7,4.4); s.light(eye,(.12,.9,3.3),[(.12,1.7,3.9)]); s.camk(0,(.40,-5.9,4.5),(.12,.6,2.83),38); s.camk(1.4,(.22,-5.1,4.3),(.12,.6,2.83),38)
 def b3(s):      # the wall of white bags comes down on Booth Four, fireworks in the window
     f=seat(s); g,sp=lap("batt2a",rot=180); night_window(1.62,4.3,2.7,6.3,3.35,s,0.); A.upd(); base=A.snap(f)
     for t,l,a in ((0,4,0),(.18,-6,1),(.50,-10,1),(.9,-6,1),(1.4,-4,1)):
@@ -348,13 +348,13 @@ def i2(s):      # full speed down the avenue, Leo flat on the windscreen
     [s.hooks.append(rocket_burst(f"if{i}",FW[i%5],(X(.4*i+.3)+17,RY+(6,-3,9,1,-6,4,8,0)[i],15+2*(i%3)),.4*i-.35,4.5,16,1.3,(-1,-.4,0),1.6)) for i in range(8)]
     for i in range(16): t=i*.2; x=X(t); k=sm(t/2.6); s.C.append((t,V(x-11.5-3*k,RY-5.6,3.6),V(x-1.2,RY,2.7),32))
 def i3(s):      # the car shoots off through the green light towards the camera
-    C,d=red_car(s,24); hide("post3","post4","post1","suv","sedan"); sg,setc=signal(s,-17.6); setc("green"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:-11-5.6*max(0,t-.12)**2
+    C,d=red_car(s,24); hide("post3","post4","post1","suv","sedan"); sg,setc=signal(s,-17.6); setc("green"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:-11-19*t*t
     flat_on_glass(s,C,f,d,.17); s.face(f,-9,"disbelief"); s.light((-25,-33,4),(-13,-28,3)); drive(s,C,f,d,X,-11)
     [s.hooks.append(rocket_burst(f"ig{i}",FW[i%5],(12,RY+(4,-5,8,0,-3)[i],15+2.5*(i%3)),.36*i-.4,5.5,16,1.3,(-1,-.2,0),1.6)) for i in range(5)]
-    for i in range(12): t=i*.2; s.C.append((t,V(-30.5,RY-5.0,1.9),V(X(t)-1.5,RY,mix(4.4,2.8,sm(t/1.4))),mix(31,25,sm(t/1.6))))
+    for i in range(12): t=i*.2; s.C.append((t,V(-30.5,RY-5.0,1.9),V(X(t)-1.5,RY,mix(4.4,3.0,sm(t/.9))),mix(33,27,sm(t/.9))))
 def i4(s):      # from high above in front: the road races away under him
     C,d=red_car(s,24); hide("post3","post4","suv","sedan"); f=CK.make("leo"); P7.place(C,0,RY,0); A.upd(); X=lambda t:24-15*t
-    flat_on_glass(s,C,f,d,.15); s.face(f,-9,"disbelief"); s.light((X(1.15)-9,-34,7),(X(1.15),-28,3)); drive(s,C,f,d,X,24,((-9,-4,9,420),(-5,-6,3.4,80)))
+    flat_on_glass(s,C,f,d,.15); talk(s,f,"disbelief","1110"); s.light((X(1.15)-9,-34,7),(X(1.15),-28,3)); drive(s,C,f,d,X,24,((-9,-4,9,420),(-5,-6,3.4,80)))
     for i in range(14): t=i*.17; x=X(t); q=.12*math.sin(t*13); s.C.append((t,V(x-8.6+1.2*t,RY-2.6+q,10.6-.5*t),V(x-1.2,RY+.1+q,2.5),32))
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v)}
 KIND=dict(a1=None,f1="kitchen",f3="kitchen",f2="street",g1="street",g2="street",g3="street",h1="street",h2="street",h3="street",h5="street",i1="street",i2="street",i3="street",i4="street")

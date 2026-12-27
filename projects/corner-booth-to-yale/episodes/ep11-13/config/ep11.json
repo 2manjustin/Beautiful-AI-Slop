@@ -11,7 +11,7 @@
  "max_seconds": 47.0,
  "loudness": {
   "lufs": -14.0,
-  "true_peak": -1.0
+  "true_peak": -1.5
  },
  "open_loop": {
   "question": "Will Leo submit the scholarship before midnight?",
@@ -30,11 +30,13 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 26,
+   "frames": 22,
    "visual": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
+   "room": "counter",
+   "camera": false,
    "prompt": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
    "beats": {
-    "whip": 0.767
+    "whip": 0.633
    },
    "pictures": {
     "final": "/tmp/e11/film/a1/graded",
@@ -46,8 +48,12 @@
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 25,
+   "frames": 31,
    "visual": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
+   "room": "counter",
+   "who": [
+    "leo"
+   ],
    "prompt": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
    "beats": {},
    "pictures": {
@@ -60,8 +66,12 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 88,
+   "frames": 92,
    "visual": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
+   "room": "booth4",
+   "who": [
+    "listener"
+   ],
    "prompt": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
    "beats": {},
    "pictures": {
@@ -74,8 +84,12 @@
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 32,
+   "frames": 44,
    "visual": "Phone: Devon and friends cheer under disco lights, 2027!!",
+   "room": "booth4",
+   "who": [
+    "listener"
+   ],
    "prompt": "Phone: Devon and friends cheer under disco lights, 2027!!",
    "beats": {},
    "pictures": {
@@ -88,8 +102,12 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 26,
+   "frames": 22,
    "visual": "Fifty white bags crash down over Booth Four, fireworks in the window.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
    "prompt": "Fifty white bags crash down over Booth Four, fireworks in the window.",
    "beats": {},
    "pictures": {
@@ -104,6 +122,12 @@
    "beat": "03 Shortcut",
    "frames": 41,
    "visual": "Two-shot at the counter: Leo slaps a crisp $10 bill into Mei's hand (yellow sweater, party glasses).",
+   "room": "counter",
+   "who": [
+    "leo",
+    "mei"
+   ],
+   "camera": false,
    "prompt": "Two-shot at the counter: Leo slaps a crisp $10 bill into Mei's hand (yellow sweater, party glasses).",
    "beats": {
     "slap": 0.598
@@ -120,6 +144,11 @@
    "beat": "03 Shortcut",
    "frames": 69,
    "visual": "He points frantically at the wall of bags.",
+   "room": "counter",
+   "who": [
+    "leo",
+    "mei"
+   ],
    "prompt": "He points frantically at the wall of bags.",
    "beats": {},
    "pictures": {
@@ -134,6 +163,11 @@
    "beat": "04 Backfires",
    "frames": 49,
    "visual": "Mei drops the white brick into the last brown bag (#412) and staples it.",
+   "room": "counter",
+   "who": [
+    "mei"
+   ],
+   "camera": false,
    "prompt": "Mei drops the white brick into the last brown bag (#412) and staples it.",
    "beats": {
     "in": 1.088,
@@ -151,6 +185,10 @@
    "beat": "04 Backfires",
    "frames": 35,
    "visual": "She hands it out of the door to a customer.",
+   "room": "street",
+   "who": [
+    "mei"
+   ],
    "prompt": "She hands it out of the door to a customer.",
    "beats": {
     "give": 0.45
@@ -167,6 +205,10 @@
    "beat": "04 Backfires",
    "frames": 49,
    "visual": "Two thumbs up.",
+   "room": "street",
+   "who": [
+    "mei"
+   ],
    "prompt": "Two thumbs up.",
    "beats": {},
    "pictures": {
@@ -181,6 +223,11 @@
    "beat": "05 Crisis Doubles",
    "frames": 39,
    "visual": "Leo yanks the cord up: an empty end dangles.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
    "prompt": "Leo yanks the cord up: an empty end dangles.",
    "beats": {
     "yank": 0.24
@@ -197,6 +244,10 @@
    "beat": "05 Crisis Doubles",
    "frames": 37,
    "visual": "Laptop flashes red 1% BATTERY.",
+   "room": "booth4",
+   "who": [
+    "listener"
+   ],
    "prompt": "Laptop flashes red 1% BATTERY.",
    "beats": {},
    "pictures": {
@@ -211,6 +262,11 @@
    "beat": "05 Crisis Doubles",
    "frames": 40,
    "visual": "Leo screams, both hands in his hair.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
    "prompt": "Leo screams, both hands in his hair.",
    "beats": {},
    "pictures": {
@@ -225,6 +281,10 @@
    "beat": "06 Mom",
    "frames": 16,
    "visual": "Mom at the kitchen doorway points out of the window.",
+   "room": "kitchen",
+   "who": [
+    "mom"
+   ],
    "prompt": "Mom at the kitchen doorway points out of the window.",
    "beats": {},
    "pictures": {
@@ -239,6 +299,10 @@
    "beat": "06 Mom",
    "frames": 18,
    "visual": "Red tail lights pull on to the street.",
+   "room": "street",
+   "who": [
+    "listener"
+   ],
    "prompt": "Red tail lights pull on to the street.",
    "beats": {},
    "pictures": {
@@ -253,6 +317,12 @@
    "beat": "06 Mom",
    "frames": 53,
    "visual": "She grabs Leo's sleeve, wok flames shoot up behind her.",
+   "room": "kitchen",
+   "who": [
+    "mom",
+    "leo"
+   ],
+   "camera": false,
    "prompt": "She grabs Leo's sleeve, wok flames shoot up behind her.",
    "beats": {
     "grab": 0.22
@@ -267,8 +337,12 @@
   {
    "id": "g1",
    "beat": "07 Sprint",
-   "frames": 50,
+   "frames": 57,
    "visual": "Leo bursts out into the night traffic, laptop in his arms.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
    "prompt": "Leo bursts out into the night traffic, laptop in his arms.",
    "beats": {},
    "pictures": {
@@ -281,8 +355,12 @@
   {
    "id": "g2",
    "beat": "07 Sprint",
-   "frames": 48,
+   "frames": 50,
    "visual": "He slides over the hood of the red sedan at the red light.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
    "prompt": "He slides over the hood of the red sedan at the red light.",
    "beats": {},
    "pictures": {
@@ -295,8 +373,12 @@
   {
    "id": "g3",
    "beat": "07 Sprint",
-   "frames": 30,
+   "frames": 42,
    "visual": "Through the passenger window he rips open bag #412.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
    "prompt": "Through the passenger window he rips open bag #412.",
    "beats": {
     "rip": 0.143
@@ -311,8 +393,12 @@
   {
    "id": "h1",
    "beat": "07 Sprint",
-   "frames": 42,
+   "frames": 44,
    "visual": "The white brick goes into the dashboard outlet.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
    "prompt": "The white brick goes into the dashboard outlet.",
    "beats": {
     "plug": 0.61
@@ -327,11 +413,15 @@
   {
    "id": "h3",
    "beat": "08 Relief",
-   "frames": 62,
+   "frames": 70,
    "visual": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
    "prompt": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
    "beats": {
-    "submit": 1.408
+    "submit": 1.541
    },
    "pictures": {
     "final": "/tmp/e11/film/h3/cut",
@@ -342,15 +432,20 @@
   },
   {
    "id": "i1",
-   "beat": "08 Relief",
-   "frames": 56,
+   "beat": "09 Fresh Disaster",
+   "frames": 54,
    "visual": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
    "prompt": "Wide intersection: Leo on the hood with both fists up; click, the light turns green.",
    "beats": {
-    "green": 0.317
+    "green": 0.07
    },
    "pictures": {
-    "final": "/tmp/e11/film/i1/cut",
+    "final": "/tmp/e11/film/i1/graded",
     "tests": [
      "/tmp/e11/film/i1"
     ]
@@ -359,8 +454,13 @@
   {
    "id": "i3",
    "beat": "09 Fresh Disaster",
-   "frames": 54,
+   "frames": 19,
    "visual": "The sedan shoots off through the green light, Leo thrown flat on to the windshield, fireworks behind.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
    "prompt": "The sedan shoots off through the green light, Leo thrown flat on to the windshield, fireworks behind.",
    "beats": {},
    "pictures": {
@@ -373,8 +473,13 @@
   {
    "id": "i4",
    "beat": "09 Fresh Disaster",
-   "frames": 54,
+   "frames": 27,
    "visual": "Beside the car: the neon shops fly past, his legs flap in the wind.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
    "prompt": "Beside the car: the neon shops fly past, his legs flap in the wind.",
    "beats": {},
    "pictures": {
@@ -387,28 +492,19 @@
   {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 65,
+   "frames": 34,
    "visual": "The sedan speeds down the avenue with Leo flat on the windshield, holding on to the wipers. Hard cut to black.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
    "prompt": "The sedan speeds down the avenue with Leo flat on the windshield, holding on to the wipers. Hard cut to black.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/i2/graded",
     "tests": [
      "/tmp/e11/film/i2"
-    ]
-   }
-  },
-  {
-   "id": "end",
-   "beat": "10 Black",
-   "frames": 2,
-   "visual": "Black.",
-   "prompt": "Black.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e11/film/end/graded",
-    "tests": [
-     "/tmp/e11/film/end"
     ]
    }
   }
@@ -516,7 +612,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "h3+0.5"
+   "at": "h3+0.2"
   },
   {
    "id": "09_leo",
@@ -529,7 +625,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "i1+0.485"
+   "at": "i1+0.4"
   },
   {
    "id": "10_leo",
@@ -542,13 +638,12 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "i2+0.22"
+   "at": "i3+0.72"
   }
  ],
  "cut_in": {
-  "g1": 27,
-  "i1": 22,
-  "h3": 22
+  "g1": 20,
+  "h3": 18
  },
  "sfx": [
   {
@@ -734,18 +829,18 @@
    "at": "h3.submit+0.12",
    "gain": -8,
    "bus": "sfx",
-   "until": "i1.green"
+   "until": "h3.end"
   },
   {
    "sound": "fireworks",
    "at": "h3.submit+0.0",
    "gain": -13,
    "bus": "sfx",
-   "until": "i1.green"
+   "until": "h3.end"
   },
   {
    "sound": "light_click",
-   "at": "i1.green-0.01",
+   "at": "i1-0.20",
    "gain": 0,
    "bus": "front"
   },
@@ -764,7 +859,7 @@
   },
   {
    "sound": "scream_wind",
-   "at": "i3+0.5",
+   "at": "i3+0.3",
    "gain": -13,
    "bus": "sfx",
    "until": "i4.end"
@@ -792,8 +887,8 @@
   },
   {
    "sound": "xp_shutdown",
-   "at": "end-0.30",
-   "gain": -5,
+   "at": "i2.end-0.45",
+   "gain": -9,
    "bus": "sfx"
   },
   {
@@ -808,22 +903,21 @@
    "at": "h3+0.0",
    "gain": -9,
    "bus": "music",
-   "until": "i1.green-0.2"
+   "until": "h3.end-0.2"
   }
  ],
  "music": [],
- "music_mute_windows": [
-  {
-   "before": "b1",
-   "seconds": 1.7,
-   "why": "no music in the hook"
-  },
-  {
-   "before": "i3",
-   "seconds": 1.75,
-   "why": "hard stop before the last beat"
-  }
+ "twist": "i1",
+ "bed": {},
+ "easter_egg": {
+  "shot": "c2",
+  "what": "note on the kitchen wall: LEO'S DAYS OFF, all crossed out",
+  "seconds": 1.2
+ },
+ "relief": [
+  "h3"
  ],
+ "music_mute_windows": [],
  "hud_states": [
   {
    "title": "DEC 31 // 2% BATTERY",
@@ -899,7 +993,7 @@
    "title": "SCHOLARSHIP: SENT ✓",
    "color": "green",
    "from": "h3.submit+0.14",
-   "to": "i1.green",
+   "to": "h3.end",
    "xy": [
     0.5,
     0.16
@@ -908,7 +1002,7 @@
   {
    "title": "SPEED: 45 MPH",
    "color": "red",
-   "from": "i3+0.4",
+   "from": "i3+0.1",
    "to": "i2.end",
    "xy": [
     0.5,
@@ -1021,7 +1115,7 @@
     "line": "08_leo",
     "text": "SUBMITTED! HAPPY—",
     "from": "08_leo:Submitted-0.04",
-    "to": "i1.green"
+    "to": "h3.end"
    },
    {
     "line": "10_leo",
@@ -1038,54 +1132,6 @@
     "color": "yell"
    }
   ],
-  "overrides": [
-   {
-    "line": "04_mei",
-    "text": [
-     "PACKED THAT WHITE BRICK"
-    ],
-    "size": 0.9,
-    "w": 0.76
-   },
-   {
-    "line": "05_leo",
-    "text": [
-     "THAT'S MY CHARGER!!"
-    ],
-    "size": 1.1,
-    "w": 0.76
-   },
-   {
-    "line": "07_leo",
-    "text": [
-     "SPRINT INTO TRAFFIC."
-    ],
-    "size": 1.15,
-    "w": 0.76
-   },
-   {
-    "line": "08_leo",
-    "text": [
-     "SUBMITTED! HAPPY—"
-    ],
-    "size": 1.15,
-    "w": 0.76
-   },
-   {
-    "line": "10_leo",
-    "text": [
-     "STILL ON YOUR HOOD!!"
-    ],
-    "size": 1.1,
-    "w": 0.76
-   },
-   {
-    "line": "01_leo",
-    "text": [
-     "= BELT TO ASS."
-    ],
-    "y": 0.545
-   }
-  ]
+  "overrides": []
  }
 }

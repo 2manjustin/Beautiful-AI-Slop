@@ -1,4 +1,4 @@
-import sys,os,json;sys.path.insert(0,"/tmp/st/scripts/lib");import manifest as M;E=M.Episode("ep13")
+import sys,os,json;sys.path.insert(0,"/tmp/st2/scripts/lib");import manifest as M;E=M.Episode("ep13")
 I={int(k[:2]):k for k in E.lines}
 FPS=E.fps
 PUNCH=dict(c2=("in",1.14,(0,0,0)),e2=("dumpling",1.28,(0,0,.1)),f2=("cash",1.3,(0,0,0)))   # long shots: at this word the camera jumps closer

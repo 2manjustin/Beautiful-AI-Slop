@@ -11,7 +11,7 @@
  "max_seconds": 47.0,
  "loudness": {
   "lufs": -14.0,
-  "true_peak": -1.0
+  "true_peak": -1.5
  },
  "open_loop": {
   "question": "Will Leo clear the lot and learn sixty cards?",
@@ -30,23 +30,24 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 38,
+   "frames": 40,
    "visual": "Extreme close-up: the red and blue SNOW DAY, STILL OPEN window sign flashes in a blizzard; whip-pan.",
    "prompt": "Extreme close-up: the red and blue SNOW DAY, STILL OPEN window sign flashes in a blizzard; whip-pan.",
    "beats": {
-    "whip": 1.167
+    "whip": 1.233
    },
    "pictures": {
     "final": "/tmp/e12/film/a1/graded",
     "tests": [
      "/tmp/e12/film/a1"
     ]
-   }
+   },
+   "room": "street"
   },
   {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 26,
+   "frames": 21,
    "visual": "A red snow shovel slams into Leo's chest in howling snow.",
    "prompt": "A red snow shovel slams into Leo's chest in howling snow.",
    "beats": {
@@ -57,12 +58,17 @@
     "tests": [
      "/tmp/e12/film/a2"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 62,
+   "frames": 77,
    "visual": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
    "prompt": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
    "beats": {},
@@ -71,12 +77,17 @@
     "tests": [
      "/tmp/e12/film/b1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 41,
+   "frames": 42,
    "visual": "Phone: Devon asleep under blankets, Snow day naps.",
    "prompt": "Phone: Devon asleep under blankets, Snow day naps.",
    "beats": {},
@@ -85,12 +96,16 @@
     "tests": [
      "/tmp/e12/film/b2"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "listener"
+   ]
   },
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 44,
+   "frames": 39,
    "visual": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
    "prompt": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
    "beats": {
@@ -101,7 +116,12 @@
     "tests": [
      "/tmp/e12/film/b3"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "c1",
@@ -115,12 +135,16 @@
     "tests": [
      "/tmp/e12/film/c1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "c2",
    "beat": "03 Shortcut",
-   "frames": 99,
+   "frames": 100,
    "visual": "He throws a giant wave of soup across the snowy lot.",
    "prompt": "He throws a giant wave of soup across the snowy lot.",
    "beats": {
@@ -131,7 +155,12 @@
     "tests": [
      "/tmp/e12/film/c2"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "d1",
@@ -147,12 +176,17 @@
     "tests": [
      "/tmp/e12/film/d1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "listener"
+   ],
+   "camera": false
   },
   {
    "id": "d2",
    "beat": "04 Backfires",
-   "frames": 77,
+   "frames": 78,
    "visual": "A crystalline freeze races across the lot, Leo wobbles on a mirror-smooth rink.",
    "prompt": "A crystalline freeze races across the lot, Leo wobbles on a mirror-smooth rink.",
    "beats": {
@@ -163,7 +197,11 @@
     "tests": [
      "/tmp/e12/film/d2"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "e1",
@@ -177,12 +215,16 @@
     "tests": [
      "/tmp/e12/film/e1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "cus"
+   ]
   },
   {
    "id": "e2",
    "beat": "05 Crisis Doubles",
-   "frames": 74,
+   "frames": 75,
    "visual": "The driver waves through the sunroof.",
    "prompt": "The driver waves through the sunroof.",
    "beats": {},
@@ -191,7 +233,12 @@
     "tests": [
      "/tmp/e12/film/e2"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "cus"
+   ],
+   "camera": false
   },
   {
    "id": "f1",
@@ -205,7 +252,12 @@
     "tests": [
      "/tmp/e12/film/f1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "f2",
@@ -219,12 +271,16 @@
     "tests": [
      "/tmp/e12/film/f2"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ]
   },
   {
    "id": "f3",
    "beat": "06 Save",
-   "frames": 67,
+   "frames": 68,
    "visual": "The bumper stops two inches from the glass.",
    "prompt": "The bumper stops two inches from the glass.",
    "beats": {
@@ -235,12 +291,18 @@
     "tests": [
      "/tmp/e12/film/f3"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "leo",
+    "cus"
+   ],
+   "camera": false
   },
   {
    "id": "g1",
    "beat": "07 Mom",
-   "frames": 103,
+   "frames": 95,
    "visual": "Mom hands the bag through the car window; Grandpa sips tea in the doorway.",
    "prompt": "Mom hands the bag through the car window; Grandpa sips tea in the doorway.",
    "beats": {
@@ -251,69 +313,79 @@
     "tests": [
      "/tmp/e12/film/g1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "mom",
+    "leo",
+    "cus",
+    "gpa"
+   ],
+   "camera": false
   },
   {
    "id": "h1",
    "beat": "08 Relief",
-   "frames": 47,
+   "frames": 62,
    "visual": "Warm Booth Four under the YALE pennant: Leo lifts the steaming teacup to his lips.",
    "prompt": "Warm Booth Four under the YALE pennant: Leo lifts the steaming teacup to his lips.",
    "beats": {
-    "lift": 0.85
+    "lift": 1.22
    },
    "pictures": {
     "final": "/tmp/e12/film/h1/graded",
     "tests": [
      "/tmp/e12/film/h1"
     ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "i1",
    "beat": "09 Fresh Disaster",
-   "frames": 45,
+   "frames": 27,
    "visual": "A yellow city snowplow blasts past and buries the lot under a wall of slush.",
    "prompt": "A yellow city snowplow blasts past and buries the lot under a wall of slush.",
    "beats": {
-    "pass": -0.2
+    "pass": -0.3
    },
    "pictures": {
     "final": "/tmp/e12/film/i1/graded",
     "tests": [
      "/tmp/e12/film/i1"
     ]
-   }
+   },
+   "room": "street",
+   "who": [
+    "listener"
+   ],
+   "camera": false
   },
   {
    "id": "i2",
    "beat": "09 Fresh Disaster",
-   "frames": 148,
+   "frames": 133,
    "visual": "Mom shoves the same red shovel into Leo's face. Hard cut to black.",
    "prompt": "Mom shoves the same red shovel into Leo's face. Hard cut to black.",
    "beats": {
-    "shove": 4.008
+    "shove": 3.538
    },
    "pictures": {
     "final": "/tmp/e12/film/i2/graded",
     "tests": [
      "/tmp/e12/film/i2"
     ]
-   }
-  },
-  {
-   "id": "end",
-   "beat": "10 Black",
-   "frames": 2,
-   "visual": "Black.",
-   "prompt": "Black.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e12/film/end/graded",
-    "tests": [
-     "/tmp/e12/film/end"
-    ]
-   }
+   },
+   "room": "booth4",
+   "who": [
+    "mom",
+    "leo"
+   ],
+   "camera": false
   }
  ],
  "vo_lines": [
@@ -432,7 +504,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "i2+0.15"
+   "at": "i1+0.58"
   }
  ],
  "sfx": [
@@ -592,8 +664,8 @@
   },
   {
    "sound": "xp_shutdown",
-   "at": "end-0.30",
-   "gain": -5,
+   "at": "i2.end-0.45",
+   "gain": -9,
    "bus": "sfx"
   },
   {
@@ -612,18 +684,17 @@
   }
  ],
  "music": [],
- "music_mute_windows": [
-  {
-   "before": "b1",
-   "seconds": 2.133,
-   "why": "no music in the hook"
-  },
-  {
-   "before": "i1",
-   "seconds": 0.2,
-   "why": "hard stop before the last beat"
-  }
+ "twist": "i1",
+ "bed": {},
+ "easter_egg": {
+  "shot": "h1",
+  "what": "flash card: Q: SOUP + 11°F = ? A: HOCKEY RINK",
+  "seconds": 1.5
+ },
+ "relief": [
+  "h1"
  ],
+ "music_mute_windows": [],
  "hud_states": [
   {
    "title": "TEMP: 11°F // OPEN",
@@ -729,7 +800,6 @@
  "graphics": [],
  "headline": "SNOW DAY. STILL OPEN.",
  "captions": {
-  "style": "templates/captions.json",
   "fixed": [
    {
     "line": "01_leo",
@@ -842,32 +912,6 @@
     "from": "09_mom:Grab-0.04",
     "to": "i2.end",
     "color": "mom"
-   }
-  ],
-  "overrides": [
-   {
-    "line": "02_leo",
-    "text": [
-     "CLASSMATES: SLEEPING."
-    ],
-    "size": 1.0,
-    "w": 0.76
-   },
-   {
-    "line": "02_leo",
-    "text": [
-     "YOU: SHOVEL + 60 CARDS."
-    ],
-    "size": 0.95,
-    "w": 0.76
-   },
-   {
-    "line": "03_leo",
-    "text": [
-     "BOILING SOUP STOCK."
-    ],
-    "size": 1.15,
-    "w": 0.76
    }
   ]
  }

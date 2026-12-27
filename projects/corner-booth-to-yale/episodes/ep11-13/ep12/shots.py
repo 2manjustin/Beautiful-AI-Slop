@@ -231,7 +231,7 @@ def plow(s,x,y):
     for i in range(n-1): F+=[(i,n+i,n+i+1,i+1),(2*n+i,2*n+i+1,3*n+i+1,3*n+i)]
     SK._mesh("plow_blade",vs,F,yl,b); SK.block("plow_edge",(.16,7.2,.22),(0,0,.10),st,b,.03); return g
 def i1(s):      # the city plow buries the lot
-    lot(s,clear=True,n=120); hide("lot"); SK.block("lotc",(120,70,.5),(0,-48.7,-.22),FS.pmat("s12_wet","#59616E",.55,.1),None,0); g=plow(s,0,-27); T=s.b.get("pass",.2); m=FS.pmat("s12_slush","#DCE4EE",.8,0,bump=.2,bscale=4); r=random.Random(8); W_=[]; X=lambda t:mix(16,-26,(t-T)/1.7)
+    lot(s,clear=True,n=120); hide("lot"); SK.block("lotc",(120,70,.5),(0,-48.7,-.22),FS.pmat("s12_wet","#59616E",.55,.1),None,0); g=plow(s,0,-27); T=s.b.get("pass",.2); m=FS.pmat("s12_slush","#DCE4EE",.8,0,bump=.2,bscale=4); r=random.Random(8); W_=[]; X=lambda t:mix(16,-26,(t-T)/1.3)
     for i in range(34): x=14-i*1.05; o=E.sphere("slush",1,(x,-22.6+r.uniform(-.8,.8),0),m,None,seg=18); W_.append((o,x,r.uniform(1.3,1.9),r.uniform(3.4,4.5),r.uniform(1.7,2.3)))
     D=[]; 
     for i in range(70): o=E.sphere("slb",r.uniform(.12,.42),(0,0,-90),m,None,seg=10) if i<8 else bpy.data.objects.new("slb",D[i%8][0].data); i<8 or bpy.context.scene.collection.objects.link(o); D.append((o,r.uniform(0,1.7),r.uniform(1.5,6),r.uniform(3,9),r.uniform(-4,1)))
