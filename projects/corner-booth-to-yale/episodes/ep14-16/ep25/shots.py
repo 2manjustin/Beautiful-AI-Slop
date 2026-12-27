@@ -96,10 +96,13 @@ def cans4(P, crushed=0., s_=1.15):
 
 
 # ---------------------------------------------------------------- hook
-def a1(s):      # crushed cans around the clock: 2:00 AM
-    T = s.b.get("whip", .8); c, on = clock((.10, -.20, TZ + .02), 0, 1.45); s.hooks.append(lambda t: on((t % .5) < .36)); C = [can(f"c{i}", k, i + 2) for i, k in enumerate((.62, .5, .72, .75))]; P = [(-.92, .25, 0, 0), (1.12, .30, 0, 40), (-.62, -1.02, 86, 62), (.92, -1.00, 0, 120)]
-    for o, (x, y, tilt, yaw) in zip(C, P): o.scale = (1.05,) * 3; o.location = (x, y, TZ + (.25 if tilt else 0)); o.rotation_euler = RD(tilt, 0, yaw)
-    s.hooks.append(lambda t: [setattr(o, "location", V(p[0], p[1], TZ + (.25 if p[2] else 0) + .14 * abs(math.sin(t * 13 + i)) * math.exp(-t * 6))) for i, (o, p) in enumerate(zip(C, P))]); eye = (.3, -3.6, 3.7); s.light(eye, (.1, 0, 2.3), [(.1, 0, 2.4)]); s.camk(0, (.35, -4.9, 4.4), (.10, -.25, 2.12), 42); s.camk(T, (.22, -4.2, 4.0), (.10, -.25, 2.14), 42); s.camk(T + .12, (.6, -3.0, 3.4), (3.2, .9, 3.5), 42)
+def a1(s):      # first picture: Leo loses it behind the clock, 2:00 AM, crushed cans around it; he slams the table and everything jumps
+    f = seat(s); T = .62; H = .86; G_ = [guide("cover", .42, 1.75)[0] for _ in range(2)]; [setattr(g, "location", (.13 + .05 * i, -.45, TZ + .43 * i)) for i, g in enumerate(G_)]; c, on = clock((.15, -.62, TZ + .02), 0, 1.25); s.hooks.append(lambda t: on((t % .5) < .36)); C = [can(f"c{i}", k, i + 2) for i, k in enumerate((.62, .5, .72, .75))]; P = [(-1.12, -.55, 0, 0), (1.40, -.50, 0, 40), (-1.30, .15, 0, 62), (1.62, .15, 0, 120)]
+    for o, (x, y, tilt, yaw) in zip(C, P): o.scale = (.95,) * 3; o.location = (x, y, TZ); o.rotation_euler = RD(tilt, 0, yaw)
+    jump = lambda t, i: .30 * abs(math.sin((t - T) * 11 + i * .5)) * math.exp(-(t - T) * 5) if t > T else 0
+    s.hooks.append(lambda t: ([setattr(o, "location", V(p[0], p[1], TZ + jump(t, i))) for i, (o, p) in enumerate(zip(C, P))], setattr(c, "location", V(.15, -.62, TZ + H + .02 + .6 * jump(t, 1)))))
+    play(s, f, [(0, "hair", dict(tilt=5)), (.22, "hair", dict(tilt=-5)), (.46, "throw"), (T, "lean"), (1.05, "recoil", dict(look=-8)), (1.45, "hair", dict(tilt=5, nod=5)), (1.85, "hair", dict(tilt=-5))])
+    s.face(f, -9, "red_terrified_shout"); s.face(f, T + .30, "red_terrified", None, (0, -4)); s.face(f, 1.45, "red_terrified_shout"); eye = (.2, -6, 4.2); s.light(eye, (.15, 1, 3.4), [(.15, 1.7, 3.9), (.15, -.6, 3.1)]); s.camk(0, (.35, -5.9, 3.7), (.15, .6, 3.12), 42); s.camk(T, (.30, -5.6, 3.7), (.15, .6, 3.12), 42); s.camk(2.4, (.2, -5.1, 3.65), (.15, .6, 3.14), 42)
 def a2(s):      # alone in the dark, lit by the laptop
     f = seat(s); T = s.b.get("hit", .30); g, sp = lap("starta", at_=(-.62, -.55, TZ), rot=150, open=112); cans4([(1.35, .10, TZ), (1.62, -.45, TZ)], .6); buzz(s, f, T, 99, .03)
     play(s, f, [(0, "slump", dict(nod=-20)), (T + .10, "recoil"), (T + .55, "table", dict(tilt=-3)), (1.15, "lean", dict(tilt=4, look=-8))])

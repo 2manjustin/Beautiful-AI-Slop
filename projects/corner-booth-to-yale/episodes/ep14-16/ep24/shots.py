@@ -79,14 +79,16 @@ def rice(s, src, t0, n, seed, floor):
 
 
 # ---------------------------------------------------------------- hook
-def a1(s):      # extreme close-up of the foil parcel, then the camera whips away
-    g = foil("foil", 1.15, .8); g.location = (.10, -.10, TZ); g.rotation_euler.z = rad(6); T = s.b.get("whip", .53); eye = (.3, -3.2, 3.6); s.light(eye, (.1, -.1, 2.0), [(.1, -.1, 2.1)]); s.hooks.append(lambda t: setattr(g, "location", V(.10, -.10, TZ + .10 * abs(math.sin(t * 16)) * math.exp(-t * 7))))
-    s.camk(0, (.40, -3.4, 3.75), (.10, -.22, 2.44), 46); s.camk(T, (.30, -2.9, 3.5), (.10, -.22, 2.46), 46); s.camk(T + .12, (.6, -2.7, 3.5), (3.2, .6, 3.2), 44)
-def a2(s):      # mid-bite, the eyes go red
-    f = seat(s); T = s.b.get("red", .42); fo = foil("foil", .78, 1., half=2, tape=True); fo.location = (.55, -.25, TZ); c = cake("bite", 1); c.scale = (1.15,) * 3
-    for t, l, h, k in ((0, 8, 4, 0), (.14, 12, 6, 1), (T - .05, 8, 0, 1), (T + .10, -6, -6, 0), (T + .45, -2, 0, 0), (2.2, 0, 2, 0)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, 4); A.upd(); M = f.head.matrix_world; p = M @ V(-.10, -.95, -.02) if t < T else V(.55, .45, 3.05); hand(f, "R", p + V(.72, .02, -.14), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", loc(f, -1.10, -.10, 1.75), (0, -.5, -.8)); s.pose(f, t)
-    s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.60, -.06, -.12)), setattr(c, "rotation_euler", RD(-18, 0, 6))))
-    s.face(f, -9, "satisfied"); s.face(f, T - .10, "uhoh"); s.face(f, T, "red_terrified"); shake(f, s, T + .05, 9, .02); eye = (.2, -6, 4.2); s.light(eye, (.1, 1, 3.3), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -4.9, 4.15), (.12, .9, 3.70), 42); s.camk(T, (.30, -4.5, 4.1), (.12, .9, 3.72), 42); s.camk(T + .12, (.22, -3.9, 4.1), (.10, 1.0, 3.86), 44); s.camk(2.2, (.2, -3.5, 4.05), (.10, 1.0, 3.86), 44)
+def bitten(s, f, still=99):      # the bitten brownie stays in his right hand
+    c = cake("bite", 1); c.scale = (1.15,) * 3; s.hooks.append(lambda t: (A.upd(), setattr(c, "location", f.props["handR"].matrix_world.translation + V(-.60, -.06, -.12)), setattr(c, "rotation_euler", RD(-18, 0, 6))))
+def a1(s):      # first picture: the brownie at his mouth, the eyes already red, the parcel with ??? in front of him
+    f = seat(s); fo = foil("foil", .95, 1., half=2, tape=True); fo.location = (-.25, -.55, TZ); bitten(s, f)
+    for t, l in ((0, 9), (.20, 13), (.45, 10)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(-4, 0, 4); A.upd(); hand(f, "R", f.head.matrix_world @ V(-.10, -.95, -.02) + V(.80, .02, -.20), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", loc(f, -.95, -.80, 2.45), (.2, -.8, .3)); s.pose(f, t)
+    s.face(f, -9, "red_terrified"); shake(f, s, 0, 9, .02); eye = (.2, -6, 4.2); s.light(eye, (.1, 1, 3.3), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -5.2, 4.0), (.10, .8, 3.35), 42); s.camk(.6, (.32, -4.8, 4.0), (.10, .8, 3.38), 42)
+def a2(s):      # it sinks in: he looks at the brownie in his hand and flinches back
+    f = seat(s); T = s.b.get("red", .42); fo = foil("foil", .78, 1., half=2, tape=True); fo.location = (.55, -.25, TZ); bitten(s, f)
+    for t, l, h, z, u in ((0, 8, 0, 4, 0), (.16, 5, 6, 26, 1), (T - .05, 5, 6, 26, 1), (T + .10, -12, -4, 2, 1.1), (T + .45, -5, 2, 0, 1), (2.2, -4, 2, 0, 1)): A.zero(f); f.torso.rotation_euler.x = rad(l); f.head.rotation_euler = RD(h, 0, z); A.upd(); hand(f, "R", (f.head.matrix_world @ V(-.10, -.95, -.02) + V(.80, .02, -.20)).lerp(V(1.32, .45, 2.80), u), (-1, -.1, .25), (0, -.5, .8)); hand(f, "L", loc(f, -.95, -.80, 2.45).lerp(loc(f, -1.0, -.85, 3.35), 1 if t > T else 0), (.15, -.25, 1) if t > T else (.2, -.8, .3), (0, 1, .2) if t > T else (0, 0, 1), "slab" if t > T else "mitt"); s.pose(f, t)
+    s.face(f, -9, "red_uhoh", None, (5, -2)); s.face(f, T, "red_terrified_shout"); shake(f, s, T + .05, 9, .02); eye = (.2, -6, 4.2); s.light(eye, (.1, 1, 3.3), [(.15, 1.7, 3.9)]); s.camk(0, (.35, -4.9, 4.15), (.12, .9, 3.70), 42); s.camk(T, (.30, -4.7, 4.1), (.12, .9, 3.72), 42); s.camk(T + .12, (.22, -4.3, 4.1), (.10, 1.0, 3.80), 44); s.camk(2.2, (.2, -3.9, 4.05), (.10, 1.0, 3.82), 44)
 def a3(s):      # the whole family is already at the table and looks at him
     f, m, g = family(s, 1.12, -.86); dinner(s)
     for t, z, y in ((0, 0, 0), (.25, 0, 0), (.45, -30, 0), (3, -28, 0)): A.zero(m); m.torso.rotation_euler.x = rad(3); m.head.rotation_euler = RD(0, 0, -z); A.upd(); rest(m, "L"); hand(m, "R", loc(m, .22, -1.22, 2.12), (-.6, -.7, 0)); s.pose(m, t)
@@ -236,5 +238,5 @@ def i3(s): last(s, 1)
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
 for k, a in dict(b2=dict(snap="pat"), c3=dict(snap="look"), d1=dict(up=.30), d3=dict(up=.36, snap=.05), d4=dict(up=.1, snap="gulp"), f3=dict(snap="turn"), g1=dict(up=.36), g2=dict(left=-.30, snap="drop"), h2=dict(up=-.12), i1=dict(hit="fists"), i2=dict(up=.15, snap="bite"), i3=dict(hit="wide")).items(): ALL[k] = framed(ALL[k], **a)
 KIND = {k: "room" for k in ALL}; KIND.update({k: "kitchen" for k in ("f1", "f2", "f3", "g1", "g2", "h1", "h2", "h3")})
-SHOW = {"a1": ["foil_c", "foil_tl"], "a2": ["bite"], "i2": ["half"], "h2": ["fruit"]}
+SHOW = {"a1": ["bite"], "a2": ["bite"], "i2": ["half"], "h2": ["fruit"]}
 if os.path.exists(HERE + "/words24.json"): W.update(json.load(open(HERE + "/words24.json", encoding="utf-8")))
