@@ -2,6 +2,7 @@
 import os, sys
 sys.path.insert(0, os.environ.get("SCENE_LIBRARY") or os.path.join(os.path.dirname(os.path.realpath(__file__)), "../../../../../studio/scenes/library"))
 from moves import *
+from gestures import play, strike
 import base, cast_new, places_school as PS
 _place = base.place
 base.place = lambda kind: PS.hallway() if kind == "hall" else PS.bathroom() if kind == "bath" else _place(kind)
@@ -229,7 +230,7 @@ def f3(s):      # the book itself
     talk(s, c, "grin" if 0 else "smile", "1606"); s.face(f, -9, "terrified", None, (0, 4)); s.face(f, .7, "uhoh"); eye = (.1, -5, 4.4); s.light(eye, (0, 1, 3.9)); s.camk(0, (-1.2, -5.0, 5.35), (-.05, 1, 3.95), 44); s.camk(1.8, (-.4, -4.5, 5.35), (-.15, 1, 4.0), 44)
 # ---------------------------------------------------------------- posture training
 def g1(s):
-    f, c, g = pair(s, 0, 2.6, 1., -60, 0); on_head(s, f, g); stiff(s, f, ((0, 0), (.2, 1), (3, 1))); dr = drops_(f, 5); s.hooks.append(dr); talk(s, f, "nervous" if 0 else "uhoh", "1607"); s.face(c, -9, "smile"); eye = (.1, -5, 4.2); s.light(eye, (0, 1, 3.8)); s.camk(0, (-1.3, -5.0, 1.1), (0, 1, 3.35), 44); s.camk(1.6, (-.9, -4.3, 1.2), (0, 1, 3.55), 44)
+    f, c, g = pair(s, 0, 2.6, 1., -60, 0); on_head(s, f, g); play(s, f, [(0, "stand", dict(turn=-14, look=-10, nod=5)), (.34, "stand", dict(turn=8, look=7, nod=4)), (.96, "attention"), (1.48, "salute", dict(L="attention")), (1.90, "salute", dict(L="attention", tilt=3, nod=-3))]); dr = drops_(f, 5); s.hooks.append(dr); talk(s, f, "nervous" if 0 else "uhoh", "1607"); s.face(c, -9, "smile"); eye = (.1, -5, 4.2); s.light(eye, (0, 1, 3.8)); s.camk(0, (-1.3, -5.0, 1.1), (0, 1, 3.35), 44); s.camk(1.6, (-.9, -4.3, 1.2), (0, 1, 3.55), 44)
 def g2(s):      # chin up, chest out, one finger in the air: a very serious sport
     f, c, g = pair(s, -.85, 1.40); on_head(s, f, g, None, (0, 0, 1.62)); dr = drops_(f, 3); s.hooks.append(dr)
     for t, u in ((0, 0), (.18, 1.05), (.34, 1), (.8, 1.08), (1.0, 1), (3, 1)): A.zero(f); f.torso.rotation_euler.x = rad(-4 - 6 * u); f.head.rotation_euler = RD(1 - 2 * u, 0, -12); A.upd(); hand(f, "R", loc(f, 1.12, -.20, 1.72).lerp(loc(f, 1.02, -.80, 2.55), u), (0, -.5, -.3)); handp(f, "L", loc(f, -1.12, -.20, 1.72).lerp(loc(f, -1.72, -.70, 3.70), u), (-.15 * u, -.15, -1 + 2 * u), (0, -1, 0), (-.8, -.2, -.8), "slab"); s.pose(f, t)

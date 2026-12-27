@@ -2,6 +2,7 @@
 import os, sys
 sys.path.insert(0, os.environ.get("SCENE_LIBRARY") or os.path.join(os.path.dirname(os.path.realpath(__file__)), "../../../../../studio/scenes/library"))
 from moves import *
+from gestures import play, strike
 import base, cast_new, places_school as PS
 class Shot(base.Shot):
     def light(s, eye, at, faces=(), keep=()):
@@ -201,7 +202,7 @@ def g2(s):      # frozen, the plate shakes in his hands
     s.hooks.append(lambda t: (A.upd(), setattr(p, "location", loc(f, 0, -1.42, 2.50)), setattr(p, "rotation_euler", RD(64, 0, 0)))); s.face(f, -9, "red_terrified", None, (4, 0)); s.face(f, .55, "red_uhoh", None, (-4, 0)); s.face(f, .85, "red_terrified"); eye = (.2, -6, 4.3); s.light(eye, (0, 1, 3.6)); s.camk(0, (.2, -4.4, 4.3), (0, 1.1, 3.78), 40); s.camk(1.4, (.1, -3.5, 4.2), (0, 1.1, 3.84), 42)
 def h1(s):      # the most suspicious sentence of all: arms wide open
     z = P8.P6.TABLE["z"]; f = leok(s, 0, 1.2); T = s.b.get("arms", .1); stack("st0", -1.75, -.05, z, 12, .5, .05, 1); stack("st1", 1.80, -.15, z, 9, .5, .05, 2)
-    for t, u, h in ((0, 0, 0), (T, 0, 0), (T + .16, 1.05, -3), (T + .3, 1, 2), (1.1, .95, 5), (1.3, 1.05, 3), (3, 1, 5)): A.zero(f); f.torso.rotation_euler.x = rad(-4 * u + 4); f.head.rotation_euler = RD(0, 7 * u, h); A.upd(); [hand(f, q, loc(f, x * (.85 + .33 * u), -.95, 2.50 + .55 * u), (x * .30 * u, -.45, .8), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
+    play(s, f, [(0, "stand", dict(nod=4)), (.26, "recoil", dict(look=-8)), (.52, "shrug", dict(tilt=5)), (1.00, "shrug", dict(tilt=-6, look=10, turn=6)), (1.42, "chest", dict(tilt=5, dy=-.15))])
     talk(s, f, "red_grin", "2411"); eye = (.2, -6, 4.3); s.light(eye, (0, 1, 3.6)); s.camk(0, (.25, -5.6, 4.3), (0, 1.1, 3.66), 42); s.camk(2.2, (.1, -4.7, 4.2), (0, 1.1, 3.74), 42)
 def h3(s):      # the second half, very close: the smile that nobody believes
     f = leok(s, 0, 1.2); [(A.zero(f), setattr(f.head, "rotation_euler", RD(-2, 5, h)), A.upd(), [hand(f, q, loc(f, x * 1.18, -.95, 3.05), (x * .30, -.45, .8), (0, 0, 1), "flat") for q, x in (("R", 1), ("L", -1))], s.pose(f, t)) for t, h in ((0, 0), (.5, 5), (3, -3))]

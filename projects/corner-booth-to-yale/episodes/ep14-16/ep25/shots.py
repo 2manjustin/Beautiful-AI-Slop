@@ -2,6 +2,7 @@
 import os, sys
 sys.path.insert(0, os.environ.get("SCENE_LIBRARY") or os.path.join(os.path.dirname(os.path.realpath(__file__)), "../../../../../studio/scenes/library"))
 from moves import *
+from gestures import play, strike
 import base, cast_new, places_school as PS
 _place = base.place
 SK.MOOD["nite"] = dict(SK.MOOD["night"], gain=.27, tint=(.72, .86, 1.25), down=.12, lan=.30, world=(.30, .34, .52), win=.4, rig=(500, 470, 420, (.90, .96, 1.10)))      # 2 AM: the room goes blue and dark, faces stay readable
@@ -236,10 +237,9 @@ def j1(s):      # evening: he snaps up, a red G on his forehead
     s.face(f, -9, "dead"); s.face(f, T + .08, "terrified_shout"); talk(s, f, "terrified_shout", "2510", frm=T + .1); eye = (.4, -6, 4.1); s.light(eye, (.15, 1, 3.4), [(.15, 1.7, 3.9), (.15, 0, 2.6)]); s.camk(0, (.5, -5.4, 3.7), (-.22, .8, 3.0), 40); s.camk(T + .25, (.45, -5.0, 4.0), (-.22, 1.2, 3.50), 40); s.camk(2.6, (.4, -4.2, 4.0), (-.20, 1.2, 3.52), 40)
 def j2(s):      # auto-submitted
     gone("div_rail"); g, sp = lap("g3", pics=("sub",)); T = s.b.get("ding", .05); s.hooks.append(lambda t: sp("g3" if t < T else "sub")); k = can("ck", 1., 5); k.location = (-1.0, 1.15, TZ); eye = (.2, 5.0, 4.4); s.light(eye, (.15, .5, 2.6), [(.15, .5, 2.4)]); s.camk(0, (.32, 4.1, 3.6), (.14, .58, 2.48), 40); s.camk(T + .12, (.28, 3.6, 3.3), (.14, .58, 2.46), 40); s.camk(1.8, (.18, 3.25, 3.15), (.15, .58, 2.45), 40)
-def j3(s):      # both hands in his hair
-    f = seat(s); gmark(f)
-    for i in range(12): t = i * .16; A.zero(f); f.torso.rotation_euler.x = rad(7 + 2 * (i % 2)); f.head.rotation_euler = RD(-7, 0, (7, -7)[i % 2]); A.upd(); M = f.head.matrix_world; [(f.set_hand(q, "flat"), f.reach(q, M @ V(x * (f.hw / 2 + .17), -.42, f.CH + f.hh * .12), V(x * 1.4, -.2, -.9)), f.orient_hand(q, V(-x * .12, -.05, 1), V(x, -.10, 0))) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
-    [s.face(f, -9 if not i else .13 * i, "terrified_shout", ("AH", "OH", "AH", "EE")[i % 4]) for i in range(13)]; eye = (.3, -4, 4); s.light(eye, (.15, 2, 3.9), [(.15, 1.8, 3.9)]); s.camk(0, (-.9, -4.6, 2.6), (.15, 2, 3.75), 42); s.camk(.22, (-.4, -3.3, 2.7), (.15, 2, 3.85), 42); s.camk(2, (.3, -2.3, 2.9), (.15, 2, 3.95), 42)
+def j3(s):      # slams the table, throws his arms up, ends with both hands in his hair
+    f = seat(s); gmark(f); play(s, f, [(0, "recoil"), (.20, "slam"), (.62, "slam", dict(tilt=5, look=-8)), (.84, "throw"), (1.18, "hair", dict(tilt=-4)), (1.40, "hair", dict(tilt=5, nod=-4))])
+    [s.face(f, -9 if not i else .13 * i, "terrified_shout", ("AH", "OH", "AH", "EE")[i % 4]) for i in range(13)]; eye = (.3, -4, 4); s.light(eye, (.15, 2, 3.9), [(.15, 1.8, 3.9)]); s.camk(0, (-.9, -4.9, 2.9), (.15, 2, 3.65), 42); s.camk(.22, (-.5, -4.0, 3.0), (.15, 2, 3.65), 42); s.camk(.90, (-.1, -4.5, 3.0), (.15, 2, 3.85), 42); s.camk(1.18, (.0, -3.3, 3.1), (.15, 2, 3.95), 42); s.camk(2, (.3, -2.7, 3.1), (.15, 2, 4.0), 42)
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghij" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
