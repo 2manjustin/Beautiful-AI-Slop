@@ -96,7 +96,7 @@ def b1(s):      # other kids: in bed, door locked
     f = seat(s); p = K.get("phone", id="ph", picture=SCR % "room"); p.scale = (1.75,) * 3
     for t, z in ((0, .0), (1.8, .05), (3, .06)): A.zero(f); f.torso.rotation_euler.x = rad(4); f.head.rotation_euler = RD(12, 0, -4); A.upd(); hand(f, "R", V(.80, .50, 2.20 + z), (-.5, -.2, .8), (.8, -.2, .2)); hand(f, "L", loc(f, -.95, -1.05, 2.0), (0, -1, 0)); s.pose(f, t)
     s.hooks.append(lambda t: (setattr(p, "location", V(.16, .20, 1.74 + .05 * sm(t / 1.8))), setattr(p, "rotation_euler", RD(-6, 0, -3)))); s.face(f, -9, "red_sad", None, (0, -2)); eye = (.2, -5, 4); s.light(eye, (.15, 1.2, 3.4), [(.15, 1.9, 3.9)]); s.camk(0, (-2.5, -3.6, 4.7), (.15, .9, 3.10), 42); s.camk(2.2, (-2.0, -3.1, 4.5), (.15, .9, 3.12), 42)
-def b4(s): b1(s); s.C = []; s.camk(0, (.24, -1.85, 2.56), (.16, .20, 2.40), 40); s.camk(.42, (.23, -1.78, 2.58), (.16, .20, 2.43), 40); s.camk(.60, (.20, -2.3, 4.55), (.15, .9, 3.40), 42); s.camk(2, (.18, -2.1, 4.60), (.15, .9, 3.44), 42)      # the phone, very close: in bed, door locked
+def b4(s): b1(s); s.C = []; s.camk(0, (.24, -1.85, 2.56), (.16, .20, 2.40), 40); s.camk(.42, (.23, -1.78, 2.58), (.16, .20, 2.43), 40); s.camk(.60, (.20, -2.8, 4.45), (.15, .9, 3.06), 42); s.camk(2, (.18, -2.6, 4.50), (.15, .9, 3.09), 42)      # the phone, very close: in bed, door locked
 def b2(s):      # Mom pats the free place beside her, smiling
     m = CK.make("mom"); A.place(m, s.S["marks"]["booth4_leo"]); m.root.location.x -= .85; T = s.b.get("pat", .3); dinner(s)
     for i in range(24): t = i * .12; k = 1 if t >= T and i % 2 == 0 else 0; A.zero(m); m.torso.rotation_euler = RD(4, 4, 0); m.head.rotation_euler = RD(0, 5, 12); A.upd(); hand(m, "R", V(.92, .95, 2.25 + .32 * k), (.75, -.6, -.1), (0, 0, 1), "flat"); rest(m, "L"); s.pose(m, t)
@@ -124,7 +124,7 @@ def c3(s):      # still waving; Mom and Grandpa have stopped eating
     f, m, g = family(s, 1.14, -.92); T = s.b.get("look", .35); dinner(s)
     for i in range(16): wave_(f, s, i * .18, 1, (-1) ** i, near=True)
     for t, z in ((0, 26), (T, 26), (T + .2, 34), (3, 34)): A.zero(m); m.torso.rotation_euler = RD(3 + (3 if t > T else 0), -3, 0); m.head.rotation_euler = RD(-2, 6 if t > T else 0, z); A.upd(); rest(m, "L"); hand(m, "R", loc(m, .22, -1.22, 2.12), (-.6, -.7, 0)); s.pose(m, t)
-    s.face(f, -9, "red_grin"); s.face(f, 1.2, "red_uhoh"); s.face(m, -9, "flat"); s.face(m, T + .2, "deadpan"); s.face(g, -9, "satisfied"); s.face(g, T, "flat"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (2.7, -8.2, 5.3), (-.30, 1.0, 3.35), 38); s.camk(2.6, (2.3, -7.7, 5.1), (-.28, 1.0, 3.42), 38)
+    s.face(f, -9, "red_grin"); s.face(f, 1.2, "red_uhoh"); s.face(m, -9, "flat"); s.face(m, T + .2, "deadpan"); s.face(g, -9, "satisfied"); s.face(g, T, "flat"); eye = (.1, -8, 4.2); s.light(eye, (0, 1.2, 3.4), [(1.0, 1.8, 3.9), (-.7, 1.8, 3.9), (-2.0, .1, 3.8)]); s.camk(0, (2.4, -9.9, 5.5), (.18, 1.0, 3.35), 38); s.camk(2.6, (2.0, -9.3, 5.3), (.20, 1.0, 3.42), 38)
 # ---------------------------------------------------------------- questions: closer every time
 def momface(s, line, d0, d1, lean, mood="deadpan"):
     m = CK.make("mom"); A.place(m, s.S["marks"]["booth4_leo"]); m.root.location.x -= .5

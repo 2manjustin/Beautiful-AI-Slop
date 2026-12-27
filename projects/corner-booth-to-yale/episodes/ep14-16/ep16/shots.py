@@ -226,7 +226,7 @@ def f2(s):      # she points right at the book, he leans away from her finger
 def f3(s):      # the book itself
     f, c, g = pair(s, -.2, 2.3, 1., -52, 0); on_head(s, f, g, lambda t: 1.5 * math.sin(t * 7)); stiff(s, f); dr = drops_(f, 3); s.hooks.append(dr)
     for i in range(10): t = i * .2; A.zero(c); c.head.rotation_euler = RD(-6, 3 * (-1) ** i, 6); A.upd(); hand(c, "L", loc(c, -.7, -1.1, 2.6), (-.4, -.8, .3)); hand(c, "R", loc(c, .7, -.8, 2.2), (-.5, -.6, .2)); s.pose(c, t)
-    talk(s, c, "grin" if 0 else "smile", "1606"); s.face(f, -9, "terrified", None, (0, 4)); s.face(f, .7, "uhoh"); eye = (.1, -5, 4.4); s.light(eye, (0, 1, 3.9)); s.camk(0, (-1.2, -4.2, 6.5), (-.05, 1, 3.75), 44); s.camk(1.8, (-.4, -3.8, 6.5), (-.15, 1, 3.80), 44)
+    talk(s, c, "grin" if 0 else "smile", "1606"); s.face(f, -9, "terrified", None, (0, 4)); s.face(f, .7, "uhoh"); eye = (.1, -5, 4.4); s.light(eye, (0, 1, 3.9)); s.camk(0, (-1.2, -5.0, 5.35), (-.05, 1, 3.95), 44); s.camk(1.8, (-.4, -4.5, 5.35), (-.15, 1, 4.0), 44)
 # ---------------------------------------------------------------- posture training
 def g1(s):
     f, c, g = pair(s, 0, 2.6, 1., -60, 0); on_head(s, f, g); stiff(s, f, ((0, 0), (.2, 1), (3, 1))); dr = drops_(f, 5); s.hooks.append(dr); talk(s, f, "nervous" if 0 else "uhoh", "1607"); s.face(c, -9, "smile"); eye = (.1, -5, 4.2); s.light(eye, (0, 1, 3.8)); s.camk(0, (-1.3, -5.0, 1.1), (0, 1, 3.35), 44); s.camk(1.6, (-.9, -4.3, 1.2), (0, 1, 3.55), 44)
@@ -259,7 +259,7 @@ def i1(s):      # BANG
 def end_(s, T, book=False):
     f = CK.make("leo"); bowl(f, True, book); m = CK.make("mom"); g = calc(); b = bag("lunch", (0, 0, 0), 0, .85, True, "14"); A.place(f, dict(pos=(-.95, 1, 0), rot=10, seated=False)); A.place(m, dict(pos=(1.45, 1.25, 0), rot=-30, seated=False)); steam(s, b); return f, m, g, b
 def i2(s):      # smack: the book flies up in front of everybody, the fringe is free
-    T = s.b.get("slap", .6); f, m, g, b = end_(s, T, True); A.place(f, dict(pos=(-.25, 1, 0), rot=8, seated=False)); A.place(m, dict(pos=(2.15, 1.35, 0), rot=-32, seated=False)); c = CK.make("crush"); A.place(c, dict(pos=(-2.35, 2.2, 0), rot=22, seated=False))
+    T = s.b.get("slap", .6); f, m, g, b = end_(s, T, True); A.place(f, dict(pos=(-.25, 1, 0), rot=8, seated=False)); A.place(m, dict(pos=(2.15, 1.35, 0), rot=-32, seated=False)); c = CK.make("crush"); A.place(c, dict(pos=(-2.45, 1.7, 0), rot=26, seated=False))
     for t, u in ((0, 0), (T - .26, 0), (T - .10, -.4), (T, .8), (T + .10, 1), (T + .34, 0), (3, .05)):
         A.zero(m); m.torso.rotation_euler = RD(2 + 6 * max(0, u), 0, -14 * u); m.head.rotation_euler = RD(-2, 0, -10); A.upd(); hand(m, "L", loc(m, -.95, -.6, 2.7).lerp(V(.55, .55, 5.05), .6) if u < .8 and t < T else V(.55, .55, 5.05) if u == .8 else V(-.35, .15, 5.2) if u == 1 else loc(m, -1.15, -.95, 3.55), (-.9, -.2, .2), (0, -.2, 1), "flat"); hand(m, "R", loc(m, 1.05, -.6, 2.6), (0, -.6, .3)); s.pose(m, t)
     for t, u in ((0, 0), (T, 0), (T + .10, 1), (T + .35, .3), (3, .5)): A.zero(f); f.torso.rotation_euler = RD(-6, -7 * u, 0); f.head.rotation_euler = RD(2, -8 * u, -6); A.upd(); [hand(f, q, loc(f, x * (1.1 + .15 * u), -.45, 1.75 + .9 * u), (x * .3, -.5, .7)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
@@ -268,16 +268,15 @@ def i2(s):      # smack: the book flies up in front of everybody, the fringe is 
     def go(t):
         A.upd(); u = max(0, t - T); q = f.head.matrix_world @ V(0, 0, 1.52)
         if u == 0: g.location = q; g.rotation_euler = (0, 0, f.root.rotation_euler.z + f.head.rotation_euler.z)
-        else: g.location = V(-.62 - .62 * u, .90 - 1.5 * u, 5.35 + 3.6 * u - 5.0 * u * u); g.rotation_euler = RD(50 * min(u, .8), -250 * u, 30 * u)
+        else: g.location = V(-.62 - .35 * u, .90 - 1.5 * u, 5.35 + 4.6 * u - 1.0 * u * u); g.rotation_euler = RD(50 * min(u, .8), -250 * u, 30 * u)
         b.location = m.props["handR"].matrix_world.translation + V(.05, -.10, -1.45); b.rotation_euler = RD(0, 0, -20)
-    s.hooks.append(go); talk(s, m, "shouting", "1609"); s.face(f, -9, "terrified"); s.face(f, T, "squint"); s.face(f, T + .18, "terrified_shout"); s.face(f, T + .7, "terrified"); s.face(c, -9, "smile"); s.face(c, T + .2, "shocked"); s.face(c, T + .55, "grin"); eye = (.2, -8, 4.2); s.light(eye, (.2, 1, 3.5)); s.camk(0, (.15, -7.2, 4.4), (.10, 1, 4.05), 34); s.camk(T, (.15, -6.8, 4.4), (.05, 1, 4.10), 34); s.camk(T + .16, (.0, -8.3, 4.2), (-.05, 1, 3.95), 34); s.camk(2.2, (.0, -8.0, 4.2), (-.05, 1, 3.80), 34)
-def i3(s):      # everybody sees it: she laughs beside him and points at the fringe
-    f, m, g, b = end_(s, 0); g.location = (0, 0, -60); A.place(f, dict(pos=(.05, .2, 0), rot=2, seated=False)); A.place(m, dict(pos=(2.12, 1.5, 0), rot=-26, seated=False)); c = CK.make("crush"); A.place(c, dict(pos=(-2.0, 1.5, 0), rot=26, seated=False))
-    for i in range(8):
-        t = i * .16; k = (-1) ** i; A.zero(m); m.torso.rotation_euler = RD(3, 0, -4); m.head.rotation_euler = RD(-3, 4 * k, -6); A.upd(); hand(m, "L", loc(m, -.75, -.95, 2.45 + .07 * k), (-.5, -.7, .3), (0, -.2, 1), "flat"); hand(m, "R", loc(m, .95, -.6, 2.6), (0, -.6, .3)); s.pose(m, t)
-        A.zero(f); f.torso.rotation_euler.x = rad(3); f.head.rotation_euler = RD(3, 0, -2); A.upd(); [hand(f, q, loc(f, x * 1.08, -.35, 1.80), (0, -.3, -1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
-        A.zero(c); c.torso.rotation_euler = RD(-4 + 3 * k, 0, 0); c.head.rotation_euler = RD(-6 + 4 * k, 5 * k, 4); A.upd(); hand(c, "R", loc(c, .70, -.95, 2.45 + .05 * k), (.4, -.6, .3), (0, 0, 1)); hand(c, "L", loc(c, -.85, -.65, 2.1), (.4, -.6, 0)); s.pose(c, t)
-    s.hooks.append(lambda t: (A.upd(), setattr(b, "location", m.props["handR"].matrix_world.translation + V(.05, -.10, -1.45)))); talk(s, m, "shouting", "1609"); s.face(f, -9, "terrified"); s.face(c, -9, "smile", "OH"); s.face(c, .55, "smile", "AH"); s.face(c, .75, "grin"); eye = (.1, -7, 4.2); s.light(eye, (0, 1, 3.7)); s.camk(0, (.10, -7.2, 4.25), (.08, 1, 3.72), 31); s.camk(.28, (.05, -7.0, 4.25), (.08, 1, 3.74), 31); s.camk(.42, (.04, -6.1, 4.3), (.06, .6, 3.72), 31); s.camk(3, (.0, -5.4, 4.3), (.06, .6, 3.72), 31)      # the chin stays above the caption, both others stay in the picture
+    s.hooks.append(go); talk(s, m, "shouting", "1609"); s.face(f, -9, "terrified"); s.face(f, T, "squint"); s.face(f, T + .18, "terrified_shout"); s.face(f, T + .7, "terrified"); s.face(c, -9, "smile"); s.face(c, T + .2, "shocked"); s.face(c, T + .55, "grin"); eye = (.2, -8, 4.2); s.light(eye, (.2, 1, 3.5)); s.camk(0, (1.12, -8.0, 4.4), (1.14, 1, 3.95), 34); s.camk(T, (1.12, -7.6, 4.4), (1.14, 1, 4.00), 34); s.camk(T + .16, (-.1, -10.4, 4.0), (-.10, 1, 3.55), 34); s.camk(2.2, (-.1, -9.9, 4.0), (-.10, 1, 3.50), 34)
+def i3(s):      # only the two of them: she leans in, points at the fringe and loses it; he dies inside. Mom shouts from outside the picture
+    f = CK.make("leo"); bowl(f, True, False); c = CK.make("crush"); A.place(f, dict(pos=(.80, 1, 0), rot=-4, seated=False)); A.place(c, dict(pos=(-1.38, .95, 0), rot=17, seated=False)); dr = drops_(f, 3); s.hooks.append(dr)
+    for i in range(10):
+        t = i * .13; k = (-1) ** i; u = sm(t / .25); A.zero(f); f.torso.rotation_euler.x = rad(3); f.head.rotation_euler = RD(4, 3, 0); A.upd(); [hand(f, q, loc(f, x * 1.10, -.35, 1.80), (0, -.3, -1)) for q, x in (("R", 1), ("L", -1))]; s.pose(f, t)
+        A.zero(c); c.torso.rotation_euler = RD(2 + 3 * k * u, 6 * u, 0); c.head.rotation_euler = RD(-7 + 5 * k * u, 7 * u, 4); A.upd(); hand(c, "R", V(-.36, -.42, 3.12 + .05 * k), (.30, -.35, 1), (0, 0, 1)); hand(c, "L", loc(c, -.75, -.85, 2.2 + .05 * k), (.5, -.6, .1)); s.pose(c, t)
+    s.face(f, -9, "terrified"); s.face(f, .45, "dead" if 0 else "uhoh", None, (0, 0)); s.face(c, -9, "grin", "OH"); s.face(c, .30, "grin", "AH"); s.face(c, .50, "grin", "OH"); s.face(c, .65, "grin", "AH"); eye = (-.2, -6, 4.2); s.light(eye, (-.1, 1, 3.8)); s.camk(0, (-.25, -6.6, 4.15), (-.18, 1, 3.72), 36); s.camk(.30, (-.2, -5.9, 4.15), (-.14, 1, 3.76), 36); s.camk(3, (-.1, -4.9, 4.15), (-.05, 1, 3.80), 36)
 
 
 ALL = {k: v for k, v in globals().items() if len(k) == 2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__ == __name__}
@@ -285,7 +284,7 @@ def poster(fn):      # the thing to find on a second look, in the three close sh
     def go(s): [setattr(o, "hide_render", True) or setattr(o, "hide_viewport", True) for r in bpy.data.objects if r.name == "sc_ban" for o in r.children_recursive]; PS.sign("egg", "PICTURE DAY!", 3.6, .85, "#26315A", "#F2C94C", (0, 12.0, 6.85), 0, None, .45, "TODAY", "#F2C94C"); fn(s)
     return go
 for k in ("g1", "g3"): ALL[k] = poster(ALL[k])
-for k, a in dict(b3=dict(up=.55), e4=dict(up=.22), f1=dict(snap="meet"), f3=dict(snap=.1), g3=dict(snap="wob"), i1=dict(hit="burst"), i2=dict(hit="slap"), i3=dict(snap="gasp")).items(): ALL[k] = framed(ALL[k], **a)
+for k, a in dict(b3=dict(up=.55), e4=dict(up=.22), f1=dict(snap="meet"), f3=dict(snap=.1), g3=dict(snap="wob"), i1=dict(hit="burst"), i2=dict(hit="slap"), i3=dict()).items(): ALL[k] = framed(ALL[k], **a)
 KIND = {k: "hall" for k in ALL}; KIND.update({k: "kitchen" for k in ("a1", "a2", "b1", "b2", "b3")}, e2="bath", e3="bath", e4="bath")
 SHOW = {"a1": ["sh"], "a2": ["mir_g"], "f3": ["calc_t"]}
 if os.path.exists(HERE + "/words16.json"): W.update(json.load(open(HERE + "/words16.json", encoding="utf-8")))
