@@ -1,5 +1,5 @@
 """manifest.py: reads config/epXX.json and turns its times into film seconds. Every tool uses this one file, so moving a beat moves sound, HUD and captions with it.
-Times: 12.5 (film seconds) | "s3" (start of shot) | "s3.end" | "s3.slam" (a beat) | "2_leo.start" | "2_leo.end" | "4_mom:thing" (start of a word) | "4_mom:thing.end"; each may be followed by +0.1 or -0.2"""
+Times: 12.5 (film seconds) | "s3" (start of shot) | "s3.end" | "s3.slam" (a beat) | "2_leo.start" | "2_leo.end" | "4_mom:thing" (start of a word) | "4_mom:thing.end" | "4_mom:thing#2" (second time the word is said); each may be followed by +0.1 or -0.2"""
 import hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import rules as R
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).replace("\\", "/")
@@ -43,9 +43,9 @@ class Episode:
         m = re.fullmatch(r"(.+?)([+-]\d+(?:\.\d+)?|[+-]\.\d+)?", x.replace(" ", "")); a, plus = m[1], float(m[2] or 0)
         if re.fullmatch(r"\d+(\.\d+)?", a): return float(a) + plus
         if ":" in a:
-            i, w = a.split(":", 1); end = w.endswith(".end"); w = w[:-4] if end else w; q = [z for z in s.lines[i]["words"] if plain(z[0]) == plain(w)]
-            if not q: raise SystemExit(f"STOP: line {i} has no measured word '{w}' ({x})")
-            return q[0][2 if end else 1] + plus
+            i, w = a.split(":", 1); end = w.endswith(".end"); w, _, nth = (w[:-4] if end else w).partition("#"); q = [z for z in s.lines[i]["words"] if plain(z[0]) == plain(w)]
+            if len(q) < int(nth or 1): raise SystemExit(f"STOP: line {i} has no measured word '{w}'" + (f" number {nth}" if nth else "") + f" ({x})")
+            return q[int(nth or 1) - 1][2 if end else 1] + plus
         i, _, b = a.partition(".")
         if i in s.lines:
             if b not in ("start", "end") or b not in s.lines[i]: raise SystemExit(f"STOP: the voice of line {i} is not there yet ({x})")

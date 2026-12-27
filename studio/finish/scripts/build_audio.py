@@ -85,7 +85,7 @@ def room_layer(E):
         else: runs.append([k, c["start"], c["start"] + c["length"]])
     beds = {k: foley.room(k, E.length) for k in {r[0] for r in runs}}; t = np.arange(n) / K.SR
     for k, x in beds.items(): r = np.sqrt((x ** 2).mean()); beds[k] = x * (K.db(R.ROOM_DB) / r if r > 0 else 0)
-    for q, (k, a, b) in enumerate(runs): up = np.clip((t - a + h) / (2 * h), 0, 1) if q else 1.; dn = np.clip((b + h - t) / (2 * h), 0, 1) if q < len(runs) - 1 else 1.; y += beds[k][:n] * np.sin(np.pi / 2 * np.minimum(up, dn))[:, None]
+    for q, (k, a, b) in enumerate(runs): up = np.clip((t - a + h) / (2 * h), 0, 1) if q else 1.; dn = np.clip((b + h - t) / (2 * h), 0, 1) if q < len(runs) - 1 else 1.; y += beds[k][:n] * np.broadcast_to(np.sin(np.pi / 2 * np.minimum(up, dn)), t.shape)[:, None]
     return y
 def master(x, out):
     """layer 5: ffmpeg loudnorm, measured first, then applied: -14 LUFS, true peak -1.5, range 7. Same number of samples"""

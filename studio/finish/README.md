@@ -4,7 +4,7 @@ One shared kit for the user's guide of 2026-12-27. It replaces the copies of the
 All numbers (zones, colours, loudness, word lists) are in `scripts/lib/rules.py`. Change them there, nowhere else.
 
 ## Use
-1. `python3 studio/finish/install.py WORK_FOLDER` (the folder with `scripts/`, `config/`, `assets/`). Tables, own sounds, voices and pictures stay. A program that is replaced is kept in `scripts/before_finish/`.
+1. `python3 studio/finish/install.py WORK_FOLDER` (the folder with `scripts/`, `config/`, `assets/`). Tables, own sounds, voices and pictures stay. A program that is replaced is kept in `scripts/before_finish/`. Run it from a full copy of the repository: it also takes files from `studio/pipeline/lib` and the series sounds, which it adds to `assets/sfx_own` when they are not there yet.
 2. `python3 scripts/mk_epNN.py` makes the settings file. New optional names in the table are listed at the top of `mkkit.py`.
 3. `python3 scripts/render_episode.py epNN --preview` (add `--drafts FOLDER` to hold single pictures `ID.png` for shots without film). About a minute for sound and pictures.
 4. Show the user `build/epNN/opening_muted.mp4` and `continuity.jpg`. Then `python3 scripts/qa_check.py epNN --approve "his words"`.
