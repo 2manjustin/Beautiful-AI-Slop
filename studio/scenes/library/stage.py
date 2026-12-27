@@ -190,8 +190,8 @@ def write(s, f, q, path, T, D, pen_col="#E3121C", tip=(0, 0, 0)):
 # ---------------------------------------------------------------- party, school radio and Big Game props (Episodes 21, 25 and the Big Game special)
 def mic(k=1., live=True, id="mic"):
     """karaoke microphone, held at the zero point, head up (+z). returns (group, lamp): the red LIVE lamp sits on the front of the handle"""
-    g = SK.empty(id, (0, 0, 0)); dk, st = FS.pmat("st_mic", "#1B1D24", .35, .4), FS.pmat("st_micr", "#D8DCE2", .25, .4, metallic=.7); K.lathe(id + "_h", [(0, -.42), (.10, -.40), (.15, .34), (.15, .40), (0, .40)], dk, g); E.cyl(id + "_c", .19, .09, (0, 0, .44), st, g, seg=24, bevel=.02); E.sphere(id + "_b", .25, (0, 0, .66), own("st_micb", "#E3121C", .45, "#D3101A"), g, seg=24); E.cyl(id + "_n", .262, .05, (0, 0, .66), st, g, seg=24, bevel=.01)
-    l = E.sphere(id + "_l", .062, (0, -.145, .16), own("st_live", "#FF1A22", 1.6, "#F01018"), g, seg=16); l.hide_render = not live; g.scale = (k,) * 3; g["prop"] = "mic"; return g, l
+    g = SK.empty(id, (0, 0, 0)); dk, st = FS.pmat("st_mich", "#5B6474", .35, .4), FS.pmat("st_micr", "#D8DCE2", .25, .4, metallic=.7); K.lathe(id + "_h", [(0, -.78), (.11, -.76), (.15, .34), (.15, .40), (0, .40)], dk, g); E.cyl(id + "_c", .19, .09, (0, 0, .44), st, g, seg=24, bevel=.02); E.sphere(id + "_b", .25, (0, 0, .66), own("st_micb", "#E3121C", .45, "#D3101A"), g, seg=24); E.cyl(id + "_n", .262, .05, (0, 0, .66), st, g, seg=24, bevel=.01)
+    l = E.sphere(id + "_l", .085, (0, -.20, .44), own("st_livem", "#FF3A30", 4., "#FF2A20"), g, seg=16); l.hide_render = not live; g.scale = (k,) * 3; g["prop"] = "mic"; return g, l
 def pulse(s, o, hz=2.2, lo=.75, hi=1.35): s.hooks.append(lambda t: setattr(o, "scale", (lo + (hi - lo) * (.5 + .5 * math.sin(t * hz * 6.283)),) * 3))
 def loud(k=1., id="pa", col="#AEB4BC"):
     """square loudspeaker box, front to -y, zero = middle of its back. returns (group, cone)"""
@@ -222,7 +222,7 @@ def disco(s, at=(X, 0, 3.4), power=1., ball=(X, 1.2, 7.0), k=1., beat_=.24):
     s.hooks.append(lambda t: [setattr(d, "energy", power * 420 * (1.25 if int(t / beat_ + 1e-6) % 4 in (i, (i + 2) % 4) else .35)) for i, d in enumerate(L_)])
 def eggroll(k=1., gold=False, id="egr"):
     """one egg roll, lies along x"""
-    g = SK.empty(id, (0, 0, 0)); m = own("st_egg_g", "#FFC02E", .55, "#FFB81E") if gold else FS.pmat("st_egg", "#C9822F", .42, .25, mottle=.12); d = FS.pmat("st_egg2", "#8E5418", .5, .2); K_ = SK.empty(id + "_r", (0, 0, 0), g); K_.rotation_euler = RD(0, 90, 0); K.lathe(id + "_b", [(0, -.42), (.13, -.42), (.175, -.34), (.18, .34), (.13, .42), (0, .42)], m, K_); [E.cyl(id + "_l", .184, .03, (x, 0, 0), m if gold else d, g, rot=(0, rad(90), 0), seg=20, bevel=.005) for x in (-.16, .18)]; g.scale = (k,) * 3; g["prop"] = "eggroll"; return g
+    g = SK.empty(id, (0, 0, 0)); m = own("st_egg_g", "#F0A008", .22, "#F0A008") if gold else FS.pmat("st_egg", "#C9822F", .42, .25, mottle=.12); d = FS.pmat("st_egg2", "#8E5418", .5, .2); K_ = SK.empty(id + "_r", (0, 0, 0), g); K_.rotation_euler = RD(0, 90, 0); K.lathe(id + "_b", [(0, -.42), (.13, -.42), (.175, -.34), (.18, .34), (.13, .42), (0, .42)], m, K_); [E.cyl(id + "_l", .184, .03, (x, 0, 0), d, g, rot=(0, rad(90), 0), seg=20, bevel=.005) for x in (-.16, .18)]; g.scale = (k,) * 3; g["prop"] = "eggroll"; return g
 def rolltray(id="rtr", k=1.):
     """steel tray full of egg rolls, zero = its underside"""
     g = SK.empty(id, (0, 0, 0)); st = FS.pmat("sink_steel", "#A3A5A6", .30, .1, metallic=.75); SK.block(id + "_t", (1.7, 1.0, .06), (0, 0, .03), st, g, .03); [SK.block(id + "_e", a, b, st, g, .02) for a, b in (((1.76, .06, .14), (0, -.5, .08)), ((1.76, .06, .14), (0, .5, .08)), ((.06, 1.0, .14), (-.85, 0, .08)), ((.06, 1.0, .14), (.85, 0, .08)))]

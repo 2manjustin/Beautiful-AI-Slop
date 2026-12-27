@@ -18,8 +18,8 @@ def a1(s):
     screen(s, ("firedA", "firedB"), .1667, (7.6, 7.2)); T = s.b["whip"]; s.camk(T, (.24, -7.1, 3.5), (X, .1, 3.10), 43); s.camk(T + .12, (.5, -5.6, 3.8), (3.8, .3, 3.6), 43); s.C = [c for c in s.C if c[0] <= T or c[0] > T + .1]
 def a2(s):
     room_for(); m = sit(s, "mom"); red(m); mash(s, m, 1.15, lean=9, nod=3); feel(s, m, (-9, "locked_in"), (.35, "shouting"))
-    f = stand("leo", 2.75, .35, -40); act(s, f, beat(9, .16, lambda i, q: dict(lean=6, nod=-4, yaw=-6 + 4 * q, H=("h", .80, -.34, .50, (0, .1, 1), (1, -.3, 0), "flat")))); feel(s, f, (-9, "terrified_shout"))
-    fm = foam("foam", 40, 2.7, .8, 1.0); fm.location = (X - .35, -.55, TZ - .1); s.hooks.append(lambda t: setattr(fm, "scale", (1, 1, .25 + .55 * sm(t / 1.1)))); bubbles(s, (X, -.4, 2.6), 18, rise=2.6, spread=1.8)
+    f = stand("leo", 2.35, .15, -34); act(s, f, beat(9, .16, lambda i, q: dict(lean=6, nod=-4, yaw=-6 + 4 * q, R=("l", 1.12, -.80, 3.35, (0, -.3, .95), (0, -1, 0), "flat"), L=mir(DOWN)))); feel(s, f, (-9, "terrified_shout"))
+    fm = foam("foam", 40, 1.5, .8, 1.3); fm.location = (X - .80, -.40, TZ - .1); s.hooks.append(lambda t: setattr(fm, "scale", (1, 1, .25 + .55 * sm(t / 1.1)))); bubbles(s, (X - .9, -.4, 2.6), 18, rise=2.6, spread=1.0)
     pc(s, (.9, -7.4, 4.5), (.85, -6.7, 4.4), (1.05, .8, 3.42), 36, faces=[(X, 1.7, 3.9), (2.5, .1, 3.9)])
 
 
@@ -32,9 +32,9 @@ def b3(s): screen(s, ("wash0", "wash1"), .1667, (8.1, 7.7))
 
 # ---------------------------------------------------------------- 3 the loophole
 def c1(s):
-    room_for(); f = sit(s); mash(s, f, 1.15, lean=8, nod=2, yaw=-3); feel(s, f, (-9, "focused")); m = stand("mom", 2.75, .75, -44); act(s, m, [(0, dict(lean=4)), (.12, dict(lean=13, nod=-4)), (.5, dict(lean=9)), (1.2, dict(lean=12))], R=DOWN, L=mir(("h", .80, -.55, .10, (-.3, -.5, 1), (.6, -.6, 0), "flat"))); feel(s, m, (-9, "shouting"), chat=(.02, s.len)); pc(s, (1.1, -7.3, 4.5), (1.05, -6.6, 4.4), (1.12, .9, 3.48), 38, faces=[(X, 1.7, 3.9), (2.6, .5, 3.9)])
+    room_for(); f = sit(s); mash(s, f, 1.15, lean=8, nod=2, yaw=-3); feel(s, f, (-9, "focused")); m = stand("mom", 2.75, .75, -44); act(s, m, [(0, dict(lean=4)), (.12, dict(lean=13, nod=-4)), (.5, dict(lean=9)), (1.2, dict(lean=12))], R=DOWN, L=mir(("l", 1.10, -.80, 2.35, (.1, -.8, .4), (0, 0, 1), "flat"))); feel(s, m, (-9, "shouting"), chat=(.02, s.len)); pc(s, (1.1, -7.3, 4.5), (1.05, -6.6, 4.4), (1.12, .9, 3.48), 38, faces=[(X, 1.7, 3.9), (2.6, .5, 3.9)])
 def c2(s):
-    f = sit(s); c = controller(1.1); T = s.b["shout"]; act(s, f, [(0, dict(yaw=0)), (.16, dict(yaw=24, lean=3, nod=-4)), (T, dict(lean=7)), (T + .12, dict(lean=10, nod=-7)), (s.len, dict(lean=7))], L=mir(("t", .30, -.98, .55, (-.55, -.75, .1))), R=("h", .74, -.62, .26, (-.2, -.4, 1), (-.8, -.4, 0), "flat")); hold(s, f, c, "L", (.30, -.18, .06), (30, 0, 0)); feel(s, f, (-9, "smirk"), chat=(T, s.len - .1)); pc(s, (.4, -4.8, 4.2), (.2, -3.9, 4.1), (X + .1, 1.0, 3.62), 40, faces=[(X, 1.7, 4)])
+    f = sit(s); c = controller(1.1); T = s.b["shout"]; act(s, f, [(0, dict(yaw=0)), (.16, dict(yaw=24, lean=3, nod=-4)), (T, dict(lean=7)), (T + .12, dict(lean=10, nod=-7)), (s.len, dict(lean=7))], L=mir(("t", .30, -.98, .55, (-.55, -.75, .1))), R=("h", .52, -.88, -.28, (-.1, -.3, 1), (-.8, -.4, 0), "flat")); hold(s, f, c, "L", (.30, -.18, .06), (30, 0, 0)); feel(s, f, (-9, "smirk"), chat=(T, s.len - .1)); pc(s, (.4, -4.8, 4.2), (.2, -3.9, 4.1), (X + .1, 1.0, 3.62), 40, faces=[(X, 1.7, 4)])
 def c3(s): kitchen_free(s); flood(s, 0, 3.4, -.35, (.55, 1.25)); shelfs(); cam(s, [(0, (.7, -7.2, 5.2), (.05, -.3, 2.45), 38), (s.len, (.3, -6.2, 4.9), (.05, -.3, 2.35), 38)], eye=(.5, -6.5, 5))
 
 
@@ -80,8 +80,8 @@ def g3(s): m = sit(s, "mom"); mash(s, m, 1.15, lean=8); headset(s, m); feel(s, m
 
 # ---------------------------------------------------------------- 8 relief
 def h1(s):
-    room_for(); m = sit(s, "mom"); headset(s, m); f = stand("leo", 2.45, .25, -52); apron(f, 0); T = s.b["finger"]; c = controller(1.15); K_ = beat(int(T / .1), .1, lambda i, q: dict(roll=q, R=("t", .40, -.98, .62 + .04 * q, (-.55, -.75, .1)), L=mir(("t", .40, -.98, .62 - .04 * q, (-.55, -.75, .1))))); act(s, m, K_ + [(T, dict()), (T + .10, dict(roll=0, R=("l", 1.0, -.95, 3.05, (0, .1, 1), (0, -1, 0), "flat"))), (s.len, dict())], lean=8); hold(s, m, c, "L", (.38, -.20, .10), (38, 0, 0)); feel(s, m, (-9, "locked_in"))
-    act(s, f, [(0, dict(lean=3)), (T, dict(lean=14, nod=-3, L=("l", -.55, -1.3, 2.35, (0, -1, .1)))), (T + .15, dict(lean=5, nod=0)), (s.len, dict(lean=4))], R=("l", .9, -.4, 1.9, (0, -.6, -.6)), L=("l", -.6, -1.05, 2.3, (0, -1, .1))); feel(s, f, (-9, "weak_smile"), (T + .18, "uhoh"), chat=(.02, min(T + .1, s.b["cut"]))); pc(s, (1.0, -7.2, 4.5), (.95, -6.5, 4.4), (1.0, .9, 3.5), 38, faces=[(X, 1.7, 3.9), (2.3, 0, 3.9)])
+    room_for(); m = sit(s, "mom"); headset(s, m); f = stand("leo", 2.85, .25, -52); apron(f, 0); T = s.b["finger"]; c = controller(1.15); K_ = beat(int(T / .1), .1, lambda i, q: dict(roll=q, R=("t", .40, -.98, .62 + .04 * q, (-.55, -.75, .1)), L=mir(("t", .40, -.98, .62 - .04 * q, (-.55, -.75, .1))))); act(s, m, K_ + [(T, dict()), (T + .10, dict(roll=0, R=("l", 1.15, -.75, 3.85, (0, .1, 1), (0, -1, 0), "flat"))), (s.len, dict())], lean=8); hold(s, m, c, "L", (.38, -.20, .10), (38, 0, 0)); feel(s, m, (-9, "locked_in"))
+    act(s, f, [(0, dict(lean=3)), (T, dict(lean=14, nod=-3, L=("l", -.55, -1.3, 2.35, (0, -1, .1)))), (T + .15, dict(lean=5, nod=0)), (s.len, dict(lean=4))], R=("l", .9, -.4, 1.9, (0, -.6, -.6)), L=("l", -.6, -1.05, 2.3, (0, -1, .1))); feel(s, f, (-9, "weak_smile"), (T + .18, "uhoh"), chat=(.02, min(T + .1, s.b["cut"]))); pc(s, (1.0, -7.2, 4.5), (.95, -6.5, 4.4), (1.2, .9, 3.55), 36, faces=[(X, 1.7, 3.9), (2.3, 0, 3.9)])
 
 
 # ---------------------------------------------------------------- 9 Mom works
