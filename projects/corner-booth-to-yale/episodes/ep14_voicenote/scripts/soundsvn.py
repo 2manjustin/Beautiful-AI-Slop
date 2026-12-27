@@ -45,14 +45,6 @@ def sneaker_squeak():
     y = buf(.7)
     for s, d, f in ((0, .20, 2100), (.24, .11, 2600)): t = _t(d); x = np.sin(np.cumsum(TAU * (f + 500 * np.sin(np.pi * t / d) + 45 * np.sin(TAU * 71 * t)) / SR)); put(y, st(fades(np.tanh(x * 2) * .6 + .2 * filt(noise(R, len(t)), ("bp", f, 3.)), .012, .04)), s)
     return reverb(y, .18, .8)
-def crowd_laugh():      # nine voices, everyone "ha ha ha" at an own speed
-    y = buf(3.6)
-    for v in range(9):
-        s, p, f0, a = R.uniform(0, .45), R.uniform(.15, .85), R.uniform(150, 360), R.uniform(.5, 1.); per = R.uniform(.165, .215)
-        for k in range(int((3.1 - s) / per)):
-            if R.uniform() < .12: continue
-            d = per * .66; t = _t(d); f = f0 * (1.12 - .05 * (k % 6)); x = saw(f * (1 + .06 * np.exp(-t * 30))) * .8 + noise(R, len(t)) * .35 * np.exp(-t * 26); x = filt(x, ("bp", 850 + 250 * (v % 3), 1.5)) + .55 * filt(x, ("bp", 1350 + 200 * (v % 4), 2.2)) + .2 * filt(x, ("bp", 2800, 2.)); x = fades(x, .014, .05) * a * (.8 + .2 * np.cos(k)); put(y, np.stack([x * (1 - p), x * p], 1), s + k * per)
-    return reverb(y, .22, 1.)
 def chop_bang():      # forty kids drum with chopsticks, all together
     y = buf(4.); q = .20
     for i in range(18):
@@ -60,4 +52,4 @@ def chop_bang():      # forty kids drum with chopsticks, all together
         if i % 2 == 0: put(y, kick(1.), i * q); put(y, st(modes([(165, .06, 1), (330, .05, .6)], .25, R) * 1.4), i * q)
     return reverb(y, .20, .8)
 if __name__ == "__main__":
-    for n in "send_whoosh ping_rain phone_beep panic_beat pop_rain tack_thwack locker_creak hype_beat sneaker_squeak crowd_laugh chop_bang".split(): y = globals()[n](); y = y / max(1e-6, np.abs(y).max()) * .9; K.save(f"{B.O}/{n}.wav", y); print(n, round(len(y) / SR, 2), round(20 * np.log10(np.sqrt((y ** 2).mean())), 1), "nan" if np.isnan(y).any() else "")
+    for n in "send_whoosh ping_rain phone_beep panic_beat pop_rain tack_thwack locker_creak hype_beat sneaker_squeak chop_bang".split(): y = globals()[n](); y = y / max(1e-6, np.abs(y).max()) * .9; K.save(f"{B.O}/{n}.wav", y); print(n, round(len(y) / SR, 2), round(20 * np.log10(np.sqrt((y ** 2).mean())), 1), "nan" if np.isnan(y).any() else "")

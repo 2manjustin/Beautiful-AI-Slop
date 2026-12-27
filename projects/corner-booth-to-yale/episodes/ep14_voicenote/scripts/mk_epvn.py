@@ -27,7 +27,7 @@ SFX = [sx("send_whoosh", "a1+0.0", -3, "front"), sx("phone_ding", "a1.land+0.0",
        sx("panic_beat", "d1+0.0", -9, "music", until="e1-0.05"), sx("error_buzzer", "d1.red+0.0", -4, "front"), sx("pop_rain", "d2+0.05", -7, "front", until="d3.end"),
        sx("record_scratch", "e2.flinch+0.0", -6, "front"), sx("tack_thwack", "e3.tack+0.0", -1, "front"),
        sx("heart_thump", "f1+0.10", -6, until="f2.end"), sx("locker_creak", "f3+0.0", -5, "front"),
-       sx("hype_beat", "g1+0.0", -9, "music", until="g3.end"), sx("sneaker_squeak", "g1.slide+0.0", -7, "front"), sx("crowd_laugh", "g2+0.0", -8, until="g3.end"),
+       sx("hype_beat", "g1+0.0", -9, "music", until="g3.end"), sx("sneaker_squeak", "g1.slide+0.0", -7, "front"), sx("cheer", "g2+0.0", -8, until="g3.end"),
        sx("warm_chord", "h1+0.0", -8, "music", until="h2.end-0.2"),
        sx("ding_dong", "i1-0.22", -3, "front"), sx("ding_dong", "i1+0.18", -5, "front"), sx("ding_dong", "i1+0.56", -8, "front"), sx("chop_bang", "i1+0.0", -8, until="i3.end"), sx("slurp_own", "i3.sip+0.0", -2, "front")]
 HUD = [hud("UNSEND: EXPIRED", "red", "a1+0.0", "a2.end"), hud("SEEN BY: 14 / 40", "red", "b4+0.95", "b4.end"), hud("AURA: -5000", "red", "c1+0.0", "c3.end"), hud("BURYING: 40%...", "gold", "d2+0.0", "d3.end"), hud("AURA: -9999", "red", "e3.hit+0.0", "e3.end"),
