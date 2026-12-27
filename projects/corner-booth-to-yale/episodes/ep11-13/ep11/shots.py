@@ -132,15 +132,41 @@ def night_window(x0,x1,z0,z1,y,s,t0=0.,seed=2,every=.34,depth=1.2):
     return g
 # ---------------------------------------------------------------- shots 1 to 9
 def seat(s): f=CK.make("leo"); A.place(f,s.S["marks"]["booth4_leo"]); return f
-def a1(s):      # OPEN NEW YEAR'S EVE flashes in the window; whips away at the end
-    import neon; neon.sign_shot(s,(("OPEN",2.1,.56,0,.60,"gold"),("NEW YEAR'S",2.75,.42,0,-.08,"red"),("EVE",1.35,.42,0,-.68,"red")),"gold")
-def a2(s):      # Leo up to his chin in white bags, the laptop in front of them flashes 2% BATTERY
-    f=seat(s); g,sp=lap("batt2a",at_=(.12,-.62,TZ),rot=0,open=100,pics=("batt2b",)); blink(s,sp,"batt2a","batt2b"); g.scale=(1.12,)*3; A.upd(); base=A.snap(f)
-    for t,l,z in ((0,-2,14),(.12,-6,-6),(.45,-4,8),(.8,-6,-6),(1.2,-4,6),(1.6,-5,-4)): A.load(f,base); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(-6,0,z); s.pose(f,t)
-    s.face(f,-9,"terrified_shout"); s.face(f,.5,"exhausted"); s.face(f,.95,"terrified_shout")
-    P=[(-1.45,-.35,TZ),(1.65,-.35,TZ),(-.80,.62,TZ),(.12,.66,TZ),(1.04,.62,TZ),(-1.55,.45,TZ),(1.75,.45,TZ),(-1.5,-.2,TZ+.93),(1.65,-.2,TZ+.93),(-.82,.66,TZ+.93),(1.06,.66,TZ+.93),(-1.75,.6,TZ+.93),(1.95,.6,TZ+.93),(-1.70,.35,TZ+1.86),(1.95,.35,TZ+1.86),(-1.95,.9,TZ+1.86),(2.15,.9,TZ+1.86),(.12,.70,TZ+.93),(-.86,.95,TZ+1.86),(1.10,.95,TZ+1.86)]
-    O=rows(P,s=.80,seed=6); [s.hooks.append(drop(o,t0,(p[0]*1.1,p[1],p[2]+2.4),p,28,(20,30,40),.06,(0,0,8))) for o,p,t0 in ((O[13],P[13],.05),(O[14],P[14],.25),(O[15],P[15],.45))]
-    eye=(.3,-7,4.4); s.light(eye,(.12,.9,3.3),[(.12,1.7,3.9)]); s.camk(0,(.40,-5.9,4.5),(.12,.6,2.55),38); s.camk(1.4,(.22,-5.1,4.3),(.12,.6,2.58),38)      # aimed low: BATTERY stays above the caption
+FACE_="disbelief"
+OP=dict(a1=0.,a2=24/30,b1=59/30)      # the first three shots are one scene: second of the scene at which each starts
+def blank(O):
+    """paper bags without their slips and stamps: the laptop is the only text of the opening"""
+    [setattr(q,"hide_render",True) or setattr(q,"hide_viewport",q.type=="MESH") for o in O for q in o.children_recursive if any(k in q.name for k in ("_slip","_sl","_stp","_stamp","_st","_txt"))]
+    rd=FS.pmat("op_red","#C8202A",.6,.1)
+    for o in O:      # a red seal and red cord handles: takeout, without a word
+        E.cyl("op_seal",.17,.03,(0,-.43,.52),rd,o,rot=(rad(90),0,0),seg=26,bevel=.008)
+        PA.tube("op_h",[(.20*math.cos(a),-.05,1.20+.26*math.sin(a)) for a in [math.pi*q/10 for q in range(11)]],[.022]*11,rd,o,11,6)
+def buried(s,k,pic,pics=()):
+    """New Year's Eve at Booth Four: takeout bags rain on Leo, his laptop dies in front of him. Face and laptop in every picture"""
+    t0=OP[k]; f=seat(s); g,sp=lap(pic,at_=(.12,-.30,TZ),rot=0,open=104,pics=pics); pics and blink(s,sp,pic,pics[0],.50,.34); hide("pen","banner","yale"); A.upd(); base=A.snap(f)
+    HIT=(-.07,.52,1.15)      # bags that bounce off his head
+    K_=[(-.3,3,-6,0),(HIT[0]+.03,16,10,3),(HIT[0]+.28,2,-8,0),(HIT[1]+.03,17,-10,-3),(HIT[1]+.28,2,9,0),(HIT[2]+.03,15,8,2),(HIT[2]+.30,3,-4,0),(2.0,5,4,0),(3.2,4,-5,0),(4.4,6,4,0),(6,5,-3,0)]
+    for t,l,z,r in K_: A.load(f,base); f.torso.rotation_euler.x=rad(l*.6); f.head.rotation_euler=RD(l*.7-5,r*2,z); A.upd(); u=min(1,max(0,(t-.1)/.8)); [hand(f,q,V(.12+x*1.29,.12,TZ+.42),(-x*.7,-.6,.2)) for q,x in (("R",1),("L",-1))]; s.pose(f,t-t0)
+    B=TZ-.6; P=[(-1.42,-.95,TZ,-9),(1.66,-.95,TZ,-9),(-1.50,.75,TZ,-9),(1.74,.75,TZ,-9),(-1.55,.95,TZ+.93,-9),(1.80,.95,TZ+.93,.02)]      # x, y, z, second it lands (-9: lies there already)
+    P+=[(-1.55+.80*q,2.78,B+.93*r,-9 if r<3 else .04+.24*(r-3)+.08*((q*3)%5)) for r in range(6) for q in range(5) if not (r>=5 and q%2)]      # the wall behind him grows
+    P+=[(-1.50,1.05,TZ+1.86,.30),(1.76,1.05,TZ+1.86,.52),(-1.46,1.15,TZ+2.79,.95),(1.72,1.15,TZ+2.79,1.15),(-1.38,-.95,TZ+.93,.75),(1.62,-.95,TZ+.93,1.0)]
+    O=rows([p[:3] for p in P],s=.80,seed=6); blank(O)
+    for o,p in zip(O,P):
+        if p[3]>-5: s.hooks.append((lambda go:lambda t:go(t+t0))(drop(o,p[3]-.30,(p[0]*.96,p[1],p[2]+3.2),p[:3],30,(30,20,60),.06,(0,0,random.Random(p[0]).uniform(-14,14)))))
+    H=rows([(0,0,0)]*len(HIT),s=.78,seed=11,name="hb"); blank(H)
+    def rain(t):
+        A.upd(); t=t+t0; top=f.head.matrix_world@V(0,0,f.CH*0+1.55)
+        for i,(o,h) in enumerate(zip(H,HIT)):
+            x=(-1,1,-1)[i]; u=t-h
+            if u<0: o.location=top+V(.10*x,0,-15*u+4*u*u); o.rotation_euler=RD(40*u,60*u*x,20)
+            else: o.location=V(.12+x*(.10+2.6*u),1.55-1.2*u,4.95+2.6*u-13*u*u); o.rotation_euler=RD(-80*u,170*u*x,20)
+            o.location.z=max(o.location.z,-3)
+    s.hooks.append(rain); eye=(.3,-6,4.4); s.light(eye,(.12,.9,3.3),[(.12,1.7,3.9)])
+    return f
+def a1(s):      # first picture: bags hit his head, he screams behind the dying laptop
+    f=buried(s,"a1","batt2a",("batt2b",)); s.face(f,-9,FACE_); s.camk(0,(.22,-3.9,4.05),(.12,1.0,3.25),36); s.camk(.8,(.22,-4.2,4.1),(.12,1.0,3.22),36)
+def a2(s):      # the wall of bags closes in around his face
+    f=buried(s,"a2","batt2a",("batt2b",)); s.face(f,-9,"disbelief"); s.face(f,.55,"frantic"); s.face(f,.90,"disbelief"); s.camk(0,(.22,-4.2,4.1),(.12,1.0,3.22),36); s.camk(1.2,(.20,-4.9,4.25),(.12,1.0,3.25),36)
 def b3(s):      # the wall of white bags comes down on Booth Four, fireworks in the window
     f=seat(s); g,sp=lap("batt2a",rot=180); night_window(1.62,4.3,2.7,6.3,3.35,s,0.); A.upd(); base=A.snap(f)
     for t,l,a in ((0,4,0),(.18,-6,1),(.50,-10,1),(.9,-6,1),(1.4,-4,1)):
@@ -154,10 +180,8 @@ def b2(s):      # friends partying on the phone in his hand
     f=seat(s); p=K.get("phone",id="ph",picture=SCR%"party"); p.scale=(1.5,)*3; f.torso.rotation_euler.x=rad(4); f.head.rotation_euler=RD(12,0,-4)
     for t,z in ((0,.0),(1.8,.05)): hand(f,"R",V(.66,.64,2.32+z),(-.5,-.2,.8),(.8,-.2,.2)); hand(f,"L",loc(f,-.95,-1.05,2.0),(0,-1,0)); s.pose(f,t)
     s.hooks.append(lambda t:(setattr(p,"location",V(.16,.36,2.02+.05*sm(t/1.8))),setattr(p,"rotation_euler",RD(-6,0,-3)))); s.face(f,-9,"sad",None,(0,-2)); eye=(.2,-5,4); s.light(eye,(.15,1.2,3.4),[(.15,1.9,3.9)]); s.camk(0,(.25,-3.0,3.5),(.15,1,3.35),46); s.camk(1.6,(.2,-2.3,3.35),(.15,1,3.2),46)
-def b1(s):      # YALE SCHOLARSHIP CLOSES 12:00 AM under fifty bags; the printer keeps going
-    g,sp=lap("closes",at_=(.15,.80,TZ)); P=[(-1.35,.35,TZ),(1.65,.35,TZ),(-1.45,-.45,TZ),(1.75,-.45,TZ),(-.75,-.75,TZ),(.15,-.85,TZ),(1.05,-.75,TZ),(-1.35,.1,TZ+.93),(1.65,.1,TZ+.93),(-.8,-.7,TZ+.93),(.15,-.8,TZ+.93),(1.1,-.7,TZ+.93),(-1.0,-.45,TZ+1.86),(-.1,-.6,TZ+1.86),(.75,-.55,TZ+1.86),(1.55,-.35,TZ+1.86),(-.5,-.5,TZ+2.79),(.45,-.5,TZ+2.79),(1.25,-.45,TZ+2.79),(-1.35,1.02,TZ),(1.72,1.05,TZ)]
-    P=[(*p,180) for p in P]; O=rows(P,s=.80,seed=8); [s.hooks.append(drop(o,t0,(p[0],p[1],p[2]+2.6),p[:3],26,(20,15,220),.06,(0,0,188))) for o,p,t0 in ((O[17],P[17],.25),(O[16],P[16],.65),(O[20],P[20],1.05))]
-    eye=(.2,5.2,4.4); s.light(eye,(.15,.2,2.8),[(.15,.3,2.4)]); s.camk(0,(.45,4.45,3.7),(.15,.5,2.95),40); s.camk(3.0,(.25,3.7,3.35),(.15,.5,2.70),40)
+def b1(s):      # YALE SCHOLARSHIP CLOSES 12:00 AM, his face right above it between the bags
+    f=buried(s,"b1","closes"); s.face(f,-9,"uhoh",None,(0,-2)); s.face(f,1.75,"disbelief"); s.face(f,2.7,"exhausted",None,(0,-2)); s.camk(0,(.20,-3.7,3.75),(.12,.8,3.05),40); s.camk(3.7,(.15,-3.2,3.6),(.12,.8,3.0),41)
 MP=(-9.35,3.05); LP=(-11.7,1.35)
 def pair(s):
     f=CK.make("leo"); A.place(f,dict(pos=(LP[0],LP[1],0),rot=82,seated=False)); m=CK.make("mei"); A.place(m,dict(pos=(MP[0],MP[1],.55),rot=38,seated=False)); SK.block("stool_box",(1.5,1.3,.55),(MP[0],MP[1],.275),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.05); specs(m); return f,m
@@ -376,6 +400,6 @@ def i4(s):      # from high above in front: the road races away under him
     flat_on_glass(s,C,f,d,.15); talk(s,f,"disbelief","1110"); s.light((X(1.15)-9,-34,7),(X(1.15),-28,3)); drive(s,C,f,d,X,24,((-9,-4,9,420),(-5,-6,3.4,80)))
     for i in range(14): t=i*.17; x=X(t); q=.12*math.sin(t*13); s.C.append((t,V(x-8.6+1.2*t,RY-2.6+q,10.6-.5*t),V(x-1.2,RY+.1+q,2.5),32))
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v)}
-KIND=dict(a1=None,f1="kitchen",f3="kitchen",f2="street",g1="street",g2="street",g3="street",h1="street",h2="street",h3="street",h5="street",i1="street",i2="street",i3="street",i4="street")
+KIND=dict(f1="kitchen",f3="kitchen",f2="street",g1="street",g2="street",g3="street",h1="street",h2="street",h3="street",h5="street",i1="street",i2="street",i3="street",i4="street")
 if __name__=="__main__":
     n,fr=sys.argv[1],[int(x) for x in sys.argv[2].split(",")]; pct=int(sys.argv[3]) if len(sys.argv)>3 else 60; s=Shot(KIND.get(n,"room")); s.len=plan.info(n)[0]/plan.FPS; s.off,s.b=plan.info(n)[1:]; ALL[n](s); s.render(n,fr,pct)

@@ -105,8 +105,36 @@ def hatch(s,x,y,rot,driver=True):
 LX=1.9
 # ---------------------------------------------------------------- shots
 def outside_leo(s,x=1.0,y=-24,rot=0): f=CK.make("leo"); A.place(f,dict(pos=(x,y,.04),rot=rot,seated=False)); cap(f); return f
-def a1(s):      # SNOW DAY - STILL OPEN flashes in the window, grey blizzard morning behind it; whips away at the end
-    import neon; neon.sign_shot(s,(("SNOW DAY",2.75,.56,0,.50,"red"),("STILL OPEN",2.75,.50,0,-.42,"blue")),"blue"); day_window()
+def zs(o): return [o,*o.children_recursive]
+OP=dict(a1=0.,a2=41/30)      # the first two shots are one scene: second of the scene at which each starts
+def snowed(s,k):
+    """in front of the lit OPEN sign: he stands in snow to his waist, more comes down on his head, then the shovel hits him. Face and sign in every picture"""
+    t0=OP[k]; lot(s,hz=(2.25,-14.9)); hide("front_name"); X,Y=.15,-18.2; f=outside_leo(s,X,Y,0); m=SN(); r=random.Random(4); T=OP["a2"]+s.b.get("hit",.18); HIT=(-.05,.62)
+    for x,y,rx,ry,rz in ((X-1.5,Y-.85,1.6,.9,2.30),(X+1.6,Y-.85,1.6,.9,2.15),(X,Y-1.20,1.5,.75,2.00),(X-2.9,Y-.4,1.8,1.3,2.1),(X+3.0,Y-.4,1.9,1.3,1.9)): o=E.sphere("mound",1,(x,y,0),m,None,seg=28); o.scale=(rx,ry,rz)
+    q=shovel(); K_=[(-.4,2,0),(HIT[0]+.04,15,8),(HIT[0]+.26,0,-8),(HIT[1]+.04,17,-8),(HIT[1]+.26,0,8),(T-.16,3,10),(T-.02,2,12),(T+.08,-15,-4),(T+.26,-7,4),(T+.9,-5,5),(6,-4,4)]
+    for t,l,z in K_:
+        A.zero(f); f.torso.rotation_euler.x=rad(l*.6); f.head.rotation_euler=RD(l*.6-4,0,z); A.upd(); w=1 if round(t*10)%2 else -1
+        for h,x in (("R",1),("L",-1)):
+            if t<T: hand(f,h,loc(f,x*1.28,-.95,3.05+.16*w*x),(-x*.3,-.5,.8))
+            else: hand(f,h,loc(f,1.22,-1.10,2.50) if x>0 else loc(f,-1.0,-1.05,2.75),(-x*.5,-.8,.2))
+        s.pose(f,t-t0)
+    # snow from the awning: lumps that burst on his head, and a cap of snow that stays there
+    C=[E.sphere("cap12",1,(0,0,0),m,None,seg=20) for _ in range(4)]; L=[[(E.sphere("lump12",1,(0,0,-9),m,None,seg=16),r.uniform(-1,1),r.uniform(-1,1),r.uniform(.4,1),r.uniform(.10,.24)) for _ in range(15)] for _ in HIT]
+    def go(t):
+        A.upd(); t=t+t0; H=f.head.matrix_world; top=H@V(0,0,1.50); n=sum(t>h for h in HIT)
+        for o,(x,y,z,a) in zip(C,((-.30,-.05,0,.40),(.28,.02,.03,.42),(0,-.18,.10,.46),(.02,.10,.20,.40))): k=.62+.22*n; o.location=H@V(x,y,1.44+z*k); o.scale=(a*k*1.15,a*k,a*k*.62)
+        for h,P in zip(HIT,L):
+            u=t-h
+            for o,x,y,v,a in P:
+                if u<0: o.location=top+V(x*.45,y*.35,-9*u+v*.7); o.scale=(a*1.5,a*1.3,a*1.2)
+                else: o.location=top+V(x*(.45+2.6*u),y*(.35+1.8*u)-.6*u,v*.35+2.4*v*u-10*u*u); o.scale=(a*max(.01,1.3-u),)*3
+                o.hide_render=o.hide_viewport=u<-.5 or u>.95
+        u=sm((t-T+.16)/.16); q.location=loc(f,mix(6.4,1.92,u),mix(-1.9,-1.22,u),mix(2.9,2.42,u)); q.rotation_euler=RD(0,mix(80,93,u)+(6*math.exp(-(t-T)*6)*math.sin((t-T)*30) if t>T else 0),0); [setattr(z,"hide_render",t<T-.17) or setattr(z,"hide_viewport",t<T-.17) for z in zs(q) if z.type=="MESH"]
+    s.hooks.append(go); eye=(.3,-26,3.8); s.light(eye,(X,Y,3)); s.face_light(f,eye,70); return f
+def a1(s):      # first picture: snow bursts on his head under the lit OPEN sign
+    f=snowed(s,"a1"); s.face(f,-9,"disbelief"); s.camk(0,(.45,-23.6,3.7),(.86,-18,3.55),33); s.camk(1.4,(.45,-24.1,3.75),(.86,-18,3.55),33)
+def a2(s):      # the red shovel slams into his chest
+    T=s.b.get("hit",.18); f=snowed(s,"a2"); s.face(f,-9,"disbelief"); s.face(f,T-.03,"terrified"); s.face(f,T+.42,"disbelief"); s.camk(0,(.45,-24.1,3.75),(.86,-18,3.55),33); s.camk(1.2,(.42,-24.7,3.8),(.82,-18,3.5),33)
 def b3(s):      # Mom throws the red shovel and the sixty cards onto Leo's lap
     f=CK.make("leo"); A.place(f,dict(pos=(1.25,-1.0,0),rot=-28,seated=True,seat=1.15)); SK.block("stool",(1.5,1.3,1.1),(1.25,-1.0,.55),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.06); m=CK.make("mom"); A.place(m,dict(pos=(-1.75,-.7,0),rot=52,seated=False)); q=shovel(); q.scale=(.86,)*3; T=s.b.get("throw",.75); g=cards((0,0,-90),30,0); hold=lambda u:(loc(m,.30,-1.25+.20*max(0,-u)-.40*max(0,u),2.70+.1*u),eul(0,20,40))      # she really holds the shaft until it flies
     for t,u in ((0,-.4),(T-.10,-.7),(T+.06,1),(T+.35,.9),(T+.8,.2),(4,.1)):
@@ -118,7 +146,7 @@ def b3(s):      # Mom throws the red shovel and the sixty cards onto Leo's lap
         u=max(0,min(1,(t-T)/.24)); p=a0.lerp(a1,u) if t>=T else (fist(m,"R")+fist(m,"L"))/2-eul(0,20,40)@V(0,0,.05); p.z+=.7*math.sin(math.pi*u); p.y-=.45*math.sin(math.pi*u); k=math.exp(-(t-T-.24)*7)*math.sin((t-T-.24)*30) if t>T+.24 else 0; q.location=p+V(0,0,.05*k); q.rotation_euler=RD(0,mix(20,-6,u)+4*k+40*math.sin(math.pi*u),mix(40,-28,u))
         v=max(0,min(1,(t-T-.45)/.26)); z=c1+V(-2.2*(1-v),-.6*(1-v),2.4*(1-v)**1.0+.5*math.sin(math.pi*v)); g.location=z if t>T+.30 else V(0,0,-90); g.rotation_euler=RD(-30*(1-v),20*(1-v),-28)
     s.hooks.append(go); s.face(m,-9,"deadpan"); s.face(f,-9,"exhausted"); s.face(f,T+.1,"terrified_shout"); s.face(f,T+.8,"disbelief"); eye=(0,-8,4); s.light(eye,(0,-1,3),[(-1.7,-.8,3.9),(1.2,-1.1,3.5)]); s.camk(0,(-.1,-9.6,3.9),(-.15,-1,2.75),34); s.camk(2.2,(.05,-8.6,3.8),(-.1,-1,2.75),34)
-def a2(s):      # the red shovel slams into his chest in the blizzard
+def _a2_old(s):      # until 27 Dec: the shovel in front of the whole shop
     lot(s); f=outside_leo(s,0,-24); T=s.b.get("hit",.18); q=shovel(); base=V(0,-24,0)
     for t,l,h in ((0,3,10),(T-.03,3,10),(T+.08,-16,-14),(T+.25,-8,4),(T+.9,-5,6),(2.6,-4,6)):
         A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler.x=rad(h); A.upd()
@@ -287,6 +315,6 @@ def i2(s):      # the same red shovel, the blade flat into his face
     def go(t): Q,L_=sho(t); grip(q,Q,L_,(0,0,0))
     s.hooks.append(go); talk(s,m,"deadpan","1209"); s.face(f,-9,"exhausted"); s.face(f,.5,"disbelief"); s.face(f,T-.22,"terrified"); eye=(0,-9.6,4); s.light(eye,(0,-2.6,3.2),[(-1.4,-2.9,3.8),(1.3,-3.0,4)]); s.camk(0,(.2,-12.6,4.1),(.05,-2.6,2.95),37); s.camk(5,(.3,-11.8,4.0),(.22,-2.6,3.0),37)
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__==__name__}
-KIND={k:"street" for k in ALL}; KIND.update(a1=None,b3="room",h1="room",h2="room",i2="room")
+KIND={k:"street" for k in ALL}; KIND.update(b3="room",h1="room",h2="room",i2="room")
 if __name__=="__main__":
     n,fr=sys.argv[1],[int(x) for x in sys.argv[2].split(",")]; pct=int(sys.argv[3]) if len(sys.argv)>3 else 60; s=Shot(KIND.get(n,"room")); s.len=plan.info(n)[0]/plan.FPS; s.off,s.b=plan.info(n)[1:]; ALL[n](s); s.render(n,fr,pct)

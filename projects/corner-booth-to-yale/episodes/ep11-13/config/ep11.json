@@ -31,13 +31,14 @@
    "id": "a1",
    "beat": "01 Hook",
    "frames": 24,
-   "visual": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
-   "room": "counter",
+   "visual": "First picture: Leo, horrified, behind the laptop with 2% BATTERY while white takeout bags rain down on him.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
    "camera": false,
-   "prompt": "Extreme close-up: the gold and red OPEN NEW YEAR'S EVE window sign flashes; whip-pan.",
-   "beats": {
-    "whip": 0.7
-   },
+   "prompt": "First picture: Leo, horrified, behind the laptop with 2% BATTERY while white takeout bags rain down on him.",
+   "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/a1/graded",
     "tests": [
@@ -49,13 +50,13 @@
    "id": "a2",
    "beat": "01 Hook",
    "frames": 35,
-   "visual": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
-   "room": "counter",
+   "visual": "The bags pile up to his neck, the laptop flashes red 2% BATTERY.",
+   "room": "booth4",
    "who": [
     "leo"
    ],
    "camera": false,
-   "prompt": "Leo up to his neck in white takeout bags, the laptop flashes red 2% BATTERY.",
+   "prompt": "The bags pile up to his neck, the laptop flashes red 2% BATTERY.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/a2/graded",
@@ -68,12 +69,12 @@
    "id": "b1",
    "beat": "02 Stakes",
    "frames": 112,
-   "visual": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
+   "visual": "Leo between the bags over the laptop: YALE SCHOLARSHIP CLOSES 12:00 AM.",
    "room": "booth4",
    "who": [
-    "listener"
+    "leo"
    ],
-   "prompt": "Laptop: YALE SCHOLARSHIP CLOSES 12:00 AM, buried under white takeout bags.",
+   "prompt": "Leo between the bags over the laptop: YALE SCHOLARSHIP CLOSES 12:00 AM.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/b1/graded",
@@ -645,23 +646,16 @@
  "cut_in": {},
  "sfx": [
   {
-   "sound": "party_horn",
+   "sound": "thwap",
    "at": "a1+0.0",
-   "gain": -5,
-   "bus": "front",
-   "until": "a1.whip"
-  },
-  {
-   "sound": "cash_slap",
-   "at": "a1.whip-0.02",
-   "gain": -2,
+   "gain": -3,
    "bus": "front"
   },
   {
-   "sound": "whoosh",
-   "at": "a1.whip-0.06",
-   "gain": -9,
-   "bus": "sfx"
+   "sound": "bags_crash",
+   "at": "a1+0.12",
+   "gain": -6,
+   "bus": "front"
   },
   {
    "sound": "batt_beep",
@@ -911,19 +905,9 @@
  "music_mute_windows": [],
  "hud_states": [
   {
-   "title": "DEC 31 // 2% BATTERY",
-   "color": "red",
-   "from": "a1+0.0",
-   "to": "a2.end",
-   "xy": [
-    0.5,
-    0.16
-   ]
-  },
-  {
    "title": "CLOCK: 11:55 PM // BAGS: 0/50",
    "color": "red",
-   "from": "b1+0.0",
+   "from": "b1+1.1",
    "to": "b3.end",
    "xy": [
     0.5,

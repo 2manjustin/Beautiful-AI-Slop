@@ -31,18 +31,20 @@
    "id": "a1",
    "beat": "01 Hook",
    "frames": 41,
-   "visual": "Extreme close-up: the red and blue SNOW DAY, STILL OPEN window sign flashes in a blizzard; whip-pan.",
-   "prompt": "Extreme close-up: the red and blue SNOW DAY, STILL OPEN window sign flashes in a blizzard; whip-pan.",
-   "beats": {
-    "whip": 1.267
-   },
+   "visual": "First picture: Leo stuck to his chest in snow in front of the glowing OPEN sign, a load of snow bursts on his head.",
+   "prompt": "First picture: Leo stuck to his chest in snow in front of the glowing OPEN sign, a load of snow bursts on his head.",
+   "beats": {},
    "pictures": {
     "final": "/tmp/e12/film/a1/graded",
     "tests": [
      "/tmp/e12/film/a1"
     ]
    },
-   "room": "street"
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
   },
   {
    "id": "a2",
@@ -509,16 +511,11 @@
  ],
  "sfx": [
   {
-   "sound": "phone_ding",
+   "sound": "slush_splash",
    "at": "a1+0.0",
-   "gain": -4,
-   "bus": "front"
-  },
-  {
-   "sound": "whoosh",
-   "at": "a1.whip-0.06",
-   "gain": -8,
-   "bus": "sfx"
+   "gain": -5,
+   "bus": "front",
+   "until": "a1.end"
   },
   {
    "sound": "shovel_clang",
@@ -691,20 +688,20 @@
  "music_mute_windows": [],
  "hud_states": [
   {
-   "title": "TEMP: 11°F // OPEN",
-   "color": "red",
-   "from": "a1+0.0",
-   "to": "a2.end",
+   "title": "LOT: 0% // CARDS: 0/60",
+   "color": "cyan",
+   "from": "b1+0.5",
+   "to": "b3.end",
    "xy": [
     0.5,
     0.16
    ]
   },
   {
-   "title": "LOT: 0% // CARDS: 0/60",
-   "color": "cyan",
-   "from": "b1+0.0",
-   "to": "b3.end",
+   "title": "TEMP: 11°F // OPEN",
+   "color": "red",
+   "from": "c1+0.0",
+   "to": "c1.end",
    "xy": [
     0.5,
     0.16

@@ -63,16 +63,24 @@ def clear(s,x0,x1,y0,y1,z1=3.6):
     s.hooks.append(lambda t:[(setattr(o,"hide_render",True),setattr(o,"hide_viewport",True)) for o in H])      # the light rig shows hidden furniture again, so this runs for every picture
 def aim_head(f,x,z): f.head.rotation_euler=RD(x,0,z)
 def fist(f,q): return f.props["hand"+q].matrix_world.translation.copy()
-def a2(s):      # the freezer door swings open: twelve red envelopes in a block of ice, Auntie gasps
-    cold(s); g=ice(s=1.18); SK.block("c_tab",(3.4,1.5,.14),(0,1.05,1.66),FS.pmat("s13_shelf","#6F8596"),None,.03); g.location=(0,1.0,1.73); g.rotation_euler.z=math.pi; T=.16; st=FS.pmat("s13_door","#9FB1BF",.32,.3,metallic=.35); Y=-2.2
-    [SK.block("c_fr",a,b,st,None,.04) for a,b in (((2.4,.3,7.2),(-3.05,Y,3.5)),((2.4,.3,7.2),(3.05,Y,3.5)),((3.8,.3,1.3),(0,Y,6.5)))]; D=SK.empty("dr",(-1.85,Y-.05,0)); SK.block("c_door",(3.7,.22,5.8),(1.85,0,2.95),st,D,.06); SK.block("c_hand",(.16,.20,1.0),(3.35,.2,2.9),FS.pmat("s13_shelf","#6F8596"),D,.05)
-    SK.block("k_wall",(14,.2,9),(0,-8.5,4),FS.pmat("s13_kw","#E7C99B",.7,.05),None,0); SK.block("k_fl",(14,7,.1),(0,-5.8,-.05),FS.pmat("s13_kf","#A9613C",.5,.1),None,0); [SK.block("k_t",(.05,.05,9),(x*1.1,-8.38,4),FS.pmat("s13_kt","#C9A878",.7,0),None,0) for x in range(-5,6)]; P5.lamp("k_l","AREA",(1.6,-2.9,6.6),420,(1,.80,.55),1.6,(0,-4.2,3.4))
-    d=CK.make("auntie"); A.place(d,dict(pos=(.15,-4.0,0),rot=180,seated=False))
-    for t,l,k in ((0,6,0),(T+.25,10,0),(T+.45,-9,1),(T+.7,-5,1),(1.3,4,1),(2.6,8,1)): A.zero(d); d.torso.rotation_euler.x=rad(l); d.head.rotation_euler.x=rad(-l*.4); A.upd(); [hand(d,q,loc(d,x*(.62 if k else 1.1),-1.0 if k else -.6,3.05 if k else 2.0),(-x*.6,-.2,.8),(x,-.4,0)) for q,x in (("R",1),("L",-1))]; s.pose(d,t)
-    s.hooks.append(lambda t:setattr(D,"rotation_euler",(0,0,-rad(112*(1-(1-min(1,max(0,t-T)/.42))**3))))); s.face(d,-9,"confused"); s.face(d,T+.34,"terrified_shout"); P5.lamp("ic","AREA",(.8,4.6,4.4),70,(.85,.94,1),1.2,(0,1,2.3))
-    s.camk(0,(.25,5.0,3.25),(0,.8,2.55),36); s.camk(.55,(.2,4.7,3.35),(0,.4,2.85),36); s.camk(2.4,(.12,3.9,3.3),(0,.4,2.82),36)
-def a1(s):      # LUNAR NEW YEAR BANQUET flashes in the window; whips away at the end
-    import neon; neon.sign_shot(s,(("LUNAR",2.0,.50,0,.62,"red"),("NEW YEAR",2.7,.44,0,0,"red"),("BANQUET",2.6,.46,0,-.62,"gold")),"gold")
+OP=dict(a1=0.,a2=29/30)      # the first two shots are one scene: second of the scene at which each starts
+def taxed(s,k):
+    """banquet night: he hugs his red envelopes full of cash, Mom pulls one out of the bundle. Both faces and the envelopes in every picture"""
+    t0=OP[k]; clear(s,-8.8,-3.4,-8.5,-2.4); lanterns([(-8.4,-.8,5.6,1.1),(-6.3,-.4,6.1,1.),(-4.3,-.8,5.5,1.1)]); X,Y=-5.75,-4.6; T=1.18
+    f=CK.make("leo"); A.place(f,dict(pos=(X,Y,0),rot=-6,seated=False)); m=CK.make("mom"); A.place(m,dict(pos=(X-1.95,Y-.35,0),rot=48,seated=False)); G=fan("op",11,1.02,1.25,None,52); gr=FS.pmat("s13_bill","#3E8E4A",.7,.1); lt=FS.pmat("s13_bill2","#A9D8A0",.7,.1); e=env("tug","env",1.02)
+    def cash(o,s_): SK.block("bill",(.34*s_,.012,.34*s_),(0,.012,.86*s_),gr,o,.004); E.cyl("bill_c",.09*s_,.014,(0,.004,.93*s_),lt,o,rot=(rad(90),0,0),seg=20)
+    [cash(o,1.02) for o in list(G.children)[::2]]; cash(e,1.02)
+    tug=lambda t: .16*math.sin(t*13)*(t<T)      # + = towards Mom
+    for q in range(34):
+        t=-.2+q*.08; u=tug(t); w=sm((t-T)/.16); A.zero(f); f.torso.rotation_euler=RD(5-12*w*(1-sm((t-T-.2)/.4)),0,10*u*6-6*w); f.head.rotation_euler=RD(-2,0,20-10*w); A.upd(); hand(f,"R",loc(f,.66,-1.05,2.35),(-.7,-.5,.2)); hand(f,"L",loc(f,-.66+.0*u,-1.10,2.45),(.7,-.5,.2)); s.pose(f,t-t0)
+        A.zero(m); m.torso.rotation_euler=RD(4-6*w,0,-8*u*6+10*w); m.head.rotation_euler=RD(0,0,6); A.upd(); p=V(X-.98-u-.50*w,Y-1.22-.30*w,3.42-.42*w); hand(m,"L",p,(.8,-.5,.1)); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.6,-.4)); s.pose(m,t-t0)
+    def go(t):
+        A.upd(); t=t+t0; w=sm((t-T)/.16); c=(fist(f,"R")+fist(f,"L"))/2; G.location=c+V(.05,-.10,-.30); G.rotation_euler=RD(-6,0,-6); h=fist(m,"L"); e.location=h+V(.20*(1-w)+.02,-.12,-.80*(1-w)-.42*w); e.rotation_euler=RD(-4,-26*(1-w)+6*w,0)
+    s.hooks.append(go); s.face(m,-9,"satisfied"); eye=(-5.8,-11.5,3.9); s.light(eye,(X,Y,3.4),[(X,Y,3.9),(X-1.9,Y,3.8)]); return f,m
+def a1(s):      # first picture: Mom has one of his envelopes by the corner already
+    f,m=taxed(s,"a1"); s.face(f,-9,"disbelief"); s.camk(0,(-6.3,-10.3,3.75),(-6.42,-4.6,3.18),33); s.camk(1.0,(-6.3,-10.0,3.7),(-6.42,-4.6,3.2),33)
+def a2(s):      # she has it, he clutches the rest
+    f,m=taxed(s,"a2"); s.face(f,-9,"disbelief"); s.face(f,.24,"terrified"); s.face(f,.75,"disbelief"); s.camk(0,(-6.3,-10.0,3.7),(-6.42,-4.6,3.2),33); s.camk(1.4,(-6.4,-9.95,3.68),(-6.62,-4.6,3.2),32)
 def b2(s):      # classmates show their holiday cash on the phone in his hand
     f=seat(s); p=K.get("phone",id="ph",picture=SCR%"cash"); p.scale=(1.5,)*3; f.torso.rotation_euler.x=rad(4); f.head.rotation_euler=RD(12,0,-4)
     for t,z in ((0,.0),(1.8,.05)): h11.hand(f,"R",V(.66,.64,2.32+z),(-.5,-.2,.8),(.8,-.2,.2)); h11.hand(f,"L",loc(f,-.95,-1.05,2.0),(0,-1,0)); s.pose(f,t)
@@ -109,7 +117,10 @@ def lamp(at,to,e,size=1.6,col=(1,.93,.84)):
     l=bpy.data.lights.new("fill13","AREA"); l.energy=e; l.size=size; l.color=col; o=bpy.data.objects.new("fill13",l); bpy.context.scene.collection.objects.link(o); o.location=at; o.rotation_mode="QUATERNION"; o.rotation_quaternion=(V(*to)-V(*at)).to_track_quat("-Z","Y"); return o
 def b1(s):      # behind the register: FAFSA, due 11:59 PM, 12 percent
     [setattr(o,"hide_render",True) or setattr(o,"hide_viewport",True) for o in bpy.data.objects if o.name.startswith(("kit_soffit","hood"))]      # hangs right in front of the lens here
-    g,sp=lap("fafsa12a",at_=(-10.95,.55,CT),rot=-90,pics=("fafsa12b",),open=106); blink(s,sp,"fafsa12a","fafsa12b",.46,.30); lanterns([(-8.2,-.7,4.4,.8),(-7.8,1.9,4.6,.8)]); eye=(-12.7,.55,3.5); s.light(eye,(-10.9,.55,2.7),[(-11,.55,2.7)]); s.camk(0,(-12.95,.75,3.55),(-10.9,.55,2.72),33); s.camk(1.6,(-12.75,.62,3.45),(-10.9,.55,2.72),34)
+    f=CK.make("leo"); A.place(f,dict(pos=(-9.55,.55,0),rot=-90,seated=False))
+    for q,(l,z) in enumerate(((6,4),(9,-5),(7,4),(10,-4),(7,3))): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(6,0,z); A.upd(); [hand(f,h,V(-10.72,.55+y,CT+.55),(-.6,-.7*(1 if y>0 else -1),.2)) for h,y in (("R",-1.02),("L",1.02))]; s.pose(f,q*.6)
+    s.face(f,-9,"uhoh",None,(0,-2)); s.face(f,1.2,"disbelief")
+    g,sp=lap("fafsa12a",at_=(-10.95,.55,CT),rot=-90,pics=("fafsa12b",),open=106); blink(s,sp,"fafsa12a","fafsa12b",.46,.30); lanterns([(-8.2,-.7,4.4,.8),(-7.8,1.9,4.6,.8)]); eye=(-12.7,.55,3.5); s.light(eye,(-10.9,.55,2.7),[(-11,.55,2.7)]); s.camk(0,(-13.0,.72,3.75),(-10.4,.55,3.28),24); s.camk(2.3,(-12.8,.62,3.70),(-10.4,.55,3.26),24)
 def _apron_shot(s):      # his apron pocket bulges with red envelopes
     f=CK.make("leo"); A.place(f,dict(pos=(-6.0,-4.6,0),rot=6,seated=False)); apron(f); lanterns([(-8.2,-1.0,5.5,1.1),(-4.4,-.6,5.8,1.1)])
     for i,t in enumerate((0,.25,.5,.75,1.0,1.4,2.4)): A.zero(f); k=i%2; f.torso.rotation_euler.x=rad(4+3*k); f.head.rotation_euler=RD(14 if t<.8 else 0,0,-10 if t<.8 else 16); A.upd(); hand(f,"R",loc(f,1.12,-.80,1.80-.10*k),(-.6,-.4,.3),(.3,-1,.2)); hand(f,"L",loc(f,-1.12,-.80,1.80+.06*k),(.6,-.4,.3),(-.3,-1,.2)); s.pose(f,t)
@@ -262,6 +273,6 @@ def i2(s): last(s,0)
 def i3(s): last(s,1)
 def i4(s): s.b.update(sip=-1.0,give=-5.); last(s,2)
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghi" and k[1].isdigit() and callable(v) and v.__module__==__name__}
-KIND={k:"room" for k in ALL}; KIND.update(a1=None,a2=None,c2=None,**{k:"kitchen" for k in ("e1","e2","f1","f2","g1","g2")})
+KIND={k:"room" for k in ALL}; KIND.update(c2=None,**{k:"kitchen" for k in ("e1","e2","f1","f2","g1","g2")})
 if __name__=="__main__":
     n=sys.argv[1]; F=[int(q) for q in sys.argv[2].split(",")]; import plan; s=Shot(KIND[n]); s.len=plan.info(n)[0]/plan.FPS; s.off,s.b=plan.info(n)[1:]; ALL[n](s); s.render(n,F,int(sys.argv[3]) if len(sys.argv)>3 else 50)

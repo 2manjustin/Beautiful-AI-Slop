@@ -31,36 +31,41 @@
    "id": "a1",
    "beat": "01 Hook",
    "frames": 29,
-   "visual": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
-   "prompt": "Extreme close-up: the red and gold LUNAR NEW YEAR BANQUET sign flashes; whip-pan.",
-   "beats": {
-    "whip": 0.867
-   },
+   "visual": "First picture, banquet night with red lanterns: Leo, horrified, hugs his red envelopes full of cash while Mom pulls at one of them.",
+   "prompt": "First picture, banquet night with red lanterns: Leo, horrified, hugs his red envelopes full of cash while Mom pulls at one of them.",
+   "beats": {},
    "pictures": {
     "final": "/tmp/e13/film/a1/graded",
     "tests": [
      "/tmp/e13/film/a1"
     ]
    },
-   "room": "kitchen"
+   "room": "counter",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false
   },
   {
    "id": "a2",
    "beat": "01 Hook",
    "frames": 40,
-   "visual": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
-   "prompt": "The freezer door swings open: twelve red envelopes frozen in solid ice; Auntie gasps.",
-   "beats": {},
+   "visual": "She wins the envelope, he clutches the rest.",
+   "prompt": "She wins the envelope, he clutches the rest.",
+   "beats": {
+    "pull": 0.213
+   },
    "pictures": {
     "final": "/tmp/e13/film/a2/graded",
     "tests": [
      "/tmp/e13/film/a2"
     ]
    },
-   "room": "kitchen",
+   "room": "counter",
    "who": [
-    "aun",
-    "listener"
+    "leo",
+    "mom"
    ],
    "camera": false
   },
@@ -68,8 +73,8 @@
    "id": "b1",
    "beat": "02 Stakes",
    "frames": 69,
-   "visual": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
-   "prompt": "Laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
+   "visual": "Leo grips the laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
+   "prompt": "Leo grips the laptop behind the register: FAFSA DUE 11:59 PM, 12%.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e13/film/b1/graded",
@@ -564,20 +569,20 @@
    "bus": "front"
   },
   {
-   "sound": "whoosh",
-   "at": "a1.whip-0.06",
-   "gain": -8,
-   "bus": "sfx"
-  },
-  {
-   "sound": "freezer_creak",
-   "at": "a2+0.05",
+   "sound": "envelope_rustle",
+   "at": "a1+0.10",
    "gain": -5,
    "bus": "front"
   },
   {
+   "sound": "whoosh",
+   "at": "a2.pull-0.10",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
    "sound": "vine_boom",
-   "at": "a2+0.30",
+   "at": "a2.pull+0.04",
    "gain": -6,
    "bus": "front"
   },
@@ -751,20 +756,20 @@
  "music_mute_windows": [],
  "hud_states": [
   {
-   "title": "CASH: $600 ⚠️",
+   "title": "FAFSA: 12% // GUESTS: 200",
    "color": "red",
-   "from": "a1+0.0",
-   "to": "a2.end",
+   "from": "b1+0.75",
+   "to": "b3.end",
    "xy": [
     0.5,
     0.16
    ]
   },
   {
-   "title": "FAFSA: 12% // GUESTS: 200",
+   "title": "CASH: $600 ⚠️",
    "color": "red",
-   "from": "b1+0.0",
-   "to": "b3.end",
+   "from": "c1+0.0",
+   "to": "c1.end",
    "xy": [
     0.5,
     0.16
@@ -842,7 +847,7 @@
   }
  ],
  "graphics": [],
- "headline": "12 RED ENVELOPES. 1 FREEZER.",
+ "headline": "",
  "captions": {
   "fixed": [
    {
