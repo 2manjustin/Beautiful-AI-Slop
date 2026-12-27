@@ -167,3 +167,13 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Episode 18 (folder ep18_question, Question One) | Same classroom with the sign AP EXAM TODAY, Leo writes with a yellow pencil and Devon with a green one so the two papers stay apart. Test pictures checked by Claude only, no outside grade yet | Claude, 2026-12-26 |
 | Episodes 15, 17, 18 fitted to the user's guide of 2026-12-26 | Classrooms blue-grey, and the school hallway too from Episode 15 on; the restaurant stays warm. Fast zooms, hit shakes and room for the captions come from `studio/scenes/library/kinetics.py`. Hidden jokes: 15 "Section 10: no donkeys" in the lease, 17 the phone with 14 missed calls, 18 the board "$12.95 crab rangoon ÷ 2 egg rolls = X". Leo keeps his approved open blue jacket with gold trim in every shot; the guide says zipped, asked, not answered yet | User's guide, done by Claude, 2026-12-26 |
 | Leo's jacket, Episodes 15, 17, 18 | Stays open over the white shirt | User, chose "Keep it open" on the decision card, 2026-12-27 |
+
+## 2026-12-27: the pipeline guide, for every episode after 10
+| Point | Valid now | Evidence |
+|---|---|---|
+| Scope | "any episode after 10 we do all of trhese cahnges". Episodes 9 and 10 stay as they are | user, 2026-12-27, project chat |
+| Texts, sound, camera moves, checks | New shared kit `studio/finish/`, numbers in its `rules.py`. It replaces the copies in the episode folders | user's guide, 2026-12-27 |
+| No end card, no Follow screen | Replaces every earlier end card for Episode 11 and later. The film ends on the last word | user's guide, 2026-12-27 |
+| Music | A driving beat without a break under Episode 11 and later. Replaces "no hip-hop beats" there. The user has not judged the new beat yet | user's guide, 2026-12-27; beat by Claude |
+| Before a final | The user says yes to the muted opening and the picture pairs around each cut | user's guide, 2026-12-27 |
+| Leo's jacket, zipped or open | **Open**, decided by the user (see the line above) | user, 2026-12-27 |
