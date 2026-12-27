@@ -1,0 +1,9 @@
+{
+ "_": "ElevenLabs settings per speaker and mood, from the user's guide of 2026-12-27. The guide wins where the script sheet has slightly different numbers.",
+ "leo": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.35},
+ "leo_panic": {"stability": 0.32, "similarity_boost": 0.75, "style": 0.55},
+ "mom": {"stability": 0.30, "similarity_boost": 0.75, "style": 0.62, "speed_if_flat": [1.06, 1.10]},
+ "side": {"stability": 0.38, "similarity_boost": 0.75, "style": 0.50},
+ "panic_words": ["panic", "yell", "scream", "terror", "horrified", "frantic", "shout", "dread"],
+ "trim_silence_over_seconds": 0.12
+}

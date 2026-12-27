@@ -140,3 +140,13 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
 | Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
 | Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
+
+## 2026-12-27: the pipeline guide, for every episode after 10
+| Point | Valid now | Evidence |
+|---|---|---|
+| Scope | "any episode after 10 we do all of trhese cahnges". Episodes 9 and 10 stay as they are | user, 2026-12-27, project chat |
+| Texts, sound, camera moves, checks | New shared kit `studio/finish/`, numbers in its `rules.py`. It replaces the copies in the episode folders | user's guide, 2026-12-27 |
+| No end card, no Follow screen | Replaces every earlier end card for Episode 11 and later. The film ends on the last word | user's guide, 2026-12-27 |
+| Music | A driving beat without a break under Episode 11 and later. Replaces "no hip-hop beats" there. The user has not judged the new beat yet | user's guide, 2026-12-27; beat by Claude |
+| Before a final | The user says yes to the muted opening and the picture pairs around each cut | user's guide, 2026-12-27 |
+| Leo's jacket, zipped or open | **Open.** The approved figure wears it open, the guide says zipped. Keep it open until the user answers | asked in the thread of Episodes 15, 17 and 18 |
