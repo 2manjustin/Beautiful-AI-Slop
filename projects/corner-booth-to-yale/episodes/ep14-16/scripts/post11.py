@@ -12,7 +12,7 @@ def curve(s):
         u, v = np.quantile(a[:, c], q), np.quantile(b[:, c], q); _, p, k = min((np.abs(np.clip(k * u ** p, 0, 1) - v).mean(), p, k) for p in np.linspace(.6, 1.3, 36) for k in np.linspace(.8, 1.3, 26)); y = (1 + (k - 1) * CORR) * x ** (1 + (p - 1) * CORR)
         T += [int(min(255, max(0, round(v * 255)))) for v in np.where(y > .85, .85 + .15 * np.tanh((y - .85) / .15), y)]
     if s in TONE.get("even", []): T = [int(round((T[i] + T[256 + i] + T[512 + i]) / 3)) for i in range(256)] * 3      # no colour shift, only brightness
-    g = 1 / TONE.get(s, 1); return [int(round(255 * (v / 255) ** g)) for v in T]
+    g = 1 / TONE.get(s, 1); C = TONE.get("rgb", {}).get(s, (1, 1, 1)); return [int(min(255, round(255 * (v / 255) ** g * (1 + (C[i // 256] - 1) * (1 - v / 255) ** .5)))) for i, v in enumerate(T)]      # "rgb": {"b2": [1.04, .95, 1]} takes a colour cast out by eye, white stays white
 def one(j):
     s, n, T = j; i = int(os.path.basename(n)[:-4]); t = f"{TMP}{s}_{i}"; raw(s, n).point(T).save(t + ".bmp"); post.grade(t + ".bmp", t + ".png", "look"); im = Image.open(t + ".png").convert("RGB"); im.load(); os.remove(t + ".bmp"); os.remove(t + ".png"); W, Ht = im.size
     if "whip" in E.shot[s]["beats"]:      # whip-pan: the picture smears sideways while the camera flies
