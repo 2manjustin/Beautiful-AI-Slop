@@ -4,11 +4,11 @@ Shots built on 2026-12-27 from the user's Google Sheet. 22, 23 and 27 are timed 
 | Folder | Film | Shots | Still open |
 |---|---|---|---|
 | ep21 | Locked In, Party Of Forty | 28 | shorter first line (user) |
-| ep22 | The Wrong Sink | 24 | film finished, user watches it |
-| ep23 | Where's The Other Two? | 29 | film finished, user watches it |
-| ep24 | (sheet title, 35 s cut) | 27 | all shots built, on the way to the MacBook |
-| ep25 | No Phones Allowed (35 s cut) | 29 | all shots built, on the way to the MacBook |
-| ep27 | Mysterious Era | 26 | film finished, user watches it |
+| ep22 | The Wrong Sink | 24 | film finished with the new opening (v3), user watches it |
+| ep23 | Where's The Other Two? | 29 | film finished with the new opening (v3), user watches it |
+| ep24 | (sheet title, 35 s cut) | 27 | PAUSED by the user. All shots, voices and sound are done; only filming and the last assembly are missing |
+| ep25 | No Phones Allowed (35 s cut) | 29 | PAUSED by the user. All shots, voices and sound are done; only filming and the last assembly are missing |
+| ep27 | Mysterious Era | 26 | film finished with the new opening (v3), user watches it |
 | epsp04 | Big Game, Small Ring | 24 of 27 | second line and the pictures b1 to b3 (user) |
 | 26 | not started | | on hold (user) |
 
@@ -21,3 +21,6 @@ Shots built on 2026-12-27 from the user's Google Sheet. 22, 23 and 27 are timed 
 Pictures on phones, papers and screens: `node uiNN.js` in the episode folder. Shared props and short hands: `studio/scenes/library/stage.py`.
 
 **Lamps stand still on film.** `export_shot.py` takes every lamp as it is in the middle of the shot. The party lights of ep21 keep one mix of colours, the spotlight of ep23 d1 and the flashlight of ep21 c2 are on from the start, the light from the door in epsp04 h1 stays off. A flash needs a white card in front of the camera (ep27 a1).
+
+## Paused on 2026-12-28 (Episodes 24 and 25)
+Continue only when the user asks. What is left: film the bundles in the shared folder `film-to-mac/leo25` (29 shots, use a1 from bundle 002) and `film-to-mac/leo24` (27 shots, light corrections in `fix/`), sharp pictures only; the test sheet of 25 was looked at and nothing has to change. Then `take.py NN`, `render_episode.py epNN --preview`, `qa_check.py`, `--final`. The work folder (settings, fitted voices, scripts) is saved as `leo-21-27/paused/work_ep24_ep25.tgz` in the shared folder, not in this repository.
