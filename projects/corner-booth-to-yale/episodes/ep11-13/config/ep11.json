@@ -415,6 +415,27 @@
    }
   },
   {
+   "id": "i0",
+   "beat": "08 Relief",
+   "frames": 23,
+   "visual": "Beside the red light Leo jumps from the street back on to the hood, fists up.",
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
+   "prompt": "Beside the red light Leo jumps from the street back on to the hood, fists up.",
+   "beats": {
+    "land": 0.49
+   },
+   "pictures": {
+    "final": "/tmp/e11/film/i0/graded",
+    "tests": [
+     "/tmp/e11/film/i0"
+    ]
+   }
+  },
+  {
    "id": "j1",
    "beat": "08 Call",
    "frames": 73,
@@ -615,7 +636,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "h3+0.19"
+   "at": "h3+0.35"
   },
   {
    "id": "11_crush",
@@ -849,6 +870,18 @@
    "until": "j1.end"
   },
   {
+   "sound": "whoosh",
+   "at": "i0+0.0",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "binder_thud",
+   "at": "i0.land-0.02",
+   "gain": -4,
+   "bus": "sfx"
+  },
+  {
    "sound": "light_click",
    "at": "i1.green-0.03",
    "gain": 0,
@@ -966,6 +999,16 @@
    "title": "CLOCK: 11:59 PM",
    "color": "red",
    "from": "g1+0.0",
+   "to": "g1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CLOCK: 11:59 PM",
+   "color": "red",
+   "from": "g3+0.0",
    "to": "h1.end",
    "xy": [
     0.5,
@@ -1124,7 +1167,7 @@
     "line": "08_leo",
     "text": "HAPPY—",
     "from": "08_leo:Happy-0.04",
-    "to": "h3.end"
+    "to": "i0.end"
    },
    {
     "line": "11_crush",
