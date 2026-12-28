@@ -1,0 +1,49 @@
+"""mk_epqo.py -> config/epqo.json. Question One, Episode 18 in the user's numbering. Words, captions and HUD are the user's (Leo_All_Scripts_sheet_2026-12-26)."""
+import mkkit as Z; from mkkit import sx, hud
+TITLE = "Question One"; HEADLINE = "MENU MATH ON AN AP EXAM."
+HEAD = ("MENU MATH", "ON AN AP EXAM."); import headline; GRAPHICS = [dict(file=headline.draw("qo", HEAD), **{"from": 0, "to": 3.5}, xy=[.5, .238], w=.88)]      # shown at the top for the first 3.5 s
+LINES = [("01_leo", "Your fake menu math just broke the entire AP exam.", "voice over, fast, panicked"), ("02_leo", "Question One looks like alien code. Honor kids start writing. You just blink.", "voice over, dry"),
+         ("03_leo", "Shortcut: skip Question One. Page two says 'Use your answer from Question One.'", "voice over, hopeful"), ("04_dev", "Psst—bet you ten bucks you can't solve number one either.", "whispering, smug"),
+         ("05_leo", "T-S is easy. Twelve ninety-five General Tso's divided by two egg rolls equals X.", "smug whisper"), ("06_leo", "Devon's eyes light up. He furiously copies every takeout menu price onto his exam.", "voice over, manic"),
+         ("07_tea", "Whoa—Leo and Devon actually finished Question One?! Everybody else is blank!", "amazed"), ("08_dev", "Bro, we're getting into—", "hyped, cut off"),
+         ("09_tea", "Let's project Leo's Question One on the giant screen so everyone learns 'Crab Rangoon equals X'!", "cheerful, loud")]
+BEATS = [("01 Hook", "01_leo", .05, .10, [("a1", None, 0), ("a2", "broke", -.06)]), ("02 Stakes", "02_leo", .04, .20, [("b1", None, 0), ("b2", "Honor", -.08), ("b3", "You", -.06)]), ("03 Page two", "03_leo", .06, .20, [("c1", None, 0), ("c2", "Page", -.10), ("c3", "from", -.06)]),
+         ("04 Devon", "04_dev", .15, .30, [("d1", None, 0), ("d2", "bucks", -.06), ("d3", "number", -.06)]), ("05 Bluff", "05_leo", .20, .20, [("e1", None, 0), ("e2", "Twelve", -.10), ("e3", "divided", -.06), ("e4", "equals", -.08)]),
+         ("06 Copy", "06_leo", .10, .25, [("f1", None, 0), ("f2", "He", -.08), ("f3", "every", -.08)]), ("07 Impressed", "07_tea", .20, .30, [("g1", None, 0), ("g2", "actually", -.06), ("g3", "Everybody", -.08)]),
+         ("08 Fist bump", "08_dev", .15, .05, [("h1", None, 0)]), ("09 Projector", "09_tea", .40, .05, [("i1", None, 0), ("i2", "on", -.08), ("i3", "so", -.06), ("i4", "Crab", -.10)]), ("10 Black", None, 0, 0, [("end", None, 0)])]
+VIS = dict(a1="First frame: Leo sweats over his exam full of takeout prices, the teacher's jaw drops behind him; whip-pan.", a2="Leo flips Question 1 over, alien symbols glow on the page.", b1="Close on Question 1: SYNTHESIZE THE QUANTUM…, alien code.", b2="Honor kids scribble in unison.", b3="Leo, frozen, one blink.",
+    c1="Leo flips hopefully to page 2.", c2="Close on page 2: USING YOUR ANSWER FROM QUESTION 1.", c3="Leo's hope dies.", d1="Devon leans over the aisle with a crumpled $10 bill.", d2="Devon's completely blank exam.", d3="Leo looks at him from the side.",
+    e1="Extreme close-up: Leo smirks and lifts his pencil.", e2="The page fills up: $12.95 GENERAL TSO'S.", e3="Leo writes like a machine.", e4="The page: = X, underlined twice.", f1="Devon's eyes light up.", f2="Devon cranes his neck towards Leo's page.", f3="Devon's page: $12.95 + DUCK SAUCE.",
+    g1="The teacher holds both packed pages, amazed.", g2="Close on both pages, side by side.", g3="Everybody else: blank pages, blank faces.", h1="Devon and Leo bump fists; the projector flashes white.", i1="The teacher lays Leo's page on the overhead projector.", i2="The whiteboard, ten feet tall: $12.95 CRAB RANGOON = X.", i3="Devon freezes in horror, Leo sinks.", i4="The giant X over tiny Leo and Devon. Hard cut to black.", end="Black.")
+beats = lambda T, L: dict(a1=dict(jaw=.15, whip=round(L["a1"] - .12, 3)), a2=dict(flip=.10), b1=dict(glow=.1), b2=dict(write=.0), b3=dict(blink=T("b3", "blink", 0, 1)), c1=dict(flip=T("c1", "skip", 0, 1)), c2=dict(slam=T("c2", "two", 0, 1)), c3=dict(drop=.10),
+    d1=dict(lean=.05, bill=.30), d2=dict(tap=.10), d3=dict(look=.10), e1=dict(up=.15), e2=dict(write=.05), e3=dict(write=.0), e4=dict(x=T("e4", "X", 0, 1)), f1=dict(light=T("f1", "eyes", 0, 1)), f2=dict(crane=.05), f3=dict(write=.0),
+    g1=dict(gasp=.05), g2=dict(point=.1), g3=dict(shrug=.15), h1=dict(bump=T("h1", "we're", -.05, 1), flash=round(L["h1"] - .15, 3)), i1=dict(lay=.35), i2=dict(on=.05), i3=dict(freeze=.05), i4=dict(x=T("i4", "X", -.05, 1)))
+LOOP = dict(question="How did menu math break the exam?", opens="a1", second_loop="f1", answered="i4.x"); PROPS = [dict(name="Leo's Question 1", planted="a1+0.0", returns="i1.lay+0.0")]
+SFX = [ sx("page_flip", "a2.flip-0.05", -2, "front"), sx("horror_drone", "a2+0.0", -8, until="b1.end"), sx("vine_boom", "a2.flip+0.1", -6, "front"),
+       sx("pencils_30", "b2+0.0", -5, until="b2.end"), 
+       sx("page_flip", "c1.flip+0.0", -5, "front"), sx("error_buzzer", "c2.slam+0.0", -7, "front"), sx("vine_boom", "c3.drop+0.0", -7, "front"),
+       sx("cash_rustle", "d1.bill+0.0", -5, "front"),
+       sx("pencil_fast", "e2.write+0.0", -6, "front", until="e3.end"), sx("ting", "e4.x+0.0", -6, "front"),
+       sx("ting", "f1.light+0.0", -5, "front"), sx("paper_rustle", "f2.crane+0.0", -8), sx("pencil_fast", "f3.write+0.0", -5, "front", until="f3.end"),
+       sx("footsteps", "g3+0.0", -12),
+       sx("fist_thump", "h1.bump+0.0", -1, "front"), sx("projector_on", "h1.flash-0.07", -2, "front"), sx("projector_hum", "i1+0.0", -14, until="i4.end"), sx("paper_snatch", "i1.lay+0.0", -8, "front"),
+       sx("xp_shutdown", "i3+0.0", -9, "front"), sx("vine_boom", "i4.x+0.0", -5, "front")]
+MUSIC = [{"style": "boss", "from": "e1+0.0", "until": "f3.end", "gain": -4}]      # user, 2026-12-27: the music of the past videos, no chatting
+HUD = [hud("KNOWN WORDS: 0", "red", "b1+0.0", "b3.end"), hud("HOPE: 5%", "red", "c2.slam+0.0", "c3.end"), hud("EGO: TRIGGERED", "gold", "d1.bill+0.0", "d3.end"), hud("BLUFF LEVEL: 100%", "gold", "e1+0.0", "e4.end"),
+       hud("RAGEBAIT: 100% ✓", "green", "f2+0.0", "f3.end"), hud("PROJECTOR: WARMING UP", "red", "g1+0.0", "g3.end"), hud("YALE ODDS: UP?!", "green", "h1+0.0", "h1.end"), hud("YALE ODDS: 0.0%", "red", "i3+0.0", "i4.end")]
+CAPS = [("01_leo", "YOUR FAKE", "MENU MATH", "menu", "01_leo:broke-0.04", None, None, None), ("02_leo", "HONOR KIDS: WRITING.", "YOU: BLINKING.", "You", "b3.end", None, "Honor", None), ("03_leo", '"USE YOUR ANSWER', 'FROM QUESTION ONE."', "from", "c3.end", None, "Use", None), ("04_dev", "YOU CAN'T SOLVE", "NUMBER ONE EITHER.", "number", "d3.end", "other", "you#2", None),
+        ("05_leo", "$12.95", "GENERAL TSO'S", "General", "05_leo:divided-0.04", None, "Twelve", None), ("06_leo", "COPIES EVERY", "MENU PRICE.", "menu", "f3.end", None, "He", None), ("07_tea", "FINISHED", "QUESTION ONE?!", "Question", "07_tea:Everybody-0.04", "other", "finished", None), ("08_dev", "BRO, WE'RE", "GETTING INTO—", "getting", "h1.end", "other", None, None),
+        ("09_tea", '"CRAB RANGOON', 'EQUALS X"!', "equals", "i4.end", "other", "Crab", None)]
+MORE = [('01_leo', 'BROKE THE ENTIRE', 'broke', '01_leo:AP-0.04', None), ('01_leo', 'AP EXAM.', 'AP', 'a2.end', None), ('02_leo', 'QUESTION ONE:', 'Question', '02_leo:alien-0.04', None), ('02_leo', 'ALIEN CODE.', 'alien', '02_leo:Honor-0.04', None), ('03_leo', 'SHORTCUT:', 'Shortcut', '03_leo:skip-0.04', None), ('03_leo', 'SKIP QUESTION ONE.', 'skip', '03_leo:Page-0.04', None),
+        ('04_dev', 'PSST— BET YOU', 'Psst', '04_dev:ten-0.04', 'other'), ('04_dev', 'TEN BUCKS', 'ten', '04_dev:you#2-0.04', 'other'), ('05_leo', '"T-S IS EASY."', 'T-S', '05_leo:Twelve-0.04', None), ('05_leo', 'DIVIDED BY', 'divided', '05_leo:two-0.04', None), ('05_leo', '2 EGG ROLLS', 'two', '05_leo:equals-0.04', None), ('05_leo', 'EQUALS X.', 'equals', 'e4.end', None),
+        ('06_leo', "DEVON'S EYES LIGHT UP.", "Devon's", '06_leo:He-0.04', None), ('07_tea', 'WHOA— LEO AND DEVON', 'Whoa', '07_tea:actually-0.04', 'other'), ('07_tea', 'EVERYBODY ELSE', 'Everybody', '07_tea:is-0.04', 'other'), ('07_tea', 'IS BLANK!', 'is', 'g3.end', 'other'), ('09_tea', "LET'S PROJECT LEO'S", "Let's", '09_tea:Question-0.04', 'other'), ('09_tea', 'QUESTION ONE', 'Question', '09_tea:on-0.04', 'other'), ('09_tea', 'ON THE GIANT SCREEN', 'on', '09_tea:so-0.04', 'other'), ('09_tea', 'SO EVERYONE LEARNS', 'so', '09_tea:Crab-0.04', 'other')]      # further spoken words, so that the film reads without sound
+# --- finish kit (studio/finish), user's guide of 2026-12-27. The shots bring their own camera moves (kinetics.py), so the kit adds none
+CAMERA = False; TWIST = "i1"
+ROOMS = {k: "school" for k in "abcdefghi"}
+WHO = dict(d1="dev leo", d2="dev", d3="dev leo", e="leo", g1="tea", g2="tea", g3="listener", h1="dev leo", i1="tea", i2="tea", i3="dev leo listener", i4="dev leo listener")      # d2, e2, e4, g2: hands on the page; i2: what she throws on the screen
+EGG = dict(shot="i2", what="$12.95 CRAB RANGOON / 2 EGG ROLLS = X", seconds=1.0)
+if __name__ == "__main__": import sys; Z.build("qo", sys.modules["__main__"])
+if __name__ == "__main__":      # the color step (post15.py) has already made the school cool; the kit must not cool it a second time
+    import json; _f = "config/epqo.json"; _j = json.load(open(_f)); [c.update(tone=False) for c in _j["shots"] if c.get("room") == "school"]; [f.update(box=[80, 1346, 440, 1420]) for f in _j["captions"]["fixed"] if f["text"] in ("YOUR FAKE", "MENU MATH") and f["line"] == "01_leo"]      # beside "= X", so that CRAB RANGOON on the page stays readable
+    _c = _j["captions"]["fixed"]; _y = next(f for f in _c if f["text"] == "YOU: BLINKING."); _i = _c.index(_y); _c[_i:_i + 1] = [dict(_y, text="YOU:", to="02_leo:blink-0.04"), dict(_y, text="BLINKING.", **{"from": "02_leo:blink-0.04"})]      # each half stands while its own words are spoken
+    json.dump(_j, open(_f, "w"), ensure_ascii=False, indent=1)

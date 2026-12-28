@@ -5,6 +5,7 @@ Nothing here lowers quality: the final pictures are still filmed and graded as b
 | File | What it does |
 |---|---|
 | `look.py` | Checks every shot, draws test pictures side by side, and puts the mistakes under them in `look/sheet.jpg` |
+| `arms.py EPISODE_FOLDER [SHOT ...]` | Finds arms that flip: names every arm that turns more than 32 degrees between two pictures (`look.py` does not see it; found Mom's broken arm in Episode 17, December 27, 2026). Repair a walk by swinging the shoulder instead of `hand()` |
 | `check.py` | The check itself: rays from the camera, no drawing needed |
 | `fastkit.py` | Keeps finished hands, light guests and fused shapes on disk. Same shapes, same picture |
 | `library/` | Rooms of Episodes 5 to 8, the cast, and the moves, props and effects of Episodes 10 to 13. An episode starts with `from moves import *` |
@@ -18,6 +19,10 @@ Run these in the episode's scene folder (`shots.py`, `plan.py`, `scr/`) with the
 5. `studio/film/export_shot.py`, then film. After a repair, export and film **only that shot**: colours, lights and unchanged pictures are taken over (see `studio/film/README.md`).
 
 In `shots.py` two optional lists help: `SHOW = {"d1": ["duck"]}` for props that the viewer must see (also a part of a figure, such as `TEEN_mittR`), and `FINE = {"c2": ["Leo blocked"]}` for a finding that is meant that way. The names are under `keys` in `look/report.json`.
+
+## Trembling and other jumps
+A picture is blended from two moments, a quarter picture before and after it. Movement that jumps with every picture must use the nearest picture, `round(t * 30)`, never `int(t * 30)`: otherwise the two moments land in different positions and the face is doubled (13 shots of Episode 12 had to be exported again, December 26, 2026). `library/moves.py: shake` does it right. `look.py` does not see this fault, so film a few test pictures of every trembling shot and zoom in on the face.
+Things that fall need room: check the end position of each one, the check does not find props that pass through each other.
 
 ## What the check finds
 Face cut off, covered, turned away, too small or never in the picture; something standing in front of the camera; camera inside an object; screens, signs and `SHOW` props that are hidden or cut off; empty picture behind the set (fine for sky); stretched sleeves; dark faces and dark pictures (only when pictures are drawn).
