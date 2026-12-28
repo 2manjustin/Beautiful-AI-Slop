@@ -22,7 +22,8 @@ def shelfs(): st = FS.pmat("sink_steel", "#A3A5A6", .30, .1, metallic=.75); [SK.
 
 # ---------------------------------------------------------------- 1 hook
 def a1(s):
-    screen(s, ("firedA", "firedB"), .1667, (7.6, 7.2)); T = s.b["whip"]; s.camk(T, (.24, -7.1, 3.5), (X, .1, 3.10), 43); s.camk(T + .12, (.5, -5.6, 3.8), (3.8, .3, 3.6), 43); s.C = [c for c in s.C if c[0] <= T or c[0] > T + .1]
+    """Leo in front of the TV that fires him; the first picture has his face and the words"""
+    g, st = tv(("firedA",), (X, .1, TZ)); room_for(); g.scale = (.80,) * 3; g.location = (-1.05, -1.6, 2.50); SK.block("tvst", (2.4, .9, 2.45), (-1.05, -1.6, 1.225), FS.pmat("gal_wood", "#6B3F22", .55, .12, mottle=.08), None, .04); m = stand("mom", -1.05, -.75, 10, z=1.22); red(m); act(s, m, [(0, dict(lean=4, nod=-3)), (.30, dict(lean=9, nod=-7, tilt=5)), (s.len + .3, dict(lean=11, tilt=-5))], H=DOWN); feel(s, m, (-9, "smirk"), (.3, "huge_grin")); f = stand("leo", 1.42, -2.0, -10); c = controller(1.1); act(s, f, [(0, dict(lean=-6, nod=-3)), (.22, dict(lean=-9, roll=5, dz=.05)), (.44, dict(lean=-5, roll=-5, dz=0)), (.62, dict(lean=5, nod=-6)), (s.len + .3, dict(lean=9, nod=-8))], R=("l", 1.12, -.80, 3.30, (0, -.3, .95), (0, -1, 0), "flat"), L=("t", -.40, -1.02, .10, (.4, -.6, .4))); hold(s, f, c, "L", (.30, -.20, .06), (24, 0, 0)); feel(s, f, (-9, "terrified", "OH")); sweat(s, f, 5); pc(s, (.4, -10.4, 4.3), (.3, -9.2, 4.2), (.26, -1.6, 3.75), 36, faces=[(1.42, -2.0, 3.9), (-1.05, -1.3, 4)])
 def a2(s):
     room_for(); m = sit(s, "mom"); red(m); mash(s, m, 1.15, lean=9, nod=3); feel(s, m, (-9, "locked_in"), (.35, "shouting"))
     f = stand("leo", 2.58, .45, -34); act(s, f, beat(9, .16, lambda i, q: dict(lean=6, nod=-4, yaw=-6 + 4 * q, R=("l", 1.12, -.80, 3.35, (0, -.3, .95), (0, -1, 0), "flat"), L=mir(DOWN)))); feel(s, f, (-9, "terrified", "OH"))

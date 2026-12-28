@@ -56,10 +56,12 @@ def counter(y=-2.9, w=8, z=2.16): return SK.block("ctr24", (w, 1.25, .16), (X, y
 
 
 # ---------------------------------------------------------------- 1 hook
-def a1(s): shop(k=1.9, at=WIN + V(0, -.15, 0)); s.wake(); W_ = tuple(WIN); T = s.b["whip"]; s.light((1.6, -21, 5), W_); [s.camk(*k) for k in ((0, (1.95, -19.9, 4.0), W_, 44), (T, (1.85, -19.2, 3.95), W_, 44), (T + .12, (1.7, -19.0, 4.3), (-5.5, -17.6, 3.7), 40))]
+def a1(s):
+    """Leo holds his fake poster, the whole line waits behind him: face, poster and crowd are in the first picture"""
+    shop(); s.wake(); G = queue(s, 8, 14, x0=.2, look=80); f = stand("leo", 6.0, -21.5, 58); g, _ = sheet_(("poster",), 1.30, "mine"); act(s, f, [(0, dict(lean=-5, nod=2, tilt=5)), (.22, dict(lean=-8, tilt=-5, dz=.05)), (.44, dict(lean=-4, tilt=5, dz=0)), (s.len + .3, dict(lean=-7, roll=4))], R=("h", .86, -.30, .62, (-.4, -.2, 1), (0, -1, 0), "flat"), L=("l", -1.28, -.95, 2.75, (.1, -.5, .9), (0, 0, 1), "flat")); s.hooks.append(lambda t: (A.upd(), setattr(g, "location", f.props["handL"].matrix_world.translation + V(.06, -.06, 1.32)), setattr(g, "rotation_euler", RD(-6, 4 * math.sin(t * 30), 56)))); feel(s, f, (-9, "terrified", "OH")); sweat(s, f, 6); cam(s, [(0, (13.6, -25.4, 6.2), (3.20, -20.80, 3.45), 38), (s.len, (13.0, -25.0, 6.1), (3.20, -20.80, 3.5), 38)], eye=(8, -27, 9)); fill((-3, -17, 3.4), (1.5, -24, 8), 1300, 5); fill((4.3, -20.7, 3.8), (10.5, -25.5, 6), 420, 3)
 def a2(s):
     shop(); s.wake(); G = queue(s, 8, 14, x0=.2, look=80); f = stand("leo", 6.0, -21.5, 58); play(s, f, [(0, "recoil"), (.30, "hair"), (.95, "fists", dict(look=-10))]); feel(s, f, (-9, "shock"), (.28, "terrified_shout"), (.95, "terrified")); sweat(s, f, 6)
-    cam(s, [(0, (13.6, -25.6, 7.6), (.8, -18.6, 2.9), 36), (s.len, (13.2, -25.2, 8.4), (.4, -18.5, 2.7), 36)], eye=(8, -27, 9)); fill((-3, -17, 3.4), (1.5, -24, 8), 1300, 5); fill((4.3, -20.7, 3.8), (10.5, -25.5, 6), 420, 3)
+    cam(s, [(0, (13.4, -25.5, 7.4), (1.0, -18.7, 2.35), 36), (s.len, (13.2, -25.3, 7.9), (.8, -18.6, 2.1), 36)], eye=(8, -27, 9)); fill((-3, -17, 3.4), (1.5, -24, 8), 1300, 5); fill((4.3, -20.7, 3.8), (10.5, -25.5, 6), 420, 3)
 
 
 # ---------------------------------------------------------------- 2 normal kids, you

@@ -20,7 +20,9 @@ def hang(at, k=1.): SK.block("hg", (.12, .12, 1.6), (at[0], at[1] - .25, at[2] +
 
 
 # ---------------------------------------------------------------- 1 hook
-def a1(s): speaker(s, CLS, 1.15, s.b["on"], 1.); T = s.b["whip"]; s.light((-1.2, -1, 5), CLS); [s.camk(*k) for k in ((0, (-1.1, .3, 4.9), CLS + V(0, 0, .05), 38), (T, (-1.35, 1.2, 5.0), CLS + V(0, 0, .05), 38), (T + .12, (-.6, 1.4, 4.6), (4.4, 5.5, 3.0), 38))]
+def a1(s):
+    """Leo under the shouting loudspeaker, hands on his head; both are in the first picture"""
+    at = V(.55, 2.2, 6.35); hang(at, 1.); speaker(s, at, 1.0, s.b["on"], 1.4); mates(s, ((5, -2.35, 1.5, 24), (2, 2.45, 1.6, -24)), "huge_joy", 0); f = pupil(s, "leo", .1, 0); play(s, f, [(0, "hair"), (.42, "recoil"), (.80, "hair"), (s.len + .3, "hair", dict(tilt=-5))]); feel(s, f, (-9, "terrified", "OH")); sweat(s, f, 6); pc(s, (.45, -9.0, 4.0), (.3, -8.0, 4.0), (.15, .1, 4.35), 37)
 def a2(s):
     G = mates(s, ((5, -2.5, 2.2, 0), (2, 2.5, 2.3, 0), (0, -.2, 4.4, 0)), "shock", 14); f = pupil(s, "leo", 0, 0); T = s.b["sink"]; h = flatd(f); act(s, f, [(0, dict(nod=-8)), (T, dict(nod=-3)), (T + .45, dict(dz=-1.05, nod=3, R=("w", .88, Y0 - .10, DT + .24, (-.3, -.9, 0)), L=("w", -.88, Y0 - .10, DT + .24, (.3, -.9, 0)))), (T + .9, dict(dz=-1.12, yaw=-10)), (s.len, dict(yaw=9))], **h); feel(s, f, (-9, "terrified"), (T + .5, "uhoh", None, (0, 3))); pc(s, (.4, -8.2, 4.6), (.25, -6.8, 4.3), (.0, .4, 3.35), 37)
 
