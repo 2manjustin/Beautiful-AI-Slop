@@ -3,7 +3,7 @@ import re
 W, H, FPS = 1080, 1920, 30
 # boxes: x0, y0, x1, y1
 CAPTION = (80, 1220, 880, 1420); CAPTION_UP = (80, 300, 1000, 480); CAPTION_LOW = (80, 1340, 880, 1540); HEADLINE = (90, 220, 990, 340); HEADLINE_TO = 3.5
-HUD_X = (80, 1000); HUD_Y = (220, 280); HUD_Y_HEADLINE = (355, 410)      # the second row while the headline shows
+HUD_X = (80, 1000); HUD_Y = (220, 295); HUD_Y_HEADLINE = (355, 425)      # the second row while the headline shows
 COLORS = dict(leo="#FFFFFF", mom="#FFD400", side="#00E5FF", yell="#FF3B30")
 WORDS_MAX = 4; HEADLINE_WORDS = (3, 7)
 # sound
