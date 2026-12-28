@@ -31,13 +31,13 @@
    "id": "a1",
    "beat": "01 Hook",
    "frames": 24,
-   "visual": "First picture: Leo, horrified, behind the laptop with 2% BATTERY while white takeout bags rain down on him.",
+   "visual": "First picture: a takeout bag lands on Leo's head behind the laptop with 2% BATTERY, fireworks in the window.",
    "room": "booth4",
    "who": [
     "leo"
    ],
    "camera": false,
-   "prompt": "First picture: Leo, horrified, behind the laptop with 2% BATTERY while white takeout bags rain down on him.",
+   "prompt": "First picture: a takeout bag lands on Leo's head behind the laptop with 2% BATTERY, fireworks in the window.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/a1/graded",
@@ -50,13 +50,13 @@
    "id": "a2",
    "beat": "01 Hook",
    "frames": 35,
-   "visual": "The bags pile up to his neck, the laptop flashes red 2% BATTERY.",
+   "visual": "Closer, from the other side: bags rain down around him, the screen flashes 2%.",
    "room": "booth4",
    "who": [
     "leo"
    ],
    "camera": false,
-   "prompt": "The bags pile up to his neck, the laptop flashes red 2% BATTERY.",
+   "prompt": "Closer, from the other side: bags rain down around him, the screen flashes 2%.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/a2/graded",
@@ -69,12 +69,12 @@
    "id": "b1",
    "beat": "02 Stakes",
    "frames": 112,
-   "visual": "Leo between the bags over the laptop: YALE SCHOLARSHIP CLOSES 12:00 AM.",
+   "visual": "Buried behind bags he holds the laptop over his head: YALE SCHOLARSHIP CLOSES 12:00 AM; a bag knocks it, then 2% BATTERY.",
    "room": "booth4",
    "who": [
     "leo"
    ],
-   "prompt": "Leo between the bags over the laptop: YALE SCHOLARSHIP CLOSES 12:00 AM.",
+   "prompt": "Buried behind bags he holds the laptop over his head: YALE SCHOLARSHIP CLOSES 12:00 AM; a bag knocks it, then 2% BATTERY.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/b1/graded",
@@ -683,6 +683,30 @@
    "until": "b1+1.8"
   },
   {
+   "sound": "thwap",
+   "at": "b1+0.98",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "thwap",
+   "at": "b1+2.18",
+   "gain": -7,
+   "bus": "front"
+  },
+  {
+   "sound": "batt_beep",
+   "at": "b1+2.30",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "batt_beep",
+   "at": "b1+2.80",
+   "gain": -9,
+   "bus": "front"
+  },
+  {
    "sound": "party",
    "at": "b2+0.0",
    "gain": -11,
@@ -907,7 +931,7 @@
   {
    "title": "CLOCK: 11:55 PM // BAGS: 0/50",
    "color": "red",
-   "from": "b1+1.1",
+   "from": "b2+0.0",
    "to": "b3.end",
    "xy": [
     0.5,
@@ -994,13 +1018,25 @@
     "line": "01_leo",
     "text": "NEW YEAR'S EVE",
     "from": "01_leo.start-0.03",
-    "to": "a1.end"
+    "to": "01_leo:belt-0.04",
+    "box": [
+     90,
+     210,
+     990,
+     330
+    ]
    },
    {
     "line": "01_leo",
     "text": "= BELT TO ASS.",
     "from": "01_leo:belt-0.04",
-    "to": "a2.end"
+    "to": "a2.end",
+    "box": [
+     90,
+     210,
+     990,
+     330
+    ]
    },
    {
     "line": "02_leo",

@@ -1,7 +1,7 @@
 import sys,os,json;sys.path.insert(0,"/tmp/st2/scripts/lib");import manifest as M;E=M.Episode("ep11")
 I={int(k[:2]):k for k in E.lines}
 FPS=E.fps
-PUNCH=dict(b1=("midnight",1.35,(0,0,0)),g1=("into",1.4,(0,0,.3)),)   # long shots: at this word the camera jumps closer
+PUNCH=dict(b1=("midnight",1.14,(0,0,0)),g1=("into",1.4,(0,0,.3)),)   # long shots: at this word the camera jumps closer
 KIN=dict(a2=([(.02,12)],[(.45,.08)]),b3=([(.02,12)],[]),c1=([("slap",8)],[]),d1=([("clack",8)],[("clack",.13)]),e1=([],[("yank",.14)]),e2=([(.02,8)],[]),e3=([],[(.45,.13)]),f3=([("grab",10)],[(.75,.06)]),g3=([("rip",10)],[]),h1=([("plug",10)],[]),h3=([("submit",12)],[("submit",.13)]),i1=([],[(.45,.13)]),i3=([(.05,12)],[]),i4=([],[(.12,.10)]),i2=([],[(.55,.14)]))      # per shot: impacts (when, px of shake), fast zooms (when, how much). "when" = second of the shot, a beat of the shot, or (beat, + s)
 def when(b,x): return x if isinstance(x,(int,float)) else b[x] if isinstance(x,str) else b[x[0]]+x[1]
 W=json.load(open(os.path.dirname(os.path.abspath(__file__))+"/words11.json"))
