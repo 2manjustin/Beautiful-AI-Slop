@@ -136,10 +136,15 @@ FACE_="disbelief"
 OP=dict(a1=0.,a2=24/30,b1=59/30)      # the first three shots are one scene: second of the scene at which each starts
 def blank(O):
     """paper bags without their slips and stamps: the laptop is the only text of the opening"""
-    [setattr(q,"hide_render",True) or setattr(q,"hide_viewport",q.type=="MESH") for o in O for q in o.children_recursive if any(k in q.name for k in ("_slip","_sl","_stp","_stamp","_st","_txt"))]
-    rd=FS.pmat("op_red","#C8202A",.6,.1)
+    [setattr(q,"hide_render",True) or setattr(q,"hide_viewport",q.type=="MESH") for o in O for q in o.children_recursive if any(k in q.name for k in ("_stamp","_st","_txt")) and "_stp" not in q.name]
+    rd=FS.pmat("op_red","#C8202A",.6,.1); wh=FS.pmat("op_slip","#FFFFFF",.8,.05); gy=FS.pmat("op_line","#8C8C90",.8,.05)
+    for o in O:      # the order slip of the film's bags, with lines instead of words
+        for q in o.children_recursive:
+            if q.type=="MESH" and "_sl" in q.name and "_slip" not in q.name:
+                q.data=q.data.copy(); q.data.materials.clear(); q.data.materials.append(wh); C=[V(*c) for c in q.bound_box]; x0,x1=min(c.x for c in C),max(c.x for c in C); z0,z1=min(c.z for c in C),max(c.z for c in C); y=min(c.y for c in C)
+                [SK.block("op_ln",((x1-x0)*w,.008,(z1-z0)*.075),((x0+x1)/2,y-.008,z1-(z1-z0)*h),gy,q,0) for w,h in ((.62,.16),(.74,.36),(.74,.52),(.66,.68),(.40,.84))]
     for o in O:      # a red seal and red cord handles: takeout, without a word
-        E.cyl("op_seal",.17,.03,(0,-.43,.52),rd,o,rot=(rad(90),0,0),seg=26,bevel=.008)
+        E.cyl("op_seal",.13,.03,(0,-.43,.28),rd,o,rot=(rad(90),0,0),seg=26,bevel=.008)
         PA.tube("op_h",[(.20*math.cos(a),-.05,1.20+.26*math.sin(a)) for a in [math.pi*q/10 for q in range(11)]],[.022]*11,rd,o,11,6)
 def room11(s):
     night_window(1.05,3.9,2.7,6.3,3.35,s,-.9); hide("pen","banner","yale","nw_frame_pic")
@@ -152,18 +157,18 @@ def buried(s,k):
     K_=[(-.3,3,-6,0),(HIT[0]+.03,20,12,4),(HIT[0]+.28,2,-9,0),(HIT[1]+.03,20,-12,-4),(HIT[1]+.28,2,9,0),(HIT[2]+.03,18,9,3),(HIT[2]+.30,3,-4,0),(1.95,3,5,0)]+[(2.0+.21*q,2+3*math.sin(q*2.1),7*math.sin(q*1.7),2*math.sin(q)) for q in range(20)]
     for t,l,z,r in K_:
         A.load(f,base); f.torso.rotation_euler.x=rad(l*.6); f.head.rotation_euler=RD(l*.7-5,r*2,z); A.upd()
-        [hand(f,q,V(.12+x*1.25,.62,LZ(t-t0)-.12) if up else V(.12+x*1.29,.12,TZ+.42),(-x*.7,-.4,.5) if up else (-x*.7,-.6,.2)) for q,x in (("R",1),("L",-1))]; s.pose(f,t-t0)
-    if up: g.scale=(1.35,)*3
+        [hand(f,q,V(.12+x*1.25,.62,LZ(t-t0)-.12) if up else V(.12+x*1.40,.12,TZ+.42),(-x*.7,-.4,.5) if up else (-x*.7,-.6,.2)) for q,x in (("R",1),("L",-1))]; s.pose(f,t-t0)
+    if up: g.scale=(1.35,)*3; hide("beam.003")
     if up: s.hooks.append(lambda t:(setattr(g,"location",V(.12,1.0,LZ(t)-.20)),setattr(g,"rotation_euler",RD(14,3*math.sin((t+t0)*5),0))))
     #   x, y, z, second it lands (-9: lies there already)
     P=[(-1.45,.75,TZ,-9),(1.72,.75,TZ,-9),(-1.50,-.15,TZ,-9),(1.75,-.2,TZ,.05),(-1.42,.95,TZ+.93,.12),(1.66,.95,TZ+.93,.30),(-1.52,.10,TZ+.93,.45),(1.78,.05,TZ+.93,.60),(-1.36,-.95,TZ,.70),(1.62,-.95,TZ,.80),(-1.45,.95,TZ+1.86,.95),(1.72,.95,TZ+1.86,1.05),(-1.42,-.85,TZ+.93,1.20),(1.66,-.85,TZ+.93,1.32)]
-    if up: P+=[(-.62,-.55,TZ,-9),(.22,-.62,TZ,-9),(1.0,-.55,TZ,-9),(-.98,-.10,TZ+.60,-9),(1.20,-.10,TZ+.60,-9),(-1.75,.2,TZ+1.86,2.5),(1.95,.2,TZ+1.86,3.1),(-1.30,-1.25,TZ+.93,3.5),(1.45,-1.3,TZ+.93,3.9)]
+    if up: P+=[(-.62,-.55,TZ-.28,-9),(.22,-.62,TZ-.28,-9),(1.0,-.55,TZ-.28,-9),(-.98,-.10,TZ+.60,-9),(1.20,-.10,TZ+.60,-9),(-1.75,.2,TZ+1.86,2.5),(1.95,.2,TZ+1.86,3.1),(-1.30,-1.25,TZ+.93,3.5),(1.45,-1.3,TZ+.93,3.9)]
     O=rows([p[:3] for p in P],s=.80,seed=6); blank(O)
     for o,p in zip(O,P):
         if p[3]>-5: s.hooks.append((lambda go:lambda t:go(t+t0))(drop(o,p[3]-.42,(p[0]*.92,p[1]+.1,p[2]+3.6),p[:3],34,(40,30,80),.08,(0,0,random.Random(p[0]).uniform(-14,14)))))
     H=rows([(0,0,0)]*len(HIT),s=.82,seed=11,name="hb"); blank(H)
     def rain(t):      # bags that bounce off his head (or off the laptop over it)
-        A.upd(); t=t+t0; top=f.head.matrix_world@V(0,0,1.45+(1.35 if up else 0))
+        A.upd(); t=t+t0; top=V(.12,.62,5.80) if up else f.head.matrix_world@V(0,0,1.45)
         for i,(o,h) in enumerate(zip(H,HIT)):
             x=(-1,1,-1,1,-1)[i]; u=t-h
             if u<0: o.location=top+V(.10*x,-.1,-11*u+4*u*u); o.rotation_euler=RD(40*u,60*u*x,20)
@@ -190,7 +195,7 @@ def b3(s):      # the wall of white bags comes down on Booth Four, fireworks in 
 def b2(s):      # friends partying on the phone in his hand
     f=seat(s); p=K.get("phone",id="ph",picture=SCR%"party"); p.scale=(1.5,)*3; f.torso.rotation_euler.x=rad(4); f.head.rotation_euler=RD(12,0,-4)
     for t,z in ((0,.0),(1.8,.05)): hand(f,"R",V(.66,.64,2.32+z),(-.5,-.2,.8),(.8,-.2,.2)); hand(f,"L",loc(f,-.95,-1.05,2.0),(0,-1,0)); s.pose(f,t)
-    s.hooks.append(lambda t:(setattr(p,"location",V(.16,.36,2.02+.05*sm(t/1.8))),setattr(p,"rotation_euler",RD(-6,0,-3)))); s.face(f,-9,"sad",None,(0,-2)); eye=(.2,-5,4); s.light(eye,(.15,1.2,3.4),[(.15,1.9,3.9)]); s.camk(0,(.25,-3.0,3.5),(.15,1,3.35),46); s.camk(1.6,(.2,-2.3,3.35),(.15,1,3.2),46)
+    s.hooks.append(lambda t:(setattr(p,"location",V(.16,.36,2.02+.05*sm(t/1.8))),setattr(p,"rotation_euler",RD(-6,0,-3)))); s.face(f,-9,"uhoh",None,(0,-2)); eye=(.2,-5,4); s.light(eye,(.15,1.2,3.4),[(.15,1.9,3.9)]); s.camk(0,(.25,-3.0,3.5),(.15,1,3.35),46); s.camk(1.6,(.2,-2.3,3.35),(.15,1,3.2),46)
 MP=(-9.35,3.05); LP=(-11.7,1.35)
 def pair(s):
     f=CK.make("leo"); A.place(f,dict(pos=(LP[0],LP[1],0),rot=82,seated=False)); m=CK.make("mei"); A.place(m,dict(pos=(MP[0],MP[1],.55),rot=38,seated=False)); SK.block("stool_box",(1.5,1.3,.55),(MP[0],MP[1],.275),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.05); specs(m); return f,m

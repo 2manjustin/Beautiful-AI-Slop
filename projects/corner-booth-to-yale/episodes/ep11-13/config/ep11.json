@@ -1017,7 +1017,7 @@
    {
     "line": "01_leo",
     "text": "NEW YEAR'S EVE",
-    "from": "01_leo.start-0.03",
+    "from": "a1+0.0",
     "to": "01_leo:belt-0.04",
     "box": [
      90,
@@ -1037,6 +1037,18 @@
      990,
      330
     ]
+   },
+   {
+    "line": "02_leo",
+    "text": "CLOSING AT MIDNIGHT",
+    "from": "02_leo:closing-0.04",
+    "to": "02_leo:on-0.04"
+   },
+   {
+    "line": "02_leo",
+    "text": "ON TWO PERCENT.",
+    "from": "02_leo:on-0.04",
+    "to": "b1.end"
    },
    {
     "line": "02_leo",

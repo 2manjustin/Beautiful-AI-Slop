@@ -51,8 +51,8 @@
    "id": "a2",
    "beat": "01 Hook",
    "frames": 40,
-   "visual": "She wins the envelope, he clutches the rest.",
-   "prompt": "She wins the envelope, he clutches the rest.",
+   "visual": "From the other side: she wins the envelope, he clutches the rest.",
+   "prompt": "From the other side: she wins the envelope, he clutches the rest.",
    "beats": {
     "pull": 0.213
    },

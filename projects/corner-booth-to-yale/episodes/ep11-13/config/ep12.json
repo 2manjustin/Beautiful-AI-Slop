@@ -50,8 +50,8 @@
    "id": "a2",
    "beat": "01 Hook",
    "frames": 36,
-   "visual": "A red snow shovel slams into Leo's chest in howling snow.",
-   "prompt": "A red snow shovel slams into Leo's chest in howling snow.",
+   "visual": "Mom drives a red snow shovel into Leo's chest in the falling snow, OPEN glows between them.",
+   "prompt": "Mom drives a red snow shovel into Leo's chest in the falling snow, OPEN glows between them.",
    "beats": {
     "hit": 0.18
    },
@@ -63,7 +63,8 @@
    },
    "room": "street",
    "who": [
-    "leo"
+    "leo",
+    "mom"
    ],
    "camera": false
   },

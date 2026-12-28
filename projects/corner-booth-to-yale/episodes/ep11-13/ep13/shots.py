@@ -71,16 +71,17 @@ def taxed(s,k):
     def cash(o,s_): SK.block("bill",(.34*s_,.012,.34*s_),(0,.012,.86*s_),gr,o,.004); E.cyl("bill_c",.09*s_,.014,(0,.004,.93*s_),lt,o,rot=(rad(90),0,0),seg=20)
     [cash(o,1.02) for o in list(G.children)[::2]]; cash(e,1.02)
     tug=lambda t: .16*math.sin(t*13)*(t<T)      # + = towards Mom
+    Z0=3.42 if k=="a1" else 2.98      # from the low side camera her hand must not cover her face
     for q in range(34):
         t=-.2+q*.08; u=tug(t); w=sm((t-T)/.16); A.zero(f); f.torso.rotation_euler=RD(5-12*w*(1-sm((t-T-.2)/.4)),0,10*u*6-6*w); f.head.rotation_euler=RD(-2,0,20-10*w); A.upd(); hand(f,"R",loc(f,.66,-1.05,2.35),(-.7,-.5,.2)); hand(f,"L",loc(f,-.66+.0*u,-1.10,2.45),(.7,-.5,.2)); s.pose(f,t-t0)
-        A.zero(m); m.torso.rotation_euler=RD(4-6*w,0,-8*u*6+10*w); m.head.rotation_euler=RD(0,0,6); A.upd(); p=V(X-.98-u-.50*w,Y-1.22-.30*w,3.42-.42*w); hand(m,"L",p,(.8,-.5,.1)); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.6,-.4)); s.pose(m,t-t0)
+        A.zero(m); m.torso.rotation_euler=RD(4-6*w,0,-8*u*6+10*w); m.head.rotation_euler=RD(0,0,6); A.upd(); p=V(X-.98-u-.32*w,Y-1.22-.30*w,mix(Z0,2.76,w)); hand(m,"L",p,(.8,-.5,.1)); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.6,-.4)); s.pose(m,t-t0)
     def go(t):
-        A.upd(); t=t+t0; w=sm((t-T)/.16); c=(fist(f,"R")+fist(f,"L"))/2; G.location=c+V(.05,-.10,-.30); G.rotation_euler=RD(-6,0,-6); h=fist(m,"L"); e.location=h+V(.20*(1-w)+.02,-.12,-.80*(1-w)-.42*w); e.rotation_euler=RD(-4,-26*(1-w)+6*w,0)
+        A.upd(); t=t+t0; w=sm((t-T)/.16); c=(fist(f,"R")+fist(f,"L"))/2; G.location=c+V(.05,-.10,-.30); G.rotation_euler=RD(-6,0,-6); h=fist(m,"L"); e.location=h+V(.20*(1-w)+.02,-.12,(-.80+3.42-Z0)*(1-w)-.42*w); e.rotation_euler=RD(-4,-26*(1-w)+6*w,0)
     s.hooks.append(go); s.face(m,-9,"satisfied"); eye=(-5.8,-11.5,3.9); s.light(eye,(X,Y,3.4),[(X,Y,3.9),(X-1.9,Y,3.8)]); return f,m
 def a1(s):      # first picture: Mom has one of his envelopes by the corner already
     f,m=taxed(s,"a1"); s.face(f,-9,"disbelief"); s.camk(0,(-6.3,-10.3,3.75),(-6.42,-4.6,3.18),33); s.camk(1.0,(-6.3,-10.0,3.7),(-6.42,-4.6,3.2),33)
 def a2(s):      # she has it, he clutches the rest
-    f,m=taxed(s,"a2"); s.face(f,-9,"disbelief"); s.face(f,.24,"terrified"); s.face(f,.75,"disbelief"); s.camk(0,(-6.3,-10.0,3.7),(-6.42,-4.6,3.2),33); s.camk(1.4,(-6.4,-9.95,3.68),(-6.62,-4.6,3.2),32)
+    f,m=taxed(s,"a2"); s.face(f,-9,"disbelief"); s.face(f,.24,"terrified"); s.face(f,.75,"disbelief"); s.camk(0,(-4.2,-9.6,2.7),(-6.45,-4.7,3.30),29); s.camk(1.4,(-4.3,-9.2,2.75),(-6.48,-4.7,3.32),29)
 def b2(s):      # classmates show their holiday cash on the phone in his hand
     f=seat(s); p=K.get("phone",id="ph",picture=SCR%"cash"); p.scale=(1.5,)*3; f.torso.rotation_euler.x=rad(4); f.head.rotation_euler=RD(12,0,-4)
     for t,z in ((0,.0),(1.8,.05)): h11.hand(f,"R",V(.66,.64,2.32+z),(-.5,-.2,.8),(.8,-.2,.2)); h11.hand(f,"L",loc(f,-.95,-1.05,2.0),(0,-1,0)); s.pose(f,t)

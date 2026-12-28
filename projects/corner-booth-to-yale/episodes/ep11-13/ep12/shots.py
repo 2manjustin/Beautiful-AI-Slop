@@ -130,11 +130,17 @@ def snowed(s,k):
                 else: o.location=top+V(x*(.45+2.6*u),y*(.35+1.8*u)-.6*u,v*.35+2.4*v*u-10*u*u); o.scale=(a*max(.01,1.3-u),)*3
                 o.hide_render=o.hide_viewport=u<-.5 or u>.95
         u=sm((t-T+.16)/.16); q.location=loc(f,mix(6.4,1.92,u),mix(-1.9,-1.22,u),mix(2.9,2.42,u)); q.rotation_euler=RD(0,mix(80,93,u)+(6*math.exp(-(t-T)*6)*math.sin((t-T)*30) if t>T else 0),0); [setattr(z,"hide_render",t<T-.17) or setattr(z,"hide_viewport",t<T-.17) for z in zs(q) if z.type=="MESH"]
-    s.hooks.append(go); eye=(.3,-26,3.8); s.light(eye,(X,Y,3)); s.face_light(f,eye,70); return f
+    s.hooks.append(go)
+    if k=="a2":      # Mom drives the shovel into him: her work shift, not a day off
+        MX=X+3.0; mm=CK.make("mom"); A.place(mm,dict(pos=(MX,Y+.35,.25),rot=-38,seated=False)); D=lambda t: sm((t-T+.16)/.16)
+        for t in (T-.5,T-.20,T-.16,T-.12,T-.08,T-.04,T,T+.06,T+.14,T+.3,T+.7,6):
+            u=D(t); w=math.exp(-max(0,t-T)*5); A.zero(mm); mm.torso.rotation_euler=RD(4+12*u*(.4+.6*w),0,14*(1-u)); mm.head.rotation_euler=RD(0,0,-6); A.upd(); px=mix(4.2,1.92,u); b=loc(f,px,mix(-1.9,-1.22,u),mix(2.9,2.42,u)); hand(mm,"R",b+V(.62,-.02,.02),(-.8,-.6,.1)); hand(mm,"L",b+V(1.55,-.02,.02),(-.4,-.8,.2)); s.pose(mm,t-t0)
+        s.face(mm,-9,"deadpan"); s.face_light(mm,(1.2,-26,3.8),70)
+    eye=(.3,-26,3.8); s.light(eye,(X,Y,3)); s.face_light(f,eye,70); return f
 def a1(s):      # first picture: snow bursts on his head under the lit OPEN sign
     f=snowed(s,"a1"); s.face(f,-9,"disbelief"); s.camk(0,(.45,-23.6,3.7),(.86,-18,3.55),33); s.camk(1.4,(.45,-24.1,3.75),(.86,-18,3.55),33)
 def a2(s):      # the red shovel slams into his chest
-    T=s.b.get("hit",.18); f=snowed(s,"a2"); s.face(f,-9,"disbelief"); s.face(f,T-.03,"terrified"); s.face(f,T+.42,"disbelief"); s.camk(0,(.45,-24.1,3.75),(.86,-18,3.55),33); s.camk(1.2,(.42,-24.7,3.8),(.82,-18,3.5),33)
+    T=s.b.get("hit",.18); f=snowed(s,"a2"); s.face(f,-9,"disbelief"); s.face(f,T-.03,"terrified"); s.face(f,T+.42,"disbelief"); s.camk(0,(.1,-25.6,3.5),(1.50,-18,3.35),34); s.camk(1.2,(.15,-24.9,3.5),(1.50,-18,3.35),34)
 def b3(s):      # Mom throws the red shovel and the sixty cards onto Leo's lap
     f=CK.make("leo"); A.place(f,dict(pos=(1.25,-1.0,0),rot=-28,seated=True,seat=1.15)); SK.block("stool",(1.5,1.3,1.1),(1.25,-1.0,.55),FS.pmat("e11_crate","#9A6B3C",.8,.05),None,.06); m=CK.make("mom"); A.place(m,dict(pos=(-1.75,-.7,0),rot=52,seated=False)); q=shovel(); q.scale=(.86,)*3; T=s.b.get("throw",.75); g=cards((0,0,-90),30,0); hold=lambda u:(loc(m,.30,-1.25+.20*max(0,-u)-.40*max(0,u),2.70+.1*u),eul(0,20,40))      # she really holds the shaft until it flies
     for t,u in ((0,-.4),(T-.10,-.7),(T+.06,1),(T+.35,.9),(T+.8,.2),(4,.1)):
