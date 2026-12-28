@@ -24,3 +24,5 @@ Pictures on phones, papers and screens: `node uiNN.js` in the episode folder. Sh
 
 ## Paused on 2026-12-28 (Episodes 24 and 25)
 Continue only when the user asks. What is left: film the bundles in the shared folder `film-to-mac/leo25` (29 shots, use a1 from bundle 002) and `film-to-mac/leo24` (27 shots, light corrections in `fix/`), sharp pictures only; the test sheet of 25 was looked at and nothing has to change. Then `take.py NN`, `render_episode.py epNN --preview`, `qa_check.py`, `--final`. The work folder (settings, fitted voices, scripts) is saved as `leo-21-27/paused/work_ep24_ep25.tgz` in the shared folder, not in this repository.
+
+Episode 25 when it stopped: 12 of 29 shots are in the shared folder (b1 b2 b3 c1 c2 c3 d1 d2 d3 d4 e1 e2); e3 e4 f1 f2 f3 f4 g1 g2 are filmed but only on the MacBook; g3 h1 i1 i2 i3 i4 i5 a1 a2 are still to film. Episode 24 is not started, its bundles are on the MacBook.
