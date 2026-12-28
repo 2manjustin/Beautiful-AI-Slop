@@ -8,7 +8,7 @@ Shots built on 2026-12-27 from the user's Google Sheet. 22, 23 and 27 are timed 
 | ep23 | Where's The Other Two? | 29 | film finished with the rewritten opening and bigger counters (v5), user watches it |
 | ep24 | (sheet title, 35 s cut) | 27 | PAUSED by the user. All shots, voices and sound are done; only filming and the last assembly are missing |
 | ep25 | No Phones Allowed (35 s cut) | 29 | PAUSED by the user. All shots, voices and sound are done; only filming and the last assembly are missing |
-| ep27 | Mysterious Era | 26 | film finished with the new opening (v3), user watches it |
+| ep27 | Mysterious Era | 26 | v3 finished; the rewritten opening is a draft that scored 6.5 twice, on hold |
 | epsp04 | Big Game, Small Ring | 24 of 27 | second line and the pictures b1 to b3 (user) |
 | 26 | not started | | on hold (user) |
 
