@@ -140,3 +140,24 @@ From the independent reviews in `migration/audit/export-02.md` and `migration/au
 | Four new people (interviewer, delivery driver, hall teacher, crush) | Approved: "Yes that all looks good". They live in `studio/scenes/library/cast/cast_new.py`; do not change them | user, 2026-12-26, project chat |
 | Planned posting | Episode 14 on Sunday, December 27 at 3 PM, Episode 15 at 7 PM New York time. The user sees each film first | user, 2026-12-26, project chat |
 | Episode number inside films or on covers | Leave it out until the user decides whether public numbers follow the posting order | open |
+
+## 2026-12-27: Opening rules changed after the drop in viewers who stay
+| Point | Valid now | Evidence |
+|---|---|---|
+| First frame | Leo, or whoever is in trouble, and the prop share the first frame. This replaces "sign or prop first, whip-pan to Leo at 1 second" | user, 2026-12-27, project chat: "Yes fix it all up do whatever you need then" |
+| First line | Uses "you" or "your" and is something restaurant or immigrant kids already know is true | same |
+| Text in the first 3 seconds | One caption and at most one short text | same |
+| Picture changes | Still every 1.5 to 2.5 s, but most new pictures show people acting, not screens | same |
+| Self-scored 9 or 10 out of 10 | Replaced: show the first 3 seconds on mute to someone new and ask who is in trouble and why | same |
+
+Reason: in Episodes 4 to 12 the five films with a face in the first frame kept 61 to 73% of viewers, the four with a later face 42 to 59% (YouTube Studio, 2026-12-27; numbers in `knowledge/publishing/performance-log.csv`). Probably the cause, not proven: nine films, and voices, look and pace changed too. Test: if four of the next five films reach 61%, keep the rule.
+
+## 2026-12-28: An episode must pass two tests before it is made or posted
+| Point | Valid now | Evidence |
+|---|---|---|
+| Four questions | Could I have made it? Do other people know the feeling? Is there something interesting to do? Is it interesting within the first 5 seconds? Each is only yes or no. Not a clear yes is a no | user, 2026-12-27, 11:58 PM New York, project chat: "we shoud make a big emohasius on ygthose questionx and itew either yes or no. And if tis no We have to rewrite whole entire thing every single time buggest priority" |
+| Passing score | 8 out of 10. Below that, rewrite | user, 2026-12-27, 11:57 PM New York, answering the question about the passing score: "8/10" |
+| Length | New films about 38 seconds. Finished films are not cut just to be shorter | user, 2026-12-27 and 28, project chat: "make the ivdeos shorter too to 38 seconds too if needed", then "Theres no need for a cut if its already made btw" and "Just for futures" |
+| Voices | Use as few ElevenLabs credits as possible: keep recorded lines where they still work | user, 2026-12-28, project chat: "Try to minimize thae amount of elevenl lab credits you use too during this run" |
+
+"Could I have made it?" is read as "could this have happened to me?" until the user says otherwise. New versions of the 18 unposted episodes that failed are suggestions in "Leo rewrites: four yeses and at least 8" (https://claude.ai/artifact/3WqcuVBmAM1WF4qjBJSCrb). The user has not approved their words, and the Google Sheet is unchanged. The scores are the writer's own; nobody new has tested the openings.
