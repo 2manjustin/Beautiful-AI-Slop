@@ -1,8 +1,8 @@
 """fit11.py NN [cap]: ElevenLabs takes of one episode -> voice cache. Cuts the line that is broken off, shortens only true silence (measured in the sound, not taken from the word times) to `cap` seconds, keeps speed and pitch."""
 import sys, os, json, glob, subprocess, numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [H + "/lib", H]; import sound_kit as S
-N = sys.argv[1]; CAP = float(sys.argv[2]) if len(sys.argv) > 2 else .14; SRC = f"/mnt/project-files/leo-21-27/voice/ep{N}"; OUT = f"{H}/../real/ep{N}"; os.makedirs(OUT, exist_ok=True)
-ALT = {"2705_leo"}; STOP = {"2208": "Just", "2308": "hundred", "2708": "did"}; n = lambda t: int(round(t * S.SR)); D = {}; tot = 0
+N = sys.argv[1]; CAP = float(sys.argv[2]) if len(sys.argv) > 2 else .14; SRC = os.environ.get("VOICE_SRC", f"/mnt/project-files/leo-21-27/voice/ep{N}"); OUT = f"{H}/../real/ep{N}"; os.makedirs(OUT, exist_ok=True)
+ALT = {"2705_leo"}; STOP = {("2209" if "VOICE_SRC" in os.environ else "2208"): "Just", "2308": "hundred", "2708": "did", "2408": "Mom", "2508": "finally"}; n = lambda t: int(round(t * S.SR)); D = {}; tot = 0
 for p in sorted(glob.glob(SRC + "/w_*.json")):
     k = os.path.basename(p)[2:-5]; d_ = SRC + "/alt" if k in ALT else SRC; v =  json.load(open(f"{d_}/w_{k}.json", encoding="utf8")); x = S.load(f"{d_}/{k}.wav"); L = v["lead"]; W = [[w, a + L, b + L] for w, a, b in v["words"]]; end = v["end"]
     Z = []
@@ -18,7 +18,7 @@ for p in sorted(glob.glob(SRC + "/w_*.json")):
             j = i
             while j < len(quiet) and quiet[j]: j += 1
             a, b = i * .01, j * .01
-            if a > W[0][1] + .05 and b < end - .05 and b - a > CAP + .03: cuts.append((a + CAP * .5, b - CAP * .5))
+            if k != "2301_mom" and a > W[0][1] + .05 and b < end - .05 and b - a > CAP + .03: cuts.append((a + CAP * .5, b - CAP * .5))
             i = j
         else: i += 1
     f = n(.008); y = x; r = np.linspace(0, 1, f)[:, None]
