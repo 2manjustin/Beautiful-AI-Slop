@@ -71,7 +71,7 @@ def taxed(s,k):
     def cash(o,s_): SK.block("bill",(.34*s_,.012,.34*s_),(0,.012,.86*s_),gr,o,.004); E.cyl("bill_c",.09*s_,.014,(0,.004,.93*s_),lt,o,rot=(rad(90),0,0),seg=20)
     [cash(o,1.02) for o in list(G.children)[::2]]; cash(e,1.02)
     tug=lambda t: .16*math.sin(t*13)*(t<T)      # + = towards Mom
-    Z0=3.42 if k=="a1" else 2.98      # from the low side camera her hand must not cover her face
+    Z0=3.06 if k=="a1" else 2.98      # from the low side camera her hand must not cover her face
     for q in range(34):
         t=-.2+q*.08; u=tug(t); w=sm((t-T)/.16); A.zero(f); f.torso.rotation_euler=RD(5-12*w*(1-sm((t-T-.2)/.4)),0,10*u*6-6*w); f.head.rotation_euler=RD(-2,0,20-10*w); A.upd(); hand(f,"R",loc(f,.66,-1.05,2.35),(-.7,-.5,.2)); hand(f,"L",loc(f,-.66+.0*u,-1.10,2.45),(.7,-.5,.2)); s.pose(f,t-t0)
         A.zero(m); m.torso.rotation_euler=RD(4-6*w,0,-8*u*6+10*w); m.head.rotation_euler=RD(0,0,6); A.upd(); p=V(X-.98-u-.32*w,Y-1.22-.30*w,mix(Z0,2.76,w)); hand(m,"L",p,(.8,-.5,.1)); hand(m,"R",loc(m,.95,-.45,1.9),(0,-.6,-.4)); s.pose(m,t-t0)

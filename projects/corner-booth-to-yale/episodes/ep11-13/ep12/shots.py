@@ -111,11 +111,12 @@ def snowed(s,k):
     """in front of the lit OPEN sign: he stands in snow to his waist, more comes down on his head, then the shovel hits him. Face and sign in every picture"""
     t0=OP[k]; lot(s,hz=(2.25,-14.9)); hide("front_name"); X,Y=.15,-18.2; f=outside_leo(s,X,Y,0); m=SN(); r=random.Random(4); T=OP["a2"]+s.b.get("hit",.18); HIT=(-.05,.62)
     for x,y,rx,ry,rz in ((X-1.5,Y-.85,1.6,.9,2.30),(X+1.6,Y-.85,1.6,.9,2.15),(X,Y-1.20,1.5,.75,2.00),(X-2.9,Y-.4,1.8,1.3,2.1),(X+3.0,Y-.4,1.9,1.3,1.9),(X-1.1,Y-2.2,1.2,.9,1.30),(X+.75,Y-2.4,1.0,.8,1.02),(X+2.3,Y-2.2,1.25,.9,1.36),(X+3.9,Y-2.3,1.1,.8,1.1)): o=E.sphere("mound",1,(x,y,0),m,None,seg=28); o.scale=(rx,ry,rz)
-    q=shovel(); q.scale=(.80,)*3; K_=[(-.4,2,0),(HIT[0]+.04,15,8),(HIT[0]+.26,0,-8),(HIT[1]+.04,17,-8),(HIT[1]+.26,0,8),(T-.16,3,10),(T-.02,2,12),(T+.08,-15,-4),(T+.26,-7,4),(T+.9,-5,5),(6,-4,4)]
+    q=shovel(); q.scale=(.80,)*3; K_=[(-.4,2,0),(HIT[0]+.04,15,8),(HIT[0]+.26,0,-8),(HIT[1]+.04,17,-8),(HIT[1]+.26,0,8),(T-.20,3,10),(T-.11,2,12),(T-.02,2,12),(T+.08,-15,-4),(T+.26,-7,4),(T+.9,-5,5),(6,-4,4)]
     for t,l,z in K_:
         A.zero(f); f.torso.rotation_euler.x=rad(l*.6); f.head.rotation_euler=RD(l*.6-4,0,z); A.upd(); w=1 if round(t*10)%2 else -1
         for h,x in (("R",1),("L",-1)):
-            if t<T: hand(f,h,loc(f,x*.40+.05*w,-1.12,2.42+.17*x),(-x*.8,-.45,.35))      # arms round himself, shivering
+            if t<T-.15: hand(f,h,loc(f,x*.40+.05*w,-1.12,2.42+.17*x),(-x*.8,-.45,.35))      # arms round himself, shivering
+            elif t<T: hand(f,h,loc(f,x*1.38,-1.0,2.55),(-x*.3,-.8,.3))      # the arms fly open, the shovel lands between them
             else: hand(f,h,loc(f,1.22,-1.10,2.50) if x>0 else loc(f,-1.0,-1.05,2.75),(-x*.5,-.8,.2))
         s.pose(f,t-t0)
     # snow from the awning: lumps that burst on his head, and a cap of snow that stays there
@@ -127,14 +128,14 @@ def snowed(s,k):
             u=t-h
             for o,x,y,v,a in P:
                 if u<0: o.location=top+V(x*.45,y*.35,-9*u+v*.7); o.scale=(a*1.5,a*1.3,a*1.2)
-                else: o.location=top+V(x*(.45+2.6*u),y*(.35+1.8*u)-.6*u,v*.35+2.4*v*u-10*u*u); o.scale=(a*max(.01,1.3-u),)*3
+                else: o.location=top+V(x*((.40+.5*u) if x>0 else (.45+2.6*u)),y*(.35+1.8*u)-.6*u,v*.35+2.4*v*u-10*u*u); o.scale=(a*max(.01,1.3-u),)*3
                 o.hide_render=o.hide_viewport=u<-.5 or u>.95
         u=sm((t-T+.16)/.16); q.location=loc(f,mix(6.0,1.60,u),mix(-1.9,-1.22,u),mix(2.9,2.42,u)); q.rotation_euler=RD(0,mix(80,93,u)+(6*math.exp(-(t-T)*6)*math.sin((t-T)*30) if t>T else 0),0); [setattr(z,"hide_render",t<T-.17) or setattr(z,"hide_viewport",t<T-.17) for z in zs(q) if z.type=="MESH"]
     s.hooks.append(go)
     if k=="a2":      # Mom drives the shovel into him: her work shift, not a day off
         MX=X+3.0; mm=CK.make("mom"); A.place(mm,dict(pos=(MX,Y+.35,.25),rot=-38,seated=False)); D=lambda t: sm((t-T+.16)/.16)
         for t in (T-.5,T-.20,T-.16,T-.12,T-.08,T-.04,T,T+.06,T+.14,T+.3,T+.7,6):
-            u=D(t); w=math.exp(-max(0,t-T)*5); A.zero(mm); mm.torso.rotation_euler=RD(4+12*u*(.4+.6*w),0,14*(1-u)); mm.head.rotation_euler=RD(0,0,-6); A.upd(); px=mix(3.8,1.60,u); b=loc(f,px,mix(-1.9,-1.22,u),mix(2.9,2.42,u)); hand(mm,"R",b+V(.70,-.02,.02),(-.8,-.6,.1)); hand(mm,"L",b+V(1.45,-.02,.02),(-.4,-.8,.2)); s.pose(mm,t-t0)
+            u=D(t); w=math.exp(-max(0,t-T)*5); A.zero(mm); mm.torso.rotation_euler=RD(4+12*u*(.4+.6*w),0,14*(1-u)); mm.head.rotation_euler=RD(0,0,-6); A.upd(); px=mix(3.8,1.60,u); b=loc(f,px,mix(-1.9,-1.22,u),mix(2.9,2.42,u)); hand(mm,"R",b+V(1.15,-.02,.02),(-.8,-.6,.1)); hand(mm,"L",loc(mm,-1.25,-.25,1.75),(0,-.3,-.9)); s.pose(mm,t-t0)
         s.face(mm,-9,"deadpan"); s.face_light(mm,(1.2,-26,3.8),70)
     eye=(.3,-26,3.8); s.light(eye,(X,Y,3)); s.face_light(f,eye,70); return f
 def a1(s):      # first picture: snow bursts on his head under the lit OPEN sign
