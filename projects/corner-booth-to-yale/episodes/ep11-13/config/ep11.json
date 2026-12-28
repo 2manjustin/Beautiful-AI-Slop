@@ -14,7 +14,7 @@
   "true_peak": -1.5
  },
  "open_loop": {
-  "question": "Will Leo submit the scholarship before midnight?",
+  "question": "Will Leo make the midnight call with his crush?",
   "opens": "a1",
   "second_loop": "e1",
   "answered": "h3.submit"
@@ -30,7 +30,7 @@
   {
    "id": "a1",
    "beat": "01 Hook",
-   "frames": 24,
+   "frames": 22,
    "visual": "First picture: a takeout bag lands on Leo's head behind the laptop with 2% BATTERY, fireworks in the window.",
    "room": "booth4",
    "who": [
@@ -47,9 +47,27 @@
    }
   },
   {
+   "id": "b2",
+   "beat": "01 Hook",
+   "frames": 24,
+   "visual": "Phone: Devon and friends cheer under disco lights, 2027!!",
+   "room": "booth4",
+   "who": [
+    "listener"
+   ],
+   "prompt": "Phone: Devon and friends cheer under disco lights, 2027!!",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/b2/graded",
+    "tests": [
+     "/tmp/e11/film/b2"
+    ]
+   }
+  },
+  {
    "id": "a2",
    "beat": "01 Hook",
-   "frames": 35,
+   "frames": 36,
    "visual": "Closer, from the other side: bags rain down around him, the screen flashes 2%.",
    "room": "booth4",
    "who": [
@@ -68,54 +86,18 @@
   {
    "id": "b1",
    "beat": "02 Stakes",
-   "frames": 112,
-   "visual": "Buried behind bags he holds the laptop over his head: YALE SCHOLARSHIP CLOSES 12:00 AM; a bag knocks it, then 2% BATTERY.",
+   "frames": 114,
+   "visual": "Buried behind bags he holds the laptop over his head: his crush asks: Midnight call?; a bag knocks it, then 2% BATTERY.",
    "room": "booth4",
    "who": [
     "leo"
    ],
-   "prompt": "Buried behind bags he holds the laptop over his head: YALE SCHOLARSHIP CLOSES 12:00 AM; a bag knocks it, then 2% BATTERY.",
+   "prompt": "Buried behind bags he holds the laptop over his head: his crush asks: Midnight call?; a bag knocks it, then 2% BATTERY.",
    "beats": {},
    "pictures": {
     "final": "/tmp/e11/film/b1/graded",
     "tests": [
      "/tmp/e11/film/b1"
-    ]
-   }
-  },
-  {
-   "id": "b2",
-   "beat": "02 Stakes",
-   "frames": 31,
-   "visual": "Phone: Devon and friends cheer under disco lights, 2027!!",
-   "room": "booth4",
-   "who": [
-    "listener"
-   ],
-   "prompt": "Phone: Devon and friends cheer under disco lights, 2027!!",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e11/film/b2/graded",
-    "tests": [
-     "/tmp/e11/film/b2"
-    ]
-   }
-  },
-  {
-   "id": "b3",
-   "beat": "02 Stakes",
-   "frames": 24,
-   "visual": "Fifty white bags crash down over Booth Four, fireworks in the window.",
-   "room": "booth4",
-   "who": [
-    "leo"
-   ],
-   "prompt": "Fifty white bags crash down over Booth Four, fireworks in the window.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e11/film/b3/graded",
-    "tests": [
-     "/tmp/e11/film/b3"
     ]
    }
   },
@@ -144,7 +126,7 @@
   {
    "id": "c2",
    "beat": "03 Shortcut",
-   "frames": 83,
+   "frames": 55,
    "visual": "He points frantically at the wall of bags.",
    "room": "counter",
    "who": [
@@ -415,13 +397,13 @@
   {
    "id": "h3",
    "beat": "08 Relief",
-   "frames": 64,
-   "visual": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
+   "frames": 44,
+   "visual": "The screen wakes up: MIDNIGHT CALL, his finger slams ANSWER, his crush appears at her party.",
    "room": "street",
    "who": [
     "leo"
    ],
-   "prompt": "The screen wakes up, his finger slams SUBMIT, SCHOLARSHIP SENT, fireworks overhead.",
+   "prompt": "The screen wakes up: MIDNIGHT CALL, his finger slams ANSWER, his crush appears at her party.",
    "beats": {
     "submit": 1.17
    },
@@ -429,6 +411,25 @@
     "final": "/tmp/e11/film/h3/graded",
     "tests": [
      "/tmp/e11/film/h3"
+    ]
+   }
+  },
+  {
+   "id": "j1",
+   "beat": "08 Call",
+   "frames": 73,
+   "visual": "Closer on the laptop: his crush leans in, confused; in the corner of the call Leo stands on the hood.",
+   "room": "street",
+   "who": [
+    "crush"
+   ],
+   "camera": false,
+   "prompt": "Closer on the laptop: his crush leans in, confused; in the corner of the call Leo stands on the hood.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e11/film/j1/graded",
+    "tests": [
+     "/tmp/e11/film/j1"
     ]
    }
   },
@@ -515,8 +516,8 @@
   {
    "id": "01_leo",
    "character": "leo",
-   "text": "New Year's Eve puts you belt to ass…",
-   "delivery": "voice over, fast, punchy",
+   "text": "Everyone's at a New Year's party except you.",
+   "delivery": "voice over, dry, punchy",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
     "voice": "VoiceStudio/voices/leo",
@@ -528,20 +529,20 @@
   {
    "id": "02_leo",
    "character": "leo",
-   "text": "…with your Yale scholarship closing at midnight on two percent. Friends are partying.",
-   "delivery": "voice over, dry, urgent",
+   "text": "Your crush is calling at midnight. You're on two percent.",
+   "delivery": "voice over, urgent",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
     "voice": "VoiceStudio/voices/leo",
     "language": "English",
     "speed": "natural"
    },
-   "at": "b1+0.04"
+   "at": "b1+0.06"
   },
   {
    "id": "03_leo",
    "character": "leo",
-   "text": "Mei, ten bucks! Pack these orders so I can plug in and submit!",
+   "text": "Mei, ten bucks! Pack these orders so I can plug in!",
    "delivery": "rushed",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -606,7 +607,7 @@
   {
    "id": "08_leo",
    "character": "leo",
-   "text": "Eleven fifty-nine! Submitted! Happy—",
+   "text": "Eleven fifty-nine! Happy—",
    "delivery": "triumphant, cut off",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -615,6 +616,19 @@
     "speed": "natural"
    },
    "at": "h3+0.19"
+  },
+  {
+   "id": "11_crush",
+   "character": "crush",
+   "text": "Leo? Are you on a CAR?",
+   "delivery": "confused",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/crush",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "j1+0.12"
   },
   {
    "id": "09_leo",
@@ -676,11 +690,10 @@
    "bus": "front"
   },
   {
-   "sound": "printer_brrt",
-   "at": "b1+0.0",
-   "gain": -9,
-   "bus": "sfx",
-   "until": "b1+1.8"
+   "sound": "phone_ding",
+   "at": "b1+0.04",
+   "gain": -5,
+   "bus": "front"
   },
   {
    "sound": "thwap",
@@ -712,25 +725,6 @@
    "gain": -11,
    "bus": "sfx",
    "until": "b2.end"
-  },
-  {
-   "sound": "tray_clang",
-   "at": "b3+0.0",
-   "gain": -4,
-   "bus": "front"
-  },
-  {
-   "sound": "bags_crash",
-   "at": "b3+0.02",
-   "gain": -8,
-   "bus": "sfx"
-  },
-  {
-   "sound": "fireworks",
-   "at": "b3+0.10",
-   "gain": -14,
-   "bus": "sfx",
-   "until": "b3.end"
   },
   {
    "sound": "cash_slap",
@@ -841,18 +835,18 @@
    "bus": "front"
   },
   {
-   "sound": "victory_chime",
-   "at": "h3.submit+0.12",
-   "gain": -8,
+   "sound": "party",
+   "at": "h3.submit+0.10",
+   "gain": -13,
    "bus": "sfx",
-   "until": "h3.end"
+   "until": "j1.end"
   },
   {
    "sound": "fireworks",
    "at": "h3.submit+0.0",
-   "gain": -13,
+   "gain": -15,
    "bus": "sfx",
-   "until": "h3.end"
+   "until": "j1.end"
   },
   {
    "sound": "light_click",
@@ -929,16 +923,6 @@
  "music_mute_windows": [],
  "hud_states": [
   {
-   "title": "CLOCK: 11:55 PM // BAGS: 0/50",
-   "color": "red",
-   "from": "b2+0.0",
-   "to": "b3.end",
-   "xy": [
-    0.5,
-    0.16
-   ]
-  },
-  {
    "title": "BAGS: 12 / 50",
    "color": "cyan",
    "from": "c1+0.0",
@@ -989,16 +973,6 @@
    ]
   },
   {
-   "title": "SCHOLARSHIP: SENT ✓",
-   "color": "green",
-   "from": "h3.submit+0.14",
-   "to": "h3.end",
-   "xy": [
-    0.5,
-    0.16
-   ]
-  },
-  {
    "title": "SPEED: 45 MPH",
    "color": "red",
    "from": "i3+0.1",
@@ -1016,9 +990,9 @@
   "fixed": [
    {
     "line": "01_leo",
-    "text": "NEW YEAR'S EVE",
+    "text": "EVERYONE'S PARTYING.",
     "from": "a1+0.0",
-    "to": "01_leo:belt-0.04",
+    "to": "01_leo:except-0.04",
     "box": [
      90,
      210,
@@ -1028,8 +1002,8 @@
    },
    {
     "line": "01_leo",
-    "text": "= BELT TO ASS.",
-    "from": "01_leo:belt-0.04",
+    "text": "YOU'RE WORKING.",
+    "from": "01_leo:except-0.04",
     "to": "a2.end",
     "box": [
      90,
@@ -1040,27 +1014,21 @@
    },
    {
     "line": "02_leo",
-    "text": "CLOSING AT MIDNIGHT",
-    "from": "02_leo:closing-0.04",
-    "to": "02_leo:on-0.04"
+    "text": "YOUR CRUSH IS CALLING",
+    "from": "02_leo.start-0.03",
+    "to": "02_leo:at-0.04"
    },
    {
     "line": "02_leo",
-    "text": "ON TWO PERCENT.",
-    "from": "02_leo:on-0.04",
+    "text": "AT MIDNIGHT.",
+    "from": "02_leo:at-0.04",
+    "to": "02_leo:You're-0.04"
+   },
+   {
+    "line": "02_leo",
+    "text": "YOU'RE ON TWO PERCENT.",
+    "from": "02_leo:You're-0.04",
     "to": "b1.end"
-   },
-   {
-    "line": "02_leo",
-    "text": "FRIENDS: PARTYING.",
-    "from": "02_leo:Friends-0.04",
-    "to": "02_leo:partying-0.04"
-   },
-   {
-    "line": "02_leo",
-    "text": "YOU: 50 BAGS + 2%.",
-    "from": "02_leo:partying-0.04",
-    "to": "b3.end"
    },
    {
     "line": "03_leo",
@@ -1150,13 +1118,27 @@
     "line": "08_leo",
     "text": "11:59 PM!",
     "from": "08_leo.start-0.03",
-    "to": "08_leo:Submitted-0.04"
+    "to": "08_leo:Happy-0.04"
    },
    {
     "line": "08_leo",
-    "text": "SUBMITTED! HAPPY—",
-    "from": "08_leo:Submitted-0.04",
+    "text": "HAPPY—",
+    "from": "08_leo:Happy-0.04",
     "to": "h3.end"
+   },
+   {
+    "line": "11_crush",
+    "text": "LEO?",
+    "from": "11_crush.start-0.03",
+    "to": "11_crush:Are-0.04",
+    "color": "other"
+   },
+   {
+    "line": "11_crush",
+    "text": "ARE YOU ON A CAR?",
+    "from": "11_crush:Are-0.04",
+    "to": "j1.end",
+    "color": "other"
    },
    {
     "line": "10_leo",
