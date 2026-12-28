@@ -28,7 +28,7 @@ HUD = [hud("LOT: 0% // CARDS: 0/60", "cyan", "b1+0.5", "b3.end"), hud("TEMP: 11Â
 CAPS = [("01_leo", "SNOW DAY.", "STILL OPEN.", "not", "a2.end", None, None, None), ("02_leo", "CLASSMATES: SLEEPING.", "YOU: SHOVEL + 60 CARDS.", "You", "b3.end", None, "Classmates", None), ("03_leo", "GENIUS SHORTCUT:", "BOILING SOUP STOCK.", "dump", "c2.end", None, "Genius", None),
         ("04_leo", "FLASH-FROZE INTO", "A HOCKEY RINK.", "into", "d2.end", None, "the", None), ("05_cus", "BRAKES DIED!", "COMING IN HOT!", "Coming", "e2.end", None, None, None), ("06_leo", "ROCK SALT LEFT.", "FLASHCARDS RIGHT.", "yelling", "06_leo:stopping-0.04", None, "tossing", None),
         ("07_mom", "GOOD CATCH.", "CHOP THE ICE.", "Now", "g1.end", "mom", None, None), ("08_leo", "LOT SPOTLESS!", "FINALLY, HOTâ€”", "Finally", "h1.end", None, None, None), ("09_mom", "SIX FEET OF SLUSH.", "GRAB THE SHOVEL.", "Grab", "i2.end", "mom", "under", None)]
-MORE = [("06_leo", "STOPPING HIS BUMPER", "stopping", "06_leo:inches-0.04", None), ("06_leo", "INCHES FROM THE GLASS.", "inches", "f3.end", None), ("09_mom", "THE CITY SNOWPLOW", "city", "09_mom:buried-0.04", "mom"), ("09_mom", "BURIED THE DRIVEWAY.", "buried", "09_mom:under-0.04", "mom")]
+MORE = [("02_leo", "SIXTY AP BIO CARDS", "sixty", "02_leo:due-0.04", None), ("02_leo", "DUE TOMORROW.", "due", "02_leo:Classmates-0.06", None), ("06_leo", "STOPPING HIS BUMPER", "stopping", "06_leo:inches-0.04", None), ("06_leo", "INCHES FROM THE GLASS.", "inches", "f3.end", None), ("09_mom", "THE CITY SNOWPLOW", "city", "09_mom:buried-0.04", "mom"), ("09_mom", "BURIED THE DRIVEWAY.", "buried", "09_mom:under-0.04", "mom")]
 if __name__ == "__main__": 
     import sys, json; Z.build(12, sys.modules["__main__"]); p = f"{Z.R}/config/ep12.json"; d = json.load(open(p)); F = d["captions"]["fixed"]
     for q in F:
@@ -36,4 +36,5 @@ if __name__ == "__main__":
         elif q["text"] == "STILL OPEN.": q.update(text="SNOW DAY. STILL OPEN.", **{"from": "a2+0.0", "to": "a2.end"})
         elif q["text"] == "SIX FEET OF SLUSH.": q["to"] = "09_mom:Grab-0.30"
         elif q["text"] == "GRAB THE SHOVEL.": q["from"] = "09_mom:Grab-0.30"      # long enough to read
+    [q.update(box=[85, 1332, 880, 1418]) for q in F if q["text"] in ("SIXTY AP BIO CARDS", "DUE TOMORROW.")]      # under the cards, which stay readable
     Z.M.dump(p, d)

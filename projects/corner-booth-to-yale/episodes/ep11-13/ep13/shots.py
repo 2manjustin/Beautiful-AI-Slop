@@ -118,10 +118,10 @@ def lamp(at,to,e,size=1.6,col=(1,.93,.84)):
     l=bpy.data.lights.new("fill13","AREA"); l.energy=e; l.size=size; l.color=col; o=bpy.data.objects.new("fill13",l); bpy.context.scene.collection.objects.link(o); o.location=at; o.rotation_mode="QUATERNION"; o.rotation_quaternion=(V(*to)-V(*at)).to_track_quat("-Z","Y"); return o
 def b1(s):      # behind the register: FAFSA, due 11:59 PM, 12 percent
     [setattr(o,"hide_render",True) or setattr(o,"hide_viewport",True) for o in bpy.data.objects if o.name.startswith(("kit_soffit","hood"))]      # hangs right in front of the lens here
-    f=CK.make("leo"); A.place(f,dict(pos=(-9.55,.55,0),rot=-90,seated=False))
-    for q,(l,z) in enumerate(((6,4),(9,-5),(7,4),(10,-4),(7,3))): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(6,0,z); A.upd(); [hand(f,h,V(-10.72,.55+y,CT+.55),(-.6,-.7*(1 if y>0 else -1),.2)) for h,y in (("R",-1.02),("L",1.02))]; s.pose(f,q*.6)
+    f=CK.make("leo"); A.place(f,dict(pos=(-9.12,.55,.22),rot=-90,seated=False))
+    for q,(l,z) in enumerate(((3,4),(5,-5),(3,4),(6,-4),(4,3))): A.zero(f); f.torso.rotation_euler.x=rad(l); f.head.rotation_euler=RD(6,0,z); A.upd(); [hand(f,h,V(-10.72,.55+y,CT+.55),(-.6,-.7*(1 if y>0 else -1),.2)) for h,y in (("R",-1.02),("L",1.02))]; s.pose(f,q*.6)
     s.face(f,-9,"uhoh",None,(0,-2)); s.face(f,1.2,"disbelief")
-    g,sp=lap("fafsa12a",at_=(-10.95,.55,CT),rot=-90,pics=("fafsa12b",),open=106); blink(s,sp,"fafsa12a","fafsa12b",.46,.30); lanterns([(-8.2,-.7,4.4,.8),(-7.8,1.9,4.6,.8)]); eye=(-12.7,.55,3.5); s.light(eye,(-10.9,.55,2.7),[(-11,.55,2.7)]); s.camk(0,(-13.0,.72,3.75),(-10.4,.55,3.28),24); s.camk(2.3,(-12.8,.62,3.70),(-10.4,.55,3.26),24)
+    g,sp=lap("fafsa12a",at_=(-10.95,.55,CT),rot=-90,pics=("fafsa12b",),open=106); blink(s,sp,"fafsa12a","fafsa12b",.46,.30); lanterns([(-8.2,-.7,4.4,.8),(-7.8,1.9,4.6,.8)]); eye=(-12.7,.55,3.5); s.light(eye,(-10.9,.55,2.7),[(-11,.55,2.7)]); s.camk(0,(-13.1,.72,3.80),(-10.4,.55,3.30),25); s.camk(2.3,(-12.9,.62,3.75),(-10.4,.55,3.28),25)
 def _apron_shot(s):      # his apron pocket bulges with red envelopes
     f=CK.make("leo"); A.place(f,dict(pos=(-6.0,-4.6,0),rot=6,seated=False)); apron(f); lanterns([(-8.2,-1.0,5.5,1.1),(-4.4,-.6,5.8,1.1)])
     for i,t in enumerate((0,.25,.5,.75,1.0,1.4,2.4)): A.zero(f); k=i%2; f.torso.rotation_euler.x=rad(4+3*k); f.head.rotation_euler=RD(14 if t<.8 else 0,0,-10 if t<.8 else 16); A.upd(); hand(f,"R",loc(f,1.12,-.80,1.80-.10*k),(-.6,-.4,.3),(.3,-1,.2)); hand(f,"L",loc(f,-1.12,-.80,1.80+.06*k),(.6,-.4,.3),(-.3,-1,.2)); s.pose(f,t)

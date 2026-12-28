@@ -144,7 +144,7 @@ def blank(O):
                 q.data=q.data.copy(); q.data.materials.clear(); q.data.materials.append(wh); C=[V(*c) for c in q.bound_box]; x0,x1=min(c.x for c in C),max(c.x for c in C); z0,z1=min(c.z for c in C),max(c.z for c in C); y=min(c.y for c in C)
                 [SK.block("op_ln",((x1-x0)*w,.008,(z1-z0)*.075),((x0+x1)/2,y-.008,z1-(z1-z0)*h),gy,q,0) for w,h in ((.62,.16),(.74,.36),(.74,.52),(.66,.68),(.40,.84))]
     for o in O:      # a red seal and red cord handles: takeout, without a word
-        E.cyl("op_seal",.13,.03,(0,-.43,.28),rd,o,rot=(rad(90),0,0),seg=26,bevel=.008)
+        E.cyl("op_seal",.12,.03,(0,-.43,.33),rd,o,rot=(rad(90),0,0),seg=26,bevel=.008)
         PA.tube("op_h",[(.20*math.cos(a),-.05,1.20+.26*math.sin(a)) for a in [math.pi*q/10 for q in range(11)]],[.022]*11,rd,o,11,6)
 def room11(s):
     night_window(1.05,3.9,2.7,6.3,3.35,s,-.9); hide("pen","banner","yale","nw_frame_pic")
@@ -153,7 +153,7 @@ def buried(s,k):
     t0=OP[k]; f=seat(s); room11(s); up=k=="b1"; HIT=(-.07,.62,1.15,2.95,4.15)
     g,sp=lap("closes" if up else "batt2a",at_=(.12,-.30,TZ),rot=0,open=112 if up else 104,pics=("batt2a","batt2b") if up else ("batt2b",))
     s.hooks.append((lambda t:sp("closes" if t<2.28 else "batt2a" if (t-2.28)%.5<.34 else "batt2b")) if up else (lambda t:sp("batt2a" if (t+t0)%.5<.34 else "batt2b"))); A.upd(); base=A.snap(f)
-    LZ=lambda t: 4.66+.16*math.sin((t+t0)*7.5)*(1 if up else 0)      # held over his head, shaking
+    LZ=lambda t: 4.80+.07*math.sin((t+t0)*7.5)*(1 if up else 0)      # held over his head, shaking
     K_=[(-.3,3,-6,0),(HIT[0]+.03,20,12,4),(HIT[0]+.28,2,-9,0),(HIT[1]+.03,20,-12,-4),(HIT[1]+.28,2,9,0),(HIT[2]+.03,18,9,3),(HIT[2]+.30,3,-4,0),(1.95,3,5,0)]+[(2.0+.21*q,2+3*math.sin(q*2.1),7*math.sin(q*1.7),2*math.sin(q)) for q in range(20)]
     for t,l,z,r in K_:
         A.load(f,base); f.torso.rotation_euler.x=rad(l*.6); f.head.rotation_euler=RD(l*.7-5,r*2,z); A.upd()
@@ -162,7 +162,7 @@ def buried(s,k):
     if up: s.hooks.append(lambda t:(setattr(g,"location",V(.12,1.0,LZ(t)-.20)),setattr(g,"rotation_euler",RD(14,3*math.sin((t+t0)*5),0))))
     #   x, y, z, second it lands (-9: lies there already)
     P=[(-1.45,.75,TZ,-9),(1.72,.75,TZ,-9),(-1.50,-.15,TZ,-9),(1.75,-.2,TZ,.05),(-1.42,.95,TZ+.93,.12),(1.66,.95,TZ+.93,.30),(-1.52,.10,TZ+.93,.45),(1.78,.05,TZ+.93,.60),(-1.36,-.95,TZ,.70),(1.62,-.95,TZ,.80),(-1.45,.95,TZ+1.86,.95),(1.72,.95,TZ+1.86,1.05),(-1.42,-.85,TZ+.93,1.20),(1.66,-.85,TZ+.93,1.32)]
-    if up: P+=[(-.62,-.55,TZ-.28,-9),(.22,-.62,TZ-.28,-9),(1.0,-.55,TZ-.28,-9),(-.98,-.10,TZ+.60,-9),(1.20,-.10,TZ+.60,-9),(-1.75,.2,TZ+1.86,2.5),(1.95,.2,TZ+1.86,3.1),(-1.30,-1.25,TZ+.93,3.5),(1.45,-1.3,TZ+.93,3.9)]
+    if up: P+=[(-.80,-.50,TZ-.13,-9),(.20,-.62,TZ-.13,-9),(1.18,-.50,TZ-.13,-9),(-.98,-.10,TZ+.60,-9),(1.20,-.10,TZ+.60,-9),(-1.75,.2,TZ+1.86,2.5),(1.95,.2,TZ+1.86,3.1),(-1.30,-1.25,TZ+.93,3.5),(1.45,-1.3,TZ+.93,3.9)]
     O=rows([p[:3] for p in P],s=.80,seed=6); blank(O)
     for o,p in zip(O,P):
         if p[3]>-5: s.hooks.append((lambda go:lambda t:go(t+t0))(drop(o,p[3]-.42,(p[0]*.92,p[1]+.1,p[2]+3.6),p[:3],34,(40,30,80),.08,(0,0,random.Random(p[0]).uniform(-14,14)))))

@@ -818,6 +818,30 @@
     "to": "b3.end"
    },
    {
+    "line": "02_leo",
+    "text": "SIXTY AP BIO CARDS",
+    "from": "02_leo:sixty-0.04",
+    "to": "02_leo:due-0.04",
+    "box": [
+     85,
+     1332,
+     880,
+     1418
+    ]
+   },
+   {
+    "line": "02_leo",
+    "text": "DUE TOMORROW.",
+    "from": "02_leo:due-0.04",
+    "to": "02_leo:Classmates-0.06",
+    "box": [
+     85,
+     1332,
+     880,
+     1418
+    ]
+   },
+   {
     "line": "03_leo",
     "text": "GENIUS SHORTCUT:",
     "from": "03_leo:Genius-0.04",
