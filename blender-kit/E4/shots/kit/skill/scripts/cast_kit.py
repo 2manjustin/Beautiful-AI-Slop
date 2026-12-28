@@ -231,7 +231,8 @@ def express(f, name, lid=0., gaze=(0, 0)):
 
 def show(f, expr="smile", viseme=None, lid=0., gaze=(0, 0), smile=1., browup=0.):
     """any face for a still: expression + mouth shape (CF.VISEMES name or (open, wide)) + eyelids 0..1 + gaze (px). Works on every figure here"""
-    mo = CF.VISEMES.get(viseme, viseme) if viseme is not None else None; key = (expr, viseme, round(lid, 2), tuple(gaze), smile, browup); fn = f"facex_{f.cid}_{hashlib.md5((repr(key) + CF.VER).encode()).hexdigest()[:8]}.png"; p = os.path.join(FB.TX, fn); CF.FP.paint(f.cid, expr, lid, gaze, (*mo, smile) if mo else None, browup).save(p)
+    mo = CF.VISEMES.get(viseme, viseme) if viseme is not None else None; key = (expr, viseme, round(lid, 2), tuple(gaze), smile, browup); fn = f"facex_{f.cid}_{hashlib.md5((repr(key) + CF.VER).encode()).hexdigest()[:8]}.png"; p = os.path.join(FB.TX, fn)
+    if not os.path.exists(p): q = f"{p}.{os.getpid()}.png"; CF.FP.paint(f.cid, expr, lid, gaze, (*mo, smile) if mo else None, browup).save(q); os.replace(q, p)      # several Blenders share this folder: never leave a half-written face
     im = bpy.data.images.load(p, check_existing=False); src = next(iter(f.faces.values()))[0]; o = src.copy(); o.data = src.data.copy(); o.name = f"{f.name}_shown"; _link(o, src.parent); o.matrix_parent_inverse = src.matrix_parent_inverse; m = src.data.materials[0].copy(); o.data.materials.clear(); o.data.materials.append(m)
     for nd in m.node_tree.nodes:
         if nd.type == "TEX_IMAGE": nd.image = im

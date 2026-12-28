@@ -32,7 +32,8 @@ def shake(f,s,t0,t1,amp=.03,step=1/12,seed=1):
     """trembling: small random offsets of the whole figure"""
     r=random.Random(seed); K_=[(r.uniform(-amp,amp),r.uniform(-amp,amp)) for _ in range(99)]
     def go(t):
-        if t0<=t<t1: a=K_[int((t-t0)/step)]; f.root.location=f.root.location+V(a[0],a[1],0)
+        t=round(t*30)/30      # nearest picture: its two moments must not land in different steps (doubled face)
+        if t0<=t<t1: a=K_[int((t-t0)/step+1e-6)]; f.root.location=f.root.location+V(a[0],a[1],0)
     s.hooks.append(go)
 def own(n,c,e,base): return P7.own_glow(n,c,e,base)
 def bag(name,loc,rot=0,s=1.,white=True,order="14"):
@@ -398,18 +399,83 @@ def typing(s,d,L,T,lean=16,amp=1.):
 
 # ---------------------------------------------------------------- made for Episode 14
 def red(f):
-    """faces whose name starts with red_ get bright red eyes; everything else is painted as before"""
+    """faces whose name starts with red_ get bright red eyes, with redder_ the white around them is bloodshot too; everything else is painted as before"""
     show = f.show
     def go(ex="smile", *a, **k):
-        r = ex.startswith("red_"); o = show(ex[4:] if r else ex, *a, **k); o = o or f.faces[("shown", False)][0]
+        r = ex.startswith(("red_", "redder_")); more = ex.startswith("redder_"); o = show(ex.split("_", 1)[1] if r else ex, *a, **k); o = o or f.faces[("shown", False)][0]
         if r:
-            n = next(n for n in o.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE"); p = bpy.path.abspath(n.image.filepath); q = p[:-4] + "_red2.png"
+            n = next(n for n in o.data.materials[0].node_tree.nodes if n.type == "TEX_IMAGE"); p = bpy.path.abspath(n.image.filepath); q = p[:-4] + ("_red3.png" if more else "_red2.png")
             if not os.path.exists(q):
                 im = np.asarray(Image.open(p).convert("RGBA")).astype(np.float32).copy(); H, W = im.shape[:2]; k_ = W / 132; F = CF.REG.get(f.cid) or CF.TB.FACE[f.cid]; Y, X = np.mgrid[:H, :W]; u, v = X / k_ - 66, 118 - Y / k_
                 for e in (-1, 1):
                     d = np.sqrt(((u - e * F["ex"]) / (F["rx"] * 1.45)) ** 2 + ((v - F["ey"]) / (F["ry"] * 1.32)) ** 2); lum = im[..., :3].mean(-1); m = np.clip((1 - d) * 8, 0, 1) * np.clip((120 - lum) / 50, 0, 1) * (im[..., 3] > 40)
                     im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([238., 14, 22]) * m[..., None]
-                Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(q)
+                    if more: m = np.clip((1.12 - d) * 8, 0, 1) * np.clip((im[..., 1] - 205) / 25, 0, 1) * (im[..., 3] > 40); im[..., :3] = im[..., :3] * (1 - m[..., None]) + np.array([255., 128, 118]) * m[..., None]
+                z = f"{q}.{os.getpid()}.png"; Image.fromarray(im.clip(0, 255).astype(np.uint8)).save(z); os.replace(z, q)
             n.image = bpy.data.images.load(q, check_existing=False)
         return o
     f.show = go; return f
+
+
+# ---------------------------------------------------------------- made for The Voice Note (Episode 14 of the user's numbering) and Four Monsters
+SKINC = "#F2B48A"
+WHITE = lambda: own("vn_white", "#FFFFFF", .8, "#FFFFFF")
+def sn(x): return (math.floor(x * 30) + .5) / 30      # a jump falls between two pictures, never inside one (doubled picture)
+def qt(t): return round(t * 30) / 30
+def txt(t, h, mat, parent, at=(0, 0, 0), depth=.02):
+    """flat letters as a mesh, middle at `at`, readable from -y"""
+    c = bpy.data.curves.new("txt", "FONT"); c.body = t; c.font = bpy.data.fonts.load(IX, check_existing=True); c.size = h; c.extrude = depth; c.align_x, c.align_y = "CENTER", "CENTER"; c.resolution_u = 4; o = bpy.data.objects.new("txt", c); bpy.context.scene.collection.objects.link(o); A.upd(); me = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get())); bpy.data.objects.remove(o)
+    q = bpy.data.objects.new("txtm", me); bpy.context.scene.collection.objects.link(q); me.materials.clear(); me.materials.append(mat); q.parent = parent; q.location = at; q.rotation_euler = RD(90, 0, 0); return q
+class Phone:
+    """a phone with several pictures. p(u, v, d) = world point over the screen: u 0..1 from the left, v 0..1 from the top, d in front of it"""
+    def __init__(s, pics, at=(0, 0, 0), k=1., rot=(0, 0, 0), id="ph", case="#2B3140"):
+        s.g = K.get("phone", id=id, picture=SCR % pics[0], case=case); s.g.location = at; s.g.scale = (k,) * 3; s.g.rotation_euler = RD(*rot); s.k = k; s.O = {pics[0]: [o for o in s.g.children_recursive if o.name.startswith(id + "_screen")]}; w, z0, h = .41, .055, .85
+        for i, n in enumerate(pics[1:]): s.O[n] = [SK._mesh(f"{id}_p{i}", [(-w / 2, -.0415, z0), (w / 2, -.0415, z0), (w / 2, -.0415, z0 + h), (-w / 2, -.0415, z0 + h)], [(0, 1, 2, 3)], K.pic(SCR % n, .85, .3), s.g, None, [(0, 0), (1, 0), (1, 1), (0, 1)])]
+        s.set(pics[0])
+    def set(s, n): [setattr(o, "hide_render", k != n) for k, L_ in s.O.items() for o in L_]
+    def l(s, u, v, d=0): return V((u - .5) * .41, -.042 - d, .905 - v * .85)
+    def p(s, u, v, d=0): A.upd(); return s.g.matrix_world @ s.l(u, v, d)
+def thumb(name="thumb", k=1., sweat=3, cuff=("vn_cuffw", "#F3EFE4"), sleeve=("vn_blue_s", "#1E56C8")):
+    """Leo's thumb seen huge: tip at the zero point, runs down (-z), its pad looks to +y (towards the screen)"""
+    g = SK.empty(name, (0, 0, 0)); m = FS.pmat("vn_skin", SKINC, .42, .15, sss=.1); SK.block(name + "_t", (.46, .40, .95), (0, 0, -.40), m, g, .19, 6); SK.block(name + "_h", (.62, .52, 1.3), (.04, -.02, -1.32), m, g, .20, 5); SK.block(name + "_n", (.27, .05, .30), (0, -.20, -.20), FS.pmat("vn_nail", "#FBD3B8", .25, .4), g, .024, 4); SK.block(name + "_c", (.92, .78, .40), (.05, -.02, -2.05), FS.pmat(*cuff, .6, .1), g, .10); SK.block(name + "_s", (1.02, .88, 2.2), (.06, -.02, -3.25), FS.pmat(*sleeve, .6, .1), g, .16)
+    w = own("s16_sweat", "#7CC8F2", .25, "#9ED8F8"); r = random.Random(3)
+    for i in range(sweat): o = E.sphere(name + "_d", .05, ((-.12, .15, -.02, .2)[i % 4], -.215 - .04 * (i % 2 == 0) * 0, (-.52, -.66, -.86, -1.1)[i % 4]), w, g, seg=14); o.scale = (.9, .5, 1.35)
+    g.scale = (k,) * 3; return g
+def drops_(f, n=3, seed=1):
+    m = own("s16_sweat", "#7CC8F2", .25, "#9ED8F8"); r = random.Random(seed); O = []
+    for i in range(n): x = (-1, 1)[i % 2] * r.uniform(.34, .50); o = E.sphere("sweat", .055, (x, -.63, .7), m, f.head, seg=12); o.scale = (.8, .5, 1.3); O.append((o, x, r.uniform(0, 1)))
+    return lambda t: [setattr(o, "location", V(x, -.625, .74 - .55 * ((t * .8 + p) % 1))) for o, x, p in O]
+def walk(f, t, per=.5, a=20): q = math.sin(2 * math.pi * t / per); f.legs["L"].rotation_euler.x = rad(a * q); f.legs["R"].rotation_euler.x = rad(-a * q); f.root.location.z += .05 * abs(q); return q
+def inhand(s, f, P, q="R", off=(-.30, -.16, -.55), rot=(0, 0, 0)):
+    """the phone goes with the hand"""
+    s.hooks.append(lambda t: (A.upd(), setattr(P.g, "location", f.props["hand" + q].matrix_world.translation + V(*off)), setattr(P.g, "rotation_euler", RD(*rot))))
+def holdup(s, f, P, at, sway=.03, w=.40):
+    """he holds the big phone in front of him with both hands, screen to us"""
+    P.g.location = at; k = P.k
+    return lambda t: [hand(f, q, V(at[0] + x * (.25 * k + .30), at[1] + .10, at[2] + w * k + sway * math.sin(t * 5)), (-x, -.1, .25), (0, -.3, 1)) for q, x in (("R", 1), ("L", -1))]
+KID = [dict(hair="messy", hair_color="ginger", skin="fair", freckles=True, outfit="hoodie", color="#2F7A74", accent="#F2C94C"), dict(hair="puffs", hair_color="black", skin="brown", lashes=True, outfit="hoodie", color="#E8B43A", accent="#F6F1E4", body="slim"), dict(hair="short", hair_color="black", skin="tan", glasses="square", outfit="tshirt", color="#F0EDE6", accent="#D9483B", pattern="stripes"),
+       dict(hair="ponytail_fringe", hair_color="red", skin="porcelain", lashes=True, outfit="hoodie", color="#5E4B9A", accent="#F2C94C", body="slim"), dict(hair="hightop", hair_color="black", skin="dark", outfit="jersey", color="#E2712B", accent="#F6F1E4", text="7"), dict(hair="bob", hair_color="chestnut", skin="light", lashes=True, glasses="round", outfit="sweater", color="#C9466B", accent="#F3D9A8", under="#F6F1EA", body="slim"),
+       dict(hair="buzz", hair_color="brown", skin="brown", outfit="hoodie", color="#2F6B4B", accent="#F6F1E4"), dict(hair="afro", hair_color="black", skin="dark", outfit="tshirt", color="#5FA7B8", accent="#F6F1E4"), dict(hair="long", hair_color="blond", skin="light", lashes=True, outfit="sweater", color="#8E6FC0", accent="#F6F1E4", under="#F6F1EA", body="slim"), dict(hair="tousled", hair_color="brown", skin="tan", hat="beanie", hat_color="#C9772B", outfit="jacket", color="#3E5F96", under="#F2E6C8", accent="#D8D2C4")]
+def kid(i, pos, rot, mood="huge_grin", seated=False, seat_=1.3): f = CK.custom(dict(KID[i % 10], age="teen", height=(1., .95, 1.03, .97)[i % 4]), f"KID{i}", True); A.place(f, dict(pos=pos, rot=rot, seated=seated, seat=seat_)); f.show(mood); return f
+def swayers(s, G, a=1., v=6.):
+    Z = [(f, f.torso.rotation_euler.copy(), f.head.rotation_euler.copy()) for f in G]; s.hooks.append(lambda t: [(setattr(f.torso.rotation_euler, "x", p.x + rad(4 * a * math.sin(t * v + i * 1.7))), setattr(f.head.rotation_euler, "z", q.z + rad(9 * a * math.sin(t * v * .5 + i * 2.3)))) for i, (f, p, q) in enumerate(Z)])
+def arc(name, R_, w=.05, span=70, col="#2FA8FF"):
+    """one Wi-Fi wave: part of a ring that opens towards +x"""
+    m = own("s15_wifi", col, 1.3, col); g = SK.empty(name, (0, 0, 0)); PA.tube(name + "_t", [(R_ * math.cos(rad(a)), 0, R_ * math.sin(rad(a))) for a in np.linspace(-span, span, 25)], [w] * 25, m, g, 60, 10); return g
+
+
+# ---------------------------------------------------------------- made for The Unpaid Translator (Episode 15 of the user's numbering)
+def rays(s, src, n=3, col="#FF4A3D", R1=1.0, on=lambda t: True, name="ry", w=.05):
+    """angry sound waves to both sides"""
+    m = own("ut_" + name, col, 1.2, col); O = [(SK.empty(f"{name}{i}{q}", (0, 0, -60)), i, q) for i in range(n) for q in (0, 180)]
+    for g, i, q in O: PA.tube(g.name + "_t", [(math.cos(rad(a)), 0, math.sin(rad(a))) for a in np.linspace(-38, 38, 15)], [w] * 15, m, g, 40, 8)
+    def go(t):
+        for g, i, q in O: u = (t / .42 + i / n) % 1; k = mix(.55, R1, u); g.location = src(t) if on(t) else V(0, 0, -60); g.scale = (k * (1 - .0 * u),) * 3; g.rotation_euler = RD(0, q, 0); [setattr(c, "hide_render", u > .92) for c in g.children]
+    s.hooks.append(go)
+def rattle(o, at, rot=0, a=.03, on=lambda t: True):
+    """a thing that jumps on the table while it rings or shouts (nearest picture, see studio/scenes/README.md)"""
+    def go(t): t = qt(t); q = on(t); o.location = V(*at) + (V(a * math.sin(t * 47), 0, a * 1.6 * abs(math.sin(t * 31))) if q else V(0, 0, 0)); o.rotation_euler = RD(0, 60 * a * math.sin(t * 41) if q else 0, rot)
+    return go
+def ear(f, q, p, fwd, up, kind="mitt"):
+    """a hand up at the head or higher: the elbow points outwards, not across the chest"""
+    x = 1 if q == "R" else -1; hand(f, q, p, None, up, kind); f.reach(q, p, (x, -.35, -.55)); f.orient_hand(q, fwd, up)
