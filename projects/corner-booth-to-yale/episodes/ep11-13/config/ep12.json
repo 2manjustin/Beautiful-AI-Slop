@@ -14,7 +14,7 @@
   "true_peak": -1.5
  },
  "open_loop": {
-  "question": "Will Leo clear the lot and learn sixty cards?",
+  "question": "Will Leo get the lot clear before he freezes?",
   "opens": "a1",
   "second_loop": "d2",
   "answered": "h1+0.0"
@@ -69,28 +69,9 @@
    "camera": false
   },
   {
-   "id": "b1",
-   "beat": "02 Stakes",
-   "frames": 80,
-   "visual": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
-   "prompt": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e12/film/b1/graded",
-    "tests": [
-     "/tmp/e12/film/b1"
-    ]
-   },
-   "room": "street",
-   "who": [
-    "leo"
-   ],
-   "camera": false
-  },
-  {
    "id": "b2",
    "beat": "02 Stakes",
-   "frames": 45,
+   "frames": 47,
    "visual": "Phone: Devon asleep under blankets, Snow day naps.",
    "prompt": "Phone: Devon asleep under blankets, Snow day naps.",
    "beats": {},
@@ -108,9 +89,9 @@
   {
    "id": "b3",
    "beat": "02 Stakes",
-   "frames": 44,
-   "visual": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
-   "prompt": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
+   "frames": 43,
+   "visual": "Mom hands Leo the red shovel.",
+   "prompt": "Mom hands Leo the red shovel.",
    "beats": {
     "throw": 0.429
    },
@@ -246,7 +227,7 @@
   {
    "id": "f1",
    "beat": "06 Save",
-   "frames": 84,
+   "frames": 86,
    "visual": "Leo sprints out flinging rock salt.",
    "prompt": "Leo sprints out flinging rock salt.",
    "beats": {},
@@ -261,24 +242,6 @@
     "leo"
    ],
    "camera": false
-  },
-  {
-   "id": "f2",
-   "beat": "06 Save",
-   "frames": 70,
-   "visual": "He yells at the flashcard in his other hand.",
-   "prompt": "He yells at the flashcard in his other hand.",
-   "beats": {},
-   "pictures": {
-    "final": "/tmp/e12/film/f2/graded",
-    "tests": [
-     "/tmp/e12/film/f2"
-    ]
-   },
-   "room": "street",
-   "who": [
-    "leo"
-   ]
   },
   {
    "id": "f3",
@@ -408,7 +371,7 @@
   {
    "id": "02_leo",
    "character": "leo",
-   "text": "…with sixty AP Bio cards due tomorrow. Classmates are sleeping. You got handed a shovel.",
+   "text": "Classmates are sleeping. You got handed a shovel.",
    "delivery": "voice over, dry, urgent",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -416,7 +379,7 @@
     "language": "English",
     "speed": "natural"
    },
-   "at": "b1+0.04"
+   "at": "b2+0.1"
   },
   {
    "id": "03_leo",
@@ -460,7 +423,7 @@
   {
    "id": "06_leo",
    "character": "leo",
-   "text": "You sprint out tossing rock salt one-handed, yelling flashcards with the other—stopping his bumper inches from the glass.",
+   "text": "You sprint out tossing rock salt one-handed—stopping his bumper inches from the glass.",
    "delivery": "voice over, frantic",
    "voice_settings": {
     "engine": "Qwen3-TTS local",
@@ -539,10 +502,10 @@
   },
   {
    "sound": "blizzard",
-   "at": "b1+0.0",
-   "gain": -11,
+   "at": "b2+0.0",
+   "gain": -13,
    "bus": "sfx",
-   "until": "b1.end"
+   "until": "b2.end"
   },
   {
    "sound": "whoosh",
@@ -607,8 +570,8 @@
   },
   {
    "sound": "salt_crunch",
-   "at": "f2+0.20",
-   "gain": -11,
+   "at": "f1+1.60",
+   "gain": -9,
    "bus": "sfx"
   },
   {
@@ -678,20 +641,16 @@
  "room_sound": false,
  "twist": "i1",
  "bed": {},
- "easter_egg": {
-  "shot": "h1",
-  "what": "flash card: Q: SOUP + 11°F = ? A: HOCKEY RINK",
-  "seconds": 1.5
- },
+ "easter_egg": null,
  "relief": [
   "h1"
  ],
  "music_mute_windows": [],
  "hud_states": [
   {
-   "title": "LOT: 0% // CARDS: 0/60",
+   "title": "LOT: 0%",
    "color": "cyan",
-   "from": "b1+0.5",
+   "from": "b3+0.0",
    "to": "b3.end",
    "xy": [
     0.5,
@@ -739,16 +698,6 @@
    ]
   },
   {
-   "title": "CARDS: 48 / 60",
-   "color": "cyan",
-   "from": "f1+0.0",
-   "to": "f3.end",
-   "xy": [
-    0.5,
-    0.16
-   ]
-  },
-  {
    "title": "LOT: 75%",
    "color": "cyan",
    "from": "g1+0.0",
@@ -766,16 +715,6 @@
    "xy": [
     0.5,
     0.16
-   ]
-  },
-  {
-   "title": "CARDS: 60 / 60 ✓",
-   "color": "green",
-   "from": "h1+0.0",
-   "to": "h1.end",
-   "xy": [
-    0.5,
-    0.225
    ]
   },
   {
@@ -808,38 +747,20 @@
    {
     "line": "02_leo",
     "text": "CLASSMATES: SLEEPING.",
-    "from": "02_leo:Classmates-0.04",
-    "to": "02_leo:You-0.04"
+    "from": "02_leo.start-0.03",
+    "to": "02_leo:You-0.04",
+    "box": [
+     85,
+     1332,
+     880,
+     1418
+    ]
    },
    {
     "line": "02_leo",
-    "text": "YOU: SHOVEL + 60 CARDS.",
+    "text": "YOU: SHOVEL.",
     "from": "02_leo:You-0.04",
     "to": "b3.end"
-   },
-   {
-    "line": "02_leo",
-    "text": "SIXTY AP BIO CARDS",
-    "from": "02_leo:sixty-0.04",
-    "to": "02_leo:due-0.04",
-    "box": [
-     85,
-     1332,
-     880,
-     1418
-    ]
-   },
-   {
-    "line": "02_leo",
-    "text": "DUE TOMORROW.",
-    "from": "02_leo:due-0.04",
-    "to": "02_leo:Classmates-0.06",
-    "box": [
-     85,
-     1332,
-     880,
-     1418
-    ]
    },
    {
     "line": "03_leo",
@@ -879,14 +800,14 @@
    },
    {
     "line": "06_leo",
-    "text": "ROCK SALT LEFT.",
-    "from": "06_leo:tossing-0.04",
-    "to": "06_leo:yelling-0.04"
+    "text": "YOU SPRINT OUT",
+    "from": "06_leo.start-0.03",
+    "to": "06_leo:tossing-0.04"
    },
    {
     "line": "06_leo",
-    "text": "FLASHCARDS RIGHT.",
-    "from": "06_leo:yelling-0.04",
+    "text": "TOSSING ROCK SALT ONE-HANDED",
+    "from": "06_leo:tossing-0.04",
     "to": "06_leo:stopping-0.04"
    },
    {

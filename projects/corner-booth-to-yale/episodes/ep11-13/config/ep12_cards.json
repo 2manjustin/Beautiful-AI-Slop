@@ -1,0 +1,960 @@
+{
+ "episode": 12,
+ "id": "ep12",
+ "title": "Snow Day? Open.",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_seconds": 41.0,
+ "max_seconds": 47.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.5
+ },
+ "open_loop": {
+  "question": "Will Leo clear the lot and learn sixty cards?",
+  "opens": "a1",
+  "second_loop": "d2",
+  "answered": "h1+0.0"
+ },
+ "props": [
+  {
+   "name": "red shovel",
+   "planted": "a2.hit",
+   "returns": "i2.shove"
+  }
+ ],
+ "shots": [
+  {
+   "id": "a1",
+   "beat": "01 Hook",
+   "frames": 41,
+   "visual": "First picture: Leo stuck to his chest in snow in front of the glowing OPEN sign, a load of snow bursts on his head.",
+   "prompt": "First picture: Leo stuck to his chest in snow in front of the glowing OPEN sign, a load of snow bursts on his head.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/a1/graded",
+    "tests": [
+     "/tmp/e12/film/a1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
+  },
+  {
+   "id": "a2",
+   "beat": "01 Hook",
+   "frames": 36,
+   "visual": "Mom drives a red snow shovel into Leo's chest in the falling snow, OPEN glows between them.",
+   "prompt": "Mom drives a red snow shovel into Leo's chest in the falling snow, OPEN glows between them.",
+   "beats": {
+    "hit": 0.18
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/a2/graded",
+    "tests": [
+     "/tmp/e12/film/a2"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false
+  },
+  {
+   "id": "b1",
+   "beat": "02 Stakes",
+   "frames": 80,
+   "visual": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
+   "prompt": "Leo with the shovel, his 60 AP BIO cards, the window glows OPEN behind snowbanks.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/b1/graded",
+    "tests": [
+     "/tmp/e12/film/b1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
+  },
+  {
+   "id": "b2",
+   "beat": "02 Stakes",
+   "frames": 45,
+   "visual": "Phone: Devon asleep under blankets, Snow day naps.",
+   "prompt": "Phone: Devon asleep under blankets, Snow day naps.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/b2/graded",
+    "tests": [
+     "/tmp/e12/film/b2"
+    ]
+   },
+   "room": "booth4",
+   "who": [
+    "listener"
+   ]
+  },
+  {
+   "id": "b3",
+   "beat": "02 Stakes",
+   "frames": 44,
+   "visual": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
+   "prompt": "Mom throws the shovel and the 60 AP BIO cards onto Leo's lap.",
+   "beats": {
+    "throw": 0.429
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/b3/graded",
+    "tests": [
+     "/tmp/e12/film/b3"
+    ]
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false
+  },
+  {
+   "id": "c1",
+   "beat": "03 Shortcut",
+   "frames": 87,
+   "visual": "Leo smirks and hauls two steaming stockpots out of the front door.",
+   "prompt": "Leo smirks and hauls two steaming stockpots out of the front door.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/c1/graded",
+    "tests": [
+     "/tmp/e12/film/c1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ]
+  },
+  {
+   "id": "c2",
+   "beat": "03 Shortcut",
+   "frames": 100,
+   "visual": "He throws a giant wave of soup across the snowy lot.",
+   "prompt": "He throws a giant wave of soup across the snowy lot.",
+   "beats": {
+    "splash": 0.36
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/c2/graded",
+    "tests": [
+     "/tmp/e12/film/c2"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
+  },
+  {
+   "id": "d1",
+   "beat": "04 Backfires",
+   "frames": 68,
+   "visual": "A thermometer slams down to 11 degrees.",
+   "prompt": "A thermometer slams down to 11 degrees.",
+   "beats": {
+    "drop": 0.97
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/d1/graded",
+    "tests": [
+     "/tmp/e12/film/d1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "listener"
+   ],
+   "camera": false
+  },
+  {
+   "id": "d2",
+   "beat": "04 Backfires",
+   "frames": 90,
+   "visual": "A crystalline freeze races across the lot, Leo wobbles on a mirror-smooth rink.",
+   "prompt": "A crystalline freeze races across the lot, Leo wobbles on a mirror-smooth rink.",
+   "beats": {
+    "freeze": 0.1
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/d2/graded",
+    "tests": [
+     "/tmp/e12/film/d2"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ]
+  },
+  {
+   "id": "e1",
+   "beat": "05 Crisis Doubles",
+   "frames": 50,
+   "visual": "The green hatchback turns in and spins 360 degrees on the ice.",
+   "prompt": "The green hatchback turns in and spins 360 degrees on the ice.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/e1/graded",
+    "tests": [
+     "/tmp/e12/film/e1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "cus"
+   ]
+  },
+  {
+   "id": "e2",
+   "beat": "05 Crisis Doubles",
+   "frames": 73,
+   "visual": "The driver waves through the sunroof.",
+   "prompt": "The driver waves through the sunroof.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/e2/graded",
+    "tests": [
+     "/tmp/e12/film/e2"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "cus"
+   ],
+   "camera": false
+  },
+  {
+   "id": "f1",
+   "beat": "06 Save",
+   "frames": 84,
+   "visual": "Leo sprints out flinging rock salt.",
+   "prompt": "Leo sprints out flinging rock salt.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/f1/graded",
+    "tests": [
+     "/tmp/e12/film/f1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ],
+   "camera": false
+  },
+  {
+   "id": "f2",
+   "beat": "06 Save",
+   "frames": 70,
+   "visual": "He yells at the flashcard in his other hand.",
+   "prompt": "He yells at the flashcard in his other hand.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e12/film/f2/graded",
+    "tests": [
+     "/tmp/e12/film/f2"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo"
+   ]
+  },
+  {
+   "id": "f3",
+   "beat": "06 Save",
+   "frames": 74,
+   "visual": "The bumper stops two inches from the glass.",
+   "prompt": "The bumper stops two inches from the glass.",
+   "beats": {
+    "stop": 0.947
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/f3/graded",
+    "tests": [
+     "/tmp/e12/film/f3"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "leo",
+    "cus"
+   ],
+   "camera": false
+  },
+  {
+   "id": "g1",
+   "beat": "07 Mom",
+   "frames": 118,
+   "visual": "Mom hands the bag through the car window; Grandpa sips tea in the doorway.",
+   "prompt": "Mom hands the bag through the car window; Grandpa sips tea in the doorway.",
+   "beats": {
+    "give": 0.55
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/g1/graded",
+    "tests": [
+     "/tmp/e12/film/g1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "mom",
+    "leo",
+    "cus",
+    "gpa"
+   ],
+   "camera": false
+  },
+  {
+   "id": "h1",
+   "beat": "08 Relief",
+   "frames": 60,
+   "visual": "Warm Booth Four under the YALE pennant: Leo lifts the steaming teacup to his lips.",
+   "prompt": "Warm Booth Four under the YALE pennant: Leo lifts the steaming teacup to his lips.",
+   "beats": {
+    "lift": 1.03
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/h1/graded",
+    "tests": [
+     "/tmp/e12/film/h1"
+    ]
+   },
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false
+  },
+  {
+   "id": "i1",
+   "beat": "09 Fresh Disaster",
+   "frames": 36,
+   "visual": "A yellow city snowplow blasts past and buries the lot under a wall of slush.",
+   "prompt": "A yellow city snowplow blasts past and buries the lot under a wall of slush.",
+   "beats": {
+    "pass": -0.3
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/i1/graded",
+    "tests": [
+     "/tmp/e12/film/i1"
+    ]
+   },
+   "room": "street",
+   "who": [
+    "listener"
+   ],
+   "camera": false
+  },
+  {
+   "id": "i2",
+   "beat": "09 Fresh Disaster",
+   "frames": 138,
+   "visual": "Mom shoves the same red shovel into Leo's face. Hard cut to black.",
+   "prompt": "Mom shoves the same red shovel into Leo's face. Hard cut to black.",
+   "beats": {
+    "shove": 4.01
+   },
+   "pictures": {
+    "final": "/tmp/e12/film/i2/graded",
+    "tests": [
+     "/tmp/e12/film/i2"
+    ]
+   },
+   "room": "booth4",
+   "who": [
+    "mom",
+    "leo"
+   ],
+   "camera": false
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "01_leo",
+   "character": "leo",
+   "text": "A blizzard cancels school—not your shift…",
+   "delivery": "voice over, fast, shivering",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "a1+0.05"
+  },
+  {
+   "id": "02_leo",
+   "character": "leo",
+   "text": "…with sixty AP Bio cards due tomorrow. Classmates are sleeping. You got handed a shovel.",
+   "delivery": "voice over, dry, urgent",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "b1+0.04"
+  },
+  {
+   "id": "03_leo",
+   "character": "leo",
+   "text": "Shoveling takes hours. Genius shortcut: dump two pots of boiling soup stock to melt the ice fast.",
+   "delivery": "voice over, cocky",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "c1+0.08"
+  },
+  {
+   "id": "04_leo",
+   "character": "leo",
+   "text": "Wrong move. Eleven degrees outside—the whole driveway flash-freezes into a hockey rink.",
+   "delivery": "voice over, horrified",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "d1+0.12"
+  },
+  {
+   "id": "05_cus",
+   "character": "cus",
+   "text": "My brakes died! Coming in hot for my General Tso's!",
+   "delivery": "yelling cheerfully",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/cus",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "e1+0.3"
+  },
+  {
+   "id": "06_leo",
+   "character": "leo",
+   "text": "You sprint out tossing rock salt one-handed, yelling flashcards with the other—stopping his bumper inches from the glass.",
+   "delivery": "voice over, frantic",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "f1+0.08"
+  },
+  {
+   "id": "07_mom",
+   "character": "mom",
+   "text": "Good catch. Now chop the ice before dinner.",
+   "delivery": "flat, icy",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "g1+0.2"
+  },
+  {
+   "id": "08_leo",
+   "character": "leo",
+   "text": "Lot spotless! Finally, hot—",
+   "delivery": "relieved, cut off",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "h1+0.22"
+  },
+  {
+   "id": "09_mom",
+   "character": "mom",
+   "text": "Look—the city snowplow just buried the driveway under six feet of slush. Grab the shovel.",
+   "delivery": "deadpan, pointing",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i1+0.58"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "slush_splash",
+   "at": "a1+0.0",
+   "gain": -5,
+   "bus": "front",
+   "until": "a1.end"
+  },
+  {
+   "sound": "shovel_clang",
+   "at": "a2.hit-0.01",
+   "gain": -1,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "a2.hit+0.02",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "blizzard",
+   "at": "a1+0.0",
+   "gain": -17,
+   "bus": "sfx",
+   "until": "a2.end"
+  },
+  {
+   "sound": "blizzard",
+   "at": "b1+0.0",
+   "gain": -11,
+   "bus": "sfx",
+   "until": "b1.end"
+  },
+  {
+   "sound": "whoosh",
+   "at": "b3.throw+0.0",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "shovel_clang",
+   "at": "b3.throw+0.24",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "splash",
+   "at": "c2.splash-0.02",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "steam_hiss",
+   "at": "c2.splash+0.35",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "ice_crackle",
+   "at": "d2+0.0",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "d1.drop-0.05",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "d2+0.05",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "tire_spin",
+   "at": "e1+0.0",
+   "gain": -9,
+   "bus": "sfx",
+   "until": "e2.end"
+  },
+  {
+   "sound": "beep_beep",
+   "at": "e1+0.05",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "salt_crunch",
+   "at": "f1+0.10",
+   "gain": -7,
+   "bus": "sfx"
+  },
+  {
+   "sound": "salt_crunch",
+   "at": "f2+0.20",
+   "gain": -11,
+   "bus": "sfx"
+  },
+  {
+   "sound": "tire_screech",
+   "at": "f3+0.0",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "slurp_own",
+   "at": "g1.end-1.02",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "pickaxe",
+   "at": "g1.end-0.22",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "victory_chime",
+   "at": "h1+0.05",
+   "gain": -8,
+   "bus": "sfx",
+   "until": "h1.end"
+  },
+  {
+   "sound": "truck_horn",
+   "at": "i1+0.0",
+   "gain": -1,
+   "bus": "front"
+  },
+  {
+   "sound": "slush_splash",
+   "at": "i1+0.40",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "whoosh",
+   "at": "i2.shove-0.12",
+   "gain": -8,
+   "bus": "sfx"
+  },
+  {
+   "sound": "shovel_clang",
+   "at": "i2.shove+0.0",
+   "gain": -7,
+   "bus": "front"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "i2.end-0.45",
+   "gain": -9,
+   "bus": "sfx"
+  }
+ ],
+ "music": [
+  {
+   "style": "boss",
+   "gain": -5,
+   "from": "f1+0.0",
+   "until": "f3.stop"
+  }
+ ],
+ "room_sound": false,
+ "twist": "i1",
+ "bed": {},
+ "easter_egg": {
+  "shot": "h1",
+  "what": "flash card: Q: SOUP + 11°F = ? A: HOCKEY RINK",
+  "seconds": 1.5
+ },
+ "relief": [
+  "h1"
+ ],
+ "music_mute_windows": [],
+ "hud_states": [
+  {
+   "title": "LOT: 0% // CARDS: 0/60",
+   "color": "cyan",
+   "from": "b1+0.5",
+   "to": "b3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "TEMP: 11°F // OPEN",
+   "color": "red",
+   "from": "c1+0.0",
+   "to": "c1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "LOT CLEARED: 40%...",
+   "color": "cyan",
+   "from": "c2.splash+0.3",
+   "to": "c2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "TRACTION: 0% ⚠️",
+   "color": "red",
+   "from": "d2+0.0",
+   "to": "d2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "IMPACT: 3 SEC",
+   "color": "red",
+   "from": "e1+0.0",
+   "to": "e2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CARDS: 48 / 60",
+   "color": "cyan",
+   "from": "f1+0.0",
+   "to": "f3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "LOT: 75%",
+   "color": "cyan",
+   "from": "g1+0.0",
+   "to": "g1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "LOT: 100% ✓",
+   "color": "green",
+   "from": "h1+0.0",
+   "to": "h1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "CARDS: 60 / 60 ✓",
+   "color": "green",
+   "from": "h1+0.0",
+   "to": "h1.end",
+   "xy": [
+    0.5,
+    0.225
+   ]
+  },
+  {
+   "title": "LOT CLEARED: 0%",
+   "color": "red",
+   "from": "i1+1.0",
+   "to": "i2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  }
+ ],
+ "graphics": [],
+ "headline": "",
+ "captions": {
+  "fixed": [
+   {
+    "line": "01_leo",
+    "text": "A BLIZZARD CANCELS SCHOOL—",
+    "from": "01_leo.start-0.03",
+    "to": "a1.end"
+   },
+   {
+    "line": "01_leo",
+    "text": "SNOW DAY. STILL OPEN.",
+    "from": "a2+0.0",
+    "to": "a2.end"
+   },
+   {
+    "line": "02_leo",
+    "text": "CLASSMATES: SLEEPING.",
+    "from": "02_leo:Classmates-0.04",
+    "to": "02_leo:You-0.04"
+   },
+   {
+    "line": "02_leo",
+    "text": "YOU: SHOVEL + 60 CARDS.",
+    "from": "02_leo:You-0.04",
+    "to": "b3.end"
+   },
+   {
+    "line": "02_leo",
+    "text": "SIXTY AP BIO CARDS",
+    "from": "02_leo:sixty-0.04",
+    "to": "02_leo:due-0.04",
+    "box": [
+     85,
+     1332,
+     880,
+     1418
+    ]
+   },
+   {
+    "line": "02_leo",
+    "text": "DUE TOMORROW.",
+    "from": "02_leo:due-0.04",
+    "to": "02_leo:Classmates-0.06",
+    "box": [
+     85,
+     1332,
+     880,
+     1418
+    ]
+   },
+   {
+    "line": "03_leo",
+    "text": "GENIUS SHORTCUT:",
+    "from": "03_leo:Genius-0.04",
+    "to": "03_leo:dump-0.04"
+   },
+   {
+    "line": "03_leo",
+    "text": "BOILING SOUP STOCK.",
+    "from": "03_leo:dump-0.04",
+    "to": "c2.end"
+   },
+   {
+    "line": "04_leo",
+    "text": "FLASH-FROZE INTO",
+    "from": "04_leo:the-0.04",
+    "to": "04_leo:into-0.04"
+   },
+   {
+    "line": "04_leo",
+    "text": "A HOCKEY RINK.",
+    "from": "04_leo:into-0.04",
+    "to": "d2.end"
+   },
+   {
+    "line": "05_cus",
+    "text": "BRAKES DIED!",
+    "from": "05_cus.start-0.03",
+    "to": "05_cus:Coming-0.04"
+   },
+   {
+    "line": "05_cus",
+    "text": "COMING IN HOT!",
+    "from": "05_cus:Coming-0.04",
+    "to": "e2.end"
+   },
+   {
+    "line": "06_leo",
+    "text": "ROCK SALT LEFT.",
+    "from": "06_leo:tossing-0.04",
+    "to": "06_leo:yelling-0.04"
+   },
+   {
+    "line": "06_leo",
+    "text": "FLASHCARDS RIGHT.",
+    "from": "06_leo:yelling-0.04",
+    "to": "06_leo:stopping-0.04"
+   },
+   {
+    "line": "06_leo",
+    "text": "STOPPING HIS BUMPER",
+    "from": "06_leo:stopping-0.04",
+    "to": "06_leo:inches-0.04"
+   },
+   {
+    "line": "06_leo",
+    "text": "INCHES FROM THE GLASS.",
+    "from": "06_leo:inches-0.04",
+    "to": "f3.end"
+   },
+   {
+    "line": "07_mom",
+    "text": "GOOD CATCH.",
+    "from": "07_mom.start-0.03",
+    "to": "07_mom:Now-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "07_mom",
+    "text": "CHOP THE ICE.",
+    "from": "07_mom:Now-0.04",
+    "to": "g1.end",
+    "color": "mom"
+   },
+   {
+    "line": "08_leo",
+    "text": "LOT SPOTLESS!",
+    "from": "08_leo.start-0.03",
+    "to": "08_leo:Finally-0.04"
+   },
+   {
+    "line": "08_leo",
+    "text": "FINALLY, HOT—",
+    "from": "08_leo:Finally-0.04",
+    "to": "h1.end"
+   },
+   {
+    "line": "09_mom",
+    "text": "SIX FEET OF SLUSH.",
+    "from": "09_mom:under-0.04",
+    "to": "09_mom:Grab-0.30",
+    "color": "mom"
+   },
+   {
+    "line": "09_mom",
+    "text": "GRAB THE SHOVEL.",
+    "from": "09_mom:Grab-0.30",
+    "to": "i2.end",
+    "color": "mom"
+   },
+   {
+    "line": "09_mom",
+    "text": "THE CITY SNOWPLOW",
+    "from": "09_mom:city-0.04",
+    "to": "09_mom:buried-0.04",
+    "color": "mom"
+   },
+   {
+    "line": "09_mom",
+    "text": "BURIED THE DRIVEWAY.",
+    "from": "09_mom:buried-0.04",
+    "to": "09_mom:under-0.04",
+    "color": "mom"
+   }
+  ]
+ }
+}
