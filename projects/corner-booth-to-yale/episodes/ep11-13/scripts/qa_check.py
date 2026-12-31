@@ -33,7 +33,7 @@ def zones(E, add):
         on = T.huds(H_, a, head)
         if sum(p["t0"] <= a < p["t1"] for p in H_) > 2: bad.append(f"3 counters at {a:.2f} s")
         two = max(two, len(on))
-        for L, x, y, p in on: b = T.box(L, x, y); r = R.HUD_Y_HEADLINE if head and a < R.HEADLINE_TO else R.HUD_Y; B.append((a, z, b, p["title"])); (b[0] >= R.HUD_X[0] and b[2] <= R.HUD_X[1] and b[1] >= r[0] and b[3] <= r[1] + (r[1] - r[0] + 10 if len(on) > 1 else 0)) or bad.append(f"counter '{p['title']}' {b}")
+        for L, x, y, p in on: b = T.box(L, x, y); r = R.HUD_Y_HEADLINE if head and a < R.HEADLINE_TO else R.HUD_Y; B.append((a, min(z, p["t1"]), b, p["title"])); (b[0] >= R.HUD_X[0] and b[2] <= R.HUD_X[1] and b[1] >= r[0] and b[3] <= r[1] + (r[1] - r[0] + 10 if len(on) > 1 else 0)) or bad.append(f"counter '{p['title']}' {b}")
     add(not bad, "captions, counters and headline inside their zones", "; ".join(bad[:6]) or f"{len(B)} boxes measured"); bad = [f"{m} / {n}" for i, (a0, a1, b, m) in enumerate(B) for c0, c1, d, n in B[i + 1:] if min(a1, c1) - max(a0, c0) > .02 and hit(b, d)]; add(not bad, "nothing covers another text", "; ".join(bad[:6]))
     short = [f"{q['text']} {q['t1'] - q['t0']:.2f} s" for q in E.captions() if q["t1"] - q["t0"] < .3]; add(not short, "captions long enough to read", "; ".join(short), False)
 def story(E, add):
