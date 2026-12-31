@@ -97,7 +97,7 @@ def two_trays(s,m,G,G2,t,w): [hand(m,q,loc(m,x*1.22,-.80,2.55+.05*w*x),(x*.1,-.5
 def i1(s):      # 200 guests and Mom alone between them
     clear(s,-9.9,-.4,-8.6,2.6); crowd(s); m=CK.make("mom"); A.place(m,dict(pos=(-4.6,-5.2,0),rot=4,seated=False)); G,P=dish_tower("ta",7,.72); G2,P2=dish_tower("tb",8,.72)
     for i in range(26): t=i*.1; w=math.sin(t*4); A.zero(m); m.torso.rotation_euler=RD(4,4*w,0); m.head.rotation_euler=RD(2,0,(28 if t<.6 else -26 if t<1.2 else 0)); A.upd(); two_trays(s,m,G,G2,t,w); s.pose(m,t)
-    s.hooks.append(lambda t:(A.upd(),setattr(G,"location",fist(m,"R")+V(.15,-.15,.16)),setattr(G2,"location",fist(m,"L")+V(-.15,-.15,.16)),sway(P,t,1.2,6),sway(P2,t+1,1.2,6))); talk(s,m,"sad","5409"); s.face_light(m,(-4.6,-11,4.6),110); eye=(-4.6,-12.6,4.9); s.light(eye,(-4.6,-4,3),[(-4.6,-5.2,3.8)]); s.camk(0,(-4.6,-12.9,5.1),(-4.6,-3.5,3.2),28); s.camk(2.4,(-4.6,-12.2,4.8),(-4.6,-3.8,3.2),30)
+    s.hooks.append(lambda t:(A.upd(),setattr(G,"location",fist(m,"R")+V(.15,-.15,.16)),setattr(G2,"location",fist(m,"L")+V(-.15,-.15,.16)),sway(P,t,1.2,6),sway(P2,t+1,1.2,6))); talk(s,m,"sad","5409"); s.face_light(m,(-4.6,-11,4.6),110); eye=(-4.6,-12.6,4.9); s.light(eye,(-4.6,-4,3),[(-4.6,-5.2,3.8)]); s.camk(0,(-4.6,-11.9,4.9),(-4.6,-3.5,3.15),25); s.camk(2.4,(-4.6,-11.4,4.7),(-4.6,-3.8,3.15),27)
 def i2(s):      # brave smile between the towers
     clear(s,-9.9,-.4,-8.6,2.6); crowd(s); m=CK.make("mom"); A.place(m,dict(pos=(-4.6,-5.2,0),rot=0,seated=False)); G,P=dish_tower("ta",8,.72); G2,P2=dish_tower("tb",9,.72)
     for i in range(17): t=i*.1; w=math.sin(t*9); A.zero(m); m.torso.rotation_euler=RD(6,3*w,0); m.head.rotation_euler=RD(4,7*sm(t/.8),0); A.upd(); two_trays(s,m,G,G2,t,w); s.pose(m,t)
@@ -141,7 +141,7 @@ MP=V(-1.72,-1.55,1.95)
 def m1(s):      # can I get Friday off?
     f,m=ask(s,"m1"); talk(s,f,"smile","5413",gaze=(-1.6,.8)); s.face(m,-9,"satisfied",gaze=(1.5,0)); eye=(1.2,-5.4,4.1); s.light(eye,(-.7,.8,3.5),[(.15,1.7,3.8),(MX,MY,3.8)]); s.camk(0,(1.2,-6.2,4.0),(-.62,.6,3.15),34); s.camk(2.4,(1.0,-5.7,4.0),(-.58,.6,3.2),34)
 def m2(s):      # her own resolution
-    f,m=ask(s,"m2"); talk(s,m,"satisfied","5414"); s.face(f,-9,"weak_smile",gaze=(-1.6,.8)); s.face(f,.85,"uhoh",gaze=(-2,-.5)); s.face(f,1.5,"disbelief"); eye=(.6,-6.4,4.1); s.light(eye,(-.9,.4,3.5),[(.15,1.7,3.8),(MX,MY,3.8)]); s.camk(0,(.6,-6.9,3.9),(-1.25,.2,2.95),32); s.camk(2.2,(.4,-6.4,3.9),(-1.25,.1,2.95),32)
+    f,m=ask(s,"m2"); talk(s,m,"satisfied","5414"); s.face(f,-9,"smile",gaze=(-1.6,.8)); s.face(f,.85,"uhoh",gaze=(-2,-.5)); s.face(f,1.5,"disbelief"); eye=(.6,-6.4,4.1); s.light(eye,(-.9,.4,3.5),[(.15,1.7,3.8),(MX,MY,3.8)]); s.camk(0,(.6,-6.9,3.9),(-1.25,.2,2.95),32); s.camk(2.2,(.4,-6.4,3.9),(-1.25,.1,2.95),32)
 def m3(s):      # No.
     f,m=ask(s,"m3"); talk(s,m,"deadpan","5414"); [setattr(o,"hide_render",False) for o in ()]; s.face(f,-9,"disbelief"); eye=(-.6,-6.4,4.1); s.light(eye,(MX,MY,3.5),[(MX,MY,3.8)]); s.camk(0,(-1.1,-6.0,3.7),(-1.80,-.6,3.1),36); s.camk(.6,(-1.1,-5.8,3.7),(-1.80,-.6,3.15),36)
 ALL={k:v for k,v in globals().items() if len(k)==2 and k[0] in "abcdefghijklm" and k[1].isdigit() and callable(v) and v.__module__==__name__}
