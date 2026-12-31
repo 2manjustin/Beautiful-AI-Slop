@@ -1,0 +1,933 @@
+{
+ "episode": 54,
+ "id": "ep54",
+ "title": "No.",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "target_seconds": 41.5,
+ "max_seconds": 47.0,
+ "loudness": {
+  "lufs": -14.0,
+  "true_peak": -1.5
+ },
+ "open_loop": {
+  "question": "How long can Leo say no to Mom?",
+  "opens": "a1",
+  "second_loop": "e1",
+  "answered": "k1"
+ },
+ "props": [
+  {
+   "name": "resolution",
+   "planted": "a1",
+   "returns": "m2"
+  }
+ ],
+ "shots": [
+  {
+   "id": "a1",
+   "beat": "01 Hook",
+   "frames": 62,
+   "visual": "Leo proudly holds up his sheet: 2027 RESOLUTION, SAY NO TO MOM. Mom stands right behind him and reads it.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Leo proudly holds up his sheet: 2027 RESOLUTION, SAY NO TO MOM. Mom stands right behind him and reads it.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/a1/graded",
+    "tests": [
+     "/tmp/e54/film/a1"
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "beat": "01 Hook",
+   "frames": 41,
+   "visual": "Closer: he feels her eyes in his neck.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Closer: he feels her eyes in his neck.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/a2/graded",
+    "tests": [
+     "/tmp/e54/film/a2"
+    ]
+   }
+  },
+  {
+   "id": "b1",
+   "beat": "02 Stakes",
+   "frames": 51,
+   "visual": "Phone: Devon asleep.",
+   "room": "booth4",
+   "who": [
+    "listener"
+   ],
+   "camera": false,
+   "prompt": "Phone: Devon asleep.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/b1/graded",
+    "tests": [
+     "/tmp/e54/film/b1"
+    ]
+   }
+  },
+  {
+   "id": "b2",
+   "beat": "02 Stakes",
+   "frames": 70,
+   "visual": "The sign OPEN NEW YEAR'S DAY, Leo dead-eyed behind it in his apron.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
+   "prompt": "The sign OPEN NEW YEAR'S DAY, Leo dead-eyed behind it in his apron.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/b2/graded",
+    "tests": [
+     "/tmp/e54/film/b2"
+    ]
+   }
+  },
+  {
+   "id": "c1",
+   "beat": "03 Order",
+   "frames": 64,
+   "visual": "Mom at the counter points with the teapot.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Mom at the counter points with the teapot.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/c1/graded",
+    "tests": [
+     "/tmp/e54/film/c1"
+    ]
+   }
+  },
+  {
+   "id": "d1",
+   "beat": "04 No",
+   "frames": 40,
+   "visual": "Leo in Booth Four, arms crossed, smug: No.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
+   "prompt": "Leo in Booth Four, arms crossed, smug: No.",
+   "beats": {
+    "no": 0.32
+   },
+   "pictures": {
+    "final": "/tmp/e54/film/d1/graded",
+    "tests": [
+     "/tmp/e54/film/d1"
+    ]
+   }
+  },
+  {
+   "id": "d2",
+   "beat": "04 Silence",
+   "frames": 26,
+   "visual": "Grandpa's cup stops in mid air.",
+   "room": "booth4",
+   "who": [
+    "grandpa"
+   ],
+   "camera": false,
+   "prompt": "Grandpa's cup stops in mid air.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/d2/graded",
+    "tests": [
+     "/tmp/e54/film/d2"
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "beat": "05 Okay",
+   "frames": 46,
+   "visual": "Mom close, blank: Okay.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Mom close, blank: Okay.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/e1/graded",
+    "tests": [
+     "/tmp/e54/film/e1"
+    ]
+   }
+  },
+  {
+   "id": "f1",
+   "beat": "06 Panic",
+   "frames": 88,
+   "visual": "Leo's smile dies.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
+   "prompt": "Leo's smile dies.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/f1/graded",
+    "tests": [
+     "/tmp/e54/film/f1"
+    ]
+   }
+  },
+  {
+   "id": "g1",
+   "beat": "07 Guilt",
+   "frames": 72,
+   "visual": "Mom carries a tower of plates past, slowly.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Mom carries a tower of plates past, slowly.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/g1/graded",
+    "tests": [
+     "/tmp/e54/film/g1"
+    ]
+   }
+  },
+  {
+   "id": "g2",
+   "beat": "07 Guilt",
+   "frames": 47,
+   "visual": "Close: hand on her back, one eye on him.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Close: hand on her back, one eye on him.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/g2/graded",
+    "tests": [
+     "/tmp/e54/film/g2"
+    ]
+   }
+  },
+  {
+   "id": "h1",
+   "beat": "08 Record",
+   "frames": 119,
+   "visual": "Leo sweats and trembles with crossed arms, Grandpa shakes his head.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "grandpa"
+   ],
+   "camera": false,
+   "prompt": "Leo sweats and trembles with crossed arms, Grandpa shakes his head.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/h1/graded",
+    "tests": [
+     "/tmp/e54/film/h1"
+    ]
+   }
+  },
+  {
+   "id": "i1",
+   "beat": "09 Crowd",
+   "frames": 72,
+   "visual": "200 guests, Mom alone in the middle.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "200 guests, Mom alone in the middle.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/i1/graded",
+    "tests": [
+     "/tmp/e54/film/i1"
+    ]
+   }
+  },
+  {
+   "id": "i2",
+   "beat": "09 Crowd",
+   "frames": 44,
+   "visual": "Close: she smiles bravely behind the tower.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Close: she smiles bravely behind the tower.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/i2/graded",
+    "tests": [
+     "/tmp/e54/film/i2"
+    ]
+   }
+  },
+  {
+   "id": "j1",
+   "beat": "10 Breaks",
+   "frames": 26,
+   "visual": "Leo screams.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
+   "prompt": "Leo screams.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/j1/graded",
+    "tests": [
+     "/tmp/e54/film/j1"
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "beat": "10 Breaks",
+   "frames": 29,
+   "visual": "He tears the tray out of her hands.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "He tears the tray out of her hands.",
+   "beats": {
+    "grab": 0.1
+   },
+   "pictures": {
+    "final": "/tmp/e54/film/j2/graded",
+    "tests": [
+     "/tmp/e54/film/j2"
+    ]
+   }
+  },
+  {
+   "id": "k1",
+   "beat": "11 Six minutes",
+   "frames": 94,
+   "visual": "Leo runs with the duck through the full room.",
+   "room": "booth4",
+   "who": [
+    "leo"
+   ],
+   "camera": false,
+   "prompt": "Leo runs with the duck through the full room.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/k1/graded",
+    "tests": [
+     "/tmp/e54/film/k1"
+    ]
+   }
+  },
+  {
+   "id": "l1",
+   "beat": "12 Fruit",
+   "frames": 38,
+   "visual": "Midnight, face down on the table.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Midnight, face down on the table.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/l1/graded",
+    "tests": [
+     "/tmp/e54/film/l1"
+    ]
+   }
+  },
+  {
+   "id": "l2",
+   "beat": "12 Fruit",
+   "frames": 48,
+   "visual": "Mom sets a plate down next to him.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Mom sets a plate down next to him.",
+   "beats": {
+    "plate": 0.793
+   },
+   "pictures": {
+    "final": "/tmp/e54/film/l2/graded",
+    "tests": [
+     "/tmp/e54/film/l2"
+    ]
+   }
+  },
+  {
+   "id": "l3",
+   "beat": "12 Fruit",
+   "frames": 53,
+   "visual": "Cut fruit. He smiles.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Cut fruit. He smiles.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/l3/graded",
+    "tests": [
+     "/tmp/e54/film/l3"
+    ]
+   }
+  },
+  {
+   "id": "m1",
+   "beat": "13 Friday",
+   "frames": 74,
+   "visual": "Leo asks, hopeful.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Leo asks, hopeful.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/m1/graded",
+    "tests": [
+     "/tmp/e54/film/m1"
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "beat": "14 Her resolution",
+   "frames": 67,
+   "visual": "Mom holds up her own sheet.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Mom holds up her own sheet.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/m2/graded",
+    "tests": [
+     "/tmp/e54/film/m2"
+    ]
+   }
+  },
+  {
+   "id": "m3",
+   "beat": "14 Her resolution",
+   "frames": 18,
+   "visual": "SAY NO TO LEO.",
+   "room": "booth4",
+   "who": [
+    "leo",
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "SAY NO TO LEO.",
+   "beats": {
+    "no": 0.087
+   },
+   "pictures": {
+    "final": "/tmp/e54/film/m3/graded",
+    "tests": [
+     "/tmp/e54/film/m3"
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "beat": "15 Black",
+   "frames": 16,
+   "visual": "Black.",
+   "room": "booth4",
+   "who": [
+    "mom"
+   ],
+   "camera": false,
+   "prompt": "Black.",
+   "beats": {},
+   "pictures": {
+    "final": "/tmp/e54/film/end/graded",
+    "tests": [
+     "/tmp/e54/film/end"
+    ]
+   }
+  }
+ ],
+ "vo_lines": [
+  {
+   "id": "01_leo",
+   "character": "leo",
+   "text": "New Year's resolution: finally say no to Mom.",
+   "delivery": "voice over, dry, punchy",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "a1+0.05"
+  },
+  {
+   "id": "02_leo",
+   "character": "leo",
+   "text": "Your friends are sleeping in. Your family's restaurant never closes.",
+   "delivery": "voice over, deadpan",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "b1+0.05"
+  },
+  {
+   "id": "03_mom",
+   "character": "mom",
+   "text": "Leo! Table Six needs tea!",
+   "delivery": "loud",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "c1+0.1"
+  },
+  {
+   "id": "04_leo",
+   "character": "leo",
+   "text": "No.",
+   "delivery": "calm, smug",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "d1+0.32"
+  },
+  {
+   "id": "05_mom",
+   "character": "mom",
+   "text": "Okay.",
+   "delivery": "quiet, cold",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "e1+0.62"
+  },
+  {
+   "id": "06_leo",
+   "character": "leo",
+   "text": "Okay? Mom has never said okay.",
+   "delivery": "voice over, nervous",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "f1+0.1"
+  },
+  {
+   "id": "07_mom",
+   "character": "mom",
+   "text": "Rest. I'll carry everything. With my bad back.",
+   "delivery": "martyr",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "g1+0.15"
+  },
+  {
+   "id": "08_leo",
+   "character": "leo",
+   "text": "Stay strong. Four minutes. New family record.",
+   "delivery": "voice over, tense",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "h1+0.1"
+  },
+  {
+   "id": "09_mom",
+   "character": "mom",
+   "text": "Two hundred people? Don't worry about me.",
+   "delivery": "sighing",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "i1+0.38"
+  },
+  {
+   "id": "10_leo",
+   "character": "leo",
+   "text": "GIVE ME THE TRAY!",
+   "delivery": "screaming",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "j1+0.12"
+  },
+  {
+   "id": "11_leo",
+   "character": "leo",
+   "text": "Your resolution lasted six minutes.",
+   "delivery": "voice over, defeated",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "k1+0.22"
+  },
+  {
+   "id": "12_leo",
+   "character": "leo",
+   "text": "Midnight. She won't say thank you. She just cuts you fruit.",
+   "delivery": "voice over, soft",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "l1+0.2"
+  },
+  {
+   "id": "13_leo",
+   "character": "leo",
+   "text": "So… can I get Friday off?",
+   "delivery": "hopeful",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/leo",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "m1+0.06"
+  },
+  {
+   "id": "14_mom",
+   "character": "mom",
+   "text": "I made a resolution too. No.",
+   "delivery": "sweet, then flat",
+   "voice_settings": {
+    "engine": "Qwen3-TTS local",
+    "voice": "VoiceStudio/voices/mom",
+    "language": "English",
+    "speed": "natural"
+   },
+   "at": "m2+0.12"
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "envelope_rustle",
+   "at": "a1+0.0",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "a2+0.02",
+   "gain": -4,
+   "bus": "front"
+  },
+  {
+   "sound": "phone_ding",
+   "at": "b1+0.04",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "door_chime",
+   "at": "b2+0.05",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "thwap",
+   "at": "c1+0.02",
+   "gain": -7,
+   "bus": "front"
+  },
+  {
+   "sound": "thwap",
+   "at": "d1+0.02",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "d1.no+0.02",
+   "gain": -7,
+   "bus": "front"
+  },
+  {
+   "sound": "record_scratch",
+   "at": "d2+0.0",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "gasp",
+   "at": "d2+0.28",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "bass_drop",
+   "at": "e1+0.05",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "whoosh",
+   "at": "f1+0.0",
+   "gain": -12,
+   "bus": "sfx"
+  },
+  {
+   "sound": "table_rattle",
+   "at": "g1+0.1",
+   "gain": -10,
+   "bus": "sfx"
+  },
+  {
+   "sound": "plate_down",
+   "at": "g1+1.0",
+   "gain": -13,
+   "bus": "sfx"
+  },
+  {
+   "sound": "timer_tick",
+   "at": "h1+0.0",
+   "gain": -9,
+   "bus": "sfx",
+   "until": "h1.end"
+  },
+  {
+   "sound": "ding_dong",
+   "at": "i1+0.0",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "crowd_murmur",
+   "at": "i1+0.0",
+   "gain": -14,
+   "bus": "sfx",
+   "until": "k1.end"
+  },
+  {
+   "sound": "whoosh",
+   "at": "j1+0.0",
+   "gain": -7,
+   "bus": "front"
+  },
+  {
+   "sound": "plates_clatter",
+   "at": "j2.grab",
+   "gain": -5,
+   "bus": "front"
+  },
+  {
+   "sound": "tray_clang",
+   "at": "j2.grab+0.02",
+   "gain": -9,
+   "bus": "sfx"
+  },
+  {
+   "sound": "footsteps",
+   "at": "k1+0.0",
+   "gain": -11,
+   "bus": "sfx"
+  },
+  {
+   "sound": "thwap",
+   "at": "l1+0.06",
+   "gain": -9,
+   "bus": "front"
+  },
+  {
+   "sound": "plate_down",
+   "at": "l2.plate",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "envelope_rustle",
+   "at": "m2+0.55",
+   "gain": -6,
+   "bus": "front"
+  },
+  {
+   "sound": "vine_boom",
+   "at": "m3.no",
+   "gain": -3,
+   "bus": "front"
+  },
+  {
+   "sound": "xp_shutdown",
+   "at": "m3.end-0.35",
+   "gain": -9,
+   "bus": "sfx"
+  }
+ ],
+ "music": [
+  {
+   "style": "lofi",
+   "gain": -3,
+   "from": "b1+0.0",
+   "until": "d1.no"
+  },
+  {
+   "style": "boss",
+   "gain": -6,
+   "from": "g1+0.0",
+   "until": "k1.end"
+  },
+  {
+   "style": "piano",
+   "gain": -2,
+   "from": "l1+0.0",
+   "until": "m2.end"
+  }
+ ],
+ "twist": "m3",
+ "bed": {},
+ "easter_egg": {
+  "shot": "m2",
+  "what": "Mom's own resolution: SAY NO TO LEO",
+  "seconds": 1.5
+ },
+ "relief": [
+  "l3"
+ ],
+ "music_mute_windows": [],
+ "hud_states": [
+  {
+   "title": "SAID NO FOR: 0:03",
+   "color": "cyan",
+   "from": "f1+0.0",
+   "to": "f1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 2:10",
+   "color": "cyan",
+   "from": "g1+0.0",
+   "to": "g2.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 4:00",
+   "color": "green",
+   "from": "h1+0.0",
+   "to": "h1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 5:58",
+   "color": "red",
+   "from": "i1+0.0",
+   "to": "j1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "RESOLUTION: FAILED",
+   "color": "red",
+   "from": "j2.grab",
+   "to": "k1.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  }
+ ],
+ "graphics": [],
+ "headline": "",
+ "captions": {
+  "style": "templates/captions.json",
+  "fixed": [],
+  "overrides": []
+ }
+}
