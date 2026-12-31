@@ -76,6 +76,8 @@ class Episode:
         top = [(c["start"], c["start"] + c["length"]) for c in s.shots if c["id"] in s.d.get("captions", {}).get("top_shots", [])]      # shots with a sign in the picture: the words stand above the head
         for q in out:
             if any(x - .05 <= q["t0"] < y - .05 for x, y in top): q.setdefault("box", (80, 235, 1000, 435))
+            for x, y in top:      # a word from the shot before never lies on the sign
+                if q["t0"] < x - .05 and q["t1"] > x: q["t1"] = round(x - .001, 3)
         return [q for q in out if q["text"] and q["t1"] > q["t0"]]
     def graphics(s): return [dict(g, t0=s.t(g["from"]), t1=s.t(g["to"])) for g in s.d.get("graphics", [])]      # own pictures on top: {"file", "from", "to", "xy": [centre x, y], "w": width 0-1}
     def hud(s): return [dict({k: v for k, v in p.items() if k not in ("from", "to")}, t0=s.t(p["from"]), t1=min(s.length, s.t(p["to"]))) for p in s.d["hud_states"]]
