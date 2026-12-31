@@ -462,7 +462,7 @@
   {
    "id": "m2",
    "beat": "14 Her resolution",
-   "frames": 67,
+   "frames": 57,
    "visual": "Mom holds up her own sheet.",
    "room": "booth4",
    "who": [
@@ -482,7 +482,7 @@
   {
    "id": "m3",
    "beat": "14 Her resolution",
-   "frames": 22,
+   "frames": 46,
    "visual": "SAY NO TO LEO.",
    "room": "booth4",
    "who": [
@@ -492,7 +492,7 @@
    "camera": false,
    "prompt": "SAY NO TO LEO.",
    "beats": {
-    "no": 0.087
+    "no": 0.42
    },
    "pictures": {
     "final": "/tmp/e54/film/m3/graded",
@@ -855,7 +855,7 @@
   },
   {
    "style": "piano",
-   "gain": 4,
+   "gain": 9,
    "from": "l1+0.0",
    "until": "m2.end"
   }
@@ -875,8 +875,28 @@
   {
    "title": "SAID NO FOR: 0:03",
    "color": "cyan",
-   "from": "f1+0.0",
-   "to": "f1.end",
+   "from": "f1+0.000",
+   "to": "f1+1.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 0:04",
+   "color": "cyan",
+   "from": "f1+1.000",
+   "to": "f1+2.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 0:05",
+   "color": "cyan",
+   "from": "f1+2.000",
+   "to": "f1+2.933",
    "xy": [
     0.5,
     0.16
@@ -885,8 +905,38 @@
   {
    "title": "SAID NO FOR: 2:10",
    "color": "cyan",
-   "from": "g1+0.0",
-   "to": "g2.end",
+   "from": "g1+0.000",
+   "to": "g1+1.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 2:11",
+   "color": "cyan",
+   "from": "g1+1.000",
+   "to": "g1+2.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 2:12",
+   "color": "cyan",
+   "from": "g1+2.000",
+   "to": "g1+3.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 2:13",
+   "color": "cyan",
+   "from": "g1+3.000",
+   "to": "g1+3.967",
    "xy": [
     0.5,
     0.16
@@ -895,8 +945,78 @@
   {
    "title": "SAID NO FOR: 4:00",
    "color": "green",
-   "from": "h1+0.0",
-   "to": "h2.end",
+   "from": "h1+0.000",
+   "to": "h1+1.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 4:01",
+   "color": "green",
+   "from": "h1+1.000",
+   "to": "h1+2.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 4:02",
+   "color": "green",
+   "from": "h1+2.000",
+   "to": "h1+3.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 4:03",
+   "color": "green",
+   "from": "h1+3.000",
+   "to": "h1+3.967",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 5:54",
+   "color": "red",
+   "from": "i1+0.000",
+   "to": "i1+1.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 5:55",
+   "color": "red",
+   "from": "i1+1.000",
+   "to": "i1+2.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 5:56",
+   "color": "red",
+   "from": "i1+2.000",
+   "to": "i1+3.000",
+   "xy": [
+    0.5,
+    0.16
+   ]
+  },
+  {
+   "title": "SAID NO FOR: 5:57",
+   "color": "red",
+   "from": "i1+3.000",
+   "to": "i1+4.000",
    "xy": [
     0.5,
     0.16
@@ -905,8 +1025,8 @@
   {
    "title": "SAID NO FOR: 5:58",
    "color": "red",
-   "from": "i1+0.0",
-   "to": "j1.end",
+   "from": "i1+4.000",
+   "to": "i1+4.733",
    "xy": [
     0.5,
     0.16
@@ -921,6 +1041,16 @@
     0.5,
     0.16
    ]
+  },
+  {
+   "title": "12:00 AM",
+   "color": "cyan",
+   "from": "l1+0.0",
+   "to": "l3.end",
+   "xy": [
+    0.5,
+    0.16
+   ]
   }
  ],
  "graphics": [],
@@ -928,6 +1058,29 @@
  "captions": {
   "style": "templates/captions.json",
   "fixed": [],
-  "overrides": []
+  "overrides": [],
+  "top_shots": [
+   "a1",
+   "a2",
+   "b1",
+   "b2",
+   "l1",
+   "l2",
+   "l3",
+   "m3"
+  ],
+  "breaks": {
+   "12_leo": [
+    1,
+    4,
+    1,
+    4
+   ],
+   "13_leo": [
+    1,
+    3,
+    2
+   ]
+  }
  }
 }
