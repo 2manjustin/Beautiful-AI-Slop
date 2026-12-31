@@ -90,6 +90,10 @@ def h1(s):      # trembling with crossed arms; Grandpa shakes his head
     for i in range(41): t=i*.1; k=.4+.9*min(1,t/3); r=random.Random(i); folded(f,t,1+2*k*math.sin(i*2.6),6*math.sin(t*2.1)+2*k*math.sin(i*3.1),r.uniform(-1.6,1.6)*k); s.pose(f,t)
     for i in range(17): t=i*.25; A.zero(g); g.torso.rotation_euler=RD(4,0,-20); g.head.rotation_euler=RD(4,0,-6+(15*math.sin(t*4.2) if t>.9 else 0)); A.upd(); hand(g,"R",V(-1.35,-.35,TZ+.22)); hand(g,"L",V(-2.05,-.95,1.72)); s.pose(g,t)
     s.face(f,-9,"focused"); s.face(f,1.3,"frantic"); s.face(f,2.5,"manic_closed"); s.face(g,-9,"serene"); s.face(g,.9,"sipping_closed"); eye=(.9,-5.4,4); s.light(eye,(-.7,1.2,3.6),[(.15,1.9,3.9),(-2.0,.1,3.8)]); s.camk(0,(.9,-5.6,3.8),(-.98,1.2,3.2),33); s.camk(4,(.7,-4.9,3.8),(-.85,1.3,3.3),33)
+def h2(s):      # closer: he watches her go past
+    f=booth4(s)
+    for i in range(20): t=i*.1; r=random.Random(i+50); folded(f,t,2+2.4*math.sin(i*2.6),(-22 if t<.75 else 20)+2*math.sin(i*3.1),r.uniform(-1.8,1.8)); s.pose(f,t)
+    s.face(f,-9,"manic_closed",gaze=(-2.4,0)); s.face(f,.72,"manic_closed",gaze=(2.4,0)); eye=(.4,-4.8,3.9); s.light(eye,(.15,2,3.7),[(.15,1.9,3.9)]); s.camk(0,(.1,-3.6,3.8),(.15,1.7,3.6),42); s.camk(1.4,(.1,-3.1,3.8),(.15,1.7,3.65),42)
 def crowd(s,P=((-7.9,-2.3),(-1.4,-2.3),(-8.4,2.0),(-4.6,1.6))):
     L_=[rtable(x,y,k,5,(),-5.2) for k,(x,y) in enumerate(P,1)]; spin(s,[a for a,_ in L_]); bob(s,[f for _,G in L_ for f in G]); lanterns([(-7.4,-4.0,5.7,1.15),(-2.4,-3.8,5.8,1.1),(-5.2,-.4,5.7,1.1)])
     g=SK.empty("gs",(-4.6,-1.2,5.15)); SK.block("gs_b",(2.7,.10,1.45),(0,.06,.70),FS.pmat("s13_gold","#E8B63A"),g,.03); card("gs_f",2.6,1.35,"guests",g,.8).location.z=.03; [E.cyl("gs_w",.02,2.2,(x,.05,2.5),FS.pmat("s13_gold","#E8B63A"),g,seg=6) for x in (-1,1)]
